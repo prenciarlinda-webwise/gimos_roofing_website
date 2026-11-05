@@ -8,6 +8,8 @@ import FAQ from '@/components/FAQ'
 const estimateUrl = 'https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing'
 const phone = "(904) 606-5313"
 
+const emergencyCategories = ['Emergency', 'Storm Damage', 'Storm & Insurance', 'Roof Repair']
+
 export async function generateStaticParams() {
   return blogPosts.map((post) => ({
     slug: post.slug,
@@ -86,6 +88,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
   // so it can never 404 after its date passes.
 
   const relatedPosts = getRelatedPosts(slug, 3)
+  const isEmergencyTopic = emergencyCategories.includes(post.category) || /leak|emergency|storm|hurricane/.test(post.slug)
 
   // Organization is defined canonically in root layout.tsx via @id: https://www.gimosroofing.com/#organization.
   // Publisher references it by @id to avoid duplication. Article author is an embedded Person
@@ -323,6 +326,29 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
               className="prose prose-lg max-w-none prose-headings:text-secondary prose-headings:scroll-mt-20 prose-a:text-primary hover:prose-a:text-primary/80 prose-h2:text-2xl prose-h2:font-bold prose-h2:mt-10 prose-h2:mb-4 prose-h3:text-xl prose-h3:font-semibold prose-h3:mt-8 prose-h3:mb-3"
               dangerouslySetInnerHTML={{ __html: post.content }}
             />
+
+            {/* Financing Banner */}
+            <div className="not-prose mt-10 rounded-xl bg-secondary p-6 md:p-8 text-white">
+              <p className="text-primary font-bold text-xs uppercase tracking-widest mb-2">
+                {isEmergencyTopic ? 'Emergency roof repair financing' : 'Roof financing in Florida'}
+              </p>
+              <h3 className="text-xl md:text-2xl font-bold mb-2">
+                {isEmergencyTopic ? 'Stop the leak now. Pay over time.' : 'Get your roof done now. Pay over time.'}
+              </h3>
+              <p className="text-gray-300 mb-5">
+                {isEmergencyTopic
+                  ? 'We tarp and repair first, so cost never delays the fix. $0-down roof financing, payments from around $99 a month for qualified buyers, and approval decisions in minutes.'
+                  : '$0-down roof financing, payments from around $99 a month for qualified buyers, approval decisions in minutes, and no prepayment penalty.'}
+              </p>
+              <div className="flex flex-wrap gap-3">
+                <Link id="cta-blog-financing-apply" href="/roof-financing-florida" className="bg-primary text-white font-bold px-6 py-3 rounded-lg hover:bg-primary/90 transition">
+                  See Financing Options
+                </Link>
+                <a id="cta-blog-financing-call" href={`tel:+1${phone.replace(/\D/g, '')}`} className="bg-white text-secondary font-bold px-6 py-3 rounded-lg hover:bg-gray-100 transition">
+                  Call {phone}
+                </a>
+              </div>
+            </div>
           </article>
 
           {/* Right Column: Sticky Sidebar */}
