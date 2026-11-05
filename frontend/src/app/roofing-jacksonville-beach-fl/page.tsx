@@ -2,6 +2,7 @@ import { Metadata } from 'next'
 import Link from 'next/link'
 import Image from 'next/image'
 import FAQ from '@/components/FAQ'
+import AreaProjectPhotos from '@/components/AreaProjectPhotos'
 import HeroQuoteForm from '@/components/HeroQuoteForm'
 
 export const metadata: Metadata = {
@@ -320,6 +321,8 @@ export default function JacksonvilleBeachPage() {
           <FAQ faqs={faqs} />
         </div>
       </section>
+
+      <AreaProjectPhotos area="jacksonville-beach" exclude={["/images/in-progress-reroof-jacksonville-fl-bg-poster.webp", "/images/in-progress-reroof-jacksonville-fl-bg.mp4", "/images/jacksonville-roofer.webp", "/images/roofer-jacksonville-fl.webp", "/images/storm-damage-roof-repair.webp"]} />
 
       {/* Nearby Areas & ZIP Coverage (merged — was two separate "where we serve" sections saying the same thing) */}
       <section className="py-14 bg-gray-50">
