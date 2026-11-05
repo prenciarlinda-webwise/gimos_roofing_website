@@ -341,8 +341,8 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                   : '$0-down roof financing, payments from around $99 a month for qualified buyers, approval decisions in minutes, and no prepayment penalty.'}
               </p>
               <div className="flex flex-wrap gap-3">
-                <Link id="cta-blog-financing-apply" href="/roof-financing-florida" className="bg-primary text-white font-bold px-6 py-3 rounded-lg hover:bg-primary/90 transition">
-                  See Financing Options
+                <Link id="cta-blog-financing-apply" href="/roof-financing-florida" className="cta-pulse-gold inline-flex items-center gap-2 bg-primary text-white font-bold px-6 py-3 rounded-lg hover:bg-primary/90 transition">
+                  See Financing Options <svg className="w-5 h-5 arrow-nudge-right" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" /></svg>
                 </Link>
                 <a id="cta-blog-financing-call" href={`tel:+1${phone.replace(/\D/g, '')}`} className="bg-white text-secondary font-bold px-6 py-3 rounded-lg hover:bg-gray-100 transition">
                   Call {phone}

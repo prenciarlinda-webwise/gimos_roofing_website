@@ -232,8 +232,13 @@ export default function Home() {
             <h2 className="text-2xl md:text-4xl font-bold mb-3">Roof Financing Florida</h2>
             <p className="text-base md:text-lg text-secondary/80 max-w-2xl">Flexible financing with Gimo&apos;s Roofing makes a roof replacement or repair in Jacksonville fit your budget. Quick online application, no surprises. <Link href="/roof-financing-florida" title="Roof Financing in Florida" className="font-semibold underline">See financing details</Link>.</p>
           </div>
-          <div className="w-full md:w-auto shrink-0">
-            <a href={financingUrl} id="cta-home-financing-banner-apply" target="_blank" rel="noopener" title="Apply for Roofing Financing" className="btn bg-secondary text-white hover:bg-secondary-light px-8 py-3 text-center">Apply for Financing</a>
+          <div className="w-full md:w-auto shrink-0 flex flex-col md:flex-row items-center justify-center gap-3">
+            <span className="flex items-center gap-2 font-bold text-secondary text-sm uppercase tracking-wide" aria-hidden="true">
+              <span className="hidden md:inline">Check your rate in minutes</span>
+              <svg className="hidden md:block w-9 h-9 arrow-nudge-right" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6" /></svg>
+              <svg className="md:hidden w-8 h-8 arrow-nudge-down" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" viewBox="0 0 24 24"><path d="M12 4v15M6 13l6 6 6-6" /></svg>
+            </span>
+            <a href={financingUrl} id="cta-home-financing-banner-apply" target="_blank" rel="noopener" title="Apply for Roofing Financing" className="btn cta-pulse bg-secondary text-white hover:bg-secondary-light px-8 py-3 text-center w-full md:w-auto">Apply for Financing</a>
           </div>
         </div>
       </section>
