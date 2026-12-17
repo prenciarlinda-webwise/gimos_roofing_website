@@ -6,27 +6,29 @@ import PageHero from '@/components/PageHero'
 import ReviewRibbon from '@/components/ReviewRibbon'
 import FinancingBand from '@/components/FinancingBand'
 import LiteYouTube from '@/components/LiteYouTube'
+import AnswerTable from '@/components/AnswerTable'
+import VideoFeature from '@/components/VideoFeature'
 import ProjectsMapLoader from '@/components/ProjectsMapLoader'
 import TrustindexWidget from '@/components/TrustindexWidget'
 
 export const metadata: Metadata = {
-  title: { absolute: "Roofing Jacksonville FL - 5-Star Roofers - Gimo's Roofing" },
-  description: "Looking for trusted roofing companies in Jacksonville FL? Gimo's Roofing delivers 5-star roof replacement & repair. Free estimates. Call (904) 606-5313!",
+  title: { absolute: "Roofing Contractor in Jacksonville FL - Gimo's Roofing" },
+  description: "Licensed 5-star roofing contractor in Jacksonville FL. Roof replacement, roof repair, and storm inspections since 2001. Call (904) 606-5313 today.",
   openGraph: {
-    title: "Roofing Jacksonville FL - 5-Star Roofers - Gimo's Roofing",
-    description: "Trusted roofer Jacksonville homeowners rely on. 500+ roofs completed, 5-star reviews, roof repair in Jacksonville FL. Call (904) 606-5313.",
-    url: "https://www.gimosroofing.com",
+    title: "Roofing Contractor in Jacksonville FL - Gimo's Roofing",
+    description: "Licensed 5-star roofing contractor in Jacksonville FL. Roof replacement, roof repair, and storm inspections since 2001. Call (904) 606-5313 today.",
+    url: "https://www.gimosroofing.com/",
     images: [
       {
         url: "https://www.gimosroofing.com/images/gimos-roofing-jacksonville.webp",
         width: 1200,
         height: 630,
-        alt: "Gimo's Roofing - Best Roofing Company Jacksonville FL",
+        alt: "Gimo's Roofing in Jacksonville FL",
       },
     ],
   },
   alternates: {
-    canonical: "https://www.gimosroofing.com",
+    canonical: "https://www.gimosroofing.com/",
   },
 }
 
@@ -35,21 +37,15 @@ const financingUrl = 'https://application.enerbank.com/#/link?spnum=8007747598&c
 
 const roofingServices = [
   { title: 'Roof Replacement', description: 'Complete roof replacement with premium materials. Starting at $7,900 with financing available on approved credit.', href: '/services/roof-replacement', image: '/images/gimos-roofing-completed-project.webp', alt: 'Roof Replacement in Jacksonville FL', imgTitle: 'Roof Replacement in Jacksonville FL' },
-  { title: 'Roof Repair', description: 'Fast, reliable roof repairs for leaks, storm damage, and general wear. Starting at $500.', href: '/services/roof-repair', image: '/images/roof-repair-in-progress-jacksonville.webp', alt: 'Roof Repair in Jacksonville FL', imgTitle: 'Roof Repair in Jacksonville FL' },
-  { title: 'New Construction', description: 'Expert roofing for new home builds. We partner with builders and homeowners.', href: '/services/new-construction-roofing', image: '/images/new-roof-installation-blue-house-florida.webp', alt: 'New Construction Roofing in Jacksonville FL', imgTitle: 'New Construction Roofing in Jacksonville FL' },
+  { title: 'Roof Repair', description: 'Repairs for leaks, flashing, and worn or wind-lifted shingles. Starting at $500.', href: '/services/roof-repair', image: '/images/roof-repair-in-progress-jacksonville.webp', alt: 'Roof Repair in Jacksonville FL', imgTitle: 'Roof Repair in Jacksonville FL' },
+  { title: 'Emergency Roof Repair', description: '24/7 tarping and leak control after storms, with photos for your insurance claim.', href: '/services/emergency-roof-repair', image: '/images/storm-damage-roof-repair.webp', alt: 'Emergency roof repair in Jacksonville FL', imgTitle: 'Emergency Roof Repair in Jacksonville FL' },
+  { title: 'New Construction Roofing', description: 'Expert roofing for new home builds. We partner with builders and homeowners.', href: '/services/new-construction-roofing', image: '/images/new-roof-installation-blue-house-florida.webp', alt: 'New Construction Roofing in Jacksonville FL', imgTitle: 'New Construction Roofing in Jacksonville FL' },
   { title: 'Commercial Roofing', description: 'Professional commercial roofing services for businesses in Jacksonville.', href: '/services/commercial-roofing', image: '/images/commercial-roofing-services.webp', alt: 'Commercial Roofing in Jacksonville FL', imgTitle: 'Commercial Roofing in Jacksonville FL' },
   { title: 'Metal Roofing', description: 'Standing seam and metal roofing built for Florida. Wind resistance to 140+ mph and a 40-70 year lifespan.', href: '/services/metal-roofing', image: '/images/metal-roof-installation-jacksonville-fl-3.webp', alt: 'Metal Roofing in Jacksonville FL', imgTitle: 'Metal Roofing in Jacksonville FL' },
   { title: 'Gutters', description: 'Seamless gutter installation, repair, and replacement to protect your roof and foundation from heavy rain.', href: '/services/roof-gutter', image: '/images/completed-roof-project-jacksonville.webp', alt: 'Gutter installation and repair in Jacksonville FL', imgTitle: 'Gutter Installation and Repair in Jacksonville FL' },
-  { title: 'Roof Waterproofing', description: 'Roof coatings and waterproofing that seal leaks and extend the life of flat and low-slope roofs.', href: '/services/roof-waterproofing', image: '/images/flat-roof-replacement-residential-jacksonville-fl-2.webp', alt: 'Roof waterproofing in Jacksonville FL', imgTitle: 'Roof Waterproofing in Jacksonville FL' }
+  { title: 'Roof Waterproofing', description: 'Roof coatings and waterproofing that seal leaks and extend the life of flat and low-slope roofs.', href: '/services/roof-waterproofing', image: '/images/flat-roof-replacement-residential-jacksonville-fl-2.webp', alt: 'Roof waterproofing in Jacksonville FL', imgTitle: 'Roof Waterproofing in Jacksonville FL' },
+  { title: 'Roof Inspection', description: 'Free inspection with photos, so you can see what we see before you decide.', href: '/services/roof-inspection', image: '/images/roof-inspection-project-jacksonville-fl.webp', alt: 'Roof inspection in Jacksonville FL', imgTitle: 'Roof Inspection in Jacksonville FL' }
 ]
-
-const sidingServices = [
-  { title: 'Siding Installation', description: 'Transform your home with professional siding installation. Vinyl, fiber cement & more.', href: '/services/siding-installation', image: '/images/siding-installation-close-up-jacksonville-fl.webp', alt: 'Siding Installation in Jacksonville FL', imgTitle: 'Siding Installation in Jacksonville FL' },
-  { title: 'Siding Repair', description: 'Expert siding repairs to restore protection and curb appeal to your home.', href: '/services/siding-repair', image: '/images/hardie-board-siding-close-up-jacksonville-fl.webp', alt: 'Siding Repair in Jacksonville FL', imgTitle: 'Siding Repair in Jacksonville FL' }
-]
-
-
-const allServices = [...roofingServices, ...sidingServices]
 
 const projectSteps = [
   { title: 'Free Estimate', text: 'We look at your roof and talk through what it needs.' },
@@ -68,17 +64,16 @@ const whyChooseUs = [
 ]
 
 const faqs = [
-  { question: 'How much does a new roof cost in Jacksonville, FL?', answer: 'The cost of a new roof in Jacksonville typically ranges from $7,900 to $25,000+ depending on the size of your home, materials chosen, and complexity. We offer free estimates, and financing is available on approved credit.' },
-  { question: 'How long does a roof replacement take?', answer: 'Most residential roof replacements are completed within 1-3 days, depending on size and complexity.' },
-  { question: 'Do you offer emergency roof repair services?', answer: 'Yes! We offer 24/7 emergency roof repair services throughout Jacksonville for storm damage and active leaks. Visit our emergency roof repair page or call (904) 606-5313 for immediate assistance.' },
-  { question: 'What types of roofing materials do you install?', answer: 'We install asphalt shingles, metal roofing, tile roofing, and various commercial roofing systems.' },
-  { question: 'Are you licensed and insured?', answer: "Yes, Gimo's Roofing is fully licensed and insured in Florida with comprehensive liability and workers comp coverage." },
-  { question: 'Do you provide warranties on your work?', answer: 'Yes! We provide manufacturer warranties on materials and our own workmanship warranty.' },
-  { question: 'How do I find a reliable roofer in Jacksonville FL?', answer: "Verify the license at myfloridalicense.com, confirm liability and workers comp insurance, and check local reviews before hiring. Gimo's Roofing is FL licensed CCC1332453, CertainTeed Certified, and rated 5.0 stars across 114+ reviews, the kind of track record that separates an established local roofer in Jacksonville FL from an out-of-town crew passing through after a storm." }
+  { question: 'How much does a new roof cost in Jacksonville FL?', answer: "Gimo's Roofing replaces roofs starting at $7,900, and most Jacksonville homes fall between $7,900 and $25,000 or more. Roof size, pitch, decking condition, and material set the final price. Estimates are free and financing is available on approved credit." },
+  { question: 'Who is a licensed roofing contractor in Jacksonville FL?', answer: "Gimo's Roofing holds Florida roofing license CCC1332453, is CertainTeed Certified, and has worked in Jacksonville since 2001. You can check any roofer's license at myfloridalicense.com. Ask for proof of liability and workers comp insurance before you sign." },
+  { question: 'Do I need a permit to replace my roof in Jacksonville?', answer: "Yes. A roof replacement in Jacksonville needs a permit from the City of Jacksonville, which covers most of Duval County. The beach cities issue their own permits. Gimo's Roofing applies for the permit and meets the inspector as part of the job." },
+  { question: 'Can my roof be repaired instead of replaced?', answer: "Often, yes. If the leak is in one area and the shingles still have life left, a repair starting at $500 usually makes more sense. Widespread wear, soft decking, or repeated leaks point to replacement. We show you photos and give you both prices when both are options." },
+  { question: 'How long does a roof replacement take?', answer: 'Most homes take 1 to 3 days. Larger roofs, tile, and metal can take longer, and rain can move the schedule.' },
+  { question: 'What roofing materials do you install?', answer: 'We install asphalt shingles, metal, tile, and flat roof systems such as TPO for homes and commercial buildings.' },
+  { question: 'Do you provide warranties on your work?', answer: 'Yes. Materials carry the manufacturer warranty, and our own workmanship warranty covers the installation.' }
 ]
 
 const serviceAreasWithUrls = [
-  { name: "Jacksonville", slug: "roofing-jacksonville-fl", county: "Duval" },
   { name: "Jacksonville Beach", slug: "roofing-jacksonville-beach-fl", county: "Duval" },
   { name: "Atlantic Beach", slug: "roofing-atlantic-beach-fl", county: "Duval" },
   { name: "Neptune Beach", slug: "roofing-neptune-beach-fl", county: "Duval" },
@@ -99,19 +94,28 @@ const serviceAreasByCounty = serviceAreasWithUrls.reduce<Record<string, typeof s
 }, {})
 
 
-const ORG_ID = "https://www.gimosroofing.com/#organization"
+const ORG_ID = "https://www.gimosroofing.com/#business"
+
+const pageSchema = {
+  "@type": "WebPage",
+  "@id": "https://www.gimosroofing.com/#webpage",
+  "url": "https://www.gimosroofing.com/",
+  "name": "Roofing Contractor in Jacksonville FL - Gimo's Roofing",
+  "description": metadata.description,
+  "isPartOf": { "@id": "https://www.gimosroofing.com/#website" },
+  "about": { "@id": ORG_ID },
+  "mainEntity": { "@id": ORG_ID }
+}
 
 const faqSchema = {
-  "@context": "https://schema.org",
   "@id": "https://www.gimosroofing.com/#faq",
   "@type": "FAQPage",
-  "mainEntityOfPage": "https://www.gimosroofing.com/",
+  "isPartOf": { "@id": "https://www.gimosroofing.com/#webpage" },
   "publisher": { "@id": ORG_ID },
   "mainEntity": faqs.map(faq => ({ "@type": "Question", "name": faq.question, "acceptedAnswer": { "@type": "Answer", "text": faq.answer } }))
 }
 
 const videoSchema = {
-  "@context": "https://schema.org",
   "@id": "https://www.gimosroofing.com/#videos",
   "@type": "ItemList",
   "name": "Gimo's Roofing Project Videos",
@@ -165,8 +169,7 @@ const regionalZones = [
 export default function Home() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(videoSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@graph": [pageSchema, faqSchema, videoSchema] }) }} />
       {/* Hero: bright roof photo with an overlapping headline + quote form panel */}
       <PageHero
         image="/images/brick-home-shingle-roof-jacksonville-fl-hero.webp"
@@ -174,10 +177,10 @@ export default function Home() {
         imageTitle="Roofing services in Jacksonville FL"
         imagePosition="object-[50%_40%]"
         eyebrow="Gimo's Roofing"
-        title="Trusted Roofers in Jacksonville FL"
+        title="Roofing Contractor in Jacksonville FL"
         formLocation="Jacksonville"
       >
-        <p className="text-lg md:text-xl text-gray-600">Roofing and siding across Northeast Florida since 2001</p>
+        <p className="text-lg text-gray-600">Gimo&apos;s Roofing is a licensed roofing contractor (FL CCC1332453) in Jacksonville (Jax), FL, serving all of Duval County since 2001. We replace roofs starting at $7,900 and repair them starting at $500. Homeowners rate us 5.0 stars across 121 Google reviews, and our crews have completed more than 500 roofs.</p>
       </PageHero>
 
       <ReviewRibbon />
@@ -185,10 +188,10 @@ export default function Home() {
       {/* Services: photo tiles on desktop, compact list on mobile */}
       <section className="py-16 bg-white" id="services">
         <div className="max-w-7xl mx-auto px-4">
-          <h2 className="section-title text-center">Roofing and Siding Services in Jacksonville, FL</h2>
-          <p className="text-base text-gray-600 leading-relaxed text-center max-w-3xl mx-auto mt-4">Looking for a reliable roofer Jacksonville homeowners trust? Gimo&apos;s Roofing is a premier provider of <Link href="/roofing-jacksonville-fl" className="font-semibold text-secondary underline decoration-primary decoration-2 underline-offset-2">roofing in Jacksonville, FL</Link>, delivering 500+ completed roofs with 5-star reviews. From <Link href="/services/roof-replacement" className="font-semibold text-secondary underline decoration-primary decoration-2 underline-offset-2">roof replacement</Link> to precision <Link href="/services/roof-repair" className="font-semibold text-secondary underline decoration-primary decoration-2 underline-offset-2">roof repair in Jacksonville FL</Link>, we offer licensed residential and commercial solutions across Northeast Florida.</p>
+          <h2 className="section-title text-center">Core Roofing Services in Jacksonville FL</h2>
+          <p className="text-base text-gray-600 leading-relaxed text-center max-w-3xl mx-auto mt-4">We work on homes and commercial buildings across Jacksonville. We also install <Link href="/services/skylight-installation" className="font-semibold text-secondary underline decoration-primary decoration-2 underline-offset-2">skylights</Link> and repair <Link href="/services/chimney-repair" className="font-semibold text-secondary underline decoration-primary decoration-2 underline-offset-2">chimney flashing and caps</Link>. Read <Link href="/reviews" className="font-semibold text-secondary underline decoration-primary decoration-2 underline-offset-2">what our customers say</Link>, or see <Link href="/services" className="font-semibold text-secondary underline decoration-primary decoration-2 underline-offset-2">every roofing service</Link>.</p>
           <div className="mt-10 grid divide-y divide-gray-200 md:divide-y-0 md:grid-cols-2 lg:grid-cols-3 md:gap-6">
-            {allServices.map((service) => (
+            {roofingServices.map((service) => (
               <Link key={service.title} href={service.href} title={`${service.title} Services in Jacksonville FL`} className="service-tile group relative flex items-center gap-4 py-3 md:block md:py-0 md:aspect-[4/3] md:overflow-hidden">
                 <div className="relative w-24 h-20 shrink-0 overflow-hidden md:absolute md:inset-0 md:w-full md:h-full">
                   <Image src={service.image} alt={service.alt} title={service.imgTitle} fill sizes="(max-width: 768px) 96px, (max-width: 1024px) 50vw, 33vw" className="object-cover md:group-hover:scale-105 transition-transform duration-500" loading="lazy" />
@@ -206,8 +209,23 @@ export default function Home() {
         </div>
       </section>
 
+      <AnswerTable
+        id="roofing-costs"
+        heading="Roofing Costs in Jacksonville FL"
+        intro="Typical prices for the work we do most. You get a firm written price after a free inspection."
+        columns={['Service', 'Typical price', 'Usual timing', 'What it covers']}
+        rows={[
+          [<Link key="a" href="/services/roof-replacement" className="font-semibold text-secondary underline decoration-primary decoration-2 underline-offset-2">Shingle roof replacement</Link>, 'From $7,900 ($4.50 to $8.00 per sq ft)', '1 to 3 days', 'Tear-off, underlayment, shingles, permit, and cleanup'],
+          [<Link key="b" href="/services/metal-roofing" className="font-semibold text-secondary underline decoration-primary decoration-2 underline-offset-2">Metal roofing</Link>, 'From $15,000 ($8.50 to $15.00 per sq ft)', '2 to 4 days', 'Standing seam or screw-down panels with new underlayment'],
+          [<Link key="c" href="/services/roof-repair" className="font-semibold text-secondary underline decoration-primary decoration-2 underline-offset-2">Roof repair</Link>, 'From $500', '1 to 2 business days', 'Leaks, flashing, pipe boots, and damaged shingles'],
+          [<Link key="d" href="/services/emergency-roof-repair" className="font-semibold text-secondary underline decoration-primary decoration-2 underline-offset-2">Emergency tarping</Link>, '$300 to $800', '24/7 response', 'Covers the opening until a permanent repair'],
+          [<Link key="e" href="/services/commercial-roofing" className="font-semibold text-secondary underline decoration-primary decoration-2 underline-offset-2">Commercial flat roof</Link>, '$7 to $13 per sq ft', 'Set by building size', 'TPO and other low-slope systems'],
+          [<Link key="f" href="/services/roof-inspection" className="font-semibold text-secondary underline decoration-primary decoration-2 underline-offset-2">Roof inspection</Link>, 'Free', 'By appointment', 'Photos of problem areas and a written estimate'],
+        ]}
+        note={<>Prices depend on size, pitch, decking, and material. <Link href="/roof-financing-florida" className="font-semibold text-secondary underline decoration-primary decoration-2 underline-offset-2">Roof financing</Link> is available on approved credit.</>}
+      />
 
-      <FinancingBand heading="Roof Financing Florida" covers="roof replacement, roof repair, and siding projects" applyId="cta-home-financing-banner-apply" />
+      <FinancingBand heading="Roof Financing Florida" covers="roof replacement and roof repair projects" applyId="cta-home-financing-banner-apply" />
 
       {/* AI-optimized services overview */}
       <section className="py-16 bg-gray-50" id="overview">
@@ -216,11 +234,11 @@ export default function Home() {
             <span className="inline-block text-primary font-semibold text-xs uppercase tracking-wider mb-3">Roofing Jacksonville FL</span>
             <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold text-secondary mb-4">Professional Roofing Services in Jacksonville, FL</h2>
           </div>
-          <p className="text-lg text-gray-700 mb-4"><strong>Gimo&apos;s Roofing is a licensed roofing contractor in Jacksonville, FL (FL CCC1332453), in business since 2001.</strong> We handle <Link href="/services/roof-replacement" className="text-primary hover:underline">roof replacement</Link>, <Link href="/services/roof-repair" className="text-primary hover:underline">roof repair</Link>, <Link href="/services/new-construction-roofing" className="text-primary hover:underline">new construction roofing</Link>, <Link href="/services/commercial-roofing" className="text-primary hover:underline">commercial roofing</Link>, <Link href="/services/metal-roofing" className="text-primary hover:underline">metal roofing</Link>, <Link href="/services/roof-gutter" className="text-primary hover:underline">gutter installation</Link>, and <Link href="/services/roof-waterproofing" className="text-primary hover:underline">roof waterproofing</Link>, plus <Link href="/services/siding-installation" className="text-primary hover:underline">siding installation</Link> and <Link href="/services/siding-repair" className="text-primary hover:underline">siding repair</Link>.</p>
+          <p className="text-lg text-gray-700 mb-4"><strong>Gimo&apos;s Roofing is a licensed roofing contractor in Jacksonville, FL (FL CCC1332453), in business since 2001.</strong> We handle <Link href="/services/roof-replacement" className="text-primary hover:underline">roof replacement</Link>, <Link href="/services/roof-repair" className="text-primary hover:underline">roof repair</Link>, <Link href="/services/new-construction-roofing" className="text-primary hover:underline">new construction roofing</Link>, <Link href="/services/commercial-roofing" className="text-primary hover:underline">commercial roofing</Link>, <Link href="/services/metal-roofing" className="text-primary hover:underline">metal roofing</Link>, <Link href="/services/roof-gutter" className="text-primary hover:underline">gutter installation</Link>, and <Link href="/services/roof-waterproofing" className="text-primary hover:underline">roof waterproofing</Link>.</p>
           <p className="text-base text-gray-600 mb-6">Among roofing companies in Jacksonville FL, Gimo&apos;s Roofing stands apart for residential roofing Jacksonville FL homeowners trust and for commercial properties across Northeast Florida. Every job is backed by manufacturer warranties, and we run 24/7 <Link href="/services/emergency-roof-repair" className="text-primary hover:underline">emergency roof repair</Link> for storm damage and active leaks. <a href={estimateUrl} id="cta-snippet-services-estimate" target="_blank" rel="noopener" className="text-primary font-semibold hover:underline">Get a free estimate</a> or call <a href="tel:+19046065313" id="cta-snippet-services-call" className="text-primary font-semibold hover:underline">(904) 606-5313</a>.</p>
           <dl className="grid sm:grid-cols-2 gap-x-8 gap-y-3 bg-white border-l-4 border-primary p-6 text-sm shadow-sm">
             <div><dt className="font-semibold text-secondary">Licensed and certified</dt><dd className="text-gray-600">FL CCC1332453, CertainTeed Certified</dd></div>
-            <div><dt className="font-semibold text-secondary">Rating</dt><dd className="text-gray-600">5.0 stars across 114 Google reviews</dd></div>
+            <div><dt className="font-semibold text-secondary">Rating</dt><dd className="text-gray-600">5.0 stars across 121 Google reviews</dd></div>
             <div><dt className="font-semibold text-secondary">Starting prices</dt><dd className="text-gray-600">Roof repair from $500, roof replacement from $7,900</dd></div>
             <div><dt className="font-semibold text-secondary">Estimates and financing</dt><dd className="text-gray-600">Free estimates, financing available on approved credit</dd></div>
             <div><dt className="font-semibold text-secondary">Office</dt><dd className="text-gray-600">33 24th St E, Jacksonville, FL 32206</dd></div>
@@ -267,6 +285,11 @@ export default function Home() {
         </div>
       </section>
 
+      <VideoFeature id="B6A8iC7iC3o" page="/" heading="Roofing Contractors at Work in Jacksonville" className="bg-white">
+        <p>Our own crews do the work, and Ivan, the owner, gives the estimates. Watch them on a Jacksonville roof.</p>
+        <p>Want to see more jobs? Visit the <Link href="/gallery" className="text-secondary font-semibold underline">roofing project gallery</Link>.</p>
+      </VideoFeature>
+
       {/* Reviews Widget Section */}
       <section className="py-16 bg-white">
         <div className="max-w-6xl mx-auto px-4">
@@ -275,6 +298,7 @@ export default function Home() {
             <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold text-secondary mb-4">Gimo&apos;s Roofing Reviews from Jacksonville Homeowners</h2>
           </div>
           <TrustindexWidget src="https://cdn.trustindex.io/loader.js?bb29f2a7656c255c6a16cfadafe" />
+          <p className="text-center mt-8"><Link href="/reviews" className="text-secondary font-semibold underline decoration-primary decoration-2 underline-offset-4">Read more customer reviews</Link></p>
         </div>
       </section>
 
@@ -352,6 +376,31 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Jacksonville weather, permits, and ZIP coverage */}
+      <section className="py-16 bg-white" id="jacksonville-roofs">
+        <div className="max-w-6xl mx-auto px-4">
+          <h2 className="section-title mb-8">What Jacksonville Roofs Are Up Against</h2>
+          <div className="grid md:grid-cols-2 gap-x-12 gap-y-8 text-gray-600">
+            <div>
+              <h3 className="text-xl font-bold text-secondary mb-2">Wind, Heat, and Heavy Rain</h3>
+              <p>Roofs here are built for winds of 130 mph or more. Summer sun dries out shingles, and the rain that follows finds every weak flashing joint. Shaded roofs also grow algae, so we recommend algae-resistant shingles. See <Link href="/blog/best-roofing-materials-florida" className="text-primary hover:underline">how roofing materials compare in Florida</Link>.</p>
+            </div>
+            <div>
+              <h3 className="text-xl font-bold text-secondary mb-2">Jacksonville Roofing Permits</h3>
+              <p>The City of Jacksonville issues roof permits for most of Duval County. Jacksonville Beach, Atlantic Beach, and Neptune Beach run their own building departments. We check which office covers your address, apply for the permit, and meet the inspector.</p>
+            </div>
+            <div>
+              <h3 className="text-xl font-bold text-secondary mb-2">The Florida 25% Rule</h3>
+              <p>If more than 25% of a roof is repaired or replaced within 12 months, the whole roof may have to meet current code. Roofs built or replaced under the 2007 Florida Building Code or later are exempt, so only the repaired part has to meet it. Read our guide to <Link href="/blog/25-percent-roof-rule-florida" className="text-primary hover:underline">the 25% roof rule</Link>.</p>
+            </div>
+            <div>
+              <h3 className="text-xl font-bold text-secondary mb-2">Jacksonville ZIP Codes We Cover</h3>
+              <p>We work in every Jacksonville ZIP code. That includes 32202 and 32206 in downtown, Springfield, and Brentwood, 32204 and 32205 in Riverside and Avondale, 32207 in San Marco, 32210 and 32220 on the Westside, 32216, 32246, and 32256 in Southside, 32217 and 32257 in San Jose and Beauclerc, 32223 and 32258 in Mandarin, and 32224, 32225, and 32226 in Arlington, the Intracoastal area, and the Northside.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* About Content Section */}
       <section className="py-16 bg-white">
         <div className="max-w-6xl mx-auto px-4">
@@ -397,10 +446,10 @@ export default function Home() {
                 Gimo&apos;s Roofing has called Jacksonville home since 2001, with our office at 33 24th St E in the Brentwood neighborhood, close to I-95 and just north of downtown. That location puts most of Duval County within easy reach, whether your roofing job is scheduled or an emergency.
               </p>
               <p className="text-base text-gray-600 leading-relaxed mb-4">
-                From our Brentwood base we cover <a href="https://en.wikipedia.org/wiki/Riverside,_Jacksonville" target="_blank" rel="noopener" className="text-primary hover:underline">Riverside</a>, <a href="https://en.wikipedia.org/wiki/San_Marco,_Jacksonville" target="_blank" rel="noopener" className="text-primary hover:underline">San Marco</a>, and Mandarin, out to the beaches near <a href="https://en.wikipedia.org/wiki/Jacksonville_Beach,_Florida" target="_blank" rel="noopener" className="text-primary hover:underline">Jacksonville Beach</a> and <a href="https://en.wikipedia.org/wiki/Ponte_Vedra_Beach,_Florida" target="_blank" rel="noopener" className="text-primary hover:underline">Ponte Vedra</a>, along with downtown neighborhoods like Springfield and Avondale. Beyond roof replacement and repair, we provide siding, gutter, and chimney services across Northeast Florida, residential and commercial alike.
+                From our Brentwood base we cover <a href="https://en.wikipedia.org/wiki/Riverside,_Jacksonville" target="_blank" rel="noopener" className="text-primary hover:underline">Riverside</a>, <a href="https://en.wikipedia.org/wiki/San_Marco,_Jacksonville" target="_blank" rel="noopener" className="text-primary hover:underline">San Marco</a>, and Mandarin, out to the beaches near <a href="https://en.wikipedia.org/wiki/Jacksonville_Beach,_Florida" target="_blank" rel="noopener" className="text-primary hover:underline">Jacksonville Beach</a> and <a href="https://en.wikipedia.org/wiki/Ponte_Vedra_Beach,_Florida" target="_blank" rel="noopener" className="text-primary hover:underline">Ponte Vedra</a>, along with downtown neighborhoods like Springfield and Avondale. Beyond roof replacement and repair, we provide gutter, skylight, and chimney flashing services across Northeast Florida, residential and commercial alike.
               </p>
               <p className="text-base text-gray-600 leading-relaxed">
-                We&apos;re in the office Monday through Saturday and run 24/7 emergency roof repair the rest of the time, backed by a 5.0 rating across 114 <a href="https://maps.app.goo.gl/hC3XuE5pKA2ypPAQA" target="_blank" rel="noopener" className="text-primary hover:underline">Google reviews</a>, the track record homeowners look for when they&apos;re trying to find the best roofer in Jacksonville rather than just the first name that shows up. Call <a href="tel:+19046065313" className="text-primary hover:underline">(904) 606-5313</a> any time for a free, honest assessment of your roof.
+                We&apos;re in the office Monday through Saturday and run 24/7 emergency roof repair the rest of the time, backed by a 5.0 rating across 121 <a href="https://maps.app.goo.gl/hC3XuE5pKA2ypPAQA" target="_blank" rel="noopener" className="text-primary hover:underline">Google reviews</a>, the track record homeowners look for when they&apos;re trying to find the best roofer in Jacksonville rather than just the first name that shows up. Call <a href="tel:+19046065313" className="text-primary hover:underline">(904) 606-5313</a> any time for a free, honest assessment of your roof.
               </p>
             </div>
             <div className="rounded-2xl overflow-hidden shadow-lg">

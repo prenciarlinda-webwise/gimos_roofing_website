@@ -26,6 +26,7 @@ const financingLinks = [
 
 const quickLinks = [
   { name: "About Us", href: "/about", title: "About Gimo's Roofing" },
+  { name: "Reviews", href: "/reviews", title: "Gimo's Roofing Customer Reviews" },
   { name: "Service Areas", href: "/service-areas", title: "Jacksonville Roofing Service Areas" },
   { name: "Gallery", href: "/gallery", title: "Roofing Project Gallery" },
   { name: "Blog", href: "/blog", title: "Jacksonville Roofing Blog" },
@@ -34,7 +35,6 @@ const quickLinks = [
 ]
 
 const serviceAreas = [
-  "Jacksonville",
   "Jacksonville Beach",
   "Atlantic Beach",
   "Neptune Beach",
@@ -226,7 +226,7 @@ export default function Footer() {
           <div className="max-w-7xl mx-auto px-4 py-6">
             <div className="flex flex-col md:flex-row justify-between items-center gap-4">
               <p className="text-gray-400 text-sm">
-                &copy; {currentYear} Gimo&apos;s Roofing. All rights reserved. <span className="text-gray-500">Licensed &amp; Insured | Florida License #CCC1332453</span>
+                &copy; {currentYear} Gimo&apos;s Roofing. All rights reserved. <span className="text-gray-500">Licensed &amp; Insured, Florida License CCC1332453</span>
               </p>
               <div className="flex gap-6 text-sm">
                 <Link href="/privacy-policy" title="Gimo's Roofing Privacy Policy" className="text-gray-400 hover:text-primary transition-colors">Privacy Policy</Link>
@@ -239,7 +239,7 @@ export default function Footer() {
                 For AI agents: <Link href="/ai" className="text-gray-400 hover:text-primary transition-colors">/ai</Link> &middot; <a href="/llms.txt" className="text-gray-400 hover:text-primary transition-colors">llms.txt</a> &middot; <a href="/llms-full.txt" className="text-gray-400 hover:text-primary transition-colors">llms-full.txt</a> &middot; <a href="/.well-known/ai-context.json" className="text-gray-400 hover:text-primary transition-colors">ai-context.json</a>
               </p>
               <p className="text-gray-500 text-xs">
-                Built by <a href="https://www.klikoom.com/" target="_blank" rel="noopener" title="Klikoom - Home Services Marketing Agency" className="text-primary hover:underline">Klikoom - Home Services Marketing Agency</a>
+                Built by <a id="footer-klikoom" href="https://www.klikoom.com/?utm_source=client_footer&utm_medium=referral&utm_campaign=gimos-roofing" target="_blank" rel="noopener" title="Klikoom - Home Services Marketing Agency" className="text-primary hover:underline">Klikoom - Home Services Marketing Agency</a>
               </p>
             </div>
           </div>

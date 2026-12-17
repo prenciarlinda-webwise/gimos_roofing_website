@@ -49,7 +49,7 @@ export default function PageHero({ image, alt, imageTitle, imagePosition = 'obje
                 <a href="tel:+19046065313" id="cta-hero-call" title="Call Gimo's Roofing Jacksonville" className="btn-notch bg-secondary text-white hover:bg-secondary-light">(904) 606-5313</a>
               </div>
             )}
-            <p className="mt-5 text-sm font-medium text-gray-600">Licensed and insured, FL License #CCC1332453. CertainTeed Certified.</p>
+            <p className="mt-5 text-sm font-medium text-gray-600">Licensed and insured, FL License CCC1332453. CertainTeed Certified.</p>
           </div>
           <div className="lg:col-span-2 bg-secondary">
             <HeroQuoteForm location={formLocation} heading={formHeading} service={formService} tone="dark" />

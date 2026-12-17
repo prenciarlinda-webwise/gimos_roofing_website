@@ -2,7 +2,7 @@ import { Metadata } from 'next'
 import Image from 'next/image'
 
 export const metadata: Metadata = {
-  title: "Contact Gimo's Roofing - Free Estimate Jacksonville FL",
+  title: { absolute: "Contact Gimo's Roofing in Jacksonville FL - Free Estimate" },
   description: "Get a free roofing estimate in Jacksonville FL. Call (904) 606-5313 or visit us at 33 24th St E. Mon-Sat 8AM-5:30PM.",
 
   alternates: { canonical: "https://www.gimosroofing.com/contact" },
@@ -15,7 +15,7 @@ const schemaData = {
   "@context": "https://schema.org",
   "@type": "ContactPage",
   "url": "https://www.gimosroofing.com/contact",
-  "mainEntity": { "@id": "https://www.gimosroofing.com/#organization" }
+  "mainEntity": { "@id": "https://www.gimosroofing.com/#business" }
 }
 
 const breadcrumbSchema = {

@@ -37,6 +37,12 @@ const nextConfig = {
       // Non-existent location pages
       { source: '/roofing-julington-creek-fl', destination: '/roofing-nocatee-fl', permanent: true },
 
+      // Merged pages
+      { source: '/roofing-jacksonville-fl', destination: '/', permanent: true },
+      { source: '/blog/roof-replacement-cost-guide-jacksonville', destination: '/blog/roof-replacement-cost-jacksonville-fl', permanent: true },
+      { source: '/blog/how-to-choose-roofing-contractor-jacksonville', destination: '/blog/best-roofing-companies-jacksonville-fl', permanent: true },
+      { source: '/blog/jacksonville-roofing-contractor-guide', destination: '/blog/best-roofing-companies-jacksonville-fl', permanent: true },
+
       // Financing consolidation -> /roof-financing-florida
       { source: '/financing', destination: '/roof-financing-florida', permanent: true },
       { source: '/roof-financing', destination: '/roof-financing-florida', permanent: true },

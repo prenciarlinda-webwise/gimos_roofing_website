@@ -2,17 +2,21 @@ import { Metadata } from 'next'
 import Link from 'next/link'
 import Image from 'next/image'
 import FAQ from '@/components/FAQ'
+import AnswerTable from '@/components/AnswerTable'
+import ServiceAreaLinks from '@/components/ServiceAreaLinks'
+import { serviceGraph } from '@/lib/serviceSchema'
+import VideoFeature from '@/components/VideoFeature'
 import PageHero from '@/components/PageHero'
 import ReviewRibbon from '@/components/ReviewRibbon'
 import FinancingBand from '@/components/FinancingBand'
 import ProcessSteps from '@/components/ProcessSteps'
 
 export const metadata: Metadata = {
-  title: { absolute: "Roof Repair Jacksonville FL - Fast Repairs - Gimo's Roofing" },
-  description: "Need roof repair in Jacksonville, FL? Gimo's Roofing fixes leaks, shingles, flashing, and flat roof repair fast, with same-day service. Call (904) 606-5313.",
+  title: { absolute: "Roof Repair Services Jacksonville FL - Gimo's Roofing" },
+  description: "Roof repair in Jacksonville FL from $500. We fix leaks, flashing, pipe boots, and damaged shingles, with a 5-year workmanship warranty. Call (904) 606-5313.",
   openGraph: {
-    title: "Roof Repair Jacksonville FL - Gimo's Roofing",
-    description: "Fast roof repair in Jacksonville, FL for leaks, shingles, flashing, and flat roofs. Same-day service and insurance help. Call (904) 606-5313.",
+    title: "Roof Repair Services Jacksonville FL - Gimo's Roofing",
+    description: "Roof repair in Jacksonville FL from $500. We fix leaks, flashing, pipe boots, and damaged shingles, with a 5-year workmanship warranty. Call (904) 606-5313.",
     url: "https://www.gimosroofing.com/services/roof-repair",
   },
   alternates: { canonical: "https://www.gimosroofing.com/services/roof-repair" },
@@ -21,72 +25,33 @@ export const metadata: Metadata = {
 const estimateUrl = 'https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing'
 const phone = "(904) 606-5313"
 
-const serviceAreas = [
-  { name: "Jacksonville", slug: "roofing-jacksonville-fl", county: "Duval" },
-  { name: "Jacksonville Beach", slug: "roofing-jacksonville-beach-fl", county: "Duval" },
-  { name: "Atlantic Beach", slug: "roofing-atlantic-beach-fl", county: "Duval" },
-  { name: "Neptune Beach", slug: "roofing-neptune-beach-fl", county: "Duval" },
-  { name: "Riverside", slug: "roofing-riverside-fl", county: "Duval" },
-  { name: "San Marco", slug: "roofing-san-marco-fl", county: "Duval" },
-  { name: "Mandarin", slug: "roofing-mandarin-fl", county: "Duval" },
-  { name: "Southside", slug: "roofing-southside-jax-fl", county: "Duval" },
-  { name: "St. Augustine", slug: "roofing-st-augustine-fl", county: "St. Johns" },
-  { name: "Ponte Vedra Beach", slug: "roofing-ponte-vedra-beach-fl", county: "St. Johns" },
-  { name: "Nocatee", slug: "roofing-nocatee-fl", county: "St. Johns" },
-  { name: "Orange Park", slug: "roofing-orange-park-fl", county: "Clay" },
-  { name: "Fernandina Beach", slug: "roofing-fernandina-beach-fl", county: "Nassau" }
-]
-
-const serviceAreasByCounty = serviceAreas.reduce<Record<string, typeof serviceAreas>>((acc, area) => {
-  (acc[area.county] = acc[area.county] || []).push(area)
-  return acc
-}, {})
-
 const faqs = [
   { question: "How do I find a reliable roofer near me in Jacksonville?", answer: "Look for a licensed, locally based contractor with real reviews, not just a low bid. Gimo's Roofing is FL licensed (CCC1332453), CertainTeed Certified, and based in Jacksonville, not a lead-gen call center or an out-of-town storm chaser. Free estimates, honest assessments, call (904) 606-5313." },
   { question: "Can I get a free roof estimate near me?", answer: "Yes. We provide free, no-obligation roof repair estimates throughout Jacksonville and Northeast Florida. We inspect the damage, explain what we find, and give you a firm written quote before any work starts." },
-  { question: "How quickly can you repair my roof?", answer: "For emergencies like active leaks, we offer same-day or next-day service. Standard repairs are typically scheduled within 2-5 business days of your inspection. Our response time depends on current demand and weather conditions." },
+  { question: "How quickly can you repair my roof?", answer: "Standard repairs are usually scheduled within 1 to 5 business days of your inspection, depending on the weather and materials. Active leaks and storm openings go to our emergency crew, which answers calls 24/7 at (904) 606-5313." },
   { question: "What is the most common roof repair?", answer: "Roof flashing repair and shingle replacement are the most common services we perform. About 80% of roof leaks occur around penetrations like chimneys, vents, and skylights where flashing has failed. Shingle damage from wind and age is the second most common issue." },
-  { question: "How much does roof repair cost in Jacksonville FL?", answer: "Roof repair Jacksonville FL pricing typically starts at $150-$600 for minor repairs like small leak patches and replacing a few shingles. Medium repairs run $600-$1,500 for larger areas or flashing work. Major repairs can cost $1,500-$3,500+ depending on extent of damage and materials needed." },
+  { question: "How much does roof repair cost in Jacksonville FL?", answer: "Roof repairs in Jacksonville start at $500 for minor work, such as a pipe boot or a few shingles. Medium repairs run $600-$1,500 for larger areas or flashing work. Major repairs can cost $1,500-$3,500+ depending on extent of damage and materials needed." },
   { question: "Is it worth repairing an old roof?", answer: "It depends on roof age and damage extent. If your roof is under 15 years old with localized damage, repairs make sense. If it's over 20 years with multiple problem areas, replacement is often more cost-effective long-term. We provide honest assessments." },
   { question: "Do you work with insurance companies?", answer: "Yes. We work with all major insurance companies on storm damage claims. We document damage thoroughly, provide detailed estimates, and can meet with adjusters on-site. We've helped hundreds of Jacksonville homeowners navigate the claims process." },
   { question: "What if you find more damage during the repair?", answer: "We contact you immediately before proceeding. We'll show you photos, explain the additional damage, and provide a revised estimate. We never do extra work without your explicit approval." },
   { question: "How long do roof repairs last?", answer: "Quality repairs using proper materials and techniques typically last 10-20+ years. The longevity depends on the type of repair, materials used, and exposure to weather. We warranty our workmanship for a minimum of 5 years." },
-  { question: "Can you repair my roof in the rain?", answer: "We don't perform repairs during active rain for safety and quality reasons. However, we can install emergency tarps to prevent further damage until conditions allow permanent repairs. We monitor weather closely and schedule accordingly." },
+  { question: "Can you repair my roof in the rain?", answer: "No. Wet roofs are unsafe, and new materials do not seal well in the rain. We schedule the repair for the next dry window. If water is coming in now, our emergency crew can put up a tarp until then." },
   { question: "Do I need to be home during the repair?", answer: "No. As long as we can access your property, you don't need to be present. We'll document everything with photos and contact you when complete. Many customers prefer this as repairs can be noisy." },
   { question: "Will my roof repair be permitted?", answer: "Minor repairs typically don't require permits in Jacksonville. For larger repairs involving structural work or significant material replacement, we pull all necessary permits and schedule required inspections." },
   { question: "What's the difference between a patch and a proper repair?", answer: "A patch is a temporary fix using sealant or tar. A proper repair involves removing damaged materials, addressing underlying issues, installing new materials correctly, and ensuring waterproof integrity. We do proper repairs, not patches." },
   { question: "Can you match my existing shingles?", answer: "In most cases, yes. We stock common shingle colors and can order specific matches. However, existing shingles fade over time, so a perfect match isn't always possible. We'll discuss options during your estimate." },
-  { question: "How much does it cost to fix a roof leak in Jacksonville?", answer: "Most roof leak repairs in Jacksonville fall between about $400 and $1,500, depending on the source of the leak, roof height and pitch, and how much underlying decking or flashing is damaged. Minor flashing or pipe-boot repairs sit at the low end, while widespread water damage costs more. We trace the leak to its source and give a firm price before starting." },
+  { question: "How much does it cost to fix a roof leak in Jacksonville?", answer: "Most roof leak repairs in Jacksonville fall between about $500 and $1,800, depending on the source of the leak, roof height and pitch, and how much underlying decking or flashing is damaged. Minor flashing or pipe-boot repairs sit at the low end, while widespread water damage costs more. We trace the leak to its source and give a firm price before starting." },
   { question: "How can I get my roof repaired if I have no money?", answer: "You have options. Storm or sudden-event damage is often covered by homeowners insurance, and we help document and file the claim. For out-of-pocket repairs, we offer financing on approved credit so you can stop the damage now and pay over time, rather than letting a small leak become a costly structural problem." },
-  { question: "Do you offer flat roof repair in Jacksonville FL?", answer: "Yes. We provide flat roof repair Jacksonville FL homeowners and businesses need for TPO, EPDM, modified bitumen, and other low-slope roofing systems, including seam repairs, patching, and leak diagnosis. Flat roofs need different repair techniques than shingle roofs. Typical flat roof repairs run $300-$1,200 depending on damage size and roofing material." }
+  { question: "Do you offer flat roof repair in Jacksonville FL?", answer: "Yes. We repair TPO, EPDM, modified bitumen, and other low-slope roofing systems, including seam repairs, patching, and leak diagnosis. Flat roofs need different repair techniques than shingle roofs. Typical flat roof repairs run $500 to $1,200 depending on damage size and roofing material." }
 ]
 
-const breadcrumbSchema = {
-  "@context": "https://schema.org",
-  "@id": "https://www.gimosroofing.com/services/roof-repair#breadcrumb",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.gimosroofing.com" },
-    { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://www.gimosroofing.com/services" },
-    { "@type": "ListItem", "position": 3, "name": "Roof Repair", "item": "https://www.gimosroofing.com/services/roof-repair" }
-  ]
-}
+const pageSchema = serviceGraph({ path: '/services/roof-repair', name: "Roof Repair", title: "Roof Repair Services Jacksonville FL - Gimo's Roofing", description: metadata.description as string, faqs })
 
-const faqSchema = {
-  "@context": "https://schema.org",
-  "@id": "https://www.gimosroofing.com/services/roof-repair#faq",
-  "@type": "FAQPage",
-  "mainEntityOfPage": "https://www.gimosroofing.com/services/roof-repair",
-  "publisher": { "@id": "https://www.gimosroofing.com/#organization" },
-  "mainEntity": faqs.map(faq => ({ "@type": "Question", "name": faq.question, "acceptedAnswer": { "@type": "Answer", "text": faq.answer } }))
-}
 
 export default function RoofRepairPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(pageSchema) }} />
 
       <PageHero
         image="/images/roofing-crew-shingle-installation-jacksonville-fl.webp"
@@ -102,30 +67,34 @@ export default function RoofRepairPage() {
             <span className="text-secondary">Roof Repair</span>
           </nav>
         }
-        title="Roof Repair Jacksonville FL"
+        title="Roof Repair Services in Jacksonville FL"
         formLocation="Jacksonville"
         formHeading="Get a Free Roof Repair Quote"
         formService="Roofing - Repair"
       >
         <h2 className="text-lg md:text-xl font-normal text-gray-600">Leaks, Shingles &amp; Flashing</h2>
+        <p className="text-lg text-gray-600 mt-3">Gimo&apos;s Roofing repairs leaks, flashing, pipe boots, and damaged shingles across Jacksonville, starting at $500. We find where the water gets in, show you photos, and give you a written price first. Repairs carry a 5-year workmanship warranty. We&apos;re licensed in Florida (CCC1332453) with 121 five-star Google reviews.</p>
       </PageHero>
 
       <ReviewRibbon />
 
-      {/* Emergency Banner */}
+      <AnswerTable
+        id="costs"
+        heading="Roof Repair Costs and Scope in Jacksonville"
+        columns={["Repair", "Typical price", "Usual scheduling", "What we do"]}
+        rows={[
+          ["Minor repair", "Starting at $500", "1 to 2 business days", "Replace a pipe boot, a few shingles, or failed sealant"],
+          ["Leak or flashing repair", "$500 to $1,800", "1 to 2 business days", "Trace the leak and replace the flashing or shingles around it"],
+          ["Valley, chimney, or larger shingle section", "$600 to $1,500", "2 to 5 business days", "Remove worn material and rebuild the section"],
+          ["Major repair", "$1,500 to $3,500+", "Set after inspection", "Replace decking and large areas"],
+          ["Flat roof repair", "$500 to $1,200", "2 to 5 business days", "Patch punctures and reseal open seams"],
+        ]}
+        note={<>Water coming in right now? Go to <Link href="/services/emergency-roof-repair" className="text-secondary underline decoration-primary decoration-2 underline-offset-2">24/7 emergency roof repair and tarping</Link>. <a href={estimateUrl} id="cta-snippet-roofrepair-estimate" target="_blank" rel="noopener" className="text-secondary underline decoration-primary decoration-2 underline-offset-2">Get a free estimate</a> or call <a href="tel:+19046065313" id="cta-snippet-roofrepair-call" className="text-secondary underline decoration-primary decoration-2 underline-offset-2">(904) 606-5313</a>.</>}
+      />
+
+      {/* Pointer to the emergency page */}
       <section className="bg-primary py-4">
-        <div className="max-w-7xl mx-auto px-4">
-          <div className="flex flex-col md:flex-row items-center justify-center gap-4 text-secondary text-center">
-            <div className="flex items-center gap-2">
-              <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" />
-              </svg>
-              <span className="font-bold">Active leak? We offer <Link href="/services/emergency-roof-repair" className="underline hover:no-underline">24/7 emergency roof repair</Link> with same-day tarping.</span>
-            </div>
-            <span className="hidden md:block">|</span>
-            <a href="tel:+19046065313" className="font-bold hover:underline">Call Now: {phone}</a>
-          </div>
-        </div>
+        <p className="max-w-7xl mx-auto px-4 text-center text-secondary font-bold">Water coming in right now? Go to <Link href="/services/emergency-roof-repair" className="underline hover:no-underline">24/7 emergency roof repair</Link>.</p>
       </section>
 
       {/* Repair Types - Expanded */}
@@ -135,14 +104,14 @@ export default function RoofRepairPage() {
             <h2 className="section-title mb-5">Roof Repair Services We Provide</h2>
             <div className="grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-4 text-gray-600">
-                <p className="text-lg text-gray-700"><strong>Gimo&apos;s roof repair service covers everything from minor shingle repairs starting at $250 to major storm damage restoration</strong>, including leak repair, flashing repair, flat roof repair, and same-day emergency response across Jacksonville and Northeast Florida. Most repairs are completed in a single visit using materials stocked on the truck. <a href={estimateUrl} id="cta-snippet-roofrepair-estimate" target="_blank" rel="noopener" className="text-primary font-semibold hover:underline">Get a free estimate</a> or call <a href="tel:+19046065313" id="cta-snippet-roofrepair-call" className="text-primary font-semibold hover:underline">(904) 606-5313</a>.</p>
-                <p>Searching for roof repair near me in Jacksonville? Gimo&apos;s Roofing, a <Link href="/roofing-jacksonville-fl" className="font-semibold text-secondary underline decoration-primary decoration-2 underline-offset-2">roofing company in Jacksonville FL</Link> homeowners have trusted since 2001, fixes roof leaks, damaged shingles, failed flashing, and flat roof repair across Duval, St. Johns, Clay, and Nassau counties. Our roof leak repair services cover everything from a slow drip to emergency roof leak repair after a storm, and same-day response is available for roof repair Jacksonville FL homeowners need fast, with most repairs completed in one visit using materials we stock on our trucks.</p>
-                <p>Gimo&apos;s Roofing delivers roof repair Jacksonville FL homeowners trust for every common issue, from minor shingle replacements to complex flashing repairs. Whether you need roof leak repair Jacksonville FL, flat roof repair Jacksonville FL, or a full section replacement, our crews carry materials on their trucks for same-day service across Northeast Florida whenever possible.</p>
-                <p>Have a flat or low-slope roof? Flat roof repair Jacksonville FL projects typically run $300-$1,200 for seam and patch work. For full flat roof replacement or coatings, see our <Link href="/services/roof-waterproofing" className="text-primary hover:underline">roof waterproofing services</Link>.</p>
+                <p className="text-lg text-gray-700"><strong>Gimo&apos;s roof repair service covers leaks, flashing, shingles, valleys, and flat roofs, starting at $500,</strong> across Jacksonville and Northeast Florida. Most repairs are completed in a single visit using materials stocked on the truck. <a href={estimateUrl} target="_blank" rel="noopener" className="text-primary font-semibold hover:underline">Get a free estimate</a> or call <a href="tel:+19046065313" className="text-primary font-semibold hover:underline">(904) 606-5313</a>.</p>
+                <p>Looking for roof repair near you? We&apos;ve fixed roofs in Duval, St. Johns, Clay, and Nassau counties since 2001. We check the attic and the roof surface, because water often enters several feet from the stain on your ceiling.</p>
+                <p>We carry common shingles, pipe boots, and flashing on our trucks, so many repairs take one visit.</p>
+                <p>Have a flat or low-slope roof? Flat roof repairs usually run $500 to $1,200 for seams and patches. For full flat roof replacement or coatings, see our <Link href="/services/roof-waterproofing" className="text-primary hover:underline">roof waterproofing services</Link>.</p>
               </div>
               <ul className="self-start bg-gray-50 border-l-4 border-primary p-6 space-y-3 text-secondary font-medium">
                 <li className="flex items-start gap-3"><span className="text-primary font-bold" aria-hidden="true">&#10003;</span> Licensed, insured, and locally owned</li>
-                <li className="flex items-start gap-3"><span className="text-primary font-bold" aria-hidden="true">&#10003;</span> Same-day emergency response available</li>
+                <li className="flex items-start gap-3"><span className="text-primary font-bold" aria-hidden="true">&#10003;</span> Written price before any work starts</li>
                 <li className="flex items-start gap-3"><span className="text-primary font-bold" aria-hidden="true">&#10003;</span> Free inspections and honest assessments</li>
                 <li className="flex items-start gap-3"><span className="text-primary font-bold" aria-hidden="true">&#10003;</span> 5-year workmanship warranty on all repairs</li>
               </ul>
@@ -156,10 +125,10 @@ export default function RoofRepairPage() {
               </div>
               <div>
                 <h3 className="text-2xl md:text-3xl font-bold text-secondary mb-4">Roof Leak Repair</h3>
-                <p className="text-gray-600 mb-4">Roof leaks are the most urgent repair we handle. Water intrusion causes progressive damage to insulation, drywall, framing, and can lead to mold growth within 24-48 hours. As a locally owned <Link href="/" className="text-primary hover:underline">Jacksonville roofing company</Link>, we prioritize leak repairs and often complete them the same day you call.</p>
+                <p className="text-gray-600 mb-4">Leaks are the repair we do most. Water intrusion causes progressive damage to insulation, drywall, framing, and can lead to mold growth within 24-48 hours. As a locally owned <Link href="/" className="text-primary hover:underline">Jacksonville roofing company</Link>, we find the source first, then fix it.</p>
                 <p className="text-gray-600 mb-4">Common leak sources in Jacksonville homes include failed flashing around chimneys and vents, cracked pipe boots, damaged valleys, and wind-lifted shingles. We trace leaks to their source rather than just patching visible damage.</p>
-                <p className="text-gray-600 mb-4">Whether you&apos;d call it leaky roof repair, leaking roof repair, or just a roof leak fix, it&apos;s the same job to us: find where the water is actually getting in, not just where it shows up on the ceiling. As a roof leak repair company that also handles the shingle, flashing, or decking work a leak usually exposes, you&apos;re not stuck coordinating between a leak repair near me search and a separate contractor for the fix.</p>
-                <p className="text-gray-600 mb-4"><strong>Typical cost:</strong> $250-$800 depending on leak location and accessibility. Complex leaks requiring extensive investigation may cost more.</p>
+                <p className="text-gray-600 mb-4">A leaking roof rarely needs a full replacement. Most leak repairs come down to one failed part, such as a pipe boot, a piece of flashing, or a few lifted shingles.</p>
+                <p className="text-gray-600 mb-4"><strong>Typical cost:</strong> $500 to $1,800, depending on where the leak is and how easy it is to reach.</p>
                 <h4 className="font-bold text-secondary mt-6 mb-2">Signs of Roof Leaks</h4>
                 <ul className="grid sm:grid-cols-2 gap-x-6 gap-y-1 text-sm text-gray-600">
                   <li>&#8226; Water stains on ceilings or walls</li>
@@ -179,7 +148,7 @@ export default function RoofRepairPage() {
                 <h3 className="text-2xl md:text-3xl font-bold text-secondary mb-4">Shingle Roof Repair</h3>
                 <p className="text-gray-600 mb-4">Shingle damage is extremely common in Jacksonville due to our combination of intense sun, high humidity, and hurricane-force winds. Damaged shingles expose your roof deck to water and accelerate deterioration of surrounding shingles.</p>
                 <p className="text-gray-600 mb-4">We repair cracked, curled, missing, and wind-damaged shingles. For best results, we replace damaged shingles with matching products rather than using sealants or patches. We stock common shingle colors on our trucks for immediate repairs. Not sure which type your roof has? See our <Link href="/blog/architectural-shingles-vs-3-tab-jacksonville" className="text-primary hover:underline">architectural shingles vs 3 tab comparison</Link> to identify it before repairs.</p>
-                <p className="text-gray-600 mb-4"><strong>Typical cost:</strong> $150-$400 for small areas (1-10 shingles). Larger areas with multiple damaged sections run $400-$1,200.</p>
+                <p className="text-gray-600 mb-4"><strong>Typical cost:</strong> starting at $500 for a small area. Larger sections run $600 to $1,500.</p>
                 <h4 className="font-bold text-secondary mt-6 mb-2">Shingle Damage Types</h4>
                 <ul className="grid sm:grid-cols-2 gap-x-6 gap-y-1 text-sm text-gray-600">
                   <li>&#8226; Missing shingles (blown off)</li>
@@ -199,7 +168,7 @@ export default function RoofRepairPage() {
                 <h3 className="text-2xl md:text-3xl font-bold text-secondary mb-4">Roof Flashing Repair</h3>
                 <p className="text-gray-600 mb-4">Flashing is the metal material that seals transitions and penetrations in your roof - around chimneys, vents, skylights, and where roof planes meet walls. Failed flashing causes the majority of roof leaks we repair.</p>
                 <p className="text-gray-600 mb-4">Jacksonville&apos;s humidity accelerates flashing deterioration. We see corroded, lifted, and improperly sealed flashing regularly. Proper repair involves removing old caulk and damaged sections, installing new flashing with correct overlap, and sealing with appropriate materials.</p>
-                <p className="text-gray-600 mb-4"><strong>Typical cost:</strong> $200-$500 for pipe boot or vent flashing. Chimney flashing repair runs $400-$1,500 depending on chimney size and damage extent.</p>
+                <p className="text-gray-600 mb-4"><strong>Typical cost:</strong> starting at $500 for pipe boot or vent flashing. Chimney flashing repair runs $500 to $1,500 depending on chimney size and damage extent.</p>
                 <h4 className="font-bold text-secondary mt-6 mb-2">Flashing Locations</h4>
                 <ul className="grid sm:grid-cols-2 gap-x-6 gap-y-1 text-sm text-gray-600">
                   <li>&#8226; Chimney base and corners</li>
@@ -218,7 +187,7 @@ export default function RoofRepairPage() {
               <div>
                 <h3 className="text-2xl md:text-3xl font-bold text-secondary mb-4">Storm Damage Roof Repair</h3>
                 <p className="text-gray-600 mb-4">Living in Jacksonville means dealing with hurricane season, severe thunderstorms, and occasional hail. Storm damage ranges from a few blown-off shingles to extensive structural damage requiring major repairs or full replacement.</p>
-                <p className="text-gray-600 mb-4">After storms, we provide <Link href="/services/emergency-roof-repair" className="text-primary hover:underline">emergency roof repair in Jacksonville FL</Link> including tarping to prevent further damage, thorough damage assessments with photo documentation, detailed estimates for insurance claims, and coordination with adjusters. We&apos;ve helped hundreds of homeowners through the insurance claim process.</p>
+                <p className="text-gray-600 mb-4">After storms, we provide <Link href="/services/emergency-roof-repair" className="text-primary hover:underline">emergency tarping</Link> first. Then we photograph the damage, write an itemized estimate for your claim, and can meet your adjuster. We&apos;ve helped hundreds of homeowners through the insurance claim process.</p>
                 <p className="text-gray-600 mb-4"><strong>Typical cost:</strong> Varies widely based on damage. Insurance typically covers storm damage minus your deductible. We work directly with your insurance company.</p>
                 <h4 className="font-bold text-secondary mt-6 mb-2">Storm Damage Signs</h4>
                 <ul className="grid sm:grid-cols-2 gap-x-6 gap-y-1 text-sm text-gray-600">
@@ -235,51 +204,6 @@ export default function RoofRepairPage() {
         </div>
       </section>
 
-      {/* Pricing Section */}
-      <section className="py-16 bg-gray-50">
-        <div className="max-w-7xl mx-auto px-4">
-          <div className="text-center mb-12">
-            <h2 className="section-title mb-3">Roof Repair Costs in Jacksonville</h2>
-            <p className="text-gray-600 max-w-3xl mx-auto">Transparent pricing with no surprises. We provide detailed written estimates before any work begins.</p>
-          </div>
-
-          <div className="grid md:grid-cols-3 gap-6 mb-8">
-            <div className="card p-6 text-center">
-              <h3 className="font-bold text-secondary mb-2">Minor Repairs</h3>
-              <p className="text-3xl font-bold text-primary mb-2">$150 - $600</p>
-              <ul className="text-gray-600 text-sm text-left space-y-1">
-                <li>&#8226; Small leak patches</li>
-                <li>&#8226; 1-10 shingle replacement</li>
-                <li>&#8226; Single pipe boot replacement</li>
-                <li>&#8226; Minor sealant repairs</li>
-              </ul>
-            </div>
-            <div className="card p-6 text-center border-2 border-primary">
-              <h3 className="font-bold text-secondary mb-2">Medium Repairs</h3>
-              <p className="text-3xl font-bold text-primary mb-2">$600 - $1,500</p>
-              <ul className="text-gray-600 text-sm text-left space-y-1">
-                <li>&#8226; Multiple leak repairs</li>
-                <li>&#8226; Larger shingle sections</li>
-                <li>&#8226; Chimney flashing repair</li>
-                <li>&#8226; Valley repairs</li>
-              </ul>
-            </div>
-            <div className="card p-6 text-center">
-              <h3 className="font-bold text-secondary mb-2">Major Repairs</h3>
-              <p className="text-3xl font-bold text-primary mb-2">$1,500 - $3,500+</p>
-              <ul className="text-gray-600 text-sm text-left space-y-1">
-                <li>&#8226; Extensive storm damage</li>
-                <li>&#8226; Large area replacement</li>
-                <li>&#8226; Structural repairs</li>
-                <li>&#8226; Decking replacement</li>
-              </ul>
-            </div>
-          </div>
-
-          <p className="text-gray-600 text-center text-sm">Prices are estimates for typical repairs. Actual costs depend on roof accessibility, materials needed, and damage extent. We provide free inspections and detailed quotes.</p>
-        </div>
-      </section>
-
       <FinancingBand heading="Roof Repair Financing" covers="roof repairs" applyId="cta-roofrepair-financing-apply" />
 
       {/* Process */}
@@ -289,9 +213,9 @@ export default function RoofRepairPage() {
           <p className="text-gray-600 max-w-3xl mx-auto text-center mt-3">We make roof repairs straightforward. From first call to completed repair, here&apos;s what to expect.</p>
           <ProcessSteps
             steps={[
-              { title: 'Contact Us', text: <>Call (904) 606-5313 or request an estimate online. Describe your issue and we&apos;ll schedule an inspection, often same-day for emergencies.</> },
+              { title: 'Contact Us', text: <>Call (904) 606-5313 or request an estimate online. Describe your issue and we&apos;ll schedule an inspection.</> },
               { title: 'Inspection', text: <>We inspect your roof thoroughly, identify all damage, take photos, and explain findings. You&apos;ll receive a detailed written estimate with repair options.</> },
-              { title: 'Repair', text: <>Once approved, we schedule your repair. Many repairs are completed same-day. We use quality materials and proven techniques for lasting results.</> },
+              { title: 'Repair', text: <>Once approved, we schedule your repair. Many repairs take a single visit. We use quality materials and proven techniques for lasting results.</> },
               { title: 'Follow-Up', text: <>We clean up completely, provide before/after photos, and explain our warranty. We follow up to ensure your satisfaction with the repair.</> },
             ]}
           />
@@ -378,7 +302,7 @@ export default function RoofRepairPage() {
 
           <div className="grid lg:grid-cols-2 gap-8">
             <div className="card p-8">
-              <h3 className="text-xl font-bold text-green-600 mb-4">Repair Makes Sense When:</h3>
+              <h3 className="text-xl font-bold text-green-600 mb-4">When Repair Makes Sense</h3>
               <ul className="space-y-3 text-gray-600">
                 <li className="flex items-start gap-3">
                   <span className="text-green-600 mt-1">&#10003;</span>
@@ -404,7 +328,7 @@ export default function RoofRepairPage() {
             </div>
 
             <div className="card p-8">
-              <h3 className="text-xl font-bold text-red-600 mb-4">Replace Is Better When:</h3>
+              <h3 className="text-xl font-bold text-red-600 mb-4">When Replacement Is Better</h3>
               <ul className="space-y-3 text-gray-600">
                 <li className="flex items-start gap-3">
                   <span className="text-red-600 mt-1">&#10007;</span>
@@ -478,31 +402,16 @@ export default function RoofRepairPage() {
         </div>
       </section>
 
-      {/* Service Areas */}
-      <section className="py-16">
-        <div className="max-w-7xl mx-auto px-4">
-          <div className="text-center mb-12">
-            <h2 className="section-title mb-3">Roof Repair Service Areas in Northeast Florida</h2>
-            <p className="text-gray-600 max-w-2xl mx-auto">
-              We provide roof repair across Duval, St. Johns, Clay, and Nassau counties.
-            </p>
-          </div>
-          <div className="space-y-8">
-            {Object.entries(serviceAreasByCounty).map(([county, areas]) => (
-              <div key={county}>
-                <h3 className="text-lg md:text-xl font-bold text-primary mb-4 text-center md:text-left">{county} County</h3>
-                <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3">
-                  {areas.map((area) => (
-                    <Link key={area.slug} href={`/${area.slug}`} title={`Roof Repair in ${area.name}, FL`} className="group card hover:bg-primary p-4 text-center">
-                      <span className="block text-sm font-semibold text-secondary group-hover:text-secondary">{area.name}</span>
-                    </Link>
-                  ))}
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      <VideoFeature id="QK72esTbgFc" page="/services/roof-repair" heading="Watch a Jacksonville Roof Repair" className="bg-white">
+        <p>See our crew at work on a roof repair in Jacksonville.</p>
+        <p>We replace the damaged material. We do not smear sealant over it and leave. If your roof is too worn to repair well, we tell you that too.</p>
+      </VideoFeature>
+
+      <ServiceAreaLinks
+        heading="Where We Repair Roofs"
+        intro="Most of our repair calls are for leaks around flashing, vents, and valleys."
+        cities={[{"href": "/roofing-orange-park-fl", "label": "Roof repair in Orange Park", "text": "Oak limbs, clogged valleys, and Clay County permits."}, {"href": "/roofing-riverside-fl", "label": "Roof repair in Riverside", "text": "Steep historic roofs and brick chimneys."}, {"href": "/roofing-mandarin-fl", "label": "Roof repair in Mandarin", "text": "Homes under heavy oak canopy."}]}
+      />
 
       {/* FAQ Section */}
       <section className="py-16">
@@ -564,7 +473,7 @@ export default function RoofRepairPage() {
       <section className="py-16 bg-primary">
         <div className="max-w-4xl mx-auto px-4 text-center">
           <h2 className="section-title mb-3">Need a Roof Repair?</h2>
-          <p className="text-secondary/80 mb-6">Get a free inspection and detailed estimate. Same-day service available for emergencies.</p>
+          <p className="text-secondary/80 mb-6">Get a free inspection and detailed estimate.</p>
           <div className="flex flex-wrap justify-center gap-4">
             <a href={estimateUrl} target="_blank" rel="noopener noreferrer" className="btn-notch bg-secondary text-white hover:bg-secondary-light">Get Free Estimate</a>
             <a href="tel:+19046065313" className="btn-notch bg-white text-secondary hover:bg-gray-100">Call (904) 606-5313</a>

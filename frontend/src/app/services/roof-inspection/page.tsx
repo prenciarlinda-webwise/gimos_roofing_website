@@ -2,17 +2,20 @@ import { Metadata } from 'next'
 import Link from 'next/link'
 import Image from 'next/image'
 import FAQ from '@/components/FAQ'
+import AnswerTable from '@/components/AnswerTable'
+import ServiceAreaLinks from '@/components/ServiceAreaLinks'
+import { serviceGraph } from '@/lib/serviceSchema'
 import PageHero from '@/components/PageHero'
 import ReviewRibbon from '@/components/ReviewRibbon'
 import FinancingBand from '@/components/FinancingBand'
 import ProcessSteps from '@/components/ProcessSteps'
 
 export const metadata: Metadata = {
-  title: { absolute: "Roof Inspection Jacksonville FL - Free Estimates - Gimo's Roofing" },
-  description: "Free roof inspections in Jacksonville FL. General, 4-point, wind mitigation, and pre-purchase roof inspections. Licensed, honest assessments. Call (904) 606-5313.",
+  title: { absolute: "Roof Inspection Services Jacksonville FL - Gimo's Roofing" },
+  description: "Free roof inspections in Jacksonville FL with photos and a written estimate. 4-point and wind mitigation reports available. Call (904) 606-5313.",
   openGraph: {
-    title: "Roof Inspection Jacksonville FL - Gimo's Roofing",
-    description: "Free roof inspections in Jacksonville FL. General, 4-point, wind mitigation, and pre-purchase inspections from a licensed local roofer. Call (904) 606-5313.",
+    title: "Roof Inspection Services Jacksonville FL - Gimo's Roofing",
+    description: "Free roof inspections in Jacksonville FL with photos and a written estimate. 4-point and wind mitigation reports available. Call (904) 606-5313.",
     url: "https://www.gimosroofing.com/services/roof-inspection",
     images: ["https://www.gimosroofing.com/images/roof-inspection-project-jacksonville-fl.webp"],
   },
@@ -22,27 +25,6 @@ export const metadata: Metadata = {
 const estimateUrl = 'https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing'
 const financingUrl = 'https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt='
 const phone = "(904) 606-5313"
-
-const serviceAreas = [
-  { name: "Jacksonville", slug: "roofing-jacksonville-fl", county: "Duval" },
-  { name: "Jacksonville Beach", slug: "roofing-jacksonville-beach-fl", county: "Duval" },
-  { name: "Atlantic Beach", slug: "roofing-atlantic-beach-fl", county: "Duval" },
-  { name: "Neptune Beach", slug: "roofing-neptune-beach-fl", county: "Duval" },
-  { name: "Riverside", slug: "roofing-riverside-fl", county: "Duval" },
-  { name: "San Marco", slug: "roofing-san-marco-fl", county: "Duval" },
-  { name: "Mandarin", slug: "roofing-mandarin-fl", county: "Duval" },
-  { name: "Southside", slug: "roofing-southside-jax-fl", county: "Duval" },
-  { name: "St. Augustine", slug: "roofing-st-augustine-fl", county: "St. Johns" },
-  { name: "Ponte Vedra Beach", slug: "roofing-ponte-vedra-beach-fl", county: "St. Johns" },
-  { name: "Nocatee", slug: "roofing-nocatee-fl", county: "St. Johns" },
-  { name: "Orange Park", slug: "roofing-orange-park-fl", county: "Clay" },
-  { name: "Fernandina Beach", slug: "roofing-fernandina-beach-fl", county: "Nassau" }
-]
-
-const serviceAreasByCounty = serviceAreas.reduce<Record<string, typeof serviceAreas>>((acc, area) => {
-  (acc[area.county] = acc[area.county] || []).push(area)
-  return acc
-}, {})
 
 const faqs = [
   { question: "Where can I find a roof inspection near me in Jacksonville?", answer: "Gimo's Roofing is a local, FL-licensed roofing contractor (CCC1332453) offering free roof inspections across Jacksonville and Northeast Florida, including Duval, St. Johns, Clay, and Nassau counties. Call (904) 606-5313 or request one online, we typically schedule within a few days." },
@@ -56,31 +38,13 @@ const faqs = [
   { question: "Do you inspect commercial roofs too?", answer: "Yes. We inspect flat and low-slope commercial roofs, TPO, EPDM, and metal systems, for property managers and business owners, including routine maintenance inspections and post-storm damage assessments." }
 ]
 
-const breadcrumbSchema = {
-  "@context": "https://schema.org",
-  "@id": "https://www.gimosroofing.com/services/roof-inspection#breadcrumb",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.gimosroofing.com" },
-    { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://www.gimosroofing.com/services" },
-    { "@type": "ListItem", "position": 3, "name": "Roof Inspection", "item": "https://www.gimosroofing.com/services/roof-inspection" }
-  ]
-}
+const pageSchema = serviceGraph({ path: '/services/roof-inspection', name: "Roof Inspection", title: "Roof Inspection Services Jacksonville FL - Gimo's Roofing", description: metadata.description as string, faqs })
 
-const faqSchema = {
-  "@context": "https://schema.org",
-  "@id": "https://www.gimosroofing.com/services/roof-inspection#faq",
-  "@type": "FAQPage",
-  "mainEntityOfPage": "https://www.gimosroofing.com/services/roof-inspection",
-  "publisher": { "@id": "https://www.gimosroofing.com/#organization" },
-  "mainEntity": faqs.map(faq => ({ "@type": "Question", "name": faq.question, "acceptedAnswer": { "@type": "Answer", "text": faq.answer } }))
-}
 
 export default function RoofInspectionPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(pageSchema) }} />
 
       <PageHero
         image="/images/aerial-roof-inspection-jacksonville-fl-4.webp"
@@ -96,15 +60,28 @@ export default function RoofInspectionPage() {
             <span className="text-secondary">Roof Inspection</span>
           </nav>
         }
-        title="Roof Inspection - Jacksonville, FL"
+        title="Roof Inspection Services in Jacksonville FL"
         formLocation="Jacksonville"
         formHeading="Book a Free Roof Inspection"
         formService="Roofing - Inspection"
       >
-        <p className="text-lg md:text-xl text-gray-600">Straight answers, documented with photos</p>
+        <p className="text-lg text-gray-600">Gimo&apos;s Roofing inspects roofs in Jacksonville for free when you need a repair or replacement estimate. We photograph what we find and explain it in plain words. If your roof is fine, we say so. Insurance reports, such as 4-point and wind mitigation, cost $75 to $150. Florida license CCC1332453.</p>
       </PageHero>
 
       <ReviewRibbon />
+
+      <AnswerTable
+        id="costs"
+        heading="Roof Inspection Costs in Jacksonville"
+        columns={["Inspection", "Typical price", "When you need it", "What you get"]}
+        rows={[
+          ["General roof inspection", "Free", "Leaks, storm damage, or an aging roof", "Photos, findings, and a written estimate"],
+          ["4-point report", "$75 to $150", "Insurers often ask for one on older homes", "The roof section of the report"],
+          ["Wind mitigation report", "$75 to $150", "To apply for insurance credits", "Proof of roof shape, straps, and fastening"],
+          ["Storm damage check", "Free", "After high wind, hail, or a fallen limb", "Dated photos for your claim"],
+        ]}
+        note={<>If we find a problem, the estimate comes with the inspection. You do not need a second visit. <a href={estimateUrl} id="cta-snippet-inspection-estimate" target="_blank" rel="noopener" className="text-secondary underline decoration-primary decoration-2 underline-offset-2">Get a free estimate</a> or call <a href="tel:+19046065313" id="cta-snippet-inspection-call" className="text-secondary underline decoration-primary decoration-2 underline-offset-2">(904) 606-5313</a>.</>}
+      />
 
       {/* Intro */}
       <section className="py-16 bg-white">
@@ -206,52 +183,6 @@ export default function RoofInspectionPage() {
         </div>
       </section>
 
-      {/* Pricing + CTA */}
-      <section className="py-16 bg-white">
-        <div className="max-w-7xl mx-auto px-4">
-          <div className="text-center mb-12">
-            <p className="text-gray-600 max-w-3xl mx-auto mb-4"><strong>General roof inspections are free with Gimo&apos;s Roofing.</strong> 4-point and wind mitigation reports run $75 to $150. Every inspection includes photo documentation. <a href={estimateUrl} id="cta-snippet-inspection-estimate" target="_blank" rel="noopener" className="text-primary font-semibold hover:underline">Schedule a free inspection</a>{' '}or call <a href="tel:+19046065313" id="cta-snippet-inspection-call" className="text-primary font-semibold hover:underline">(904) 606-5313</a>.</p>
-          </div>
-
-          <div className="grid md:grid-cols-3 gap-6 mb-8">
-            <div className="card p-6 text-center border-2 border-primary">
-              <h3 className="font-bold text-secondary mb-2">General Inspection</h3>
-              <p className="text-3xl font-bold text-primary mb-2">Free</p>
-              <ul className="text-gray-600 text-sm text-left space-y-1">
-                <li>&#8226; Full roof and attic check</li>
-                <li>&#8226; Photo documentation</li>
-                <li>&#8226; Written summary</li>
-              </ul>
-            </div>
-            <div className="card p-6 text-center">
-              <h3 className="font-bold text-secondary mb-2">4-Point Report</h3>
-              <p className="text-3xl font-bold text-primary mb-2">$75 - $150</p>
-              <ul className="text-gray-600 text-sm text-left space-y-1">
-                <li>&#8226; Required by most FL insurers</li>
-                <li>&#8226; Homes 30+ years old</li>
-                <li>&#8226; Roofing portion of the report</li>
-              </ul>
-            </div>
-            <div className="card p-6 text-center">
-              <h3 className="font-bold text-secondary mb-2">Wind Mitigation Report</h3>
-              <p className="text-3xl font-bold text-primary mb-2">$75 - $150</p>
-              <ul className="text-gray-600 text-sm text-left space-y-1">
-                <li>&#8226; Documents storm-resistant features</li>
-                <li>&#8226; Can lower insurance premiums</li>
-                <li>&#8226; Pays for itself in most cases</li>
-              </ul>
-            </div>
-          </div>
-
-          <p className="text-gray-600 text-center text-sm">If an inspection finds repair or replacement needs, we can move straight into a written estimate, no separate visit required.</p>
-
-          <div className="mt-8 text-center">
-            <p className="text-gray-600 mb-4">Repairs found during an inspection can be financed alongside the rest of your project.</p>
-            <Link href="/roof-financing-florida" className="text-primary font-semibold hover:underline">See roofing financing options &rarr;</Link>
-          </div>
-        </div>
-      </section>
-
       <FinancingBand heading="Financing for Roof Repairs" covers="roof repairs and replacement" applyId="cta-roof-inspection-financing-apply" />
 
       {/* Process */}
@@ -272,31 +203,11 @@ export default function RoofInspectionPage() {
         </div>
       </section>
 
-      {/* Service Areas */}
-      <section className="py-16 bg-gray-50">
-        <div className="max-w-7xl mx-auto px-4">
-          <div className="text-center mb-12">
-            <h2 className="section-title mb-3">Roof Inspection Service Areas in Northeast Florida</h2>
-            <p className="text-gray-600 max-w-2xl mx-auto">
-              We provide roof inspections across Duval, St. Johns, Clay, and Nassau counties, including <Link href="/roofing-southside-jax-fl" className="text-primary hover:underline">Arlington</Link>{' '}and every neighborhood listed below.
-            </p>
-          </div>
-          <div className="space-y-8">
-            {Object.entries(serviceAreasByCounty).map(([county, areas]) => (
-              <div key={county}>
-                <h3 className="text-lg md:text-xl font-bold text-primary mb-4 text-center md:text-left">{county} County</h3>
-                <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3">
-                  {areas.map((area) => (
-                    <Link key={area.slug} href={`/${area.slug}`} title={`Roof Inspection in ${area.name}, FL`} className="group card hover:bg-primary p-4 text-center">
-                      <span className="block text-sm font-semibold text-secondary group-hover:text-secondary">{area.name}</span>
-                    </Link>
-                  ))}
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      <ServiceAreaLinks
+        heading="Where We Inspect Roofs"
+        intro="We inspect roofs for owners, buyers, and property managers."
+        cities={[{"href": "/roofing-nocatee-fl", "label": "Roof inspection in Nocatee", "text": "Newer homes with HOA design rules."}, {"href": "/roofing-mandarin-fl", "label": "Roof inspection in Mandarin", "text": "Homes under heavy oak canopy."}, {"href": "/roofing-st-augustine-fl", "label": "Roof inspection in St. Augustine", "text": "Historic homes and St. Johns County suburbs."}]}
+      />
 
       {/* FAQ Section */}
       <section className="py-16 bg-white">

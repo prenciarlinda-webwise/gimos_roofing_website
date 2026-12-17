@@ -26,15 +26,8 @@ const projects = [
     images: ["/images/projects/gloucestershire-1.webp"]
   },
   {
-    title: "Slappy Drive",
-    address: "307 NW Slappy Dr, Lake City, FL",
-    lat: 30.1923,
-    lng: -82.6398,
-    images: ["/images/projects/slappy-1.webp"]
-  },
-  {
-    title: "Sherry St",
-    address: "Sherry St, Atlantic Beach, FL",
+    title: "Hotel Palms",
+    address: "Sherry Dr, Atlantic Beach, FL",
     lat: 30.3288,
     lng: -81.4006,
     images: ["/images/projects/sherry-st-atlantic-beach-fl.webp"]
@@ -59,17 +52,10 @@ const projects = [
     lat: 30.1937,
     lng: -81.5878,
     images: ["/images/projects/monroe-forest-dr-jacksonville-fl.webp"]
-  },
-  {
-    title: "East Hilton Ave",
-    address: "East Hilton Ave, Kingsland, GA",
-    lat: 30.8041,
-    lng: -81.6793,
-    images: ["/images/projects/east-hilton-ave-kingsland-ga.webp"]
   }
 ]
 
-const mapCenter = { lat: 30.25, lng: -81.8 }
+const mapCenter = { lat: 30.28, lng: -81.55 }
 const defaultZoom = 9
 
 const pinHtml = (active: boolean) =>

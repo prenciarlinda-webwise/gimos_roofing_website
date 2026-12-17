@@ -2,17 +2,20 @@ import { Metadata } from 'next'
 import Link from 'next/link'
 import Image from 'next/image'
 import FAQ from '@/components/FAQ'
+import AnswerTable from '@/components/AnswerTable'
+import ServiceAreaLinks from '@/components/ServiceAreaLinks'
+import { serviceGraph } from '@/lib/serviceSchema'
 import PageHero from '@/components/PageHero'
 import ReviewRibbon from '@/components/ReviewRibbon'
 import FinancingBand from '@/components/FinancingBand'
 import ProcessSteps from '@/components/ProcessSteps'
 
 export const metadata: Metadata = {
-  title: { absolute: "Metal Roofing in Jacksonville FL - Gimo's Roofing" },
-  description: "Metal roofing in Jacksonville FL from Gimo's Roofing. Standing seam, 5V crimp, and metal shingles rated for 140+ mph wind and 40-70 years. Call (904) 606-5313.",
+  title: { absolute: "Metal Roofing Installation Jacksonville FL - Gimo's Roofing" },
+  description: "Metal roofing installation in Jacksonville FL. Standing seam and 5V crimp panels rated for 140+ mph wind and coastal salt air. Call (904) 606-5313.",
   openGraph: {
-    title: "Metal Roofing in Jacksonville FL - Standing Seam & More - Gimo's Roofing",
-    description: "Standing seam and metal shingle roofing built for Florida wind, sun, and salt air. 40-70 year lifespan and wind-mitigation credits. Call (904) 606-5313.",
+    title: "Metal Roofing Installation Jacksonville FL - Gimo's Roofing",
+    description: "Metal roofing installation in Jacksonville FL. Standing seam and 5V crimp panels rated for 140+ mph wind and coastal salt air. Call (904) 606-5313.",
     url: "https://www.gimosroofing.com/services/metal-roofing",
     images: ["https://www.gimosroofing.com/images/green-metal-roof-residential.webp"],
   },
@@ -23,30 +26,9 @@ const estimateUrl = 'https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-
 const financingUrl = 'https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt='
 const phone = "(904) 606-5313"
 
-const serviceAreas = [
-  { name: "Jacksonville", slug: "roofing-jacksonville-fl", county: "Duval" },
-  { name: "Jacksonville Beach", slug: "roofing-jacksonville-beach-fl", county: "Duval" },
-  { name: "Atlantic Beach", slug: "roofing-atlantic-beach-fl", county: "Duval" },
-  { name: "Neptune Beach", slug: "roofing-neptune-beach-fl", county: "Duval" },
-  { name: "Riverside", slug: "roofing-riverside-fl", county: "Duval" },
-  { name: "San Marco", slug: "roofing-san-marco-fl", county: "Duval" },
-  { name: "Mandarin", slug: "roofing-mandarin-fl", county: "Duval" },
-  { name: "Southside", slug: "roofing-southside-jax-fl", county: "Duval" },
-  { name: "St. Augustine", slug: "roofing-st-augustine-fl", county: "St. Johns" },
-  { name: "Ponte Vedra Beach", slug: "roofing-ponte-vedra-beach-fl", county: "St. Johns" },
-  { name: "Nocatee", slug: "roofing-nocatee-fl", county: "St. Johns" },
-  { name: "Orange Park", slug: "roofing-orange-park-fl", county: "Clay" },
-  { name: "Fernandina Beach", slug: "roofing-fernandina-beach-fl", county: "Nassau" }
-]
-
-const serviceAreasByCounty = serviceAreas.reduce<Record<string, typeof serviceAreas>>((acc, area) => {
-  (acc[area.county] = acc[area.county] || []).push(area)
-  return acc
-}, {})
-
 const faqs = [
   { question: "How do I choose a reliable metal roofing contractor in Jacksonville?", answer: "Metal roofing rewards experience, panel seams and fastener patterns done wrong show up as leaks in the first hard rain. Gimo's Roofing is FL licensed (CCC1332453) and CertainTeed Certified, has installed standing seam and 5V crimp metal roofs across Duval, St. Johns, Clay, and Nassau counties since 2001, and gives a firm written quote after a free inspection rather than a phone estimate. Call (904) 606-5313." },
-  { question: "How much does a metal roof cost in Florida?", answer: "Installed metal roofing in the Jacksonville area generally runs about $9 to $16 per square foot, or roughly $900 to $1,600 per roofing square (100 square feet). Exposed-fastener panels like 5V crimp and corrugated sit at the lower end. Standing seam, with its concealed clips and factory finishes, sits at the higher end. Final price depends on roof size, pitch, number of penetrations, tear-off of the old roof, and the metal and coating you choose. We give a firm written quote after a free inspection." },
+  { question: "How much does a metal roof cost in Florida?", answer: "Installed metal roofing in the Jacksonville area generally runs about $8.50 to $15 per square foot, or roughly $850 to $1,500 per roofing square (100 square feet). Exposed-fastener panels like 5V crimp and corrugated sit at the lower end. Standing seam, with its concealed clips and factory finishes, sits at the higher end. Final price depends on roof size, pitch, number of penetrations, tear-off of the old roof, and the metal and coating you choose. We give a firm written quote after a free inspection." },
   { question: "How long does a metal roof last in Florida?", answer: "A properly installed metal roof in Northeast Florida typically lasts 40 to 70 years. Standing seam and aluminum systems near the coast reach the upper end of that range, while exposed-fastener steel panels need fastener and gasket checks to hit 40-plus years. By comparison, asphalt shingles in Jacksonville's heat and humidity usually last 15 to 25 years, so a metal roof is often the last roof you buy for the home." },
   { question: "Does a metal roof attract lightning?", answer: "No. Metal roofing does not attract or increase the chance of a lightning strike. Lightning is drawn to the tallest path to ground regardless of roofing material. If a metal roof is struck, the metal is non-combustible and spreads the energy across a wide surface, which makes it safer than wood or asphalt that can ignite. Metal is considered one of the safer roofing choices in storm-prone Florida." },
   { question: "Is a metal roof noisy when it rains?", answer: "Not on a modern home. Metal panels installed over solid roof decking, underlayment, and attic insulation are about as quiet as any other roof in a rainstorm. The loud drumming people remember comes from old barn-style metal laid over open purlins with nothing underneath. Our residential installs include decking and underlayment, so rain noise is not a practical concern." },
@@ -56,36 +38,18 @@ const faqs = [
   { question: "Does metal roofing hold up to hurricanes and salt air on the coast?", answer: "Yes, when the right metal is specified. Properly engineered metal roofs carry wind ratings of 140 mph and higher, which suits Jacksonville's hurricane exposure. Near salt water at the Beaches, Ponte Vedra Beach, and Fernandina Beach, we recommend aluminum or premium coated systems because aluminum does not rust and resists salt corrosion far better than bare steel. We match the metal and finish to how close your home sits to the coast." },
   { question: "Can I get a metal roof on a flat or low-slope roof?", answer: "Yes. Low-slope and flat sections need a different approach than steep slopes. We use mechanically seamed standing seam or a flat metal system designed for low-pitch drainage rather than exposed-fastener panels, which require more slope to shed water. Many Jacksonville homes mix a steep main roof with low-slope additions, and we detail the transitions so they stay watertight." },
   { question: "Do you offer financing for a metal roof?", answer: "Yes. Because metal is a larger up-front investment than shingles, we offer financing on approved credit so you can spread the cost over time. Many homeowners use financing to upgrade to metal for the longer lifespan and energy savings rather than replacing shingles again in 15 to 20 years. Ask about current terms when you request your free estimate." },
-  { question: "What are the drawbacks of a metal roof?", answer: "The main drawbacks are higher up-front cost (roughly $9 to $16 per square foot versus $4.50 to $8 for shingles), the need for installers experienced in metal so panels seal and expand correctly, and some added noise in heavy rain that proper underlayment and decking largely solve. Minor denting is possible from large hail. For most Jacksonville homeowners the 40 to 70 year lifespan, wind resistance, and energy savings outweigh these trade-offs." },
-  { question: "How much does a metal roof cost on a 1,200 square foot house?", answer: "A 1,200 square foot home usually has a bit more roof area than floor area, so figure roughly 1,300 to 1,600 square feet of roof. At about $9 to $16 per installed square foot, a metal roof on that size home typically runs about $14,000 to $25,000 depending on the profile (exposed-fastener is lower, standing seam is higher), pitch, and tear-off. We provide a written, itemized quote after measuring your roof." },
+  { question: "What are the drawbacks of a metal roof?", answer: "The main drawbacks are higher up-front cost (roughly $8.50 to $15 per square foot versus $4.50 to $8 for shingles), the need for installers experienced in metal so panels seal and expand correctly, and some added noise in heavy rain that proper underlayment and decking largely solve. Minor denting is possible from large hail. For most Jacksonville homeowners the 40 to 70 year lifespan, wind resistance, and energy savings outweigh these trade-offs." },
+  { question: "How much does a metal roof cost on a 1,200 square foot house?", answer: "A 1,200 square foot home usually has a bit more roof area than floor area, so figure roughly 1,300 to 1,600 square feet of roof. At about $8.50 to $15 per installed square foot, a metal roof on that size home typically runs about $15,000 to $24,000 depending on the profile (exposed-fastener is lower, standing seam is higher), pitch, and tear-off. We provide a written, itemized quote after measuring your roof." },
   { question: "Can you install a metal roof over existing shingles?", answer: "In some cases metal can go over one existing layer of shingles using a furring or batten system, which saves on tear-off cost. However, in Florida we usually recommend a full tear-off so we can inspect and replace any damaged decking, install a proper sealed underlayment, and meet Florida Building Code wind requirements. We will tell you which approach your roof qualifies for during the inspection." }
 ]
 
-const breadcrumbSchema = {
-  "@context": "https://schema.org",
-  "@id": "https://www.gimosroofing.com/services/metal-roofing#breadcrumb",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.gimosroofing.com" },
-    { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://www.gimosroofing.com/services" },
-    { "@type": "ListItem", "position": 3, "name": "Metal Roofing", "item": "https://www.gimosroofing.com/services/metal-roofing" }
-  ]
-}
+const pageSchema = serviceGraph({ path: '/services/metal-roofing', name: "Metal Roofing Installation", title: "Metal Roofing Installation Jacksonville FL - Gimo's Roofing", description: metadata.description as string, faqs })
 
-const faqSchema = {
-  "@context": "https://schema.org",
-  "@id": "https://www.gimosroofing.com/services/metal-roofing#faq",
-  "@type": "FAQPage",
-  "mainEntityOfPage": "https://www.gimosroofing.com/services/metal-roofing",
-  "publisher": { "@id": "https://www.gimosroofing.com/#organization" },
-  "mainEntity": faqs.map(faq => ({ "@type": "Question", "name": faq.question, "acceptedAnswer": { "@type": "Answer", "text": faq.answer } }))
-}
 
 export default function MetalRoofingPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(pageSchema) }} />
 
       <PageHero
         image="/images/metal-roof-installation-jacksonville-fl-3.webp"
@@ -101,15 +65,27 @@ export default function MetalRoofingPage() {
             <span className="text-secondary">Metal Roofing</span>
           </nav>
         }
-        title="Metal Roofing in Jacksonville FL"
+        title="Metal Roofing Installation in Jacksonville FL"
         formLocation="Jacksonville"
         formHeading="Get a Free Metal Roof Quote"
         formService="Roofing - Metal"
       >
-        <p className="text-lg md:text-xl text-gray-600">Standing seam, 5V crimp and metal shingles</p>
+        <p className="text-lg text-gray-600">Gimo&apos;s Roofing installs standing seam, 5V crimp, and stone-coated metal roofs in Jacksonville, from $15,000. Our systems are rated for winds of 140 mph or more and can last 40 to 70 years. Near the ocean we use aluminum, which stands up to salt air. Florida license CCC1332453.</p>
       </PageHero>
 
       <ReviewRibbon />
+
+      <AnswerTable
+        id="costs"
+        heading="Metal Roof Costs in Jacksonville"
+        columns={["Metal roof type", "Price per sq ft installed", "Fasteners", "Best for"]}
+        rows={[
+          ["5V crimp and corrugated", "$8.50 to $12.00", "Exposed, with rubber washers", "Lower budgets, porches, and farmhouses"],
+          ["Stone-coated metal shingles", "$11.00 to $14.00", "Hidden", "Homes with HOA style rules"],
+          ["Standing seam", "$13.00 to $15.00", "Hidden clips", "Coastal homes and the longest life"],
+        ]}
+        note={<>Aluminum, steep roofs, and extra valleys cost more. Tear-off and decking repairs also change the price. <a href={estimateUrl} id="cta-metal-table-estimate" target="_blank" rel="noopener" className="text-secondary underline decoration-primary decoration-2 underline-offset-2">Get a free estimate</a> or call <a href="tel:+19046065313" id="cta-metal-table-call" className="text-secondary underline decoration-primary decoration-2 underline-offset-2">(904) 606-5313</a>.</>}
+      />
 
       {/* Intro */}
       <section className="py-16 bg-white">
@@ -289,7 +265,7 @@ export default function MetalRoofingPage() {
                 </thead>
                 <tbody className="text-gray-600">
                   <tr className="border-b border-gray-200"><td className="p-3 font-semibold text-secondary">Lifespan</td><td className="p-3">40 to 70 years</td><td className="p-3">15 to 25 years</td></tr>
-                  <tr className="border-b border-gray-200 bg-gray-50"><td className="p-3 font-semibold text-secondary">Installed cost</td><td className="p-3">$9 to $16 per sq ft</td><td className="p-3">$4 to $8 per sq ft</td></tr>
+                  <tr className="border-b border-gray-200 bg-gray-50"><td className="p-3 font-semibold text-secondary">Installed cost</td><td className="p-3">$8.50 to $15 per sq ft</td><td className="p-3">$4.50 to $8 per sq ft</td></tr>
                   <tr className="border-b border-gray-200"><td className="p-3 font-semibold text-secondary">Wind rating</td><td className="p-3">140-plus mph</td><td className="p-3">110 to 130 mph</td></tr>
                   <tr className="border-b border-gray-200 bg-gray-50"><td className="p-3 font-semibold text-secondary">Energy efficiency</td><td className="p-3">Reflects heat, cool-roof finishes</td><td className="p-3">Absorbs heat</td></tr>
                   <tr className="border-b border-gray-200"><td className="p-3 font-semibold text-secondary">Insurance credits</td><td className="p-3">Often qualifies</td><td className="p-3">Limited</td></tr>
@@ -323,45 +299,6 @@ export default function MetalRoofingPage() {
               { title: "Inspection and cleanup", text: <>We detail ridges, valleys, and penetrations, clean the site with magnetic sweeps for stray fasteners, and provide documentation for your warranty and wind-mitigation inspection.</> },
             ]}
           />
-        </div>
-      </section>
-
-      {/* Cost Section */}
-      <section className="py-16 bg-gray-50">
-        <div className="max-w-7xl mx-auto px-4">
-          <div className="grid lg:grid-cols-2 gap-12 items-center">
-            <div>
-              <h2 className="section-title mb-4">Metal Roof Cost in Florida</h2>
-              <p className="text-gray-600 mb-4">Installed metal roofing in the Jacksonville area generally runs about $9 to $16 per square foot, or roughly $900 to $1,600 per roofing square (100 square feet). Where your project lands in that range depends mostly on the metal system you choose and the complexity of your roof.</p>
-              <p className="text-gray-600 mb-4">Exposed-fastener systems like 5V crimp and corrugated sit at the lower end. Standing seam, with its concealed clips and factory finishes, sits at the higher end and costs more to fabricate and install. Stone-coated metal shingles fall in between.</p>
-              <p className="text-gray-600 mb-4">Other factors that move the price include roof size and pitch, the number of valleys and penetrations, whether the old roof needs a full tear-off, decking repairs, and the metal and coating you select. Aluminum, recommended near salt water, costs more than steel.</p>
-              <p className="text-gray-600">We do not quote a one-size-fits-all number. After a free inspection you get a firm written price with no surprises, plus financing options so the investment fits your monthly budget.</p>
-            </div>
-            <div className="space-y-4">
-              <div className="card p-6">
-                <div className="flex items-center justify-between mb-1">
-                  <h3 className="font-bold text-secondary">5V Crimp and Corrugated</h3>
-                  <span className="text-primary font-bold">$9 - $12 / sq ft</span>
-                </div>
-                <p className="text-gray-600 text-sm">Exposed-fastener panels. The most budget-friendly way into a metal roof.</p>
-              </div>
-              <div className="card p-6">
-                <div className="flex items-center justify-between mb-1">
-                  <h3 className="font-bold text-secondary">Stone-Coated Metal Shingles</h3>
-                  <span className="text-primary font-bold">$11 - $14 / sq ft</span>
-                </div>
-                <p className="text-gray-600 text-sm">Metal performance with a shingle, shake, or tile look for HOA-friendly curb appeal.</p>
-              </div>
-              <div className="card p-6 border-2 border-primary">
-                <div className="flex items-center justify-between mb-1">
-                  <h3 className="font-bold text-secondary">Standing Seam</h3>
-                  <span className="text-primary font-bold">$13 - $16 / sq ft</span>
-                </div>
-                <p className="text-gray-600 text-sm">Concealed-fastener premium system. The most weathertight and longest-lasting choice.</p>
-              </div>
-              <p className="text-gray-600 text-sm text-center">Ranges are estimates for typical Jacksonville homes. Aluminum, steep pitches, and complex roofs increase cost. We provide free inspections and firm written quotes.</p>
-            </div>
-          </div>
         </div>
       </section>
 
@@ -415,7 +352,7 @@ export default function MetalRoofingPage() {
                 <li className="flex items-center gap-2"><span className="text-primary">&#10003;</span> Insurance may cover storm-related replacement</li>
               </ul>
               <div className="mt-6 pt-6 border-t border-primary/20">
-                <p className="text-gray-600 text-sm">FL License #CCC1332453. CertainTeed Certified. Free estimates on every metal roof project. Call {phone} to get started.</p>
+                <p className="text-gray-600 text-sm">FL License CCC1332453. CertainTeed Certified. Free estimates on every metal roof project. Call {phone} to get started.</p>
               </div>
             </div>
           </div>
@@ -445,31 +382,11 @@ export default function MetalRoofingPage() {
         </div>
       </section>
 
-      {/* Service Areas */}
-      <section className="py-16 bg-gray-50">
-        <div className="max-w-7xl mx-auto px-4">
-          <div className="text-center mb-12">
-            <h2 className="section-title mb-3">Metal Roofing Service Areas in Northeast Florida</h2>
-            <p className="text-gray-600 max-w-2xl mx-auto">
-              We install and replace metal roofs across Duval, St. Johns, Clay, and Nassau counties.
-            </p>
-          </div>
-          <div className="space-y-8">
-            {Object.entries(serviceAreasByCounty).map(([county, areas]) => (
-              <div key={county}>
-                <h3 className="text-lg md:text-xl font-bold text-primary mb-4 text-center md:text-left">{county} County</h3>
-                <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3">
-                  {areas.map((area) => (
-                    <Link key={area.slug} href={`/${area.slug}`} title={`Metal Roofing in ${area.name}, FL`} className="group card hover:bg-primary p-4 text-center">
-                      <span className="block text-sm font-semibold text-secondary group-hover:text-secondary">{area.name}</span>
-                    </Link>
-                  ))}
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      <ServiceAreaLinks
+        heading="Where We Install Metal Roofs"
+        intro="Many of our metal roofs are near the coast, where wind and salt are hardest on a roof."
+        cities={[{"href": "/roofing-jacksonville-beach-fl", "label": "Metal roofs in Jacksonville Beach", "text": "Salt air and open wind in 32250."}, {"href": "/roofing-fernandina-beach-fl", "label": "Metal roofs in Fernandina Beach", "text": "Amelia Island homes facing ocean wind."}, {"href": "/roofing-ponte-vedra-beach-fl", "label": "Metal roofs in Ponte Vedra Beach", "text": "Tile, metal, and HOA approvals in 32082."}]}
+      />
 
       {/* FAQ Section */}
       <section className="py-16 bg-white">
@@ -502,7 +419,7 @@ export default function MetalRoofingPage() {
               <h3 className="font-bold text-secondary mb-2 group-hover:text-primary transition-colors">Roof Financing</h3>
               <p className="text-gray-600 text-sm">Financing for metal roof upgrades, available on approved credit.</p>
             </Link>
-            <Link href="/roofing-jacksonville-fl" className="card p-6 group">
+            <Link href="/" className="card p-6 group">
               <h3 className="font-bold text-secondary mb-2 group-hover:text-primary transition-colors">Roofing in Jacksonville</h3>
               <p className="text-gray-600 text-sm">Our full roofing services for homeowners across Duval County and the metro.</p>
             </Link>

@@ -1,19 +1,22 @@
 import { Metadata } from 'next'
 import Link from 'next/link'
-import Image from 'next/image'
 import FAQ from '@/components/FAQ'
 import AreaProjectPhotos from '@/components/AreaProjectPhotos'
 import PageHero from '@/components/PageHero'
 import ReviewRibbon from '@/components/ReviewRibbon'
 import ServiceCards from '@/components/ServiceCards'
 import FinancingBand from '@/components/FinancingBand'
+import CityAnswer from '@/components/CityAnswer'
+import { cities, cityGraph } from '@/lib/cities'
+
+const city = cities['riverside']
 
 export const metadata: Metadata = {
-  title: { absolute: "Roofing Riverside Jacksonville FL - Gimo's Roofing" },
-  description: "Roofing contractors Riverside Jacksonville FL. Historic bungalow and craftsman home roofing specialists. Roof repair, replacement, and storm response. Call (904) 606-5313.",
+  title: { absolute: city.title },
+  description: city.meta,
   openGraph: {
-    title: "Roofing Riverside Jacksonville FL - Gimo's Roofing",
-    description: "Roofing contractors Riverside Jacksonville FL. Historic home specialists. Call (904) 606-5313.",
+    title: city.title,
+    description: city.meta,
     url: "https://www.gimosroofing.com/roofing-riverside-fl",
   },
   alternates: { canonical: "https://www.gimosroofing.com/roofing-riverside-fl" },
@@ -25,7 +28,7 @@ const phone = "(904) 606-5313"
 const estimateUrl = 'https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing'
 
 const nearbyAreas = [
-  { name: "Jacksonville", href: "/roofing-jacksonville-fl" },
+  { name: "Jacksonville", href: "/" },
   { name: "San Marco", href: "/roofing-san-marco-fl" },
   { name: "Mandarin", href: "/roofing-mandarin-fl" },
   { name: "Orange Park", href: "/roofing-orange-park-fl" },
@@ -34,37 +37,19 @@ const nearbyAreas = [
 ]
 
 const faqs = [
-  { question: "How much does roof replacement cost in Riverside or Avondale?", answer: "A roof replacement in Riverside or Avondale typically runs $11,000 to $45,000, with most of the 1,600-2,400 sq ft craftsman bungalows along Post Street, Margaret Street, Oak Street, and Lomax Street landing between $14,000 and $22,000 for architectural shingle. The larger Tudor revivals and prairie-style homes around Memorial Park, the Cummer Museum stretch of Riverside Avenue, and the heart of Avondale near St. Vincent's run $22,000-$38,000 because of the steeper pitches, multiple dormers, and decorative gable details. Standing seam metal in a traditional matte finish  --  increasingly popular on Riverside bungalows  --  adds roughly 60-90% to a comparable shingle quote. We provide free written estimates and financing on approved credit, and we beat almost every quote we see in 32204 and 32205." },
-  { question: "Do I need a Certificate of Appropriateness from the Riverside-Avondale historic district?", answer: "Yes, in most cases. The Riverside-Avondale Historic District covers roughly 1,100 acres  --  Florida's largest local historic district  --  and any roofing work visible from the public right-of-way needs a Certificate of Appropriateness from the Jacksonville Historic Preservation Commission (JHPC). In-kind replacement (same material, same color, same profile) usually gets fast-tracked at the staff level in a week or two. Anything that changes the look  --  switching from a standing seam metal to architectural shingle, or going from a dark to a light color  --  has to go to the full JHPC board, which meets monthly. We pull your COA application, attach the product spec sheets and color samples, and walk it through the process for you. We've handled dozens of submittals in 32204 and 32205 and know which materials sail through and which trigger objections." },
-  { question: "What roofing materials work best for Riverside's craftsman bungalows?", answer: "For the 1910s-1930s craftsman bungalows that define Riverside, we recommend three options. First  --  and best for budget  --  is a heavy architectural shingle like GAF Camelot II or CertainTeed Presidential Shake; both replicate the dimensional shadow line of original wood shake and read correctly from the sidewalk. Second is matte-finish standing seam metal in dark bronze or charcoal, which is increasingly popular along King Street and the streets behind Five Points and which the JHPC routinely approves. Third is synthetic slate (DaVinci or Brava) for the Tudor revivals around Avondale that originally had real slate. We avoid plain 3-tab shingles entirely on Riverside bungalows  --  they look out of place and they're not what JHPC wants to see. We bring physical samples to the estimate so you can hold them against your existing roof." },
-  { question: "How does Riverside's tree canopy affect my roof?", answer: "Riverside has the densest mature live oak canopy in Jacksonville  --  the streets around Memorial Park, the Park Street and King Street stretches, and the older blocks of Avondale are essentially under continuous tree cover  --  and that canopy is the single biggest threat to a roof in 32204 and 32205. We see four problems repeatedly: limbs dropping during summer thunderstorms (we get more storm calls from Riverside than anywhere else in Duval), packed valleys from decomposing oak leaves that flood the underlayment, heavy moss and algae growth on the shaded north slopes, and accelerated shingle wear from constant moisture. The fix is annual cleaning, zinc or copper strips along the ridge to inhibit algae, and aggressive tree limb pruning back from the roof line. We recommend a December or January inspection right after the oaks finish dropping leaves." },
+  { question: "How much does roof replacement cost in Riverside or Avondale?", answer: "A roof replacement in Riverside or Avondale typically runs $11,000 to $45,000, with most of the 1,600-2,400 sq ft craftsman bungalows along Post Street, Margaret Street, Oak Street, and Lomax Street landing between $14,000 and $22,000 for architectural shingle. The larger Tudor revivals and prairie-style homes around Memorial Park, the Cummer Museum stretch of Riverside Avenue, and the heart of Avondale near St. Vincent's run $22,000-$38,000 because of the steeper pitches, multiple dormers, and decorative gable details. Standing seam metal in a traditional matte finish - increasingly popular on Riverside bungalows - adds roughly 60-90% to a comparable shingle quote. We provide free written estimates and financing on approved credit, and we beat almost every quote we see in 32204 and 32205." },
+  { question: "Do I need a Certificate of Appropriateness from the Riverside-Avondale historic district?", answer: "Yes, in most cases. The Riverside-Avondale Historic District covers roughly 1,100 acres - Florida's largest local historic district - and any roofing work visible from the public right-of-way needs a Certificate of Appropriateness from the Jacksonville Historic Preservation Commission (JHPC). In-kind replacement (same material, same color, same profile) usually gets fast-tracked at the staff level in a week or two. Anything that changes the look - switching from a standing seam metal to architectural shingle, or going from a dark to a light color - has to go to the full JHPC board, which meets monthly. We pull your COA application, attach the product spec sheets and color samples, and walk it through the process for you. We've handled dozens of submittals in 32204 and 32205 and know which materials sail through and which trigger objections." },
+  { question: "What roofing materials work best for Riverside's craftsman bungalows?", answer: "For the 1910s-1930s craftsman bungalows that define Riverside, we recommend three options. First - and best for budget - is a heavy architectural shingle like GAF Camelot II or CertainTeed Presidential Shake; both replicate the dimensional shadow line of original wood shake and read correctly from the sidewalk. Second is matte-finish standing seam metal in dark bronze or charcoal, which is increasingly popular along King Street and the streets behind Five Points and which the JHPC routinely approves. Third is synthetic slate (DaVinci or Brava) for the Tudor revivals around Avondale that originally had real slate. We avoid plain 3-tab shingles entirely on Riverside bungalows - they look out of place and they're not what JHPC wants to see. We bring physical samples to the estimate so you can hold them against your existing roof." },
+  { question: "How does Riverside's tree canopy affect my roof?", answer: "Riverside has the densest mature live oak canopy in Jacksonville - the streets around Memorial Park, the Park Street and King Street stretches, and the older blocks of Avondale are essentially under continuous tree cover - and that canopy is the single biggest threat to a roof in 32204 and 32205. We see four problems repeatedly: limbs dropping during summer thunderstorms (we get more storm calls from Riverside than anywhere else in Duval), packed valleys from decomposing oak leaves that flood the underlayment, heavy moss and algae growth on the shaded north slopes, and accelerated shingle wear from constant moisture. The fix is annual cleaning, zinc or copper strips along the ridge to inhibit algae, and aggressive tree limb pruning back from the roof line. We recommend a December or January inspection right after the oaks finish dropping leaves." },
   { question: "What original wood plank decking should I expect on a Riverside re-roof?", answer: "Almost every home in Riverside built before 1955 has original 1x6 or 1x8 tongue-and-groove pine plank decking rather than modern plywood, and that decking is one of the most important things to handle correctly during a re-roof. The good plank is often still structurally sound after 90+ years and we leave it alone. The problem boards are the ones near valleys, around chimneys, and under previously-leaking flashings, where decades of moisture have rotted the wood. Florida code requires us to replace any rotted decking we find, and on a typical Riverside bungalow we will swap out 4-12 boards for $35-65 each depending on access. Some roofers cover rotted decking with new plywood overlay. We do not do that because it traps moisture and shortens the life of everything above it." },
   { question: "What are the most common Certificate of Appropriateness violations for roofing in Riverside?", answer: "The three violations we see most often are wrong shingle profile (using a smooth flat-look shingle instead of a dimensional or shake-style product), wrong color (going lighter than the JHPC palette allows for the period of the home), and unauthorized material changes (switching from metal to shingle or vice versa without board approval). The JHPC in Jacksonville takes the Riverside-Avondale Historic District seriously, and a violation can result in a stop-work order, fines, and a requirement to tear off the non-compliant roof and start over. We have seen this happen to homeowners who hired out-of-area roofers unfamiliar with Riverside's rules. We pre-screen every material and color choice against the JHPC guidelines before we order anything." },
   { question: "Can I add solar panels to a Riverside historic home roof?", answer: "You can, but it requires JHPC approval and there are restrictions on placement. The Historic Preservation Commission generally allows solar panels on rear-facing roof slopes that are not visible from the primary street, but will deny panels on the front-facing slopes of contributing structures in the Riverside-Avondale district. The roof itself also needs to be in good condition before panels go on. If your Riverside bungalow along King Street, Park Street, or the blocks near Five Points needs a re-roof, that is the time to plan for solar because we can install the proper flashing boots and structural reinforcement during the tear-off rather than retrofitting later." }
 ]
 
-const faqSchema = {
-  "@context": "https://schema.org",
-  "@id": "https://www.gimosroofing.com/roofing-riverside-fl#faq",
-  "@type": "FAQPage",
-  "mainEntityOfPage": "https://www.gimosroofing.com/roofing-riverside-fl",
-  "publisher": { "@id": "https://www.gimosroofing.com/#organization" },
-  "mainEntity": faqs.map(faq => ({ "@type": "Question", "name": faq.question, "acceptedAnswer": { "@type": "Answer", "text": faq.answer } }))
-}
-
-const breadcrumbSchema = {
-  "@context": "https://schema.org",
-  "@id": "https://www.gimosroofing.com/roofing-riverside-fl#breadcrumb",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.gimosroofing.com" },
-    { "@type": "ListItem", "position": 2, "name": "Service Areas", "item": "https://www.gimosroofing.com/service-areas" },
-    { "@type": "ListItem", "position": 3, "name": "Riverside", "item": "https://www.gimosroofing.com/roofing-riverside-fl" }
-  ]
-}
+const pageSchema = cityGraph('riverside', faqs)
 
 const services = [
-  { title: "Historic Roof Replacement", href: "/services/roof-replacement", text: "Complete tear-off with period-appropriate materials for craftsman bungalows, Tudor revivals, and prairie-style homes. Preservation-compliant.", image: "/images/roofing-contractor-at-work.webp", alt: "Crew roofing an older home with a front porch and gable" },
+  { title: "Historic Roof Replacement", href: "/services/roof-replacement", text: "Complete tear-off with period-appropriate materials for craftsman bungalows, Tudor revivals, and prairie-style homes. Preservation-compliant.", image: "/images/roof-installation-ponte-vedra-beach-fl.webp", alt: "Crew roofing an older home with a front porch and gable" },
   { title: "Roof Repair in Riverside, FL", href: "/services/roof-repair", text: "Targeted repairs for leaks, storm damage, and aging materials on Riverside's older homes. We match existing materials for seamless results.", image: "/images/roof-repair-in-progress-jacksonville.webp", alt: "Roof sections meeting at a valley" },
   { title: "Emergency Roof Repair in Riverside, FL", href: "/services/emergency-roof-repair", text: "24/7 emergency response for hurricane and storm damage. Tarping, temporary repairs, and insurance claim assistance for Riverside homeowners.", image: "/images/emergency-roof-repair-jacksonville-fl.webp", alt: "Crew working on a large shingle roof" },
   { title: "Architectural Shingles", text: "Premium shingles in wood shake, slate, and traditional profiles that complement Riverside's historic architectural character.", image: "/images/roof-inspection-project-jacksonville-fl.webp", alt: "Close-up of brown architectural shingles and ridge caps" },
@@ -72,28 +57,29 @@ const services = [
   { title: "Roof Inspections", href: "/services/roof-inspection", text: "Thorough evaluations for pre-purchase buyers, historic home maintenance, and storm damage assessment. Free inspections available.", image: "/images/aerial-roof-inspection-jacksonville-fl-4.webp", alt: "Aerial inspection view of a shingle roof" },
   { title: "Gutters", href: "/services/roof-gutter", text: "Seamless gutter installation, repair, and replacement sized for Riverside's heavy summer rain and the constant oak and pine debris that clogs older gutter runs.", image: "/images/completed-roof-project-jacksonville.webp", alt: "Roof edges on a two-story home with new shingles" },
   { title: "Roof Waterproofing", href: "/services/roof-waterproofing", text: "Roof coatings, flashing sealing, and membrane systems for the flat and low-slope roof sections found on renovated bungalows and Riverside condos.", image: "/images/flat-roof-replacement-residential-jacksonville-fl-2.webp", alt: "White low-slope roof on a single-story home" },
-  { title: "Chimney Repair", href: "/services/chimney-repair", text: "Chimney repointing, crown repair, and cap replacement for Riverside's historic brick bungalows and Craftsman homes, where decades-old mortar joints are often the real source of a slow leak.", image: "/images/chimney-cap-flashing-jacksonville-fl.webp", alt: "Chimney with a new metal cap" },
+  { title: "Chimney Repair", href: "/services/chimney-repair", text: "Chimney flashing repair and cap replacement for Riverside's brick bungalows and Craftsman homes, where old flashing is a common source of slow leaks.", image: "/images/chimney-cap-flashing-jacksonville-fl.webp", alt: "Chimney with a new metal cap" },
 ]
 
 export default function RiversidePage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(pageSchema) }} />
 
       <PageHero
-        image="/images/roof-repair-project-3.webp"
+        image="/images/roof-repair-riverside-jacksonville-fl.webp"
         alt="Roofing crew replacing shingles on a large home"
         imageTitle="Roofing Riverside Jacksonville FL"
         imagePosition="object-[50%_40%]"
         eyebrow={<>Serving {location}{' '}& {county}</>}
-        title="Roofing Riverside Jacksonville FL"
+        title={city.h1}
         formLocation="Riverside"
       >
-        <p className="text-lg md:text-xl text-gray-600">Roofing for the historic homes of Riverside and Avondale</p>
+        <p className="text-base md:text-lg text-gray-700">{city.lead}</p>
       </PageHero>
 
       <ReviewRibbon />
+
+      <CityAnswer slug="riverside" />
 
       {/* Local intro + map */}
       <section className="py-16 bg-white">
@@ -173,7 +159,7 @@ export default function RiversidePage() {
             </div>
           </div>
           <p className="text-gray-300 mt-10">
-            Learn more about <Link href="/blog/best-roofing-materials-florida" className="text-primary underline">the best roofing materials for Florida</Link>{' '}and how to choose <Link href="/blog/how-to-choose-roofing-contractor-jacksonville" className="text-primary underline">the right roofing contractor in Jacksonville</Link>.
+            Learn more about <Link href="/blog/best-roofing-materials-florida" className="text-primary underline">the best roofing materials for Florida</Link>{' '}and how to choose <Link href="/blog/best-roofing-companies-jacksonville-fl" className="text-primary underline">the right roofing contractor in Jacksonville</Link>.
           </p>
         </div>
       </section>
@@ -207,7 +193,7 @@ export default function RiversidePage() {
 
       <FinancingBand heading="Roof Financing in Riverside" covers="roof replacement, roof repair, and siding projects" applyId="cta-riverside-financing-apply" />
 
-      <AreaProjectPhotos area="riverside" exclude={["/images/roof-repair-project-3.webp"]} />
+      <AreaProjectPhotos area="riverside" exclude={["/images/roof-repair-riverside-jacksonville-fl.webp"]} />
 
       {/* Customer Review */}
       <section className="py-16">
@@ -235,7 +221,7 @@ export default function RiversidePage() {
         </div>
       </section>
 
-      {/* Nearby Areas & ZIP Coverage (merged — was two separate "where we serve" sections saying the same thing) */}
+      {/* Nearby Areas & ZIP Coverage (merged - was two separate "where we serve" sections saying the same thing) */}
       <section className="py-16 bg-gray-50">
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="section-title mb-6 text-center">Nearby Service Areas</h2>
@@ -252,23 +238,8 @@ export default function RiversidePage() {
         </div>
       </section>
 
-      {/* CTA — real Gimo's job-site footage as a desktop background; mobile keeps the poster frame as a static image, same pattern as the homepage hero */}
+      {/* CTA */}
       <section className="relative overflow-hidden bg-secondary py-16">
-        <div className="absolute inset-0">
-          <Image src="/images/in-progress-reroof-jacksonville-fl-bg-poster.webp" alt="Gimo's Roofing crew reroofing a Jacksonville FL home" fill className="object-cover" />
-          <video
-            autoPlay
-            muted
-            loop
-            playsInline
-            preload="none"
-            poster="/images/in-progress-reroof-jacksonville-fl-bg-poster.webp"
-            className="absolute inset-0 w-full h-full object-cover hidden lg:block"
-          >
-            <source src="/images/roofer-installing-shingles-jacksonville-fl-bg.mp4" type="video/mp4" />
-          </video>
-          <div className="absolute inset-0 bg-secondary/75" />
-        </div>
         <div className="relative max-w-4xl mx-auto px-4 text-center text-white">
           <h2 className="text-2xl md:text-3xl font-bold mb-3">Ready for a Free Estimate?</h2>
           <p className="text-gray-300 mb-6">Contact us today for expert historic home roofing services in {location}.</p>

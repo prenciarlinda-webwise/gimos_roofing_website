@@ -6,7 +6,7 @@ import ProjectsMapLoader from '@/components/ProjectsMapLoader'
 import { projects } from '@/lib/galleryProjects'
 
 export const metadata: Metadata = {
-  title: "Roofing Project Gallery - Jacksonville FL Photos",
+  title: { absolute: "Roofing Project Gallery Jacksonville FL - Gimo's Roofing" },
   description: "View completed roofing projects in Jacksonville FL. Before/after photos of roof replacements, repairs & siding. Call (904) 606-5313.",
   openGraph: {
     title: "Roofing Project Gallery - Jacksonville FL Photos - Gimo's Roofing",
@@ -27,7 +27,7 @@ const gallerySchema = {
   "name": "Gimo's Roofing Project Gallery",
   "description": "Photos of completed roofing and siding projects in Jacksonville, FL and Northeast Florida",
   "url": "https://www.gimosroofing.com/gallery",
-  "publisher": { "@id": "https://www.gimosroofing.com/#organization" },
+  "publisher": { "@id": "https://www.gimosroofing.com/#business" },
   "associatedMedia": projects.map((p) => ({
     "@type": "ImageObject",
     "contentUrl": `https://www.gimosroofing.com${p.image}`,
@@ -39,7 +39,7 @@ const gallerySchema = {
       "@type": "Place",
       "name": p.location
     },
-    "publisher": { "@id": "https://www.gimosroofing.com/#organization" }
+    "publisher": { "@id": "https://www.gimosroofing.com/#business" }
   }))
 }
 
@@ -57,7 +57,7 @@ const videoSchema = {
     "uploadDate": v.uploadDate,
     "contentUrl": `https://www.youtube.com/watch?v=${v.id}`,
     "embedUrl": `https://www.youtube.com/embed/${v.id}`,
-    "publisher": { "@id": "https://www.gimosroofing.com/#organization" }
+    "publisher": { "@id": "https://www.gimosroofing.com/#business" }
   }))
 }
 

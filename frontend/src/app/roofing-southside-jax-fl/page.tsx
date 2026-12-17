@@ -1,19 +1,22 @@
 import { Metadata } from 'next'
 import Link from 'next/link'
-import Image from 'next/image'
 import FAQ from '@/components/FAQ'
 import AreaProjectPhotos from '@/components/AreaProjectPhotos'
 import PageHero from '@/components/PageHero'
 import ReviewRibbon from '@/components/ReviewRibbon'
 import ServiceCards from '@/components/ServiceCards'
 import FinancingBand from '@/components/FinancingBand'
+import CityAnswer from '@/components/CityAnswer'
+import { cities, cityGraph } from '@/lib/cities'
+
+const city = cities['southside-jax']
 
 export const metadata: Metadata = {
-  title: { absolute: "Roofing Southside Jacksonville FL - Gimo's Roofing" },
-  description: "Roofing company Southside Jacksonville FL. Residential and commercial roofing services Southside Jacksonville FL. Baymeadows, Deerwood, Town Center. Call (904) 606-5313.",
+  title: { absolute: city.title },
+  description: city.meta,
   openGraph: {
-    title: "Roofing Southside Jacksonville FL - Gimo's Roofing",
-    description: "Roofing services Southside Jacksonville FL. Residential and commercial. Call (904) 606-5313.",
+    title: city.title,
+    description: city.meta,
     url: "https://www.gimosroofing.com/roofing-southside-jax-fl",
   },
   alternates: { canonical: "https://www.gimosroofing.com/roofing-southside-jax-fl" },
@@ -25,7 +28,7 @@ const phone = "(904) 606-5313"
 const estimateUrl = 'https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing'
 
 const nearbyAreas = [
-  { name: "Jacksonville", href: "/roofing-jacksonville-fl" },
+  { name: "Jacksonville", href: "/" },
   { name: "San Marco", href: "/roofing-san-marco-fl" },
   { name: "Mandarin", href: "/roofing-mandarin-fl" },
   { name: "Jacksonville Beach", href: "/roofing-jacksonville-beach-fl" },
@@ -34,39 +37,21 @@ const nearbyAreas = [
 ]
 
 const faqs = [
-  { question: "How much does a roof replacement cost in Southside Jacksonville?", answer: "Residential roof replacements in Southside Jacksonville typically run $9,500 to $32,000. The 1,800-2,400 sq ft homes in the older Baymeadows neighborhoods, Sans Souci, and Tinseltown built in the 1980s and 1990s usually land at $11,000-$17,000 in architectural shingle. The newer 2,500-3,500 sq ft homes in Deerwood, Deerwood Country Club, and the Hodges Boulevard subdivisions run $15,000-$26,000. The larger luxury homes in Pablo Creek Reserve and the gated parts of Deerwood run $22,000-$45,000. Commercial flat roof projects price by square footage and system  --  TPO on a 10,000 sq ft office along Gate Parkway typically runs $50,000-$85,000, with larger St. Johns Town Center retail roofs running well into six figures. We line-item every quote and we provide free estimates for both residential and commercial properties throughout 32216, 32246, 32256, and 32258." },
-  { question: "Do you handle commercial flat roofing along Gate Parkway and the Town Center area?", answer: "Yes  --  commercial flat roof work is roughly half of our Southside business and we do a lot of it in 32246 and 32256. We install and repair TPO (60 mil and 80 mil), EPDM, modified bitumen (torch-applied and self-adhered), and standing seam metal on offices, retail centers, restaurants, medical buildings, and warehouses throughout Gate Parkway, Town Center Parkway, Touchton Road, Belfort Road, Skinner Parkway, and the Deerwood Park business district. We've done projects ranging from 3,000 sq ft single-tenant buildings to 80,000+ sq ft warehouse roofs. We schedule the loud and disruptive work (tear-off, hot-air welding) for evening or weekend hours when needed, and we section the work so that the building stays operational throughout. We also handle the property management coordination  --  COIs, parking lot logistics, tenant notifications  --  as part of the job." },
-  { question: "What roofing materials work best for Southside Jacksonville homes?", answer: "For most Southside residential homes, we recommend a heavy architectural shingle  --  GAF Timberline HDZ or CertainTeed Landmark  --  in a wind-rated package with 6d ring-shank nails on a 6/12 nail pattern and synthetic underlayment. That gives you 22-28 years of real-world life, hurricane wind ratings, and the lowest cost-per-year for the area. For homeowners in the older Baymeadows and Sans Souci areas with longer time horizons, standing seam galvalume metal lasts 50+ years and qualifies for additional insurance premium credits. For the upscale Deerwood and Pablo Creek homes, we install premium designer shingles (GAF Grand Sequoia, CertainTeed Presidential) and concrete tile where the architecture calls for it. We don't install 3-tab shingles in Southside anymore  --  the 12-15 year lifespan in Northeast Florida heat makes them a false economy." },
-  { question: "How do you minimize disruption to a business during a commercial reroof?", answer: "Four ways. First, we walk the building with the property manager before the job and map out where we'll stage materials, where the dump trailer will park, and which parking areas will be closed and when. Second, we schedule the loud work (tear-off, mechanical fastening, hot-air welding) for evenings, early mornings, or weekends if the tenant mix requires it  --  we've done plenty of work after hours for medical offices in the Baymeadows medical corridor and restaurants near St. Johns Town Center. Third, we section the roof so that we never have more than one area torn down at a time, and we always dry it in before crews leave for the day so a surprise rain doesn't flood the tenant. Fourth, we communicate daily  --  written progress updates to the property manager and any affected tenants. Most of our Southside commercial projects finish on or ahead of schedule." },
-  { question: "Do you provide 24/7 emergency response for Southside commercial buildings?", answer: "Yes  --  and large commercial buildings are exactly where we get the most after-storm calls in 32216, 32246, and 32256. A flat TPO or modified bitumen roof on a 30,000 sq ft Town Center retail building or a 20,000 sq ft Gate Parkway office will take catastrophic damage from a single tropical storm if any of the seams, edge metal, or penetrations are compromised, and a roof breach can dump tens of thousands of gallons into the interior in a single rain event. We respond 24/7 with tarping, emergency seam welding, edge metal replacement, and full damage documentation for the insurance claim. For property managers, we maintain after-hours direct lines so you reach a real person, not voicemail. Call (904) 606-5313 day or night." },
-  { question: "What's the actual lifespan of a TPO or modified bitumen flat roof in Southside Jacksonville?", answer: "In Northeast Florida heat and humidity, here's what we see in the field: 60 mil TPO lasts 18-25 years, 80 mil TPO lasts 22-30 years, EPDM (rubber) lasts 20-30 years, modified bitumen (SBS) lasts 15-22 years, and built-up gravel roofs last 15-20 years before they need a recover or full replacement. The thinner 45 mil TPO that some discount roofers install on Gate Parkway and Baymeadows commercial buildings only lasts 10-15 years in this climate  --  we don't install it. Lifespan also depends heavily on maintenance: ponding water, debris around drains, and unaddressed punctures from HVAC servicing will cut years off any system. We offer commercial maintenance programs that include semi-annual inspections, drain cleaning, and minor repair work  --  typically pays for itself within 2-3 years by extending the roof life." },
-  { question: "Do you handle insurance claims for both residential and commercial Southside roofs?", answer: "Yes, and the documentation we provide is the difference between a paid claim and a denied one. For residential, we provide a full photo report (drone overhead, slope-by-slope close-ups, attic shots), an itemized scope of damage, and a notarized wind mitigation form (OIR-B1-1802) with every replacement. For commercial, the documentation is more rigorous: structural decking assessment, infrared moisture survey if water has penetrated, HVAC and penetration condition assessment, and a code-compliance scope. We work directly with Citizens, Universal, Heritage, FedNat, State Farm, USAA, and most of the carriers writing in 32216, 32246, and 32256, and we're familiar with the adjusters who cover Southside commercial. We'll meet your adjuster on the roof, walk them through the damage, and stay on the claim until it's paid in full. We don't take public-adjuster style fees  --  the documentation is part of the job." },
+  { question: "How much does a roof replacement cost in Southside Jacksonville?", answer: "Residential roof replacements in Southside Jacksonville typically run $9,500 to $32,000. The 1,800-2,400 sq ft homes in the older Baymeadows neighborhoods, Sans Souci, and Tinseltown built in the 1980s and 1990s usually land at $11,000-$17,000 in architectural shingle. The newer 2,500-3,500 sq ft homes in Deerwood, Deerwood Country Club, and the Hodges Boulevard subdivisions run $15,000-$26,000. The larger luxury homes in Pablo Creek Reserve and the gated parts of Deerwood run $22,000-$45,000. Commercial flat roof projects price by square footage and system - TPO on a 10,000 sq ft office along Gate Parkway typically runs $50,000-$85,000, with larger St. Johns Town Center retail roofs running well into six figures. We line-item every quote and we provide free estimates for both residential and commercial properties throughout 32216, 32246, 32256, and 32258." },
+  { question: "Do you handle commercial flat roofing along Gate Parkway and the Town Center area?", answer: "Yes - commercial flat roof work is roughly half of our Southside business and we do a lot of it in 32246 and 32256. We install and repair TPO (60 mil and 80 mil), EPDM, modified bitumen (torch-applied and self-adhered), and standing seam metal on offices, retail centers, restaurants, medical buildings, and warehouses throughout Gate Parkway, Town Center Parkway, Touchton Road, Belfort Road, Skinner Parkway, and the Deerwood Park business district. We've done projects ranging from 3,000 sq ft single-tenant buildings to 80,000+ sq ft warehouse roofs. We schedule the loud and disruptive work (tear-off, hot-air welding) for evening or weekend hours when needed, and we section the work so that the building stays operational throughout. We also handle the property management coordination - COIs, parking lot logistics, tenant notifications - as part of the job." },
+  { question: "What roofing materials work best for Southside Jacksonville homes?", answer: "For most Southside residential homes, we recommend a heavy architectural shingle - GAF Timberline HDZ or CertainTeed Landmark - in a wind-rated package with 6d ring-shank nails on a 6/12 nail pattern and synthetic underlayment. That gives you 22-28 years of real-world life, hurricane wind ratings, and the lowest cost-per-year for the area. For homeowners in the older Baymeadows and Sans Souci areas with longer time horizons, standing seam galvalume metal lasts 50+ years and qualifies for additional insurance premium credits. For the upscale Deerwood and Pablo Creek homes, we install premium designer shingles (GAF Grand Sequoia, CertainTeed Presidential) and concrete tile where the architecture calls for it. We don't install 3-tab shingles in Southside anymore - the 12-15 year lifespan in Northeast Florida heat makes them a false economy." },
+  { question: "How do you minimize disruption to a business during a commercial reroof?", answer: "Four ways. First, we walk the building with the property manager before the job and map out where we'll stage materials, where the dump trailer will park, and which parking areas will be closed and when. Second, we schedule the loud work (tear-off, mechanical fastening, hot-air welding) for evenings, early mornings, or weekends if the tenant mix requires it - we've done plenty of work after hours for medical offices in the Baymeadows medical corridor and restaurants near St. Johns Town Center. Third, we section the roof so that we never have more than one area torn down at a time, and we always dry it in before crews leave for the day so a surprise rain doesn't flood the tenant. Fourth, we communicate daily - written progress updates to the property manager and any affected tenants. Most of our Southside commercial projects finish on or ahead of schedule." },
+  { question: "Do you provide 24/7 emergency response for Southside commercial buildings?", answer: "Yes - and large commercial buildings are exactly where we get the most after-storm calls in 32216, 32246, and 32256. A flat TPO or modified bitumen roof on a 30,000 sq ft Town Center retail building or a 20,000 sq ft Gate Parkway office will take catastrophic damage from a single tropical storm if any of the seams, edge metal, or penetrations are compromised, and a roof breach can dump tens of thousands of gallons into the interior in a single rain event. We respond 24/7 with tarping, emergency seam welding, edge metal replacement, and full damage documentation for the insurance claim. For property managers, we maintain after-hours direct lines so you reach a real person, not voicemail. Call (904) 606-5313 day or night." },
+  { question: "What's the actual lifespan of a TPO or modified bitumen flat roof in Southside Jacksonville?", answer: "In Northeast Florida heat and humidity, here's what we see in the field: 60 mil TPO lasts 18-25 years, 80 mil TPO lasts 22-30 years, EPDM (rubber) lasts 20-30 years, modified bitumen (SBS) lasts 15-22 years, and built-up gravel roofs last 15-20 years before they need a recover or full replacement. The thinner 45 mil TPO that some discount roofers install on Gate Parkway and Baymeadows commercial buildings only lasts 10-15 years in this climate - we don't install it. Lifespan also depends heavily on maintenance: ponding water, debris around drains, and unaddressed punctures from HVAC servicing will cut years off any system. We offer commercial maintenance programs that include semi-annual inspections, drain cleaning, and minor repair work - typically pays for itself within 2-3 years by extending the roof life." },
+  { question: "Do you handle insurance claims for both residential and commercial Southside roofs?", answer: "Yes, and the documentation we provide is the difference between a paid claim and a denied one. For residential, we provide a full photo report (drone overhead, slope-by-slope close-ups, attic shots), an itemized scope of damage, and a notarized wind mitigation form (OIR-B1-1802) with every replacement. For commercial, the documentation is more rigorous: structural decking assessment, infrared moisture survey if water has penetrated, HVAC and penetration condition assessment, and a code-compliance scope. We work directly with Citizens, Universal, Heritage, FedNat, State Farm, USAA, and most of the carriers writing in 32216, 32246, and 32256, and we're familiar with the adjusters who cover Southside commercial. We'll meet your adjuster on the roof, walk them through the damage, and stay on the claim until it's paid in full. We don't take public-adjuster style fees - the documentation is part of the job." },
   { question: "Do the newer apartment complexes on Gate Parkway use different roofing than older Southside buildings?", answer: "Yes, and the difference matters if you manage or own one. The apartment complexes built along Gate Parkway, Kernan Boulevard, and Town Center Parkway since 2010 almost universally use 60 mil or 80 mil TPO membrane on the flat sections and architectural shingle on the pitched mansard facades. The older 1980s and 1990s apartment complexes along Baymeadows Road, Hodges Boulevard, and the Sans Souci area were typically built with modified bitumen or built-up gravel roofs that are now 30-40 years old and well past their useful life. Converting an older modified bitumen roof to TPO during replacement is usually the right call because TPO welds are more reliable in Florida humidity and the reflective white membrane cuts cooling costs 10-15% in multi-unit buildings." },
-  { question: "What commercial roof warranties should Southside business owners demand?", answer: "For any commercial flat roof in Southside Jacksonville, you should require at minimum a 20-year manufacturer warranty with no-dollar-limit (NDL) coverage on both materials and labor. The big three manufacturers we install for commercial projects -- GAF, Carlisle, and Firestone -- all offer NDL warranties on TPO and EPDM systems when installed by a certified contractor using their full system (membrane, adhesive, flashing, edge metal). A cheaper installer offering only a 10-year or labor-limited warranty will cost you more in the long run because any failure within the warranty period comes out of your pocket. We are certified installers for all three systems and every commercial project we complete in 32216, 32246, and 32256 carries the full manufacturer NDL warranty." }
+  { question: "What commercial roof warranties should Southside business owners demand?", answer: "For any commercial flat roof in Southside Jacksonville, you should require at minimum a 20-year manufacturer warranty with no-dollar-limit (NDL) coverage on both materials and labor. The big three manufacturers we install for commercial projects - GAF, Carlisle, and Firestone - all offer NDL warranties on TPO and EPDM systems when installed by a certified contractor using their full system (membrane, adhesive, flashing, edge metal). A cheaper installer offering only a 10-year or labor-limited warranty will cost you more in the long run because any failure within the warranty period comes out of your pocket. We are certified installers for all three systems and every commercial project we complete in 32216, 32246, and 32256 carries the full manufacturer NDL warranty." }
 ]
 
-const faqSchema = {
-  "@context": "https://schema.org",
-  "@id": "https://www.gimosroofing.com/roofing-southside-jax-fl#faq",
-  "@type": "FAQPage",
-  "mainEntityOfPage": "https://www.gimosroofing.com/roofing-southside-jax-fl",
-  "publisher": { "@id": "https://www.gimosroofing.com/#organization" },
-  "mainEntity": faqs.map(faq => ({ "@type": "Question", "name": faq.question, "acceptedAnswer": { "@type": "Answer", "text": faq.answer } }))
-}
-
-const breadcrumbSchema = {
-  "@context": "https://schema.org",
-  "@id": "https://www.gimosroofing.com/roofing-southside-jax-fl#breadcrumb",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.gimosroofing.com" },
-    { "@type": "ListItem", "position": 2, "name": "Service Areas", "item": "https://www.gimosroofing.com/service-areas" },
-    { "@type": "ListItem", "position": 3, "name": "Southside Jacksonville", "item": "https://www.gimosroofing.com/roofing-southside-jax-fl" }
-  ]
-}
+const pageSchema = cityGraph('southside-jax', faqs)
 
 const services = [
-  { title: "Residential Roof Replacement", href: "/services/roof-replacement", text: "Complete tear-off and replacement for Southside homes. Architectural shingles, metal, and tile options. Starting at $7,500.", image: "/images/residential-shingle-reroof-dumpster-jacksonville-fl.webp", alt: "New gray shingle roof with cleanup under way" },
+  { title: "Residential Roof Replacement", href: "/services/roof-replacement", text: "Complete tear-off and replacement for Southside homes. Architectural shingles, metal, and tile options. Starting at $7,900.", image: "/images/residential-shingle-reroof-dumpster-jacksonville-fl.webp", alt: "New gray shingle roof with cleanup under way" },
   { title: "Commercial Roofing", href: "/services/commercial-roofing", text: "TPO, EPDM, modified bitumen, and metal systems for offices, retail, and restaurants. Minimal business disruption.", image: "/images/church-roof-replacement-jacksonville-fl-aerial.webp", alt: "Aerial view of a new shingle roof on a church" },
   { title: "Roof Repair in Southside Jacksonville, FL", href: "/services/roof-repair", text: "Fast residential and commercial repairs for leaks, storm damage, and aging materials. Same-week scheduling available.", image: "/images/roof-repair-in-progress-jacksonville.webp", alt: "Roof sections meeting at a valley" },
   { title: "Emergency Roof Repair in Southside Jacksonville, FL", href: "/services/emergency-roof-repair", text: "24/7 emergency response for hurricane and storm damage. Tarping, leak containment, and insurance claim assistance.", image: "/images/emergency-roof-repair-jacksonville-fl.webp", alt: "Crew working on a large shingle roof" },
@@ -80,22 +65,23 @@ const services = [
 export default function SouthsideJaxPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(pageSchema) }} />
 
       <PageHero
-        image="/images/roof-repair-replacement-project.webp"
+        image="/images/roof-replacement-southside-jacksonville-fl.webp"
         alt="Brown shingle roof with dormers on a home among trees"
         imageTitle="Roofing Southside Jacksonville FL"
         imagePosition="object-[50%_45%]"
         eyebrow={<>Serving Southside Jacksonville & {county}</>}
-        title="Roofing Southside Jacksonville FL"
+        title={city.h1}
         formLocation="Southside Jacksonville"
       >
-        <p className="text-lg md:text-xl text-gray-600">Residential and commercial roofing on the Southside</p>
+        <p className="text-base md:text-lg text-gray-700">{city.lead}</p>
       </PageHero>
 
       <ReviewRibbon />
+
+      <CityAnswer slug="southside-jax" />
 
       {/* Local intro + map */}
       <section className="py-16 bg-white">
@@ -175,7 +161,7 @@ export default function SouthsideJaxPage() {
             </div>
           </div>
           <p className="text-gray-300 mt-10">
-            Learn more about <Link href="/blog/best-roofing-materials-florida" className="text-primary underline">the best roofing materials for Florida</Link>{' '}and how to <Link href="/blog/how-to-choose-roofing-contractor-jacksonville" className="text-primary underline">choose the right roofing contractor in Jacksonville</Link>.
+            Learn more about <Link href="/blog/best-roofing-materials-florida" className="text-primary underline">the best roofing materials for Florida</Link>{' '}and how to <Link href="/blog/best-roofing-companies-jacksonville-fl" className="text-primary underline">choose the right roofing contractor in Jacksonville</Link>.
           </p>
         </div>
       </section>
@@ -209,7 +195,7 @@ export default function SouthsideJaxPage() {
 
       <FinancingBand heading="Roof Financing in Southside Jacksonville" covers="roof replacement, roof repair, and siding projects" applyId="cta-southside-jax-financing-apply" />
 
-      <AreaProjectPhotos area="southside-jax" exclude={["/images/roof-repair-replacement-project.webp"]} />
+      <AreaProjectPhotos area="southside-jax" exclude={["/images/roof-replacement-southside-jacksonville-fl.webp"]} />
 
       {/* Customer Review */}
       <section className="py-16">
@@ -237,7 +223,7 @@ export default function SouthsideJaxPage() {
         </div>
       </section>
 
-      {/* Nearby Areas & ZIP Coverage (merged — was two separate "where we serve" sections saying the same thing) */}
+      {/* Nearby Areas & ZIP Coverage (merged - was two separate "where we serve" sections saying the same thing) */}
       <section className="py-16 bg-gray-50">
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="section-title mb-6 text-center">Nearby Service Areas</h2>
@@ -254,23 +240,8 @@ export default function SouthsideJaxPage() {
         </div>
       </section>
 
-      {/* CTA — real Gimo's job-site footage as a desktop background; mobile keeps the poster frame as a static image, same pattern as the homepage hero */}
+      {/* CTA */}
       <section className="relative overflow-hidden bg-secondary py-16">
-        <div className="absolute inset-0">
-          <Image src="/images/in-progress-reroof-jacksonville-fl-bg-poster.webp" alt="Gimo's Roofing crew reroofing a Jacksonville FL home" fill className="object-cover" />
-          <video
-            autoPlay
-            muted
-            loop
-            playsInline
-            preload="none"
-            poster="/images/in-progress-reroof-jacksonville-fl-bg-poster.webp"
-            className="absolute inset-0 w-full h-full object-cover hidden lg:block"
-          >
-            <source src="/images/roofer-installing-shingles-jacksonville-fl-bg.mp4" type="video/mp4" />
-          </video>
-          <div className="absolute inset-0 bg-secondary/75" />
-        </div>
         <div className="relative max-w-4xl mx-auto px-4 text-center text-white">
           <h2 className="text-2xl md:text-3xl font-bold mb-3">Ready for a Free Estimate?</h2>
           <p className="text-gray-300 mb-6">Contact us today for expert residential and commercial roofing services in {location}.</p>

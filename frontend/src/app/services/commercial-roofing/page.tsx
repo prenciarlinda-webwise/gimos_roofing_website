@@ -2,16 +2,20 @@ import { Metadata } from 'next'
 import Link from 'next/link'
 import Image from 'next/image'
 import FAQ from '@/components/FAQ'
+import AnswerTable from '@/components/AnswerTable'
+import ServiceAreaLinks from '@/components/ServiceAreaLinks'
+import { serviceGraph } from '@/lib/serviceSchema'
+import VideoFeature from '@/components/VideoFeature'
 import PageHero from '@/components/PageHero'
 import ReviewRibbon from '@/components/ReviewRibbon'
 import FinancingBand from '@/components/FinancingBand'
 
 export const metadata: Metadata = {
-  title: { absolute: "Commercial Roofing - Gimo's Roofing" },
-  description: "Professional commercial roofing from Gimo's Roofing. TPO, EPDM, metal, and modified bitumen installation, repair, and maintenance for businesses. Call (904) 606-5313.",
+  title: { absolute: "Commercial Roofing Jacksonville FL - Gimo's Roofing" },
+  description: "Commercial roofing in Jacksonville FL for offices, hotels, retail, and warehouses. TPO, EPDM, metal, and repairs. Licensed FL CCC1332453. Call (904) 606-5313.",
   openGraph: {
-    title: "Commercial Roofing - Gimo's Roofing",
-    description: "Commercial roofing for businesses. TPO, EPDM, metal, and flat roof systems. Call (904) 606-5313.",
+    title: "Commercial Roofing Jacksonville FL - Gimo's Roofing",
+    description: "Commercial roofing in Jacksonville FL for offices, hotels, retail, and warehouses. TPO, EPDM, metal, and repairs. Licensed FL CCC1332453. Call (904) 606-5313.",
     url: "https://www.gimosroofing.com/services/commercial-roofing",
   },
   alternates: { canonical: "https://www.gimosroofing.com/services/commercial-roofing" },
@@ -29,27 +33,6 @@ const roofingSystems = [
 
 const industries = ["Retail Stores", "Office Buildings", "Warehouses", "Restaurants", "Medical Facilities", "Churches", "Schools", "Industrial Buildings"]
 
-const serviceAreas = [
-  { name: "Jacksonville", slug: "roofing-jacksonville-fl", county: "Duval" },
-  { name: "Jacksonville Beach", slug: "roofing-jacksonville-beach-fl", county: "Duval" },
-  { name: "Atlantic Beach", slug: "roofing-atlantic-beach-fl", county: "Duval" },
-  { name: "Neptune Beach", slug: "roofing-neptune-beach-fl", county: "Duval" },
-  { name: "Riverside", slug: "roofing-riverside-fl", county: "Duval" },
-  { name: "San Marco", slug: "roofing-san-marco-fl", county: "Duval" },
-  { name: "Mandarin", slug: "roofing-mandarin-fl", county: "Duval" },
-  { name: "Southside", slug: "roofing-southside-jax-fl", county: "Duval" },
-  { name: "St. Augustine", slug: "roofing-st-augustine-fl", county: "St. Johns" },
-  { name: "Ponte Vedra Beach", slug: "roofing-ponte-vedra-beach-fl", county: "St. Johns" },
-  { name: "Nocatee", slug: "roofing-nocatee-fl", county: "St. Johns" },
-  { name: "Orange Park", slug: "roofing-orange-park-fl", county: "Clay" },
-  { name: "Fernandina Beach", slug: "roofing-fernandina-beach-fl", county: "Nassau" }
-]
-
-const serviceAreasByCounty = serviceAreas.reduce<Record<string, typeof serviceAreas>>((acc, area) => {
-  (acc[area.county] = acc[area.county] || []).push(area)
-  return acc
-}, {})
-
 const faqs = [
   { question: "How do I find commercial roofers near me in Jacksonville?", answer: "Gimo's Roofing is a local, FL-licensed commercial roofing contractor (CCC1332453) serving businesses across Duval, St. Johns, Clay, and Nassau counties. We're not a national franchise dispatching subcontractors, we're the Jacksonville crew that shows up and stands behind the work. Call (904) 606-5313." },
   { question: "Do you work on large commercial buildings?", answer: "Yes, we handle commercial roofing projects of all sizes, from small retail spaces to large warehouses and industrial facilities throughout Jacksonville." },
@@ -57,7 +40,7 @@ const faqs = [
   { question: "Do you offer commercial roof maintenance plans?", answer: "Yes, we offer customized maintenance plans to extend your roof's lifespan and catch potential issues before they become costly problems. Plans include regular inspections, minor repairs, and priority emergency service." },
   { question: "How long does a commercial roof installation take?", answer: "Timeline varies based on building size and roofing system. A 10,000 sq ft TPO roof typically takes 3-5 days. Larger projects may take 1-3 weeks. We provide detailed project timelines during the estimate process." },
   { question: "What commercial roofing system is best for Jacksonville?", answer: "TPO and metal are most popular for Jacksonville's climate. TPO offers excellent UV resistance and energy efficiency. Metal provides superior durability and hurricane performance. The best choice depends on your building type, budget, and priorities." },
-  { question: "How much does commercial roof replacement cost?", answer: "Commercial roofing typically costs $5-15 per square foot installed depending on the system. TPO: $5-8/sq ft. Metal: $8-15/sq ft. Modified bitumen: $6-10/sq ft. Large projects often qualify for volume pricing." },
+  { question: "How much does commercial roof replacement cost?", answer: "Commercial roofing typically costs $5 to $15 per square foot installed, depending on the system. TPO runs $7 to $13, EPDM $5 to $7, modified bitumen $6 to $10, and metal $8 to $15. Large projects often qualify for volume pricing." },
   { question: "Do you handle commercial roof repairs?", answer: "Yes, we repair all commercial roofing systems including TPO, EPDM, metal, modified bitumen, and built-up roofing. We offer emergency repairs for active leaks and scheduled repairs for non-urgent issues." },
   { question: "Can you install a new roof over the existing one?", answer: "Sometimes. If the existing roof has only one layer and the deck is in good condition, overlay may be possible. However, we generally recommend tear-off for better long-term performance and full warranty coverage." },
   { question: "What warranties do you offer on commercial roofs?", answer: "We offer manufacturer warranties ranging from 10-30 years depending on the system and installation type. Our workmanship warranty is 5-10 years. Extended warranties are available on qualifying projects." },
@@ -66,31 +49,13 @@ const faqs = [
   { question: "Can you help with roof-related insurance claims?", answer: "Yes, we assist with storm damage documentation, insurance estimates, and adjuster meetings for commercial properties. We've helped many Jacksonville businesses navigate the claims process successfully." }
 ]
 
-const faqSchema = {
-  "@context": "https://schema.org",
-  "@id": "https://www.gimosroofing.com/services/commercial-roofing#faq",
-  "@type": "FAQPage",
-  "mainEntityOfPage": "https://www.gimosroofing.com/services/commercial-roofing",
-  "publisher": { "@id": "https://www.gimosroofing.com/#organization" },
-  "mainEntity": faqs.map(faq => ({ "@type": "Question", "name": faq.question, "acceptedAnswer": { "@type": "Answer", "text": faq.answer } }))
-}
 
-const breadcrumbSchema = {
-  "@context": "https://schema.org",
-  "@id": "https://www.gimosroofing.com/services/commercial-roofing#breadcrumb",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.gimosroofing.com" },
-    { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://www.gimosroofing.com/services" },
-    { "@type": "ListItem", "position": 3, "name": "Commercial Roofing", "item": "https://www.gimosroofing.com/services/commercial-roofing" }
-  ]
-}
+const pageSchema = serviceGraph({ path: '/services/commercial-roofing', name: "Commercial Roofing", title: "Commercial Roofing Jacksonville FL - Gimo's Roofing", description: metadata.description as string, faqs })
 
 export default function CommercialRoofingPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(pageSchema) }} />
 
       <PageHero
         image="/images/hotel-palms-commercial-roof-replacement-atlantic-beach-fl.webp"
@@ -106,15 +71,28 @@ export default function CommercialRoofingPage() {
             <span className="text-secondary">Commercial Roofing</span>
           </nav>
         }
-        title="Commercial Roofing - TPO, Metal & Flat Roof Systems"
+        title="Commercial Roofing in Jacksonville FL"
         formLocation="Jacksonville"
         formHeading="Get a Commercial Roofing Quote"
         formService="Roofing - Commercial"
       >
-        <p className="text-lg md:text-xl text-gray-600">Roofing for Northeast Florida businesses</p>
+        <p className="text-lg text-gray-600">Gimo&apos;s Roofing installs, repairs, and maintains commercial roofs in Jacksonville, including TPO, EPDM, modified bitumen, metal, and shingle. We plan the work around your tenants, guests, and hours. Our projects include Hotel Palms in Atlantic Beach and a Jacksonville post office. Florida license CCC1332453.</p>
       </PageHero>
 
       <ReviewRibbon />
+
+      <AnswerTable
+        id="costs"
+        heading="Commercial Roofing Costs in Jacksonville"
+        columns={["Roof system", "Typical price installed", "Best for", "Good to know"]}
+        rows={[
+          ["TPO", "$7 to $13 per sq ft", "Offices, retail, and restaurants", "White surface reflects heat, and seams are heat-welded"],
+          ["EPDM", "$5 to $7 per sq ft", "Simple flat roofs on a budget", "Rubber sheet, easy to patch"],
+          ["Modified bitumen", "$6 to $10 per sq ft", "Roofs with regular foot traffic", "Layered asphalt system"],
+          ["Metal", "$8 to $15 per sq ft", "Sloped roofs and long service life", "Standing seam suits coastal wind"],
+        ]}
+        note={<>Large roofs often cost less per square foot. We inspect the roof and give you an itemized proposal. <a href={estimateUrl} id="cta-commercial-table-estimate" target="_blank" rel="noopener" className="text-secondary underline decoration-primary decoration-2 underline-offset-2">Get a free estimate</a> or call <a href="tel:+19046065313" id="cta-commercial-table-call" className="text-secondary underline decoration-primary decoration-2 underline-offset-2">(904) 606-5313</a>.</>}
+      />
 
       {/* Intro */}
       <section className="py-16 bg-white">
@@ -170,7 +148,7 @@ export default function CommercialRoofingPage() {
                   <h3 className="text-xl font-bold text-secondary mb-3">TPO (Thermoplastic Polyolefin)</h3>
                   <p className="text-gray-600 mb-4">TPO is the fastest-growing commercial roofing membrane in the U.S. This single-ply membrane combines the benefits of EPDM rubber and PVC roofing while avoiding their drawbacks. TPO reflects UV rays, keeping buildings cooler and reducing energy costs, which is especially valuable in Jacksonville&apos;s hot climate.</p>
                   <p className="text-gray-600 mb-4">TPO seams are heat-welded, creating a watertight bond stronger than the membrane itself. This eliminates the adhesive failures common with other systems. As a full-service <Link href="/" className="text-primary hover:underline">Jacksonville roofing company</Link>, we install TPO in white, tan, and gray, with white providing the best energy performance. Typical warranties range from 15-30 years.</p>
-                  <p className="text-gray-600"><strong>Typical cost:</strong> $5-8 per square foot installed. Ideal for buildings under 5 stories.</p>
+                  <p className="text-gray-600"><strong>Typical cost:</strong> $7 to $13 per square foot installed. Ideal for buildings under 5 stories.</p>
                 </div>
                 <div className="card p-6">
                   <h4 className="font-bold text-secondary mb-3">Best For</h4>
@@ -430,31 +408,17 @@ export default function CommercialRoofingPage() {
         </div>
       </section>
 
-      {/* Service Areas */}
-      <section className="py-16 bg-white">
-        <div className="max-w-7xl mx-auto px-4">
-          <div className="text-center mb-12">
-            <h2 className="section-title mb-3">Commercial Roofing Service Areas in Northeast Florida</h2>
-            <p className="text-gray-600 max-w-2xl mx-auto">
-              We serve commercial clients throughout Duval, St. Johns, Clay, and Nassau counties.
-            </p>
-          </div>
-          <div className="space-y-8">
-            {Object.entries(serviceAreasByCounty).map(([county, areas]) => (
-              <div key={county}>
-                <h3 className="text-lg md:text-xl font-bold text-primary mb-4 text-center md:text-left">{county} County</h3>
-                <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3">
-                  {areas.map((area) => (
-                    <Link key={area.slug} href={`/${area.slug}`} title={`Commercial Roofing in ${area.name}, FL`} className="group card hover:bg-primary p-4 text-center">
-                      <span className="block text-sm font-semibold text-secondary group-hover:text-secondary">{area.name}</span>
-                    </Link>
-                  ))}
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      <VideoFeature id="VDioDNEiR4I" page="/services/commercial-roofing" heading="Hotel Palms Roof Replacement" className="bg-white">
+        <p>We replaced the shingle roof at Hotel Palms, a 1947 motor court hotel on Sherry Drive in <Link href="/roofing-atlantic-beach-fl" className="text-secondary font-semibold underline">Atlantic Beach</Link>. The crew worked one wing at a time so the courtyard and pool stayed open.</p>
+        <p>Read <Link href="/blog/commercial-roof-replacement-hotel-palms-video" className="text-secondary font-semibold underline">the full project story</Link>.</p>
+      </VideoFeature>
+
+      <ServiceAreaLinks
+        heading="Where We Roof Commercial Buildings"
+        intro="We work on hotels, offices, retail centers, and multi-family buildings."
+        cities={[{"href": "/roofing-atlantic-beach-fl", "label": "Commercial roofer in Atlantic Beach", "text": "Selva Marina, Mayport Road, and 32233."}, {"href": "/roofing-southside-jax-fl", "label": "Commercial roofer in Southside", "text": "Homes, condos, and offices near Town Center."}, {"href": "/roofing-jacksonville-beach-fl", "label": "Commercial roofer in Jacksonville Beach", "text": "Salt air and open wind in 32250."}]}
+        siblings={[{"href": "/services/roof-waterproofing", "label": "flat roof coatings and waterproofing"}, {"href": "/services/metal-roofing", "label": "metal roofing"}, {"href": "/roof-financing-florida", "label": "financing on approved credit"}]}
+      />
 
       {/* FAQ Section */}
       <section className="py-16 bg-gray-50">

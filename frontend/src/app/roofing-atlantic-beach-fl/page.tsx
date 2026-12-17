@@ -7,13 +7,18 @@ import PageHero from '@/components/PageHero'
 import ReviewRibbon from '@/components/ReviewRibbon'
 import ServiceCards from '@/components/ServiceCards'
 import FinancingBand from '@/components/FinancingBand'
+import CityAnswer from '@/components/CityAnswer'
+import VideoFeature from '@/components/VideoFeature'
+import { cities, cityGraph } from '@/lib/cities'
+
+const city = cities['atlantic-beach']
 
 export const metadata: Metadata = {
-  title: { absolute: "Roofing Atlantic Beach FL - Gimo's Roofing" },
-  description: "Roofing contractor Atlantic Beach FL. Residential roofing in Atlantic Beach FL for Selva Marina, Beach Avenue, and coastal homes. Commercial roofing contractor Atlantic Beach FL. Call (904) 606-5313.",
+  title: { absolute: city.title },
+  description: city.meta,
   openGraph: {
-    title: "Roofing Atlantic Beach FL - Gimo's Roofing",
-    description: "Roofing companies Atlantic Beach FL. Residential and commercial coastal roofing. Call (904) 606-5313.",
+    title: city.title,
+    description: city.meta,
     url: "https://www.gimosroofing.com/roofing-atlantic-beach-fl",
   },
   alternates: { canonical: "https://www.gimosroofing.com/roofing-atlantic-beach-fl" },
@@ -27,46 +32,27 @@ const estimateUrl = 'https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-
 const nearbyAreas = [
   { name: "Neptune Beach", href: "/roofing-neptune-beach-fl" },
   { name: "Jacksonville Beach", href: "/roofing-jacksonville-beach-fl" },
-  { name: "Jacksonville", href: "/roofing-jacksonville-fl" },
+  { name: "Jacksonville", href: "/" },
   { name: "Ponte Vedra Beach", href: "/roofing-ponte-vedra-beach-fl" },
   { name: "San Marco", href: "/roofing-san-marco-fl" },
   { name: "Southside Jacksonville", href: "/roofing-southside-jax-fl" }
 ]
 
 const faqs = [
-  { question: "How much does a roof replacement cost in Atlantic Beach?", answer: "Most Atlantic Beach roofs run $11,000 to $42,000, with location on the island driving most of the spread. A standard 1,800-2,400 sq ft architectural shingle re-roof in Royal Palms, Sea Marsh, or the Sevilla and Saltair stretches west of Mayport Road runs $13,000-$20,000. Homes in Selva Marina and Atlantic Beach Country Club run $18,000-$32,000 because of larger square footage and HOA-approved premium shingle requirements. The oceanfront and near-ocean homes along Ocean Boulevard, Beach Avenue, and the streets east of Sherry Drive run $24,000-$48,000 for impact-rated shingle with stainless hardware, and aluminum standing seam metal on those same homes pushes the range to $32,000-$70,000. Free written estimates and financing on approved credit throughout 32233." },
-  { question: "What roofing materials actually hold up in Atlantic Beach's salt air?", answer: "On Atlantic Beach you have three real options. For oceanfront and near-ocean homes (Beach Avenue, Ocean Boulevard, the streets east of Sherry Drive  --  basically anything within a mile of the dunes) the gold standard is aluminum standing seam metal. Aluminum doesn't rust like galvanized steel, holds up to direct salt spray for 40-60 years, and survives the wind. Second is impact-rated Class 4 architectural shingle with stainless steel ring-shank fasteners  --  fine for the western half of Atlantic Beach including most of Selva Marina, Royal Palms, and the Sevilla and Saltair stretches. Third is concrete S-tile for the Mediterranean homes scattered through Atlantic Beach Country Club. The one to avoid: standard galvanized steel and any product fastened with electro-galvanized nails. Both will fail within 8 years east of Mayport Road." },
-  { question: "Do you work with HOAs in Atlantic Beach Country Club and Selva Marina?", answer: "Yes. We've completed projects in Atlantic Beach Country Club, Selva Marina, Selva Lakes, Royal Palms, Sea Marsh, and most of the smaller Atlantic Beach HOAs. Each one has its own architectural review board with its own approved shingle and tile color matrix. Atlantic Beach Country Club especially is strict about color blends and requires GAF or CertainTeed premium architectural shingle in approved earth tones. Selva Marina has a longer-standing community standard that we've worked with for years. We prep your ARB submittal  --  product spec sheets, color samples, contractor insurance, scope of work  --  and walk it through approval before we order materials. Most boards turn around within 2-3 weeks. We've never had an Atlantic Beach ARB submittal rejected." },
-  { question: "How long do roofs actually last in Atlantic Beach?", answer: "Salt air, UV, and ocean wind shave years off any roof in 32233. Standard 3-tab shingles fail at 12-15 years here  --  we don't install them anymore for that reason. Architectural shingles run 18-22 years on the eastern half of the island closer to the dunes (Beach Avenue, Ocean Boulevard, Sherry Drive corridor) and 22-26 years on the western half closer to Mayport Road. Impact-rated Class 4 architectural shingles with stainless hardware extend that to 24-28 years even on oceanfront homes. Aluminum standing seam metal lasts 40-60 years anywhere on the island. Concrete tile lasts 40-50 years but the underlayment beneath it needs replacement every 25-30 years through a lift-and-relay. The biggest factor is the hardware grade  --  we've seen perfectly good shingles fail at 8 years because the original installer used cheap galvanized fasteners." },
-  { question: "Do you handle storm damage and emergency tarping in Atlantic Beach?", answer: "Yes  --  we run 24/7 emergency response throughout Atlantic Beach during and after every named storm. After Hurricane Matthew (2016) and Hurricane Irma (2017) we worked the Beaches for weeks straight. Atlantic Beach takes hurricane damage at roughly the same rate as Jacksonville Beach because the two communities share the same barrier dune line. Our crews are typically on-site within a few hours of a call for tarping, board-up, and damage documentation. Every Atlantic Beach roof has to meet the Florida Building Code 130+ mph wind requirement, and we document repairs to that standard so insurance claims don't get denied for code non-compliance. The most common after-storm calls in 32233 are wind-stripped shingles on east-facing slopes, slipped tile in Atlantic Beach Country Club, and limbs through the deck in the heavily-canopied Selva Marina streets. Call (904) 606-5313 day or night." },
-  { question: "Will a new roof lower my Atlantic Beach insurance premium?", answer: "Yes, often substantially. Coastal Florida insurers  --  Citizens, Universal, Heritage, and the few private carriers still writing in 32233  --  offer wind mitigation credits of 15-45% for newer roofs with impact-rated shingles, properly nailed sheathing (6d ring-shank on a 6/12 pattern), secondary water barrier under the entire roof, and a hip roof shape. Most Atlantic Beach homes built before 2002 are paying inflated premiums on roofs that don't qualify for any of those credits. On a typical $3,500-$5,500 annual premium for an Atlantic Beach home, that's $525-$2,475 of annual savings, every year, for the life of the roof. We provide a notarized wind mitigation inspection report (form OIR-B1-1802) with every replacement so you can submit it to your carrier the same week. For most homeowners the insurance savings alone pay back the cost of upgrading to impact-rated materials in 4-6 years." },
-  { question: "How does Mayport Naval Station's proximity affect Atlantic Beach roofing?", answer: "It doesn't directly affect the roofing itself, but it does affect who lives in Atlantic Beach. A significant percentage of Atlantic Beach homeowners are active duty Navy stationed at Naval Station Mayport, retired Navy, or DoD civilians, and we offer a flat 8% military discount on every roof replacement and major repair for active duty, retired military, veterans with honorable discharge, and surviving military spouses. We also work around deployment schedules  --  we've handled plenty of Atlantic Beach jobs for spouses while their service member was at sea, and we coordinate with deployed homeowners by email and video. The other thing Mayport's proximity affects is salt exposure: Atlantic Beach gets salt-laden air from both the Atlantic side and from the St. Johns River outflow at Mayport, which is why we recommend stainless hardware island-wide rather than just on the oceanfront streets." },
+  ...(city.faqs ?? []),
+  { question: "Do you work with HOAs in Atlantic Beach Country Club and Selva Marina?", answer: "Yes. We've completed projects in Atlantic Beach Country Club, Selva Marina, Selva Lakes, Royal Palms, Sea Marsh, and most of the smaller Atlantic Beach HOAs. Each one has its own architectural review board with its own approved shingle and tile color matrix. Atlantic Beach Country Club especially is strict about color blends and requires GAF or CertainTeed premium architectural shingle in approved earth tones. Selva Marina has a longer-standing community standard that we've worked with for years. We prep your ARB submittal - product spec sheets, color samples, contractor insurance, scope of work - and walk it through approval before we order materials. Most boards turn around within 2-3 weeks. We've never had an Atlantic Beach ARB submittal rejected." },
+  { question: "How long do roofs actually last in Atlantic Beach?", answer: "Salt air, UV, and ocean wind shave years off any roof in 32233. Standard 3-tab shingles fail at 12-15 years here - we don't install them anymore for that reason. Architectural shingles run 18-22 years on the eastern half of the island closer to the dunes (Beach Avenue, Ocean Boulevard, Sherry Drive corridor) and 22-26 years on the western half closer to Mayport Road. Impact-rated Class 4 architectural shingles with stainless hardware extend that to 24-28 years even on oceanfront homes. Aluminum standing seam metal lasts 40-60 years anywhere on the island. Concrete tile lasts 40-50 years but the underlayment beneath it needs replacement every 25-30 years through a lift-and-relay. The biggest factor is the hardware grade - we've seen perfectly good shingles fail at 8 years because the original installer used cheap galvanized fasteners." },
+  { question: "Do you handle storm damage and emergency tarping in Atlantic Beach?", answer: "Yes - we run 24/7 emergency response throughout Atlantic Beach during and after every named storm. After Hurricane Matthew (2016) and Hurricane Irma (2017) we worked the Beaches for weeks straight. Atlantic Beach takes hurricane damage at roughly the same rate as Jacksonville Beach because the two communities share the same barrier dune line. Our crews are typically on-site within a few hours of a call for tarping, board-up, and damage documentation. Every Atlantic Beach roof has to meet the Florida Building Code 130+ mph wind requirement, and we document repairs to that standard so insurance claims don't get denied for code non-compliance. The most common after-storm calls in 32233 are wind-stripped shingles on east-facing slopes, slipped tile in Atlantic Beach Country Club, and limbs through the deck in the heavily-canopied Selva Marina streets. Call (904) 606-5313 day or night." },
+  { question: "Will a new roof lower my Atlantic Beach insurance premium?", answer: "Yes, often substantially. Coastal Florida insurers - Citizens, Universal, Heritage, and the few private carriers still writing in 32233 - offer wind mitigation credits of 15-45% for newer roofs with impact-rated shingles, properly nailed sheathing (6d ring-shank on a 6/12 pattern), secondary water barrier under the entire roof, and a hip roof shape. Most Atlantic Beach homes built before 2002 are paying inflated premiums on roofs that don't qualify for any of those credits. On a typical $3,500-$5,500 annual premium for an Atlantic Beach home, that's $525-$2,475 of annual savings, every year, for the life of the roof. We provide a notarized wind mitigation inspection report (form OIR-B1-1802) with every replacement so you can submit it to your carrier the same week. For most homeowners the insurance savings alone pay back the cost of upgrading to impact-rated materials in 4-6 years." },
+  { question: "How does Mayport Naval Station's proximity affect Atlantic Beach roofing?", answer: "It doesn't directly affect the roofing itself, but it does affect who lives in Atlantic Beach. A significant percentage of Atlantic Beach homeowners are active duty Navy stationed at Naval Station Mayport, retired Navy, or DoD civilians, and we offer a flat 8% military discount on every roof replacement and major repair for active duty, retired military, veterans with honorable discharge, and surviving military spouses. We also work around deployment schedules - we've handled plenty of Atlantic Beach jobs for spouses while their service member was at sea, and we coordinate with deployed homeowners by email and video. The other thing Mayport's proximity affects is salt exposure: Atlantic Beach gets salt-laden air from both the Atlantic side and from the St. Johns River outflow at Mayport, which is why we recommend stainless hardware island-wide rather than just on the oceanfront streets." },
   { question: "Is my Atlantic Beach home in a FEMA flood zone and does that affect my roof?", answer: "Large portions of Atlantic Beach fall within FEMA flood zones AE and VE, especially the streets east of Sherry Drive, the low-lying sections near Dutton Island, and everything along the Intracoastal side near Royal Palms and Sea Marsh. While FEMA flood maps primarily govern flood insurance requirements, they also signal storm surge exposure that directly affects your roof. Homes in VE zones along Ocean Boulevard and Beach Avenue face wind-driven rain and surge overwash that can undercut soffit ventilation and push water up through the eaves during a major hurricane. We factor your specific flood zone into our material and fastener recommendation, and we install self-adhered peel-and-stick underlayment as a secondary water barrier on every Atlantic Beach home in a VE zone." },
   { question: "What's the difference between roofing on the island side vs the mainland side of the Intracoastal?", answer: "Atlantic Beach sits on a barrier island, so every home in 32233 gets more salt exposure than mainland Jacksonville. But within Atlantic Beach there is a real difference between the eastern half (Ocean Boulevard, Beach Avenue, the Sherry Drive corridor) and the western side closer to the Intracoastal Waterway near Dutton Island and the marsh. The eastern homes get direct Atlantic salt spray and need stainless steel hardware island-wide. The western homes along Seminole Road and the streets near Selva Marina get lower direct salt but higher humidity off the marsh, which drives more algae growth and soffit moisture problems. We adjust our ventilation and underlayment recommendations based on which side of the island your home actually sits on." }
 ]
 
-const faqSchema = {
-  "@context": "https://schema.org",
-  "@id": "https://www.gimosroofing.com/roofing-atlantic-beach-fl#faq",
-  "@type": "FAQPage",
-  "mainEntityOfPage": "https://www.gimosroofing.com/roofing-atlantic-beach-fl",
-  "publisher": { "@id": "https://www.gimosroofing.com/#organization" },
-  "mainEntity": faqs.map(faq => ({ "@type": "Question", "name": faq.question, "acceptedAnswer": { "@type": "Answer", "text": faq.answer } }))
-}
-
-const breadcrumbSchema = {
-  "@context": "https://schema.org",
-  "@id": "https://www.gimosroofing.com/roofing-atlantic-beach-fl#breadcrumb",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.gimosroofing.com" },
-    { "@type": "ListItem", "position": 2, "name": "Service Areas", "item": "https://www.gimosroofing.com/service-areas" },
-    { "@type": "ListItem", "position": 3, "name": "Atlantic Beach", "item": "https://www.gimosroofing.com/roofing-atlantic-beach-fl" }
-  ]
-}
+const pageSchema = cityGraph('atlantic-beach', faqs)
 
 const services = [
-  { title: "Beach Roof Replacement", href: "/services/roof-replacement", text: "Complete tear-off with coastal-grade materials rated for salt exposure and 130+ mph winds. Starting at $11,000 for Atlantic Beach homes.", image: "/images/residential-shingle-reroof-dumpster-jacksonville-fl.webp", alt: "New gray shingle roof with cleanup under way" },
+  { title: "Beach Roof Replacement", href: "/services/roof-replacement", text: "Complete tear-off with coastal-grade materials rated for salt exposure and 130+ mph winds. Starting at $9,000 for Atlantic Beach homes.", image: "/images/residential-shingle-reroof-dumpster-jacksonville-fl.webp", alt: "New gray shingle roof with cleanup under way" },
   { title: "Emergency Roof Repair in Atlantic Beach, FL", href: "/services/emergency-roof-repair", text: "24/7 emergency response for hurricane and tropical storm damage. Tarping, repairs, and full insurance claim assistance throughout 32233.", image: "/images/emergency-roof-repair-jacksonville-fl.webp", alt: "Crew working on a large shingle roof" },
   { title: "Roof Repair in Atlantic Beach, FL", href: "/services/roof-repair", text: "Fix salt-corroded flashing, wind-lifted shingles, leaks, and UV damage with materials built for Atlantic Beach conditions.", image: "/images/roof-repair-in-progress-jacksonville.webp", alt: "Roof sections meeting at a valley" },
   { title: "Standing Seam Metal", text: "Aluminum standing seam for maximum salt resistance. 40-60 year lifespan, ideal for Beach Avenue and Ocean Boulevard oceanfront properties.", image: "/images/metal-roof-installation-jacksonville-fl-2.webp", alt: "Aerial view of a dark red metal roof" },
@@ -81,8 +67,7 @@ const services = [
 export default function AtlanticBeachPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(pageSchema) }} />
 
       <PageHero
         image="/images/roofing-project-atlantic-beach-fl.webp"
@@ -90,13 +75,15 @@ export default function AtlanticBeachPage() {
         imageTitle="Roofing Atlantic Beach FL"
         imagePosition="object-center"
         eyebrow={<>Serving {location}{' '}& The Beaches</>}
-        title="Roofing Atlantic Beach FL"
+        title={city.h1}
         formLocation="Atlantic Beach"
       >
-        <p className="text-lg md:text-xl text-gray-600">Salt-resistant roofing for Atlantic Beach homes</p>
+        <p className="text-base md:text-lg text-gray-700">{city.lead}</p>
       </PageHero>
 
       <ReviewRibbon />
+
+      <CityAnswer slug="atlantic-beach" />
 
       {/* Local intro + map */}
       <section className="py-16 bg-white">
@@ -142,7 +129,7 @@ export default function AtlanticBeachPage() {
               <strong>Gimo&apos;s Roofing is a licensed roofing contractor (FL CCC1332453) serving Atlantic Beach, FL,</strong>{' '}offering roof replacement, roof repair, and storm damage repair for homes throughout ZIP code 32233. The team specializes in salt-resistant, coastal-grade materials built for direct Atlantic exposure, with 24/7 emergency response and HOA-compliant installation for Selva Marina and Atlantic Beach Country Club. <a href={estimateUrl} id="cta-snippet-atlanticbeach-estimate" target="_blank" rel="noopener" className="text-primary font-semibold hover:underline">Get a free roof estimate</a>{' '}or call <a href={`tel:+1${phone.replace(/\D/g, '')}`} id="cta-snippet-atlanticbeach-call" className="text-primary font-semibold hover:underline">{phone}</a>.
             </p>
             <p>
-              Atlantic Beach sits at the northern end of the Beaches communities, stretching from the Mayport Naval Station boundary at the north down to the Neptune Beach line at Atlantic Boulevard. With around 14,000 residents spread across the historic Beach Avenue district, the gated Selva Marina and Atlantic Beach Country Club communities, and the established Royal Palms, Saltair, and Sevilla neighborhoods west of Mayport Road, Atlantic Beach offers a quieter, more residential feel than its Jacksonville Beach neighbor  --  with the same brutal salt air and coastal exposure.
+              Atlantic Beach sits at the northern end of the Beaches communities, stretching from the Mayport Naval Station boundary at the north down to the Neptune Beach line at Atlantic Boulevard. With around 14,000 residents spread across the historic Beach Avenue district, the gated Selva Marina and Atlantic Beach Country Club communities, and the established Royal Palms, Saltair, and Sevilla neighborhoods west of Mayport Road, Atlantic Beach offers a quieter, more residential feel than its Jacksonville Beach neighbor - with the same brutal salt air and coastal exposure.
             </p>
             <p>
               Living within a mile of the Atlantic in 32233 means every roof here faces accelerated deterioration compared to inland Jacksonville properties. Standard 3-tab shingles that last 25 years in Mandarin only last 12-15 years on a beachside Atlantic Beach home. The salt corrosion attacks metal flashing and fasteners, the wind drives rain into any gap in the seal, and the constant humidity feeds algae and underlayment breakdown.
@@ -213,6 +200,14 @@ export default function AtlanticBeachPage() {
 
       <FinancingBand heading="Roof Financing in Atlantic Beach" covers="roof replacement, roof repair, and siding projects" applyId="cta-atlantic-beach-financing-apply" />
 
+      <VideoFeature id="VDioDNEiR4I" page="/roofing-atlantic-beach-fl" heading="Hotel Palms Roof Replacement in Atlantic Beach" className="bg-white">
+        <p>We replaced the shingle roof at Hotel Palms, a 1947 motor court hotel on Sherry Drive, three blocks from the ocean. The crew worked one wing at a time so guests could keep using the courtyard and pool.</p>
+        <p>See <Link href="/blog/commercial-roof-replacement-hotel-palms-video" className="text-secondary font-semibold underline">how the Hotel Palms project was staged</Link> or read about our <Link href="/services/commercial-roofing" className="text-secondary font-semibold underline">commercial roofing in Jacksonville</Link>.</p>
+        <div className="relative aspect-video overflow-hidden">
+          <Image src="/images/projects/sherry-st-atlantic-beach-fl.webp" alt="New underlayment on the Hotel Palms roof on Sherry Drive in Atlantic Beach FL" title="Hotel Palms roof during installation" fill sizes="(min-width: 1024px) 50vw, 100vw" className="object-cover" loading="lazy" />
+        </div>
+      </VideoFeature>
+
       <AreaProjectPhotos area="atlantic-beach" exclude={["/images/roofing-project-atlantic-beach-fl.webp"]} />
 
       {/* Reviews CTA */}
@@ -239,7 +234,7 @@ export default function AtlanticBeachPage() {
         </div>
       </section>
 
-      {/* Nearby Areas & ZIP Coverage (merged — was two separate "where we serve" sections saying the same thing) */}
+      {/* Nearby Areas & ZIP Coverage (merged - was two separate "where we serve" sections saying the same thing) */}
       <section className="py-16 bg-gray-50">
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="section-title mb-6 text-center">Nearby Service Areas</h2>
@@ -256,23 +251,8 @@ export default function AtlanticBeachPage() {
         </div>
       </section>
 
-      {/* CTA — real Gimo's job-site footage as a desktop background; mobile keeps the poster frame as a static image, same pattern as the homepage hero */}
+      {/* CTA */}
       <section className="relative overflow-hidden bg-secondary py-16">
-        <div className="absolute inset-0">
-          <Image src="/images/in-progress-reroof-jacksonville-fl-bg-poster.webp" alt="Gimo's Roofing crew reroofing a Jacksonville FL home" fill className="object-cover" />
-          <video
-            autoPlay
-            muted
-            loop
-            playsInline
-            preload="none"
-            poster="/images/in-progress-reroof-jacksonville-fl-bg-poster.webp"
-            className="absolute inset-0 w-full h-full object-cover hidden lg:block"
-          >
-            <source src="/images/roofer-installing-shingles-jacksonville-fl-bg.mp4" type="video/mp4" />
-          </video>
-          <div className="absolute inset-0 bg-secondary/75" />
-        </div>
         <div className="relative max-w-4xl mx-auto px-4 text-center text-white">
           <h2 className="text-2xl md:text-3xl font-bold mb-3">Ready for a Free Estimate?</h2>
           <p className="text-gray-300 mb-6">Contact us today for expert coastal roofing services in {location}.</p>

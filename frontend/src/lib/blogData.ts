@@ -62,7 +62,7 @@ export const blogPosts: BlogPost[] = [
       { id: "modern", title: "Modern Gambrel Homes" },
       { id: "key-takeaways", title: "Key Takeaways" }
     ],
-    content: `<p class="text-lg font-semibold text-secondary mb-6">A gambrel roof is a two-pitch roof style with two sloped sections on each side, a shallow upper pitch and a steeper lower pitch, creating four roof planes total. It's the classic "barn roof" silhouette, long associated with farmhouses and agricultural buildings across rural America. The design maximizes attic and second-floor headroom under a relatively short roofline, which is why it spread from barns to farmhouses. Today gambrels are most common in the Northeast and Midwest, on agricultural buildings, and on barndominiums, and they're notably rare on typical Florida subdivisions, though the style still shows up on working farms and farmhouse-style builds across rural Northeast Florida. As <a href="/roofing-jacksonville-fl" class="text-primary hover:underline">trusted Jacksonville FL roofers</a>, we get asked about this shape often enough that it's worth a full breakdown of what it actually involves.</p>
+    content: `<p class="text-lg font-semibold text-secondary mb-6">A gambrel roof is a two-pitch roof style with two sloped sections on each side, a shallow upper pitch and a steeper lower pitch, creating four roof planes total. It's the classic "barn roof" silhouette, long associated with farmhouses and agricultural buildings across rural America. The design maximizes attic and second-floor headroom under a relatively short roofline, which is why it spread from barns to farmhouses. Today gambrels are most common in the Northeast and Midwest, on agricultural buildings, and on barndominiums, and they're notably rare on typical Florida subdivisions, though the style still shows up on working farms and farmhouse-style builds across rural Northeast Florida. As <a href="/" class="text-primary hover:underline">trusted Jacksonville FL roofers</a>, we get asked about this shape often enough that it's worth a full breakdown of what it actually involves.</p>
 
 <p class="text-gray-600 mb-6">Planning a farmhouse-style build with a gambrel roofline? Get a free roof quote in <a href="/roofing-orange-park-fl" class="text-primary font-semibold hover:underline">Orange Park</a> by calling Gimo's Roofing at <a href="tel:+19046065313" id="cta-snippet-gambrel-call" class="text-primary font-semibold hover:underline">(904) 606-5313</a>. Gimo's is a <a href="/" class="text-primary font-semibold hover:underline">Jacksonville FL roofing company</a> that works on farmhouse and barn-style roofs.</p>
 
@@ -197,7 +197,7 @@ export const blogPosts: BlogPost[] = [
 <li><strong>Specialty trusses</strong> if pre-engineered; or higher labor cost if stick-framed on site</li>
 </ul>
 
-<p class="text-gray-600 mb-6">For comparison shingle and metal pricing on standard residential roofs, see our <a href="/blog/roof-replacement-cost-guide-jacksonville" class="text-primary hover:underline">roof replacement cost guide</a>.</p>
+<p class="text-gray-600 mb-6">For comparison shingle and metal pricing on standard residential roofs, see our <a href="/blog/roof-replacement-cost-jacksonville-fl" class="text-primary hover:underline">roof replacement cost guide</a>.</p>
 
 <h2 id="shingling" class="text-2xl font-bold text-secondary mt-10 mb-4">How to Shingle a Gambrel Roof</h2>
 
@@ -511,7 +511,7 @@ export const blogPosts: BlogPost[] = [
 <li><strong>Request a price reduction.</strong> Same effect as a credit but baked into the contract price. Helps if you're financing tight and don't need cash at closing.</li>
 </ol>
 
-<p class="text-gray-600 mb-6">For roof issues specifically, request a credit large enough to cover full replacement, not just repairs. Sellers often offer to "repair" a 17-year-old roof, but a repaired old roof still fails insurance underwriting. Get the credit, see our <a href="/blog/roof-replacement-cost-guide-jacksonville" class="text-primary hover:underline">roof replacement cost guide</a> for the number to ask for, and handle the replacement on your terms after closing. For seller-side context on this same decision, our <a href="/blog/what-are-the-best-ways-to-increase-home-value" class="text-primary hover:underline">home value guide</a> covers when sellers should replace before listing.</p>
+<p class="text-gray-600 mb-6">For roof issues specifically, request a credit large enough to cover full replacement, not just repairs. Sellers often offer to "repair" a 17-year-old roof, but a repaired old roof still fails insurance underwriting. Get the credit, see our <a href="/blog/roof-replacement-cost-jacksonville-fl" class="text-primary hover:underline">roof replacement cost guide</a> for the number to ask for, and handle the replacement on your terms after closing. For seller-side context on this same decision, our <a href="/blog/what-are-the-best-ways-to-increase-home-value" class="text-primary hover:underline">home value guide</a> covers when sellers should replace before listing.</p>
 
 <div class="bg-gray-100 rounded-lg p-6 my-8">
 <h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways</h2>
@@ -641,7 +641,7 @@ export const blogPosts: BlogPost[] = [
 <li><strong>2,500 sq ft home:</strong> Roof costs $18,000-$28,000; value added $11,000-$19,000</li>
 </ul>
 
-<p class="text-gray-600 mb-6">For more granular cost data by material, pitch, and removal complexity, see our <a href="/blog/roof-replacement-cost-guide-jacksonville" class="text-primary hover:underline">2026 Jacksonville roof replacement cost guide</a>.</p>
+<p class="text-gray-600 mb-6">For more granular cost data by material, pitch, and removal complexity, see our <a href="/blog/roof-replacement-cost-jacksonville-fl" class="text-primary hover:underline">2026 Jacksonville roof replacement cost guide</a>.</p>
 
 <h3 class="text-lg font-bold text-secondary mt-6 mb-3">The Hidden ROI Beyond the Recoup Percentage</h3>
 
@@ -797,10 +797,10 @@ export const blogPosts: BlogPost[] = [
     excerpt: "Don't get stuck with a bad roof or a lawsuit. Here's exactly how to check a Florida roofing contractor's license and insurance in under 5 minutes.",
     tableOfContents: [
       { id: "why-licenses-matter", title: "Why Florida Roofing Licenses Matter" },
-      { id: "get-license-number", title: "Step 1: Get Their License Number" },
-      { id: "verify-dbpr", title: "Step 2: Verify on the DBPR Website" },
-      { id: "verify-insurance", title: "Step 3: Verify Their Insurance" },
-      { id: "check-complaints", title: "Step 4: Check for Complaints" },
+      { id: "get-license-number", title: "Step 1 - Get Their License Number" },
+      { id: "verify-dbpr", title: "Step 2 - Verify on the DBPR Website" },
+      { id: "verify-insurance", title: "Step 3 - Verify Their Insurance" },
+      { id: "check-complaints", title: "Step 4 - Check for Complaints" },
       { id: "red-flags", title: "Red Flags That Scream Unlicensed" }
     ],
     content: `<p class="text-lg text-gray-700 mb-6">Every year after hurricane season, Jacksonville neighborhoods get flooded with trucks from out of state. Some of these contractors are legitimate. Many are not.</p>
@@ -823,7 +823,7 @@ export const blogPosts: BlogPost[] = [
 
 <p class="text-gray-600 mb-6">When you hire an unlicensed contractor, you're not just risking shoddy work. You're potentially liable if a worker gets injured on your property, you have no recourse if the job goes wrong, and your homeowner's insurance may not cover any resulting damage.</p>
 
-<h2 id="get-license-number" class="text-2xl font-bold text-secondary mt-10 mb-4">Step 1: Get Their License Number</h2>
+<h2 id="get-license-number" class="text-2xl font-bold text-secondary mt-10 mb-4">Step 1 - Get Their License Number</h2>
 
 <p class="text-gray-600 mb-6">A legitimate contractor will have their license number on their truck, business card, and contract. In fact, Florida law requires contractors to include their license number on all advertising.</p>
 
@@ -845,7 +845,7 @@ export const blogPosts: BlogPost[] = [
 <a href="/contact" class="inline-flex items-center justify-center border-2 border-primary text-primary font-bold py-3 px-6 rounded-lg hover:bg-primary/5 transition text-sm">Schedule Free Inspection</a>
 </div>
 </div>
-<h2 id="verify-dbpr" class="text-2xl font-bold text-secondary mt-10 mb-4">Step 2: Verify on the DBPR Website</h2>
+<h2 id="verify-dbpr" class="text-2xl font-bold text-secondary mt-10 mb-4">Step 2 - Verify on the DBPR Website</h2>
 
 <p class="text-gray-600 mb-6">Once you have the license number, verify it's real and active:</p>
 
@@ -870,7 +870,7 @@ export const blogPosts: BlogPost[] = [
 <p class="text-red-600">Some unlicensed contractors provide fake license numbers or numbers belonging to other contractors. Always verify that the business name on the license matches the company you're dealing with. If someone says they're "working under" another contractor's license, that's often illegal unless they're a direct employee.</p>
 </div>
 
-<h2 id="verify-insurance" class="text-2xl font-bold text-secondary mt-10 mb-4">Step 3: Verify Their Insurance</h2>
+<h2 id="verify-insurance" class="text-2xl font-bold text-secondary mt-10 mb-4">Step 3 - Verify Their Insurance</h2>
 
 <p class="text-gray-600 mb-6">A license alone isn't enough. You need to verify insurance coverage as well.</p>
 
@@ -884,7 +884,7 @@ export const blogPosts: BlogPost[] = [
 
 <p class="text-gray-600 mb-6"><strong>Critical step:</strong> Don't just look at the certificate. Call the insurance company directly and verify the policy is current. Contractors have been known to let policies lapse after getting the certificate.</p>
 
-<h2 id="check-complaints" class="text-2xl font-bold text-secondary mt-10 mb-4">Step 4: Check for Complaints</h2>
+<h2 id="check-complaints" class="text-2xl font-bold text-secondary mt-10 mb-4">Step 4 - Check for Complaints</h2>
 
 <p class="text-gray-600 mb-6">Even licensed contractors can have problematic histories. Check multiple sources:</p>
 
@@ -938,7 +938,7 @@ export const blogPosts: BlogPost[] = [
 
 <h2 class="text-2xl font-bold text-secondary mt-10 mb-4">Need Help Choosing a Contractor?</h2>
 
-<p class="text-gray-600 mb-6">At Gimo's Roofing, we're fully licensed (Florida License #CCC1332453), insured, and happy to provide verification. We've been serving Jacksonville homeowners for over 24 years and understand why trust matters.</p>
+<p class="text-gray-600 mb-6">At Gimo's Roofing, we're fully licensed (Florida License CCC1332453), insured, and happy to provide verification. We've been serving Jacksonville homeowners for over 24 years and understand why trust matters.</p>
 
 <p class="text-gray-600 mb-6">Whether you need a <a href="/services/roof-replacement" class="text-primary hover:underline">complete roof replacement</a>, <a href="/services/roof-repair" class="text-primary hover:underline">roof repair</a>, or just want an honest inspection, we're here to help. Call (904) 606-5313 for a free estimate from a contractor you can verify.</p>
 
@@ -958,7 +958,7 @@ export const blogPosts: BlogPost[] = [
 <ul class="space-y-2">
 <li><a href="/blog/roof-replacement-cost-jacksonville-fl" class="text-primary hover:underline font-medium">Roof Replacement Cost in Jacksonville FL</a> - <span class="text-gray-500 text-sm">2026 pricing guide</span></li>
 <li><a href="/blog/best-roofing-materials-florida" class="text-primary hover:underline font-medium">Best Roofing Materials for Florida</a> - <span class="text-gray-500 text-sm">Complete comparison</span></li>
-<li><a href="/blog/how-to-choose-roofing-contractor-jacksonville" class="text-primary hover:underline font-medium">How to Choose a Roofing Contractor</a> - <span class="text-gray-500 text-sm">Find quality contractors</span></li>
+<li><a href="/blog/best-roofing-companies-jacksonville-fl" class="text-primary hover:underline font-medium">How to Choose a Roofing Contractor</a> - <span class="text-gray-500 text-sm">Find quality contractors</span></li>
 </ul>
 </div>
 <p class="text-gray-600 mb-6">Not sure what questions to ask during your estimate? Check out our guide on <a href="/blog/questions-to-ask-roofing-contractor" class="text-primary hover:underline">10 questions to ask your roofing contractor</a>.</p>`,
@@ -1117,7 +1117,7 @@ export const blogPosts: BlogPost[] = [
 <p class="font-bold text-secondary mb-3">You Might Also Read</p>
 <ul class="space-y-2">
 <li><a href="/blog/signs-you-need-new-roof-florida" class="text-primary hover:underline font-medium">Signs You Need a New Roof</a> - <span class="text-gray-500 text-sm">Visual guide to spotting problems</span></li>
-<li><a href="/blog/how-to-choose-roofing-contractor-jacksonville" class="text-primary hover:underline font-medium">How to Choose a Roofing Contractor</a> - <span class="text-gray-500 text-sm">Avoid scams, find quality</span></li>
+<li><a href="/blog/best-roofing-companies-jacksonville-fl" class="text-primary hover:underline font-medium">How to Choose a Roofing Contractor</a> - <span class="text-gray-500 text-sm">Avoid scams, find quality</span></li>
 <li><a href="/blog/roof-replacement-cost-jacksonville-fl" class="text-primary hover:underline font-medium">Roof Replacement Cost Jacksonville</a> - <span class="text-gray-500 text-sm">2026 pricing guide</span></li>
 </ul>
 </div>
@@ -1166,7 +1166,7 @@ export const blogPosts: BlogPost[] = [
 
 <p class="text-gray-600 mb-6">Here are the 10 questions I wish every homeowner would ask during a roofing estimate,and what the answers should tell you.</p>
 
-<h2 class="text-2xl font-bold text-secondary mt-10 mb-4">Question 1: "Can I See Your Florida Roofing License?"</h2>
+<h2 class="text-2xl font-bold text-secondary mt-10 mb-4">Question 1 - "Can I See Your Florida Roofing License?"</h2>
 
 <p class="text-gray-600 mb-6">This should be automatic. Every legitimate Florida roofing contractor has a license number that starts with "CCC" (Certified) or "RC" (Registered). They should be able to provide it immediately,it's on their truck, their business card, and their contracts.</p>
 
@@ -1179,7 +1179,7 @@ export const blogPosts: BlogPost[] = [
 
 <p class="text-gray-600 mb-6"><strong>What to do:</strong> Verify the license at MyFloridaLicense.com. It takes 2 minutes and confirms they're legitimate and in good standing.</p>
 
-<h2 class="text-2xl font-bold text-secondary mt-10 mb-4">Question 2: "What's Your Workers' Compensation Policy Number?"</h2>
+<h2 class="text-2xl font-bold text-secondary mt-10 mb-4">Question 2 - "What's Your Workers' Compensation Policy Number?"</h2>
 
 <p class="text-gray-600 mb-6">This is the question most homeowners forget,and it's critically important. If a worker gets hurt on your property and the contractor doesn't have workers' comp, guess who gets sued? You do.</p>
 
@@ -1196,7 +1196,7 @@ export const blogPosts: BlogPost[] = [
 <a href="/contact" class="inline-flex items-center justify-center border-2 border-primary text-primary font-bold py-3 px-6 rounded-lg hover:bg-primary/5 transition text-sm">Schedule Free Inspection</a>
 </div>
 </div>
-<h2 class="text-2xl font-bold text-secondary mt-10 mb-4">Question 3: "Who Will Actually Be Doing the Work?"</h2>
+<h2 class="text-2xl font-bold text-secondary mt-10 mb-4">Question 3 - "Who Will Actually Be Doing the Work?"</h2>
 
 <p class="text-gray-600 mb-6">Some roofing companies are essentially brokers. The salesperson who gives you a quote works for the company, but the actual labor is subcontracted to whoever is available that week. This creates accountability problems.</p>
 
@@ -1209,7 +1209,7 @@ export const blogPosts: BlogPost[] = [
 
 <p class="text-gray-600 mb-6"><strong>What's concerning:</strong> "We work with several different crews depending on availability." This often means inconsistent quality.</p>
 
-<h2 class="text-2xl font-bold text-secondary mt-10 mb-4">Question 4: "What Happens if It Rains During the Job?"</h2>
+<h2 class="text-2xl font-bold text-secondary mt-10 mb-4">Question 4 - "What Happens if It Rains During the Job?"</h2>
 
 <p class="text-gray-600 mb-6">This is Florida. Afternoon thunderstorms are a daily occurrence from June through September. A professional contractor has a plan for this.</p>
 
@@ -1222,7 +1222,7 @@ export const blogPosts: BlogPost[] = [
 
 <p class="text-gray-600 mb-6"><strong>Bad answer:</strong> Shrugging or "we'll figure it out." Your home shouldn't be an experiment.</p>
 
-<h2 class="text-2xl font-bold text-secondary mt-10 mb-4">Question 5: "What's Included in the Price,and What's Not?"</h2>
+<h2 class="text-2xl font-bold text-secondary mt-10 mb-4">Question 5 - "What's Included in the Price,and What's Not?"</h2>
 
 <p class="text-gray-600 mb-6">The cheapest quote often becomes the most expensive project when add-ons start piling up. Make sure you understand exactly what's included.</p>
 
@@ -1239,7 +1239,7 @@ export const blogPosts: BlogPost[] = [
 
 <p class="text-gray-600 mb-6">A detailed quote that itemizes everything is a sign of a professional operation. A vague "roof replacement: $X" should raise questions.</p>
 
-<h2 class="text-2xl font-bold text-secondary mt-10 mb-4">Question 6: "Can You Walk Me Through the Installation Process?"</h2>
+<h2 class="text-2xl font-bold text-secondary mt-10 mb-4">Question 6 - "Can You Walk Me Through the Installation Process?"</h2>
 
 <p class="text-gray-600 mb-6">A knowledgeable contractor should be able to explain exactly how they'll install your roof,step by step. This isn't to test them; it's to ensure they actually know what they're doing and follow best practices.</p>
 
@@ -1254,7 +1254,7 @@ export const blogPosts: BlogPost[] = [
 
 <p class="text-gray-600 mb-6">If they can't explain the process clearly, they probably shouldn't be doing the work.</p>
 
-<h2 class="text-2xl font-bold text-secondary mt-10 mb-4">Question 7: "What Warranties Do I Get?"</h2>
+<h2 class="text-2xl font-bold text-secondary mt-10 mb-4">Question 7 - "What Warranties Do I Get?"</h2>
 
 <p class="text-gray-600 mb-6">There are two types of warranties on a roof: manufacturer warranty (on materials) and workmanship warranty (on labor). You need both.</p>
 
@@ -1269,7 +1269,7 @@ export const blogPosts: BlogPost[] = [
 
 <p class="text-gray-600 mb-6">Be wary of extremely long workmanship warranties from new companies. A 25-year workmanship warranty means nothing if the company doesn't exist in 5 years.</p>
 
-<h2 class="text-2xl font-bold text-secondary mt-10 mb-4">Question 8: "How Long Have You Been in Business Locally?"</h2>
+<h2 class="text-2xl font-bold text-secondary mt-10 mb-4">Question 8 - "How Long Have You Been in Business Locally?"</h2>
 
 <p class="text-gray-600 mb-6">Roofing has low barriers to entry. After every hurricane season, new "roofing companies" pop up to capture the demand, then disappear when warranty claims come in.</p>
 
@@ -1283,7 +1283,7 @@ export const blogPosts: BlogPost[] = [
 
 <p class="text-gray-600 mb-6">A company that's been in Jacksonville for 10+ years has weather multiple economic cycles and hurricane seasons. They'll likely be here when you need them.</p>
 
-<h2 class="text-2xl font-bold text-secondary mt-10 mb-4">Question 9: "Do You Pull Permits?"</h2>
+<h2 class="text-2xl font-bold text-secondary mt-10 mb-4">Question 9 - "Do You Pull Permits?"</h2>
 
 <p class="text-gray-600 mb-6">In Jacksonville, roof replacement requires a permit. This isn't bureaucracy,it ensures the work is inspected and meets code. The permit should be in the contractor's name, not yours.</p>
 
@@ -1297,7 +1297,7 @@ export const blogPosts: BlogPost[] = [
 
 <p class="text-gray-600 mb-6"><strong>Red flag:</strong> "We don't really need a permit for this" or "You can pull the permit yourself." Walk away.</p>
 
-<h2 class="text-2xl font-bold text-secondary mt-10 mb-4">Question 10: "Can I See a Written Contract Before You Start?"</h2>
+<h2 class="text-2xl font-bold text-secondary mt-10 mb-4">Question 10 - "Can I See a Written Contract Before You Start?"</h2>
 
 <p class="text-gray-600 mb-6">Florida law requires written contracts for home improvement work over $2,500. But beyond legal requirements, a good contract protects both parties.</p>
 
@@ -1315,7 +1315,7 @@ export const blogPosts: BlogPost[] = [
 
 <p class="text-gray-600 mb-6">Never sign a contract with blank spaces or vague language. If something isn't clear, ask before signing.</p>
 
-<h2 class="text-2xl font-bold text-secondary mt-10 mb-4">Bonus: Trust Your Instincts</h2>
+<h2 class="text-2xl font-bold text-secondary mt-10 mb-4">Bonus - Trust Your Instincts</h2>
 
 <p class="text-gray-600 mb-6">Beyond these specific questions, pay attention to how the contractor makes you feel. Are they patient with your questions? Do they explain things clearly? Do they pressure you to sign immediately? Do they show up when they say they will?</p>
 
@@ -1342,7 +1342,7 @@ export const blogPosts: BlogPost[] = [
 <p class="font-bold text-secondary mb-3">You Might Also Read</p>
 <ul class="space-y-2">
 <li><a href="/blog/signs-you-need-new-roof-florida" class="text-primary hover:underline font-medium">Signs You Need a New Roof</a> - <span class="text-gray-500 text-sm">Visual guide to spotting problems</span></li>
-<li><a href="/blog/how-to-choose-roofing-contractor-jacksonville" class="text-primary hover:underline font-medium">How to Choose a Roofing Contractor</a> - <span class="text-gray-500 text-sm">Avoid scams, find quality</span></li>
+<li><a href="/blog/best-roofing-companies-jacksonville-fl" class="text-primary hover:underline font-medium">How to Choose a Roofing Contractor</a> - <span class="text-gray-500 text-sm">Avoid scams, find quality</span></li>
 <li><a href="/blog/roof-replacement-cost-jacksonville-fl" class="text-primary hover:underline font-medium">Roof Replacement Cost Jacksonville</a> - <span class="text-gray-500 text-sm">2026 pricing guide</span></li>
 </ul>
 </div>
@@ -1391,7 +1391,7 @@ export const blogPosts: BlogPost[] = [
 
 <p class="text-gray-600 mb-6">But metal roofing isn't right for every home or budget. Here's an honest look at the benefits, considerations, and costs of metal roofing in Jacksonville.</p>
 
-<h2 class="text-2xl font-bold text-secondary mt-10 mb-4">Hurricane Resistance: The #1 Reason Floridians Choose Metal</h2>
+<h2 class="text-2xl font-bold text-secondary mt-10 mb-4">Hurricane Resistance - The #1 Reason Floridians Choose Metal</h2>
 
 <p class="text-gray-600 mb-6">Florida building code requires roofing materials in high-velocity hurricane zones to withstand 110+ mph winds. Metal roofing exceeds this significantly,most metal roofing systems are rated for 140-180 mph winds when properly installed.</p>
 
@@ -1406,7 +1406,7 @@ export const blogPosts: BlogPost[] = [
 
 <p class="text-gray-600 mb-6">After major hurricanes, neighborhoods with metal roofs consistently show less damage than those with traditional shingles. This isn't marketing,it's documented in post-storm damage assessments.</p>
 
-<h2 class="text-2xl font-bold text-secondary mt-10 mb-4">Longevity: A 50+ Year Roof</h2>
+<h2 class="text-2xl font-bold text-secondary mt-10 mb-4">Longevity - A 50+ Year Roof</h2>
 
 <p class="text-gray-600 mb-6">The average asphalt shingle roof in Jacksonville lasts 15-25 years. Metal roofing? 50-70 years with minimal maintenance. Some metal roofs have been documented lasting over 100 years.</p>
 
@@ -1431,7 +1431,7 @@ export const blogPosts: BlogPost[] = [
 <a href="/contact" class="inline-flex items-center justify-center border-2 border-primary text-primary font-bold py-3 px-6 rounded-lg hover:bg-primary/5 transition text-sm">Schedule Free Inspection</a>
 </div>
 </div>
-<h2 class="text-2xl font-bold text-secondary mt-10 mb-4">Energy Efficiency: Lower Your JEA Bills</h2>
+<h2 class="text-2xl font-bold text-secondary mt-10 mb-4">Energy Efficiency - Lower Your JEA Bills</h2>
 
 <p class="text-gray-600 mb-6">Metal roofs reflect solar radiant heat rather than absorbing it like dark asphalt shingles. Studies by the Florida Solar Energy Center show metal roofing can reduce cooling costs by 10-25%.</p>
 
@@ -1462,7 +1462,7 @@ export const blogPosts: BlogPost[] = [
 <h3 class="text-lg font-bold text-secondary mt-6 mb-3">5V Crimp</h3>
 <p class="text-gray-600 mb-6">A Florida classic, often seen on coastal and historic homes. V-shaped ridges with exposed fasteners. Popular for its traditional Florida appearance. Cost: $5-8 per square foot installed</p>
 
-<h2 class="text-2xl font-bold text-secondary mt-10 mb-4">Metal Options: What Material?</h2>
+<h2 class="text-2xl font-bold text-secondary mt-10 mb-4">Metal Options - What Material?</h2>
 
 <ul class="list-disc pl-6 mb-6 text-gray-600 space-y-3">
 <li><strong>Galvanized Steel:</strong> Most common and affordable. Zinc coating prevents rust. 30-50 year lifespan.</li>
@@ -1537,7 +1537,7 @@ export const blogPosts: BlogPost[] = [
 <p class="font-bold text-secondary mb-3">You Might Also Read</p>
 <ul class="space-y-2">
 <li><a href="/blog/signs-you-need-new-roof-florida" class="text-primary hover:underline font-medium">Signs You Need a New Roof</a> - <span class="text-gray-500 text-sm">Visual guide to spotting problems</span></li>
-<li><a href="/blog/how-to-choose-roofing-contractor-jacksonville" class="text-primary hover:underline font-medium">How to Choose a Roofing Contractor</a> - <span class="text-gray-500 text-sm">Avoid scams, find quality</span></li>
+<li><a href="/blog/best-roofing-companies-jacksonville-fl" class="text-primary hover:underline font-medium">How to Choose a Roofing Contractor</a> - <span class="text-gray-500 text-sm">Avoid scams, find quality</span></li>
 <li><a href="/blog/roof-replacement-cost-jacksonville-fl" class="text-primary hover:underline font-medium">Roof Replacement Cost Jacksonville</a> - <span class="text-gray-500 text-sm">2026 pricing guide</span></li>
 </ul>
 </div>
@@ -1556,7 +1556,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "tile-roofing-contractor-jacksonville",
-    title: "Tile Roofing Contractor: Why Your Mediterranean Home Needs a Specialist",
+    title: "Tile Roofing Contractor - Why Your Mediterranean Home Needs a Specialist",
     metaTitle: "Tile Roofing Contractor in Jacksonville FL for San Marco and St. Augustine",
     excerpt: "San Marco and St. Augustine homes weren't built for shingles. Learn why you need a specialist tile roofing contractor for Mediterranean-style homes.",
     content: `<p class="text-lg text-gray-700 mb-6">Drive through San Marco, Avondale, or St. Augustine's historic district, and you'll notice something different about the rooftops. The barrel tiles, flat tiles, and S-shaped profiles that crown these homes aren't just architectural details,they're a roofing system that demands specialized expertise most contractors simply don't have.</p>
@@ -1636,7 +1636,7 @@ export const blogPosts: BlogPost[] = [
 <h3 class="text-lg font-bold text-secondary mt-6 mb-3">Moss and Algae Growth</h3>
 <p class="text-gray-600 mb-6">The textured surface of tile roofs combined with Jacksonville's humidity creates perfect conditions for biological growth. While mostly cosmetic, heavy growth can trap moisture and accelerate deterioration. Professional cleaning every few years keeps tile roofs looking their best.</p>
 
-<h2 class="text-2xl font-bold text-secondary mt-10 mb-4">Tile Roof Maintenance: What Every Homeowner Should Know</h2>
+<h2 class="text-2xl font-bold text-secondary mt-10 mb-4">Tile Roof Maintenance - What Every Homeowner Should Know</h2>
 
 <p class="text-gray-600 mb-4">Proper maintenance can extend your tile roof's lifespan significantly:</p>
 
@@ -1809,7 +1809,7 @@ export const blogPosts: BlogPost[] = [
 
 <p class="text-gray-600 mb-6">Important note: We don't negotiate with your insurance company on your behalf or handle your claim paperwork,that crosses into public adjusting, which requires a separate license. What we do is provide expert roofing knowledge to ensure all damage is identified and properly documented.</p>
 
-<h2 class="text-2xl font-bold text-secondary mt-10 mb-4">Red Flags: Storm Chasers to Avoid</h2>
+<h2 class="text-2xl font-bold text-secondary mt-10 mb-4">Red Flags - Storm Chasers to Avoid</h2>
 
 <p class="text-gray-600 mb-6">After every major storm, out-of-state contractors flood Jacksonville neighborhoods looking for work. While some are legitimate, many are "storm chasers" who leave homeowners with substandard work and no recourse. Watch out for these warning signs:</p>
 
@@ -1845,7 +1845,7 @@ export const blogPosts: BlogPost[] = [
 
 <h2 class="text-2xl font-bold text-secondary mt-10 mb-4">Free Storm Damage Inspections</h2>
 
-<p class="text-gray-600 mb-6">If you've experienced storm damage,or suspect you might have,we offer free inspections for Jacksonville homeowners. As a trusted <a href="/roofing-jacksonville-fl" class="text-primary hover:underline">roofing company in Jacksonville FL</a>, we'll document any damage we find and provide you with a detailed report you can share with your insurance company. Whether you hire us for repairs or not, you'll have the information you need to ensure your claim is handled fairly.</p>
+<p class="text-gray-600 mb-6">If you've experienced storm damage,or suspect you might have,we offer free inspections for Jacksonville homeowners. As a trusted <a href="/" class="text-primary hover:underline">roofing company in Jacksonville FL</a>, we'll document any damage we find and provide you with a detailed report you can share with your insurance company. Whether you hire us for repairs or not, you'll have the information you need to ensure your claim is handled fairly.</p>
 
 
 
@@ -1882,128 +1882,53 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "roof-insulation-jacksonville-energy-savings",
-    title: "Roof Insulation and How It Lowers Your Jacksonville Energy Bills",
-    metaTitle: "Roof Insulation in Jacksonville FL That Saves Money on Energy Bills",
-    excerpt: "Your roof insulation might be why your AC runs constantly and your JEA bill keeps climbing. Learn how proper attic insulation can cut cooling costs by 15-25% in Jacksonville's brutal heat.",
-    content: `<p class="text-lg text-gray-700 mb-6">It's July in Jacksonville. Your AC has been running non-stop since 8 AM. Your JEA bill just hit $350. And somehow, the upstairs bedrooms still feel like a sauna.</p>
+    title: "What Attic Heat Does to Your Roof Decking in Jacksonville",
+    metaTitle: "Attic Heat and Roof Decking in Jacksonville - Gimo's Roofing",
+    excerpt: "How a hot, damp attic weakens roof decking in Jacksonville homes, the warning signs to look for, and what to fix during a roof replacement.",
+    content: `<h2 id="quick-answer" class="text-2xl font-bold text-secondary mt-8 mb-4">What Attic Heat Does to Roof Decking</h2>
+<p class="text-gray-600 mb-6"><strong>A hot, damp attic wears out a roof from underneath.</strong> Heat dries and ages the shingles, while trapped moisture softens the plywood decking that holds them. Good airflow from soffit to ridge lets both escape. The best time to fix it is during a <a href="/services/roof-replacement" class="text-primary hover:underline">roof replacement in Jacksonville</a>, when the decking is already exposed.</p>
+<p class="text-gray-600 mb-6">Want a price that includes decking and vents? Call Gimo's Roofing at <a href="tel:+19046065313" id="cta-snippet-decking-call" class="text-primary hover:underline">(904) 606-5313</a> for a <a href="/roofing-southside-jax-fl" class="text-primary hover:underline">roof quote in Southside Jacksonville</a> or anywhere nearby.</p>
 
-<p class="text-gray-600 mb-6">Sound familiar? Before you blame your air conditioner, look up. The real culprit is probably your roof,or more specifically, what's underneath it.</p>
+<h2 id="how-decking-fails" class="text-2xl font-bold text-secondary mt-10 mb-4">How Decking Fails in Jacksonville</h2>
+<p class="text-gray-600 mb-6">Decking is the layer of plywood or OSB between your rafters and your shingles. Nails need solid wood to grip. When attic air stays humid, the wood takes on moisture, swells, and starts to come apart. The nails loosen, and wind can lift the shingles above them.</p>
+<p class="text-gray-600 mb-6">Jacksonville attics are prone to this because the air is humid most of the year. Bathroom fans that blow into the attic make it worse.</p>
 
-<h2 class="text-2xl font-bold text-secondary mt-10 mb-4">How Roof Insulation Actually Works</h2>
-
-<p class="text-gray-600 mb-6">Your roof is the first line of defense against Jacksonville's intense summer heat. On a typical August day, your roof surface can reach 150-170°F. Without proper insulation, that heat radiates directly into your living space.</p>
-
-<p class="text-gray-600 mb-6">Roof insulation creates a thermal barrier between your scorching attic and your air-conditioned home. The measurement for this is called <strong>R-value</strong>,the higher the number, the better the insulation performs.</p>
-
-<div class="bg-primary/10 border-l-4 border-primary p-6 my-8">
-<p class="text-secondary font-semibold mb-2">Jacksonville Insulation Requirements</p>
-<p class="text-gray-600">Florida Building Code requires R-30 insulation for most Jacksonville homes. However, many homes built before 2000 have only R-19 or less,meaning they're losing 30-40% more energy than necessary.</p>
-</div>
-
-<h2 class="text-2xl font-bold text-secondary mt-10 mb-4">Signs Your Roof Insulation Is Failing</h2>
-
-<p class="text-gray-600 mb-4">Not sure if your insulation is the problem? Look for these warning signs:</p>
-
-<ul class="list-disc pl-6 mb-6 text-gray-600 space-y-3">
-<li><strong>Uneven temperatures:</strong> Upstairs rooms significantly hotter than downstairs</li>
-<li><strong>High energy bills:</strong> JEA bills over $300/month in summer for average-sized homes</li>
-<li><strong>AC running constantly:</strong> Unit never seems to cycle off during the day</li>
-<li><strong>Hot ceilings:</strong> Touch your ceiling in the afternoon,if it's warm, heat is transferring through</li>
-<li><strong>Ice dams in winter:</strong> (Yes, even in Jacksonville) Frost or condensation on roof edges</li>
-<li><strong>Visible insulation issues:</strong> Compressed, wet, or missing insulation in the attic</li>
-</ul>
-
-
-<div class="bg-primary/5 border border-primary/20 rounded-xl p-6 my-8">
-<p class="font-bold text-secondary mb-2">Need Professional Help?</p>
-<p class="text-gray-600 mb-4">Gimo's Roofing offers free inspections and estimates throughout Jacksonville and Northeast Florida.</p>
-<div class="flex flex-col sm:flex-row gap-3">
-<a href="tel:+19046065313" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Call (904) 606-5313</a>
-<a href="/contact" class="inline-flex items-center justify-center border-2 border-primary text-primary font-bold py-3 px-6 rounded-lg hover:bg-primary/5 transition text-sm">Schedule Free Inspection</a>
-</div>
-</div>
-<h2 class="text-2xl font-bold text-secondary mt-10 mb-4">Types of Roof Insulation for Jacksonville Homes</h2>
-
-<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Blown-In Fiberglass</h3>
-<p class="text-gray-600 mb-4">The most common choice for attic insulation. Fiberglass is affordable, fire-resistant, and can be blown into existing attics without removing drywall. Cost: $1.00-$1.50 per square foot.</p>
-
-<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Blown-In Cellulose</h3>
-<p class="text-gray-600 mb-4">Made from recycled paper products treated with fire retardants. Cellulose settles into gaps better than fiberglass and has a slightly higher R-value per inch. Cost: $1.20-$1.80 per square foot.</p>
-
-<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Spray Foam Insulation</h3>
-<p class="text-gray-600 mb-4">The premium option. Spray foam creates an air-tight seal and has the highest R-value per inch. It's especially effective for cathedral ceilings and hard-to-reach areas. Cost: $2.50-$4.00 per square foot.</p>
-
-<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Radiant Barrier</h3>
-<p class="text-gray-600 mb-6">A reflective material installed under the roof deck that reflects radiant heat back toward the roof. Particularly effective in Florida's sunny climate. Often combined with traditional insulation for maximum efficiency.</p>
-
-<h2 class="text-2xl font-bold text-secondary mt-10 mb-4">How Much Can You Actually Save?</h2>
-
-<p class="text-gray-600 mb-4">The Department of Energy estimates that proper attic insulation can reduce heating and cooling costs by 15-25%. For a typical Jacksonville home with $300/month summer JEA bills, that's:</p>
-
+<h2 id="warning-signs" class="text-2xl font-bold text-secondary mt-10 mb-4">Warning Signs You Can Check</h2>
 <ul class="list-disc pl-6 mb-6 text-gray-600 space-y-2">
-<li><strong>Annual savings:</strong> $540-$900 per year</li>
-<li><strong>5-year savings:</strong> $2,700-$4,500</li>
-<li><strong>Payback period:</strong> 2-4 years for most insulation upgrades</li>
+<li>The roof looks wavy or dips between the rafters</li>
+<li>The attic smells musty, or the wood has dark stains</li>
+<li>Nail tips in the attic are rusty</li>
+<li>Upstairs rooms stay hot late into the evening</li>
+<li>Insulation or paint covers the soffit vents</li>
 </ul>
+<p class="text-gray-600 mb-6">Look from the attic hatch or the ground. Do not walk on a roof that feels soft. A <a href="/services/roof-inspection" class="text-primary hover:underline">free roof inspection</a> covers the attic side too.</p>
 
-<h2 class="text-2xl font-bold text-secondary mt-10 mb-4">The Best Time to Upgrade: During Roof Replacement</h2>
+<h2 id="airflow" class="text-2xl font-bold text-secondary mt-10 mb-4">How Roof Ventilation Should Work</h2>
+<p class="text-gray-600 mb-6">Cool air enters low, through the soffits. Hot air leaves high, through a ridge vent or roof vents. A common rule is 1 square foot of vent opening for every 150 square feet of attic floor, split between low and high. Some roofs qualify for a 1 to 300 ratio when the vents are well balanced.</p>
+<p class="text-gray-600 mb-6">More vents are not always better. Mixing a ridge vent with a powered fan can pull air from the wrong place, so the attic stays hot.</p>
 
-<p class="text-gray-600 mb-6">If you're already planning a roof replacement, that's the ideal time to address insulation issues. When we remove your old roof, we can:</p>
-
-<ul class="list-disc pl-6 mb-6 text-gray-600 space-y-2">
-<li>Inspect and replace damaged roof sheathing</li>
-<li>Install radiant barrier directly under the new roof deck</li>
-<li>Add or upgrade attic insulation</li>
-<li>Improve attic ventilation (which also extends roof life)</li>
-</ul>
-
-<p class="text-gray-600 mb-6">Doing this work together is more cost-effective than separate projects and ensures your entire roofing system works together efficiently.</p>
-
-<h2 class="text-2xl font-bold text-secondary mt-10 mb-4">Ventilation: The Missing Piece</h2>
-
-<p class="text-gray-600 mb-6">Insulation alone isn't enough. Your attic needs proper ventilation to prevent heat buildup and moisture problems. In Jacksonville's humid climate, poor ventilation leads to:</p>
-
-<ul class="list-disc pl-6 mb-6 text-gray-600 space-y-2">
-<li>Reduced insulation effectiveness</li>
-<li>Mold and mildew growth</li>
-<li>Premature roof aging</li>
-<li>Wood rot in the roof structure</li>
-</ul>
-
-<p class="text-gray-600 mb-6">A properly ventilated attic should have both intake vents (usually in the soffits) and exhaust vents (ridge vents or roof vents). The rule of thumb is 1 square foot of ventilation for every 150 square feet of attic floor space.</p>
-
-<h2 class="text-2xl font-bold text-secondary mt-10 mb-4">Get a Free Attic Inspection</h2>
-
-
-
-<div class="bg-secondary rounded-xl p-6 my-8 text-center">
-<p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
-<div class="flex flex-col sm:flex-row gap-3 justify-center">
-<a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
-<a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
-</div>
-</div>
-
-<div class="bg-gray-50 border border-gray-200 rounded-xl p-6 my-8">
-<p class="font-bold text-secondary mb-3">You Might Also Read</p>
-<ul class="space-y-2">
-<li><a href="/blog/hurricane-straps-roof-jacksonville" class="text-primary hover:underline font-medium">Hurricane Straps for Your Roof</a> - <span class="text-gray-500 text-sm">Save $500-2000/yr on insurance</span></li>
-<li><a href="/blog/roof-insurance-claim-florida-guide" class="text-primary hover:underline font-medium">Roof Insurance Claim Guide</a> - <span class="text-gray-500 text-sm">File claims the right way</span></li>
-<li><a href="/blog/roof-replacement-cost-jacksonville-fl" class="text-primary hover:underline font-medium">Roof Replacement Cost Jacksonville</a> - <span class="text-gray-500 text-sm">2026 pricing guide</span></li>
-</ul>
-</div>
-<p class="text-gray-600 mb-6">Not sure what's going on in your attic? We offer free roof and attic inspections throughout Jacksonville. We'll check your current insulation levels, identify any issues, and give you honest recommendations,whether that's a simple insulation upgrade or a complete roofing system overhaul.</p>`,
+<h2 id="during-replacement" class="text-2xl font-bold text-secondary mt-10 mb-4">What We Check During a Roof Replacement</h2>
+<p class="text-gray-600 mb-6">Once the old shingles are off, we walk the decking and mark soft boards. We replace the bad ones and re-nail the rest to current Florida code. Then we check that the soffits are open and cut in a ridge vent if the roof suits one.</p>
+<p class="text-gray-600 mb-6">Roofers do not sell attic insulation as a separate job, and neither do we. If your insulation is thin or wet, we will tell you, and an insulation contractor can handle it.</p>
+<p class="text-gray-600 mb-6">Want more detail? Read <a href="/blog/roof-ventilation-importance-florida" class="text-primary hover:underline">why roof ventilation matters in Florida</a>, or see <a href="/blog/roof-replacement-cost-jacksonville-fl" class="text-primary hover:underline">what a new roof costs in Jacksonville</a>.</p>`,
     image: "/images/roof-installation.webp",
     category: "Homeowner Tips",
     date: "2025-01-08",
+    dateModified: "2026-12-17",
     readTime: "3 min read",
     author: "Gimo's Roofing Team",
+    tableOfContents: [
+      { id: "quick-answer", title: "What Attic Heat Does to Roof Decking" },
+      { id: "how-decking-fails", title: "How Decking Fails in Jacksonville" },
+      { id: "warning-signs", title: "Warning Signs You Can Check" },
+      { id: "airflow", title: "How Roof Ventilation Should Work" },
+      { id: "during-replacement", title: "What We Check During a Roof Replacement" }
+    ],
     faqs: [
-      { question: "How much insulation do I need in my Jacksonville attic?", answer: "Florida Building Code requires R-30 insulation for most Jacksonville homes. This translates to about 10-14 inches of fiberglass or cellulose insulation. Many older homes have only R-19 or less." },
-      { question: "Can roof insulation really lower my energy bills?", answer: "Yes, the Department of Energy estimates proper attic insulation can reduce heating and cooling costs by 15-25%. For Jacksonville homes with $300+ summer JEA bills, that's $540-$900+ in annual savings." },
-      { question: "What's the best type of insulation for Florida attics?", answer: "Blown-in fiberglass or cellulose are most common and cost-effective. Spray foam offers the highest performance but costs more. Radiant barriers are particularly effective in Florida's sunny climate when combined with traditional insulation." },
-      { question: "Should I add insulation during a roof replacement?", answer: "Yes, a roof replacement is the ideal time to address insulation. The roofing contractor can install radiant barriers under the new decking and add or upgrade attic insulation while already on site, saving money compared to separate projects." }
+      { question: "Can a hot attic damage my roof?", answer: "Yes. Trapped heat ages shingles from below, and trapped moisture softens the decking. Balanced soffit and ridge vents let both escape." },
+      { question: "How do I know if my roof decking is bad?", answer: "Look for dips between the rafters, dark stains or rusty nail tips in the attic, and a musty smell. A roofer can confirm it during an inspection." },
+      { question: "Is new decking included in a roof replacement?", answer: "Some is often needed, and the amount is only certain once the old roof is off. Ask for the price per sheet in your written estimate, and ask to see photos before any boards are replaced." },
+      { question: "Does Gimo's Roofing install attic insulation?", answer: "No. We repair and replace roofs, decking, and roof vents. If we see thin or wet insulation, we tell you so an insulation contractor can fix it." }
     ]
   },
   {
@@ -2011,7 +1936,7 @@ export const blogPosts: BlogPost[] = [
     title: "Yellow Mold or Roof Leak? A Visual Guide to Ceiling Stains",
     metaTitle: "Yellow Spots on Ceiling and What Causes Brown Water Stains",
     excerpt: "Is that ceiling stain yellow mold or a roof leak? This visual guide helps Jacksonville homeowners identify ceiling discoloration causes and know when to call a roofer.",
-    content: `<p class="text-lg text-gray-700 mb-6">You're lying in bed, scrolling through your phone, when you notice it: a yellowish-brown stain on the ceiling that definitely wasn't there before. Or maybe it was, and it's getting bigger. Before you panic, know that the team at <a href="/roofing-jacksonville-fl" class="text-primary hover:underline">Gimo's Roofing in Jacksonville, FL</a> sees this exact stain on local homes every week, and it's usually a fixable problem once you catch it early. A licensed <a href="/" class="text-primary font-semibold hover:underline">roofing contractor in Jacksonville FL</a> can trace the source above the stain.</p>
+    content: `<p class="text-lg text-gray-700 mb-6">You're lying in bed, scrolling through your phone, when you notice it: a yellowish-brown stain on the ceiling that definitely wasn't there before. Or maybe it was, and it's getting bigger. Before you panic, know that the team at <a href="/" class="text-primary hover:underline">Gimo's Roofing in Jacksonville, FL</a> sees this exact stain on local homes every week, and it's usually a fixable problem once you catch it early. A licensed <a href="/" class="text-primary font-semibold hover:underline">roofing contractor in Jacksonville FL</a> can trace the source above the stain.</p>
 
 <div class="bg-blue-50 border border-blue-200 rounded-lg p-6 my-8">
 <p class="text-secondary font-bold mb-2">Is It Mold or a Roof Leak?</p>
@@ -2059,14 +1984,13 @@ export const blogPosts: BlogPost[] = [
 </ul>
 
 
-<div class="bg-primary/5 border border-primary/20 rounded-xl p-6 my-8">
-<p class="font-bold text-secondary mb-2">Need Professional Help?</p>
-<p class="text-gray-600 mb-4">Gimo's Roofing offers free inspections and estimates throughout Jacksonville and Northeast Florida.</p>
-<div class="flex flex-col sm:flex-row gap-3">
-<a href="tel:+19046065313" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Call (904) 606-5313</a>
-<a href="/contact" class="inline-flex items-center justify-center border-2 border-primary text-primary font-bold py-3 px-6 rounded-lg hover:bg-primary/5 transition text-sm">Schedule Free Inspection</a>
+
+<div class="border-l-4 border-primary bg-primary/10 p-6 my-8">
+<h3 class="text-xl font-bold text-secondary mb-2">Jacksonville Roof Replacement & Free Inspection</h3>
+<p class="text-gray-700 mb-3">A yellow spot usually means water got in somewhere above it. We find the source and quote <a href="/services/roof-repair" class="text-primary font-semibold hover:underline">the roof leak repair</a> in writing. If the spot is growing or dripping, call our <a href="/services/emergency-roof-repair" class="text-primary font-semibold hover:underline">24/7 emergency roofers</a>.</p>
+<p class="text-gray-700">Call <a href="tel:+19046065313" id="cta-snippet-blog-inspection" class="text-primary font-semibold hover:underline">(904) 606-5313</a> to book a free inspection. Florida license CCC1332453.</p>
 </div>
-</div>
+
 <h2 class="text-2xl font-bold text-secondary mt-10 mb-4">Why Ceiling Stains Get Worse over Time</h2>
 
 <p class="text-gray-600 mb-6">That small yellow spot isn't just ugly,it's a warning sign of ongoing damage. Here's what happens when roof leaks go unaddressed:</p>
@@ -2125,7 +2049,7 @@ export const blogPosts: BlogPost[] = [
 <p class="font-bold text-secondary mb-3">You Might Also Read</p>
 <ul class="space-y-2">
 <li><a href="/blog/signs-you-need-new-roof-florida" class="text-primary hover:underline font-medium">Signs You Need a New Roof</a> - <span class="text-gray-500 text-sm">Visual guide to spotting problems</span></li>
-<li><a href="/blog/how-to-choose-roofing-contractor-jacksonville" class="text-primary hover:underline font-medium">How to Choose a Roofing Contractor</a> - <span class="text-gray-500 text-sm">Avoid scams, find quality</span></li>
+<li><a href="/blog/best-roofing-companies-jacksonville-fl" class="text-primary hover:underline font-medium">How to Choose a Roofing Contractor</a> - <span class="text-gray-500 text-sm">Avoid scams, find quality</span></li>
 <li><a href="/blog/roof-replacement-cost-jacksonville-fl" class="text-primary hover:underline font-medium">Roof Replacement Cost Jacksonville</a> - <span class="text-gray-500 text-sm">2026 pricing guide</span></li>
 </ul>
 </div>
@@ -2134,6 +2058,7 @@ export const blogPosts: BlogPost[] = [
     imageAlt: "Identifying yellow ceiling stains caused by roof leak in Jacksonville home",
     category: "Homeowner Tips",
     date: "2025-01-07",
+    dateModified: "2026-12-17",
     readTime: "4 min read",
     author: "Gimo's Roofing Team",
     faqs: [
@@ -2272,7 +2197,7 @@ export const blogPosts: BlogPost[] = [
 <p class="font-bold text-secondary mb-3">You Might Also Read</p>
 <ul class="space-y-2">
 <li><a href="/blog/signs-you-need-new-roof-florida" class="text-primary hover:underline font-medium">Signs You Need a New Roof</a> - <span class="text-gray-500 text-sm">Visual guide to spotting problems</span></li>
-<li><a href="/blog/how-to-choose-roofing-contractor-jacksonville" class="text-primary hover:underline font-medium">How to Choose a Roofing Contractor</a> - <span class="text-gray-500 text-sm">Avoid scams, find quality</span></li>
+<li><a href="/blog/best-roofing-companies-jacksonville-fl" class="text-primary hover:underline font-medium">How to Choose a Roofing Contractor</a> - <span class="text-gray-500 text-sm">Avoid scams, find quality</span></li>
 <li><a href="/blog/roof-replacement-cost-jacksonville-fl" class="text-primary hover:underline font-medium">Roof Replacement Cost Jacksonville</a> - <span class="text-gray-500 text-sm">2026 pricing guide</span></li>
 </ul>
 </div>
@@ -2291,7 +2216,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "hurricane-straps-roof-jacksonville",
-    title: "Hurricane Straps & Ties: Are Your Jacksonville Home's Roof-to-Wall Connections Secure?",
+    title: "Hurricane Straps & Ties - Are Your Jacksonville Home's Roof-to-Wall Connections Secure?",
     metaTitle: "Hurricane Straps for Roof in Jacksonville FL and Wind Mitigation",
     excerpt: "Hurricane straps connect your roof to your walls,and they're the difference between your roof staying put or flying off during a storm. Learn how to check yours and why they matter for insurance.",
     content: `<p class="text-lg text-gray-700 mb-6">Hurricane straps are the single most important structural connection on your Florida home. These metal connectors physically tie your roof framing to your wall framing, preventing your roof from lifting off during high winds. If you own a home in Jacksonville or anywhere in Northeast Florida, understanding hurricane straps, clips, and ties is essential for your safety, your <a href="/blog/storm-damage-roofing-insurance" class="text-primary hover:underline">insurance coverage</a>, and your wallet. Homes with proper hurricane straps save $500-$2,000+ per year on insurance premiums, and during a <a href="/services/roof-replacement" class="text-primary hover:underline">roof replacement</a>, upgrading your straps is one of the smartest investments you can make.</p>
@@ -2640,7 +2565,7 @@ export const blogPosts: BlogPost[] = [
 <li><a href="/blog/roof-replacement-cost-jacksonville-fl" class="text-primary hover:underline font-medium">Roof Replacement Cost in Jacksonville FL</a> - <span class="text-gray-500 text-sm">How sheathing fits into total project cost</span></li>
 <li><a href="/blog/roof-ventilation-importance-florida" class="text-primary hover:underline font-medium">Roof Ventilation in Florida</a> - <span class="text-gray-500 text-sm">Prevent sheathing damage from poor airflow</span></li>
 <li><a href="/blog/cleaning-up-after-roof-replacement" class="text-primary hover:underline font-medium">Cleanup After Roof Replacement</a> - <span class="text-gray-500 text-sm">What to check after the crew leaves</span></li>
-<li><a href="/blog/how-to-choose-roofing-contractor-jacksonville" class="text-primary hover:underline font-medium">How to Choose a Roofing Contractor</a> - <span class="text-gray-500 text-sm">Find contractors who are transparent about sheathing</span></li>
+<li><a href="/blog/best-roofing-companies-jacksonville-fl" class="text-primary hover:underline font-medium">How to Choose a Roofing Contractor</a> - <span class="text-gray-500 text-sm">Find contractors who are transparent about sheathing</span></li>
 </ul>
 </div>
 
@@ -2776,7 +2701,7 @@ export const blogPosts: BlogPost[] = [
 
 <p class="text-gray-600 mb-6"><strong>On an existing roof:</strong> Definitely possible, but requires careful work to integrate with existing shingles. Best done by a roofing contractor who understands proper flashing techniques.</p>
 
-<h2 class="text-2xl font-bold text-secondary mt-10 mb-4">Cost Breakdown: What to Expect</h2>
+<h2 class="text-2xl font-bold text-secondary mt-10 mb-4">Cost Breakdown - What to Expect</h2>
 
 <p class="text-gray-600 mb-4">Total skylight project costs in Jacksonville typically range:</p>
 
@@ -2851,7 +2776,7 @@ export const blogPosts: BlogPost[] = [
     metaTitle: "Roof Repair vs Replacement Guide for Jacksonville Homeowners",
     excerpt: "An honest roofer's framework for the repair-vs-replace decision, plus a straight take on roof restoration products like Roof Maxx and when they actually make sense.",
     tableOfContents: [
-      { id: "age-factor", title: "The Age Factor: Florida's 15-Year Rule" },
+      { id: "age-factor", title: "The Age Factor - Florida's 15-Year Rule" },
       { id: "25-percent-rule", title: "The 25% Rule for Cost Comparison" },
       { id: "decision-matrix", title: "The Decision Matrix" },
       { id: "restoration-roof-maxx", title: "Roof Restoration and Roof Maxx" },
@@ -2862,7 +2787,7 @@ export const blogPosts: BlogPost[] = [
 
 <p class="text-gray-600 mb-6">This guide gives you a clear framework to make that decision, plus an honest section on so-called "roof restoration" products like Roof Maxx that have started showing up in Jacksonville pitches. If your inspection confirms full replacement is the call, our <a href="/services/roof-replacement" class="text-primary hover:underline">roof replacement service</a> covers Jacksonville and the surrounding beaches with itemized pricing on each option.</p>
 
-<h2 id="age-factor" class="text-2xl font-bold text-secondary mt-10 mb-4">The Age Factor: Florida's 15-Year Rule</h2>
+<h2 id="age-factor" class="text-2xl font-bold text-secondary mt-10 mb-4">The Age Factor - Florida's 15-Year Rule</h2>
 
 <p class="text-gray-600 mb-6">In Florida, roof age matters more than anywhere else. Here's why:</p>
 
@@ -2892,7 +2817,7 @@ export const blogPosts: BlogPost[] = [
 
 <p class="text-gray-600 mb-6">This rule accounts for the fact that repaired roofs often need additional repairs within 2-3 years. Multiple repairs quickly exceed replacement cost.</p>
 
-<h2 id="decision-matrix" class="text-2xl font-bold text-secondary mt-10 mb-4">The Decision Matrix: Repair vs Replace</h2>
+<h2 id="decision-matrix" class="text-2xl font-bold text-secondary mt-10 mb-4">The Decision Matrix - Repair vs Replace</h2>
 
 <p class="text-gray-600 mb-4">Use this point system to guide your decision:</p>
 
@@ -3054,7 +2979,7 @@ export const blogPosts: BlogPost[] = [
 
 <p class="text-gray-600 mb-6">The 15-year mark is critical. Most insurers now require inspections for roofs over 15 years and many won't write new policies for roofs approaching 20 years, regardless of condition.</p>
 
-<h2 id="4-point-inspection" class="text-2xl font-bold text-secondary mt-10 mb-4">The 4-Point Inspection: Your Roof's Exam</h2>
+<h2 id="4-point-inspection" class="text-2xl font-bold text-secondary mt-10 mb-4">The 4-Point Inspection - Your Roof's Exam</h2>
 
 <p class="text-gray-600 mb-6">A 4-point inspection evaluates four major home systems: Roof, Electrical, Plumbing, and HVAC. For older homes, insurers require this before issuing or renewing policies.</p>
 
@@ -3105,7 +3030,7 @@ export const blogPosts: BlogPost[] = [
 <p class="text-red-600">If you have a mortgage, your lender requires insurance. If you can't maintain coverage, the lender will purchase "force-placed" insurance at extremely high rates (often 2-3x normal cost) and add it to your mortgage payment.</p>
 </div>
 
-<h2 id="replacement-cost-vs-acv" class="text-2xl font-bold text-secondary mt-10 mb-4">Replacement Cost vs Actual Cash Value: A Critical Difference</h2>
+<h2 id="replacement-cost-vs-acv" class="text-2xl font-bold text-secondary mt-10 mb-4">Replacement Cost vs Actual Cash Value - A Critical Difference</h2>
 
 <p class="text-gray-600 mb-6">Even if you maintain insurance on an older roof, your coverage type matters enormously.</p>
 
@@ -3130,7 +3055,7 @@ export const blogPosts: BlogPost[] = [
 
 <h2 id="your-options" class="text-2xl font-bold text-secondary mt-10 mb-4">Your Options if You're Facing Non-Renewal</h2>
 
-<h3 class="text-xl font-semibold text-secondary mt-8 mb-3">Option 1: Replace Your Roof</h3>
+<h3 class="text-xl font-semibold text-secondary mt-8 mb-3">Option 1 - Replace Your Roof</h3>
 
 <p class="text-gray-600 mb-6">The most straightforward solution. A new roof:</p>
 
@@ -3143,11 +3068,11 @@ export const blogPosts: BlogPost[] = [
 
 <p class="text-gray-600 mb-6">Learn about <a href="/blog/roofing-financing-options-jacksonville" class="text-primary hover:underline">financing options for a new roof</a>.</p>
 
-<h3 class="text-xl font-semibold text-secondary mt-8 mb-3">Option 2: Citizens Insurance</h3>
+<h3 class="text-xl font-semibold text-secondary mt-8 mb-3">Option 2 - Citizens Insurance</h3>
 
 <p class="text-gray-600 mb-6">Florida's insurer of last resort. Citizens will cover homes that private insurers reject. Downsides: rates are increasing rapidly, surcharges can apply after major hurricanes, and coverage limitations exist.</p>
 
-<h3 class="text-xl font-semibold text-secondary mt-8 mb-3">Option 3: Surplus Lines Insurers</h3>
+<h3 class="text-xl font-semibold text-secondary mt-8 mb-3">Option 3 - Surplus Lines Insurers</h3>
 
 <p class="text-gray-600 mb-6">Specialty insurers operating outside Florida's regulated market. They'll often cover older roofs but at premium rates (sometimes 2-3x standard rates).</p>
 
@@ -3184,7 +3109,7 @@ export const blogPosts: BlogPost[] = [
 <p class="font-bold text-secondary mb-3">You Might Also Read</p>
 <ul class="space-y-2">
 <li><a href="/blog/signs-you-need-new-roof-florida" class="text-primary hover:underline font-medium">Signs You Need a New Roof</a> - <span class="text-gray-500 text-sm">Visual guide to spotting problems</span></li>
-<li><a href="/blog/how-to-choose-roofing-contractor-jacksonville" class="text-primary hover:underline font-medium">How to Choose a Roofing Contractor</a> - <span class="text-gray-500 text-sm">Avoid scams, find quality</span></li>
+<li><a href="/blog/best-roofing-companies-jacksonville-fl" class="text-primary hover:underline font-medium">How to Choose a Roofing Contractor</a> - <span class="text-gray-500 text-sm">Avoid scams, find quality</span></li>
 <li><a href="/blog/roof-replacement-cost-jacksonville-fl" class="text-primary hover:underline font-medium">Roof Replacement Cost Jacksonville</a> - <span class="text-gray-500 text-sm">2026 pricing guide</span></li>
 </ul>
 </div>
@@ -3203,10 +3128,10 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "roofing-labor-cost-per-square",
-    title: "Roofing Labor Cost Per Square in Jacksonville: What Contractors Actually Charge",
+    title: "Roofing Labor Cost Per Square in Jacksonville - What Contractors Actually Charge",
     metaTitle: "Roofing Labor Cost Per Square in Florida for 2026",
     excerpt: "What do Jacksonville roofers charge for labor alone? Get the real breakdown of roofing labor costs per square, what affects pricing, and how to spot inflated quotes.",
-    content: `<p class="text-lg text-gray-700 mb-6">When you get a roofing quote, you see a total number. But what does that actually include? Understanding the labor component helps you evaluate quotes, compare contractors fairly, and know if you're getting a good deal,or getting overcharged. At <a href="/roofing-jacksonville-fl" class="text-primary hover:underline">Gimo's Roofing, a trusted Jacksonville roofing company</a>, we break down labor costs on every quote so homeowners know exactly what they're paying for. For a firm number, ask a licensed <a href="/" class="text-primary font-semibold hover:underline">roofing company in Jacksonville</a> to walk the roof.</p>
+    content: `<p class="text-lg text-gray-700 mb-6">When you get a roofing quote, you see a total number. But what does that actually include? Understanding the labor component helps you evaluate quotes, compare contractors fairly, and know if you're getting a good deal,or getting overcharged. At <a href="/" class="text-primary hover:underline">Gimo's Roofing, a trusted Jacksonville roofing company</a>, we break down labor costs on every quote so homeowners know exactly what they're paying for. For a firm number, ask a licensed <a href="/" class="text-primary font-semibold hover:underline">roofing company in Jacksonville</a> to walk the roof.</p>
 
 <div class="bg-blue-50 border border-blue-200 rounded-lg p-6 my-8">
 <p class="text-secondary font-bold mb-2">Roofing Labor Cost Per Square</p>
@@ -3270,7 +3195,7 @@ export const blogPosts: BlogPost[] = [
 <h3 class="text-lg font-bold text-secondary mt-6 mb-3">Deck Condition</h3>
 <p class="text-gray-600 mb-6">Rotted or damaged sheathing must be replaced before new roofing can be installed. While plywood is a material cost ($75-$150 per sheet), the labor to remove old decking and install new adds $30-$50 per sheet.</p>
 
-<h2 class="text-2xl font-bold text-secondary mt-10 mb-4">Labor vs. Materials: The Real Breakdown</h2>
+<h2 class="text-2xl font-bold text-secondary mt-10 mb-4">Labor vs. Materials - The Real Breakdown</h2>
 
 <p class="text-gray-600 mb-6">For a typical Jacksonville shingle roof replacement, here's approximately how costs break down:</p>
 
@@ -3492,7 +3417,7 @@ export const blogPosts: BlogPost[] = [
 <li><strong>3,000 sq ft home:</strong> $22,000-$33,000</li>
 </ul>
 
-<p class="text-gray-600 mb-6">For a detailed cost breakdown by material, roof complexity, pitch, and removal scope, see our full <a href="/blog/roof-replacement-cost-guide-jacksonville" class="text-primary hover:underline">2026 Jacksonville roof replacement cost guide</a>. If you're financing rather than paying cash, our <a href="/blog/roofing-financing-options-jacksonville" class="text-primary hover:underline">financing options</a> guide covers monthly payment math and lender options available in Jacksonville.</p>
+<p class="text-gray-600 mb-6">For a detailed cost breakdown by material, roof complexity, pitch, and removal scope, see our full <a href="/blog/roof-replacement-cost-jacksonville-fl" class="text-primary hover:underline">2026 Jacksonville roof replacement cost guide</a>. If you're financing rather than paying cash, our <a href="/blog/roofing-financing-options-jacksonville" class="text-primary hover:underline">financing options</a> guide covers monthly payment math and lender options available in Jacksonville.</p>
 
 <h2 id="signs" class="text-2xl font-bold text-secondary mt-10 mb-4">Signs Your 20-Year-Old Roof Needs Attention</h2>
 
@@ -3555,9 +3480,10 @@ export const blogPosts: BlogPost[] = [
     slug: "how-long-does-roof-last-florida",
     title: "How Long Does a Roof Last in Florida? Complete Lifespan Guide",
     metaTitle: "How Long Does a Roof Last in Florida? Lifespan by Material (2026)",
-    excerpt: "Florida roofs last 15-50+ years depending on material. Asphalt shingles: 15-20 years. Metal roofs: 40-60 years. Tile: 50+ years. Learn what affects your roof's lifespan.",
+    excerpt: "Florida roofs last 15-50+ years depending on material. Asphalt shingles - 15-20 years. Metal roofs - 40-60 years. Tile - 50+ years. Learn what affects your roof's lifespan.",
     category: "Roofing Guide",
     date: "2026-01-24",
+    dateModified: "2026-12-17",
     publishDate: "2026-01-24",
     readTime: "13 min read",
     author: "Gimo's Roofing Team",
@@ -3573,7 +3499,7 @@ export const blogPosts: BlogPost[] = [
       { id: "replacement-signs", title: "When to Replace Your Roof" },
       { id: "key-takeaways", title: "Key Takeaways" }
     ],
-    content: `<p class="text-lg font-semibold text-secondary mb-6">Florida roofs typically last 15-50+ years depending on the material. Asphalt shingles last 15-20 years, significantly shorter than northern states due to intense UV exposure and hurricane stress. Metal roofs last 40-60 years. Tile roofs can exceed 50 years with proper maintenance. Whether you are planning a <a href="/services/roof-replacement" class="text-primary hover:underline">roof replacement</a> or just trying to understand how much life your current roof has left, this guide covers everything Jacksonville homeowners need to know about roof lifespan in Florida's demanding climate. Gimo's Roofing, a <a href="/roofing-jacksonville-fl" class="text-primary hover:underline">Jacksonville roofing company</a> with decades of local experience, sees the effects of this climate firsthand on every job. Not sure where yours stands? Our <a href="/" class="text-primary font-semibold hover:underline">Jacksonville FL roofing services</a> start with a free look.</p>
+    content: `<p class="text-lg font-semibold text-secondary mb-6">Florida roofs typically last 15-50+ years depending on the material. Asphalt shingles last 15-20 years, significantly shorter than northern states due to intense UV exposure and hurricane stress. Metal roofs last 40-60 years. Tile roofs can exceed 50 years with proper maintenance. Whether you are planning a <a href="/services/roof-replacement" class="text-primary hover:underline">roof replacement</a> or just trying to understand how much life your current roof has left, this guide covers everything Jacksonville homeowners need to know about roof lifespan in Florida's demanding climate. Gimo's Roofing, a <a href="/" class="text-primary hover:underline">Jacksonville roofing company</a> with decades of local experience, sees the effects of this climate firsthand on every job. Not sure where yours stands? Our <a href="/" class="text-primary font-semibold hover:underline">Jacksonville FL roofing services</a> start with a free look.</p>
 
 <div class="bg-primary/10 border-l-4 border-primary p-6 my-8">
 <p class="font-bold text-secondary mb-2">Quick Answer - Florida Roof Lifespans</p>
@@ -3641,6 +3567,12 @@ export const blogPosts: BlogPost[] = [
 </ul>
 </div>
 
+<div class="border-l-4 border-primary bg-primary/10 p-6 my-8">
+<h3 class="text-xl font-bold text-secondary mb-2">Jacksonville Roof Replacement & Free Inspection</h3>
+<p class="text-gray-700 mb-3">Not sure how many years your roof has left? <a href="/" class="text-primary font-semibold hover:underline">Our Jacksonville roofers</a> check it for free and show you photos. Then you can decide between a repair and <a href="/services/roof-replacement" class="text-primary font-semibold hover:underline">a new roof</a>.</p>
+<p class="text-gray-700">Call <a href="tel:+19046065313" id="cta-snippet-blog-inspection" class="text-primary font-semibold hover:underline">(904) 606-5313</a> to book a free inspection. Florida license CCC1332453.</p>
+</div>
+
 <h2 id="metal-roofing" class="text-2xl font-bold text-secondary mt-10 mb-4">How Long Do Metal Roofs Last in Florida</h2>
 
 <p class="text-gray-600 mb-6">Metal roofing is increasingly popular in Florida because it outlasts asphalt shingles by decades and handles hurricane winds exceptionally well. A standing seam metal roof installed today on a Jacksonville home may be the last roof that home ever needs. While the upfront cost is 2-3x higher than shingles, the per-year cost is often lower because you avoid multiple replacement cycles over a 50-year span.</p>
@@ -3683,7 +3615,7 @@ export const blogPosts: BlogPost[] = [
 
 <h3 class="text-xl font-semibold text-secondary mt-8 mb-4">Installation Quality</h3>
 
-<p class="text-gray-600 mb-6">The quality of installation is the single most controllable factor in roof lifespan. A properly installed roof can last 3-5 years longer than a poorly installed one using identical materials. Critical installation details include correct nail placement and quantity (too few nails means blow-offs, too many means cracked shingles), proper starter strip application at the eaves and rakes, adequate <a href="/blog/roof-flashing-types-purposes" class="text-primary hover:underline">flashing</a> at every penetration and transition point, correct <a href="/blog/roof-underlayment-types-florida" class="text-primary hover:underline">underlayment</a> selection and overlap, and proper <a href="/blog/roof-ridge-cap-guide" class="text-primary hover:underline">ridge cap</a> installation. This is why choosing a <a href="/blog/how-to-choose-roofing-contractor-jacksonville" class="text-primary hover:underline">qualified roofing contractor</a> matters so much. A cheap installation with premium shingles will underperform a quality installation with standard shingles every time.</p>
+<p class="text-gray-600 mb-6">The quality of installation is the single most controllable factor in roof lifespan. A properly installed roof can last 3-5 years longer than a poorly installed one using identical materials. Critical installation details include correct nail placement and quantity (too few nails means blow-offs, too many means cracked shingles), proper starter strip application at the eaves and rakes, adequate <a href="/blog/roof-flashing-types-purposes" class="text-primary hover:underline">flashing</a> at every penetration and transition point, correct <a href="/blog/roof-underlayment-types-florida" class="text-primary hover:underline">underlayment</a> selection and overlap, and proper <a href="/blog/roof-ridge-cap-guide" class="text-primary hover:underline">ridge cap</a> installation. This is why choosing a <a href="/blog/best-roofing-companies-jacksonville-fl" class="text-primary hover:underline">qualified roofing contractor</a> matters so much. A cheap installation with premium shingles will underperform a quality installation with standard shingles every time.</p>
 
 <h3 class="text-xl font-semibold text-secondary mt-8 mb-4">Attic Ventilation</h3>
 
@@ -3773,7 +3705,7 @@ export const blogPosts: BlogPost[] = [
 <li><a href="/blog/roof-replacement-cost-jacksonville-fl" class="text-primary hover:underline font-medium">Roof Replacement Cost in Jacksonville FL for 2026</a> - <span class="text-gray-500 text-sm">Complete pricing guide by material</span></li>
 <li><a href="/blog/roof-repair-vs-replacement-jacksonville" class="text-primary hover:underline font-medium">Roof Repair vs Replacement</a> - <span class="text-gray-500 text-sm">When to repair and when to replace</span></li>
 <li><a href="/blog/roof-warranty-guide-florida" class="text-primary hover:underline font-medium">Roof Warranty Guide for Florida</a> - <span class="text-gray-500 text-sm">What warranties actually cover</span></li>
-<li><a href="/blog/how-to-choose-roofing-contractor-jacksonville" class="text-primary hover:underline font-medium">How to Choose a Roofing Contractor</a> - <span class="text-gray-500 text-sm">Find quality contractors in Jacksonville</span></li>
+<li><a href="/blog/best-roofing-companies-jacksonville-fl" class="text-primary hover:underline font-medium">How to Choose a Roofing Contractor</a> - <span class="text-gray-500 text-sm">Find quality contractors in Jacksonville</span></li>
 </ul>
 </div>
 
@@ -3916,7 +3848,7 @@ export const blogPosts: BlogPost[] = [
 <li><strong>Maintain <a href="/blog/gutter-systems-roofing-florida" class="text-primary hover:underline">gutters</a> and drainage.</strong> Clogged gutters cause water to back up under the roof edge, damaging shingles, underlayment, and <a href="/blog/fascia-soffit-repair-florida" class="text-primary hover:underline">fascia boards</a>. Clean gutters at least twice per year. Homes with heavy tree cover may need quarterly cleaning or <a href="/blog/k-style-vs-half-round-gutters-jacksonville" class="text-primary hover:underline">gutter guards</a></li>
 <li><strong>Trim overhanging trees.</strong> Keep branches at least 6 feet from the roof surface to reduce debris accumulation, improve air circulation, prevent branch-scraping damage during storms, and discourage <a href="/blog/raccoon-roof-damage-florida" class="text-primary hover:underline">animal access</a></li>
 <li><strong>Get annual professional inspections.</strong> A <a href="/blog/how-to-check-florida-roofing-license" class="text-primary hover:underline">licensed roofer</a> can spot problems invisible from the ground: cracked pipe boots, deteriorating flashing sealant, lifted shingle edges, and early granule loss patterns. Catching a $200 repair early prevents a $2,000 problem later. Schedule inspections before hurricane season each year</li>
-<li><strong>Invest in quality installation.</strong> The best shingles will fail prematurely if installed by an inexperienced crew. Correct nail placement, proper starter strips, adequate <a href="/blog/roof-underlayment-types-florida" class="text-primary hover:underline">underlayment</a> overlap, and precise <a href="/blog/roof-flashing-types-purposes" class="text-primary hover:underline">flashing</a> work are the foundation of a long-lasting roof. Choosing a <a href="/blog/how-to-choose-roofing-contractor-jacksonville" class="text-primary hover:underline">qualified contractor</a> is not where you want to save money</li>
+<li><strong>Invest in quality installation.</strong> The best shingles will fail prematurely if installed by an inexperienced crew. Correct nail placement, proper starter strips, adequate <a href="/blog/roof-underlayment-types-florida" class="text-primary hover:underline">underlayment</a> overlap, and precise <a href="/blog/roof-flashing-types-purposes" class="text-primary hover:underline">flashing</a> work are the foundation of a long-lasting roof. Choosing a <a href="/blog/best-roofing-companies-jacksonville-fl" class="text-primary hover:underline">qualified contractor</a> is not where you want to save money</li>
 </ol>
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
@@ -3971,7 +3903,7 @@ export const blogPosts: BlogPost[] = [
     slug: "best-roofing-materials-florida",
     title: "Best Roofing Materials for Florida Homes - Complete Comparison",
     metaTitle: "Best Roofing Materials for Florida Homes Compared in 2026",
-    excerpt: "Compare the best roofing materials for Florida: asphalt shingles, metal, tile, and flat roofing. Learn costs, lifespans, and which is right for your Jacksonville home.",
+    excerpt: "Compare the best roofing materials for Florida - asphalt shingles, metal, tile, and flat roofing. Learn costs, lifespans, and which is right for your Jacksonville home.",
     category: "Roofing Guide",
     date: "2026-01-30",
     publishDate: "2026-01-30",
@@ -4215,7 +4147,7 @@ export const blogPosts: BlogPost[] = [
 <ul class="space-y-2">
 <li><a href="/blog/roof-replacement-cost-jacksonville-fl" class="text-primary hover:underline font-medium">Roof Replacement Cost in Jacksonville FL</a> - <span class="text-gray-500 text-sm">2026 pricing by material and home size</span></li>
 <li><a href="/blog/how-long-does-roof-last-florida" class="text-primary hover:underline font-medium">How Long Does a Roof Last in Florida?</a> - <span class="text-gray-500 text-sm">Complete lifespan guide by material</span></li>
-<li><a href="/blog/how-to-choose-roofing-contractor-jacksonville" class="text-primary hover:underline font-medium">How to Choose a Roofing Contractor</a> - <span class="text-gray-500 text-sm">Find quality contractors in Jacksonville</span></li>
+<li><a href="/blog/best-roofing-companies-jacksonville-fl" class="text-primary hover:underline font-medium">How to Choose a Roofing Contractor</a> - <span class="text-gray-500 text-sm">Find quality contractors in Jacksonville</span></li>
 <li><a href="/blog/roofing-financing-options-jacksonville" class="text-primary hover:underline font-medium">Roofing Financing Options</a> - <span class="text-gray-500 text-sm">How paying over time works</span></li>
 </ul>
 </div>
@@ -4272,7 +4204,7 @@ export const blogPosts: BlogPost[] = [
 
 <p class="text-gray-600 mb-6">The only situations where 3-tab might make sense are rental properties, homes you plan to sell soon, or extremely tight budgets where the upfront cost difference is prohibitive.</p>
 
-<h2 id="what-is-difference" class="text-2xl font-bold text-secondary mt-10 mb-4">Architectural Shingles vs 3-Tab: What Is the Difference?</h2>
+<h2 id="what-is-difference" class="text-2xl font-bold text-secondary mt-10 mb-4">Architectural Shingles vs 3-Tab - What Is the Difference?</h2>
 
 <p class="text-gray-600 mb-4">Jacksonville homes are covered by several types of roofing shingles, but two shingle types make up nearly every re-roof we quote: 3-tab and architectural (also called dimensional or laminated) shingles.</p>
 
@@ -4366,9 +4298,9 @@ export const blogPosts: BlogPost[] = [
 
 <p class="text-gray-600 mb-6">Architectural shingles actually cost <strong>less per year</strong> despite higher upfront cost. Plus, you avoid the hassle and expense of replacing your roof sooner.</p>
 
-<h2 id="which-to-choose" class="text-2xl font-bold text-secondary mt-10 mb-4">3-Tab Shingles vs Architectural: Which Shingle Type Should You Choose?</h2>
+<h2 id="which-to-choose" class="text-2xl font-bold text-secondary mt-10 mb-4">3-Tab Shingles vs Architectural - Which Shingle Type Should You Choose?</h2>
 
-<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Choose Architectural Shingles If:</h3>
+<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Choose Architectural Shingles If</h3>
 
 <ul class="list-disc pl-6 mb-6 text-gray-600 space-y-2">
 <li>You plan to stay in your home 5+ years</li>
@@ -4378,7 +4310,7 @@ export const blogPosts: BlogPost[] = [
 <li>You're looking for best long-term value</li>
 </ul>
 
-<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Consider 3-Tab Shingles If:</h3>
+<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Consider 3-Tab Shingles If</h3>
 
 <ul class="list-disc pl-6 mb-6 text-gray-600 space-y-2">
 <li>Budget is extremely tight</li>
@@ -4409,7 +4341,7 @@ export const blogPosts: BlogPost[] = [
 </ul>
 </div>
 <div class="bg-gray-100 rounded-lg p-6 my-8">
-<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways: Architectural vs 3-Tab Shingles</h2>
+<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways - Architectural vs 3-Tab Shingles</h2>
 <ul class="text-gray-700 space-y-2">
 <li>• <strong>Architectural shingles last 5-7 years longer</strong> in Florida (15-20 vs 12-15 years)</li>
 <li>• <strong>Wind ratings favor architectural</strong>: 130 mph vs 60-70 mph for 3-tab</li>
@@ -4602,9 +4534,9 @@ export const blogPosts: BlogPost[] = [
 
 <p class="text-gray-600 mb-6">As your shingle roof ages past 10-15 years, Florida insurers may require inspection, limit coverage, or drop your policy entirely. This is less common with metal roofs due to their longer lifespan and better track record in storms.</p>
 
-<h2 id="which-to-choose" class="text-2xl font-bold text-secondary mt-10 mb-4">Which Should You Choose: Metal or Shingles?</h2>
+<h2 id="which-to-choose" class="text-2xl font-bold text-secondary mt-10 mb-4">Which Should You Choose - Metal or Shingles?</h2>
 
-<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Choose Metal Roofing If:</h3>
+<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Choose Metal Roofing If</h3>
 
 <ul class="list-disc pl-6 mb-6 text-gray-600 space-y-2">
 <li>You plan to stay in your home 15+ years</li>
@@ -4616,7 +4548,7 @@ export const blogPosts: BlogPost[] = [
 <li>You can afford the higher upfront investment</li>
 </ul>
 
-<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Choose Asphalt Shingles If:</h3>
+<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Choose Asphalt Shingles If</h3>
 
 <ul class="list-disc pl-6 mb-6 text-gray-600 space-y-2">
 <li>Budget is your primary constraint</li>
@@ -4648,7 +4580,7 @@ export const blogPosts: BlogPost[] = [
 </ul>
 </div>
 <div class="bg-gray-100 rounded-lg p-6 my-8">
-<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways: Metal Roof vs Shingles in Florida</h2>
+<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways - Metal Roof vs Shingles in Florida</h2>
 <ul class="text-gray-700 space-y-2">
 <li>• <strong>Metal costs 2-3x more upfront</strong> but lasts 3x longer (40-60 vs 15-20 years)</li>
 <li>• <strong>Cost per year is actually lower</strong> for metal when you stay long enough</li>
@@ -4871,7 +4803,7 @@ export const blogPosts: BlogPost[] = [
 <li>Decking repairs or upgrade to a sealed roof deck</li>
 </ul>
 
-<p class="text-gray-600 mb-6">For a full cost comparison with shingles and other materials, see our <a href="/blog/roof-replacement-cost-guide-jacksonville" class="text-primary hover:underline">2026 Jacksonville roof replacement cost guide</a> and <a href="/blog/metal-roof-vs-shingles-florida" class="text-primary hover:underline">metal roof vs shingles comparison</a>.</p>
+<p class="text-gray-600 mb-6">For a full cost comparison with shingles and other materials, see our <a href="/blog/roof-replacement-cost-jacksonville-fl" class="text-primary hover:underline">2026 Jacksonville roof replacement cost guide</a> and <a href="/blog/metal-roof-vs-shingles-florida" class="text-primary hover:underline">metal roof vs shingles comparison</a>.</p>
 
 <h2 id="installation" class="text-2xl font-bold text-secondary mt-10 mb-4">How a Standing Seam Metal Roof Is Installed</h2>
 
@@ -4919,7 +4851,7 @@ export const blogPosts: BlogPost[] = [
 
 <h2 id="best-for" class="text-2xl font-bold text-secondary mt-10 mb-4">Who Should Choose Standing Seam (and Who Shouldn't)</h2>
 
-<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Standing Seam Is the Right Call For:</h3>
+<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Standing Seam Is the Right Call For</h3>
 
 <ul class="list-disc pl-6 mb-6 text-gray-600 space-y-2">
 <li><strong>Long-term homeowners</strong>, 15+ years planned in the home</li>
@@ -4930,7 +4862,7 @@ export const blogPosts: BlogPost[] = [
 <li><strong>"Set and forget" priorities</strong>, you don't want to think about your roof again</li>
 </ul>
 
-<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Standing Seam Is the Wrong Call For:</h3>
+<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Standing Seam Is the Wrong Call For</h3>
 
 <ul class="list-disc pl-6 mb-6 text-gray-600 space-y-2">
 <li><strong>Selling within 5-7 years</strong>, you won't recoup the premium in resale</li>
@@ -5008,7 +4940,7 @@ export const blogPosts: BlogPost[] = [
 
 <h2 id="tile-lifespan" class="text-2xl font-bold text-secondary mt-10 mb-4">Understanding Tile vs Underlayment Lifespan</h2>
 
-<h3 class="text-lg font-bold text-secondary mt-6 mb-3">The Tiles: 50-100+ Years</h3>
+<h3 class="text-lg font-bold text-secondary mt-6 mb-3">The Tiles - 50-100+ Years</h3>
 
 <p class="text-gray-600 mb-4">Clay tiles are essentially baked earth, ceramic that doesn't rot, rust, or degrade from UV radiation. With proper installation:</p>
 
@@ -5019,7 +4951,7 @@ export const blogPosts: BlogPost[] = [
 <li>Only major concern is physical breakage from impact</li>
 </ul>
 
-<h3 class="text-lg font-bold text-secondary mt-6 mb-3">The Underlayment: 20-25 Years</h3>
+<h3 class="text-lg font-bold text-secondary mt-6 mb-3">The Underlayment - 20-25 Years</h3>
 
 <p class="text-gray-600 mb-4">Here's what most homeowners don't realize when buying a tile roof: the underlayment beneath the tiles is what actually waterproofs your home, and it has a much shorter lifespan.</p>
 
@@ -5031,7 +4963,7 @@ export const blogPosts: BlogPost[] = [
 
 <p class="text-gray-600 mb-6">When the underlayment fails, water enters despite the tiles being in perfect condition. This means a tile roof doesn't truly last 100 years without intervention, it needs underlayment replacement every 20-25 years.</p>
 
-<h3 class="text-lg font-bold text-secondary mt-6 mb-3">The Hidden Cost: Underlayment Replacement</h3>
+<h3 class="text-lg font-bold text-secondary mt-6 mb-3">The Hidden Cost - Underlayment Replacement</h3>
 
 <p class="text-gray-600 mb-4">Replacing underlayment on a tile roof is labor-intensive because you must:</p>
 
@@ -5185,7 +5117,7 @@ export const blogPosts: BlogPost[] = [
 </ul>
 </div>
 <div class="bg-gray-100 rounded-lg p-6 my-8">
-<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways: Clay Tile Roof Lifespan in Florida</h2>
+<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways - Clay Tile Roof Lifespan in Florida</h2>
 <ul class="text-gray-700 space-y-2">
 <li>• <strong>Tiles last 50-100+ years</strong>, but the system needs underlayment replacement every 20-25 years</li>
 <li>• <strong>Budget $8,000-$15,000</strong> for underlayment replacement around year 20-25</li>
@@ -5349,7 +5281,7 @@ export const blogPosts: BlogPost[] = [
 <li><strong>Tile Repairs:</strong> $200-$500 per repair visit</li>
 </ul>
 
-<h2 id="vs-clay" class="text-2xl font-bold text-secondary mt-10 mb-4">Concrete Tile vs Clay Tile: Which Is Better for Florida?</h2>
+<h2 id="vs-clay" class="text-2xl font-bold text-secondary mt-10 mb-4">Concrete Tile vs Clay Tile - Which Is Better for Florida?</h2>
 
 <div class="overflow-x-auto mb-6">
 <table class="w-full text-sm text-gray-600 border border-gray-200">
@@ -5414,7 +5346,7 @@ export const blogPosts: BlogPost[] = [
 </ul>
 </div>
 <div class="bg-gray-100 rounded-lg p-6 my-8">
-<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways: Concrete Tile Roofing in Florida</h2>
+<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways - Concrete Tile Roofing in Florida</h2>
 <ul class="text-gray-700 space-y-2">
 <li>• <strong>Cost savings:</strong> 30-40% less than clay tile for similar aesthetic</li>
 <li>• <strong>Lifespan:</strong> 40-50 years for tiles, 20-25 years for underlayment</li>
@@ -5474,7 +5406,7 @@ export const blogPosts: BlogPost[] = [
 
 <p class="text-gray-600 mb-6">However, the "best" option depends on your specific situation, building type, budget, existing roof structure, and priorities. Apartment buildings frequently use these flat systems, so if you manage one of those properties, our guide to <a href="/blog/multi-family-roofing-florida" class="text-primary hover:underline">multi-family roofing</a> covers the added scheduling and tenant factors. Here's a detailed look at each option.</p>
 
-<h2 id="tpo" class="text-2xl font-bold text-secondary mt-10 mb-4">TPO Roofing: Best for Florida Heat</h2>
+<h2 id="tpo" class="text-2xl font-bold text-secondary mt-10 mb-4">TPO Roofing - Best for Florida Heat</h2>
 
 <h3 class="text-lg font-bold text-secondary mt-6 mb-3">What Is TPO?</h3>
 
@@ -5512,7 +5444,7 @@ export const blogPosts: BlogPost[] = [
 <a href="/contact" class="inline-flex items-center justify-center border-2 border-primary text-primary font-bold py-3 px-6 rounded-lg hover:bg-primary/5 transition text-sm">Schedule Free Inspection</a>
 </div>
 </div>
-<h2 id="epdm" class="text-2xl font-bold text-secondary mt-10 mb-4">EPDM Roofing: Budget-Friendly Option</h2>
+<h2 id="epdm" class="text-2xl font-bold text-secondary mt-10 mb-4">EPDM Roofing - Budget-Friendly Option</h2>
 
 <h3 class="text-lg font-bold text-secondary mt-6 mb-3">What Is EPDM?</h3>
 
@@ -5541,7 +5473,7 @@ export const blogPosts: BlogPost[] = [
 
 <p class="text-gray-600 mb-6">EPDM costs $5-$8 per square foot installed. It's less expensive than TPO upfront, but higher cooling costs may offset savings in Florida's climate.</p>
 
-<h2 id="modified-bitumen" class="text-2xl font-bold text-secondary mt-10 mb-4">Modified Bitumen: Versatile and Repairable</h2>
+<h2 id="modified-bitumen" class="text-2xl font-bold text-secondary mt-10 mb-4">Modified Bitumen - Versatile and Repairable</h2>
 
 <h3 class="text-lg font-bold text-secondary mt-6 mb-3">What Is Modified Bitumen?</h3>
 
@@ -5570,7 +5502,7 @@ export const blogPosts: BlogPost[] = [
 
 <p class="text-gray-600 mb-6">Modified bitumen costs $5-$9 per square foot installed, depending on the number of plies and installation method.</p>
 
-<h2 id="built-up" class="text-2xl font-bold text-secondary mt-10 mb-4">Built-Up Roofing (BUR): Traditional Heavy-Duty Option</h2>
+<h2 id="built-up" class="text-2xl font-bold text-secondary mt-10 mb-4">Built-Up Roofing (BUR) - Traditional Heavy-Duty Option</h2>
 
 <h3 class="text-lg font-bold text-secondary mt-6 mb-3">What Is Built-Up Roofing?</h3>
 
@@ -5600,7 +5532,7 @@ export const blogPosts: BlogPost[] = [
 
 <p class="text-gray-600 mb-6">Built-up roofing costs $7-$12 per square foot installed, typically the most expensive flat roof option.</p>
 
-<h2 id="comparison" class="text-2xl font-bold text-secondary mt-10 mb-4">Flat Roof Materials: Side-By-Side Comparison</h2>
+<h2 id="comparison" class="text-2xl font-bold text-secondary mt-10 mb-4">Flat Roof Materials - Side-By-Side Comparison</h2>
 
 <div class="overflow-x-auto mb-6">
 <table class="w-full text-sm text-gray-600 border border-gray-200">
@@ -5648,7 +5580,7 @@ export const blogPosts: BlogPost[] = [
 
 <h2 id="which-to-choose" class="text-2xl font-bold text-secondary mt-10 mb-4">Which Flat Roof Should You Choose?</h2>
 
-<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Choose TPO If:</h3>
+<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Choose TPO If</h3>
 
 <ul class="list-disc pl-6 mb-6 text-gray-600 space-y-2">
 <li>Energy efficiency is a priority (it is in Florida!)</li>
@@ -5657,7 +5589,7 @@ export const blogPosts: BlogPost[] = [
 <li>You want modern, welded seam technology</li>
 </ul>
 
-<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Choose EPDM If:</h3>
+<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Choose EPDM If</h3>
 
 <ul class="list-disc pl-6 mb-6 text-gray-600 space-y-2">
 <li>The roof is heavily shaded (trees, adjacent buildings)</li>
@@ -5665,7 +5597,7 @@ export const blogPosts: BlogPost[] = [
 <li>You're reroofing an existing EPDM roof</li>
 </ul>
 
-<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Choose Modified Bitumen If:</h3>
+<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Choose Modified Bitumen If</h3>
 
 <ul class="list-disc pl-6 mb-6 text-gray-600 space-y-2">
 <li>The roof has many penetrations (pipes, units, curbs)</li>
@@ -5673,7 +5605,7 @@ export const blogPosts: BlogPost[] = [
 <li>You want easy future repairs with common materials</li>
 </ul>
 
-<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Choose BUR If:</h3>
+<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Choose BUR If</h3>
 
 <ul class="list-disc pl-6 mb-6 text-gray-600 space-y-2">
 <li>Maximum durability is essential</li>
@@ -5703,7 +5635,7 @@ export const blogPosts: BlogPost[] = [
 </ul>
 </div>
 <div class="bg-gray-100 rounded-lg p-6 my-8">
-<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways: Flat Roof Options for Florida</h2>
+<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways - Flat Roof Options for Florida</h2>
 <ul class="text-gray-700 space-y-2">
 <li>• <strong>TPO is the best overall choice</strong> for Florida's sunny, hot climate</li>
 <li>• <strong>Energy efficiency matters:</strong> White TPO can significantly reduce cooling costs</li>
@@ -5794,7 +5726,7 @@ export const blogPosts: BlogPost[] = [
 <a href="/contact" class="inline-flex items-center justify-center border-2 border-primary text-primary font-bold py-3 px-6 rounded-lg hover:bg-primary/5 transition text-sm">Schedule Free Inspection</a>
 </div>
 </div>
-<h2 id="energy" class="text-2xl font-bold text-secondary mt-10 mb-4">Energy Efficiency: Why It Matters in Florida</h2>
+<h2 id="energy" class="text-2xl font-bold text-secondary mt-10 mb-4">Energy Efficiency - Why It Matters in Florida</h2>
 
 <p class="text-gray-600 mb-4">This is where TPO dramatically outperforms standard EPDM:</p>
 
@@ -5858,7 +5790,7 @@ export const blogPosts: BlogPost[] = [
 <li><strong>EPDM:</strong> Good UV resistance; black color doesn't show degradation as visibly</li>
 </ul>
 
-<h2 id="cost" class="text-2xl font-bold text-secondary mt-10 mb-4">Cost Comparison: TPO vs EPDM</h2>
+<h2 id="cost" class="text-2xl font-bold text-secondary mt-10 mb-4">Cost Comparison - TPO vs EPDM</h2>
 
 <h3 class="text-lg font-bold text-secondary mt-6 mb-3">Upfront Installation Cost</h3>
 
@@ -5883,7 +5815,7 @@ export const blogPosts: BlogPost[] = [
 
 <h2 id="when-choose" class="text-2xl font-bold text-secondary mt-10 mb-4">When to Choose Each Option</h2>
 
-<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Choose TPO When:</h3>
+<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Choose TPO When</h3>
 
 <ul class="list-disc pl-6 mb-6 text-gray-600 space-y-2">
 <li>The roof is exposed to full sun (most situations)</li>
@@ -5893,7 +5825,7 @@ export const blogPosts: BlogPost[] = [
 <li>The building will be held long-term</li>
 </ul>
 
-<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Choose EPDM When:</h3>
+<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Choose EPDM When</h3>
 
 <ul class="list-disc pl-6 mb-6 text-gray-600 space-y-2">
 <li>The roof is heavily shaded by trees or adjacent buildings</li>
@@ -5924,7 +5856,7 @@ export const blogPosts: BlogPost[] = [
 </ul>
 </div>
 <div class="bg-gray-100 rounded-lg p-6 my-8">
-<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways: TPO vs EPDM in Florida</h2>
+<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways - TPO vs EPDM in Florida</h2>
 <ul class="text-gray-700 space-y-2">
 <li>• <strong>TPO wins on energy efficiency:</strong> Reflects 80%+ heat vs EPDM absorbs 90%+</li>
 <li>• <strong>TPO seams are more reliable:</strong> Heat-welded vs glued</li>
@@ -5946,7 +5878,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "roof-maintenance-tips-florida-homeowners",
-    title: "Florida Roof Maintenance: Essential Tips to Extend Your Roof's Life",
+    title: "Florida Roof Maintenance - Essential Tips to Extend Your Roof's Life",
     metaTitle: "Florida Roof Maintenance Tips to Extend Your Roof Lifespan",
     excerpt: "Simple roof maintenance can add 5-10 years to your Florida roof's life. Learn the seasonal inspection checklist, when to call a pro, and the biggest maintenance mistakes Jacksonville homeowners make.",
     category: "Maintenance",
@@ -6149,7 +6081,7 @@ export const blogPosts: BlogPost[] = [
 </ul>
 </div>
 <div class="bg-gray-100 rounded-lg p-6 my-8">
-<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways: Florida Roof Maintenance</h2>
+<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways - Florida Roof Maintenance</h2>
 <ul class="text-gray-700 space-y-2">
 <li>• <strong>Inspect twice yearly:</strong> Before (May) and after (November) hurricane season</li>
 <li>• <strong>Always inspect after major storms</strong> and document damage immediately</li>
@@ -6172,7 +6104,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "hurricane-roof-damage-signs-florida",
-    title: "Signs of Hurricane Roof Damage: What Jacksonville Homeowners Must Check",
+    title: "Signs of Hurricane Roof Damage - What Jacksonville Homeowners Must Check",
     metaTitle: "Hurricane Roof Damage Signs to Check After a Florida Storm",
     excerpt: "After a hurricane, check for missing shingles, lifted edges, granule loss, and water stains in your attic. Learn the 10 signs of storm damage and when to file an insurance claim in Jacksonville.",
     category: "Storm Damage",
@@ -6381,7 +6313,7 @@ export const blogPosts: BlogPost[] = [
 </ul>
 </div>
 <div class="bg-gray-100 rounded-lg p-6 my-8">
-<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways: Hurricane Roof Damage</h2>
+<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways - Hurricane Roof Damage</h2>
 <ul class="text-gray-700 space-y-2">
 <li>• <strong>Check your roof within 24-48 hours</strong> after a hurricane passes safely</li>
 <li>• <strong>Look for:</strong> Missing shingles, lifted edges, creasing, granule loss, flashing damage</li>
@@ -6551,7 +6483,7 @@ export const blogPosts: BlogPost[] = [
 
 <h2 id="repair-vs-replace" class="text-2xl font-bold text-secondary mt-10 mb-4">When to Repair vs Replace Your Roof</h2>
 
-<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Consider Repair When:</h3>
+<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Consider Repair When</h3>
 
 <ul class="list-disc pl-6 mb-6 text-gray-600 space-y-2">
 <li>Roof is less than 10 years old</li>
@@ -6561,7 +6493,7 @@ export const blogPosts: BlogPost[] = [
 <li>Insurance covers the specific damage</li>
 </ul>
 
-<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Consider Replacement When:</h3>
+<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Consider Replacement When</h3>
 
 <ul class="list-disc pl-6 mb-6 text-gray-600 space-y-2">
 <li>Roof is over 15 years old (shingles in Florida)</li>
@@ -6589,12 +6521,12 @@ export const blogPosts: BlogPost[] = [
 <p class="font-bold text-secondary mb-3">You Might Also Read</p>
 <ul class="space-y-2">
 <li><a href="/blog/signs-you-need-new-roof-florida" class="text-primary hover:underline font-medium">Signs You Need a New Roof</a> - <span class="text-gray-500 text-sm">Visual guide to spotting problems</span></li>
-<li><a href="/blog/how-to-choose-roofing-contractor-jacksonville" class="text-primary hover:underline font-medium">How to Choose a Roofing Contractor</a> - <span class="text-gray-500 text-sm">Avoid scams, find quality</span></li>
+<li><a href="/blog/best-roofing-companies-jacksonville-fl" class="text-primary hover:underline font-medium">How to Choose a Roofing Contractor</a> - <span class="text-gray-500 text-sm">Avoid scams, find quality</span></li>
 <li><a href="/blog/roof-replacement-cost-jacksonville-fl" class="text-primary hover:underline font-medium">Roof Replacement Cost Jacksonville</a> - <span class="text-gray-500 text-sm">2026 pricing guide</span></li>
 </ul>
 </div>
 <div class="bg-gray-100 rounded-lg p-6 my-8">
-<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways: Signs You Need a New Roof</h2>
+<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways - Signs You Need a New Roof</h2>
 <ul class="text-gray-700 space-y-2">
 <li>• <strong>Age is the biggest factor:</strong> Florida shingle roofs typically need replacement at 15-20 years</li>
 <li>• <strong>Water damage is urgent:</strong> Multiple leaks indicate system-wide failure</li>
@@ -6616,7 +6548,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "roof-inspection-what-to-expect-florida",
-    title: "Roof Inspection Guide: What to Expect and How to Prepare",
+    title: "Roof Inspection Guide - What to Expect and How to Prepare",
     metaTitle: "Roof Inspection Guide for Florida Homeowners",
     excerpt: "A professional roof inspection takes 45-90 minutes and covers shingles, flashing, gutters, ventilation, and attic. Learn what inspectors check, how to prepare, and what inspection reports mean.",
     category: "Homeowner Tips",
@@ -6663,7 +6595,7 @@ export const blogPosts: BlogPost[] = [
 
 <h2 id="when-need" class="text-2xl font-bold text-secondary mt-10 mb-4">When Do You Need a Roof Inspection?</h2>
 
-<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Schedule an Inspection:</h3>
+<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Schedule an Inspection</h3>
 
 <ul class="list-disc pl-6 mb-6 text-gray-600 space-y-2">
 <li><strong>Annually:</strong> Once per year, ideally in spring before hurricane season</li>
@@ -6791,12 +6723,12 @@ export const blogPosts: BlogPost[] = [
 <p class="font-bold text-secondary mb-3">You Might Also Read</p>
 <ul class="space-y-2">
 <li><a href="/blog/signs-you-need-new-roof-florida" class="text-primary hover:underline font-medium">Signs You Need a New Roof</a> - <span class="text-gray-500 text-sm">Visual guide to spotting problems</span></li>
-<li><a href="/blog/how-to-choose-roofing-contractor-jacksonville" class="text-primary hover:underline font-medium">How to Choose a Roofing Contractor</a> - <span class="text-gray-500 text-sm">Avoid scams, find quality</span></li>
+<li><a href="/blog/best-roofing-companies-jacksonville-fl" class="text-primary hover:underline font-medium">How to Choose a Roofing Contractor</a> - <span class="text-gray-500 text-sm">Avoid scams, find quality</span></li>
 <li><a href="/blog/roof-replacement-cost-jacksonville-fl" class="text-primary hover:underline font-medium">Roof Replacement Cost Jacksonville</a> - <span class="text-gray-500 text-sm">2026 pricing guide</span></li>
 </ul>
 </div>
 <div class="bg-gray-100 rounded-lg p-6 my-8">
-<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways: Roof Inspections</h2>
+<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways - Roof Inspections</h2>
 <ul class="text-gray-700 space-y-2">
 <li>• <strong>Schedule annually</strong> plus after major storms in Florida</li>
 <li>• <strong>Inspections take 45-90 minutes</strong> and include roof surface and attic</li>
@@ -6817,245 +6749,13 @@ export const blogPosts: BlogPost[] = [
     ]
   },
   {
-    slug: "how-to-choose-roofing-contractor-jacksonville",
-    title: "How to Choose a Roofing Contractor in Jacksonville: Complete Guide",
-    metaTitle: "How to Choose a Roofing Contractor in Jacksonville FL",
-    excerpt: "Choose a Jacksonville roofing contractor by verifying their Florida license (CCC or RC), checking insurance, reading reviews, and getting detailed written estimates. Avoid storm chasers and pressure tactics.",
-    category: "Homeowner Tips",
-    date: "2026-03-07",
-    publishDate: "2026-03-07",
-    readTime: "5 min read",
-    author: "Gimo's Roofing Team",
-    image: "/images/best-roofing-contractor-near-me.webp",
-    imageAlt: "Gimo's Roofing contractor meeting with Jacksonville homeowner",
-    tableOfContents: [
-      { id: "quick-checklist", title: "Quick Selection Checklist" },
-      { id: "verify-license", title: "Verify License and Insurance" },
-      { id: "check-reputation", title: "Check Reputation" },
-      { id: "get-estimates", title: "Get Written Estimates" },
-      { id: "red-flags", title: "Red Flags to Avoid" },
-      { id: "questions-ask", title: "Questions to Ask" },
-      { id: "key-takeaways", title: "Key Takeaways" }
-    ],
-    content: `<p class="text-lg font-semibold text-secondary mb-6">To choose a good roofing contractor in Jacksonville: verify their Florida roofing license (CCC or RC) at myfloridalicense.com, confirm active insurance (liability and workers' comp), check Google reviews and BBB rating, get 3+ written estimates with detailed scope, and verify they pull permits. Avoid contractors who demand large upfront deposits, pressure immediate decisions, or can't provide local references.</p>
-
-<div class="bg-primary/10 border-l-4 border-primary p-6 my-8">
-<p class="font-bold text-secondary mb-2">Roofing Contractor Selection Checklist</p>
-<ul class="text-sm space-y-1">
-<li>☐ Florida roofing license (CCC or RC) - verify at myfloridalicense.com</li>
-<li>☐ Current liability insurance ($1M+ recommended)</li>
-<li>☐ Workers' compensation insurance or valid exemption</li>
-<li>☐ Positive reviews on Google, BBB (check for patterns)</li>
-<li>☐ Local physical address (not just PO box)</li>
-<li>☐ Written detailed estimate with materials specified</li>
-<li>☐ Pulls permits and schedules inspections</li>
-<li>☐ Manufacturer certifications (preferred)</li>
-</ul>
-</div>
-
-<h2 id="quick-checklist" class="text-2xl font-bold text-secondary mt-10 mb-4">What Makes a Good Roofing Contractor?</h2>
-
-<p class="text-gray-600 mb-4">A quality roofing contractor should have:</p>
-
-<ul class="list-disc pl-6 mb-6 text-gray-600 space-y-2">
-<li><strong>Proper Licensing:</strong> Florida-specific roofing license (not just general contractor)</li>
-<li><strong>Insurance Coverage:</strong> Protects you if something goes wrong</li>
-<li><strong>Proven Track Record:</strong> Years in business with verifiable local work</li>
-<li><strong>Clear Communication:</strong> Responsive, explains work clearly, answers questions</li>
-<li><strong>Professional Process:</strong> Written estimates, contracts, permits, clean job sites</li>
-<li><strong>Fair Pricing:</strong> Competitive but not suspiciously low</li>
-</ul>
-
-<h2 id="verify-license" class="text-2xl font-bold text-secondary mt-10 mb-4">Step 1: Verify License and Insurance</h2>
-
-<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Check the Florida License</h3>
-
-<p class="text-gray-600 mb-4">Every Florida roofing contractor must hold one of these licenses:</p>
-
-<ul class="list-disc pl-6 mb-6 text-gray-600 space-y-2">
-<li><strong>CCC (Certified Roofing Contractor):</strong> State-certified, can work anywhere in Florida</li>
-<li><strong>RC (Registered Roofing Contractor):</strong> Registered for specific counties</li>
-</ul>
-
-<p class="text-gray-600 mb-4">To verify:</p>
-
-<ol class="list-decimal pl-6 mb-6 text-gray-600 space-y-2">
-<li>Ask for their license number</li>
-<li>Go to myfloridalicense.com</li>
-<li>Enter the license number or business name</li>
-<li>Verify status is "Current, Active"</li>
-<li>Confirm business name matches</li>
-</ol>
-
-<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Verify Insurance</h3>
-
-<p class="text-gray-600 mb-4">Request and verify:</p>
-
-<ul class="list-disc pl-6 mb-6 text-gray-600 space-y-2">
-<li><strong>General Liability:</strong> $1 million minimum recommended (covers property damage)</li>
-<li><strong>Workers' Compensation:</strong> Covers injuries to workers on your property</li>
-</ul>
-
-<p class="text-gray-600 mb-6">Don't just look at certificates, call the insurance company to verify policies are current. Contractors sometimes let policies lapse.</p>
-
-<div class="bg-red-50 border-l-4 border-red-500 p-6 my-8">
-<p class="text-red-700 font-semibold mb-2">Why This Matters</p>
-<p class="text-red-600">If an unlicensed or uninsured contractor damages your property or a worker gets injured, YOU may be liable. Your homeowner's insurance may deny claims for work done by unlicensed contractors.</p>
-</div>
-
-
-<div class="bg-primary/5 border border-primary/20 rounded-xl p-6 my-8">
-<p class="font-bold text-secondary mb-2">Need Professional Help?</p>
-<p class="text-gray-600 mb-4">Gimo's Roofing offers free inspections and estimates throughout Jacksonville and Northeast Florida.</p>
-<div class="flex flex-col sm:flex-row gap-3">
-<a href="tel:+19046065313" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Call (904) 606-5313</a>
-<a href="/contact" class="inline-flex items-center justify-center border-2 border-primary text-primary font-bold py-3 px-6 rounded-lg hover:bg-primary/5 transition text-sm">Schedule Free Inspection</a>
-</div>
-</div>
-<h2 id="check-reputation" class="text-2xl font-bold text-secondary mt-10 mb-4">Step 2: Check Reputation and References</h2>
-
-<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Online Reviews</h3>
-
-<ul class="list-disc pl-6 mb-6 text-gray-600 space-y-2">
-<li><strong>Google Reviews:</strong> Look for 4+ stars with 50+ reviews</li>
-<li><strong>BBB Rating:</strong> Check for complaints and how they were resolved</li>
-<li><strong>Facebook/Yelp:</strong> Additional review sources</li>
-</ul>
-
-<p class="text-gray-600 mb-4">When reading reviews, look for patterns:</p>
-
-<ul class="list-disc pl-6 mb-6 text-gray-600 space-y-2">
-<li>Multiple complaints about the same issue (communication, cleanup, etc.)</li>
-<li>How the company responds to negative reviews</li>
-<li>Recent reviews (not just old ones)</li>
-</ul>
-
-<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Local References</h3>
-
-<p class="text-gray-600 mb-6">Ask for 3-5 recent local references and actually call them. Ask about timeline, communication, cleanup, and whether they'd hire the company again.</p>
-
-<h2 id="get-estimates" class="text-2xl font-bold text-secondary mt-10 mb-4">Step 3: Get Detailed Written Estimates</h2>
-
-<p class="text-gray-600 mb-4">Get at least 3 estimates and make sure each includes:</p>
-
-<ul class="list-disc pl-6 mb-6 text-gray-600 space-y-2">
-<li><strong>Scope of Work:</strong> Exactly what's being done (tear-off, decking, materials)</li>
-<li><strong>Materials Specified:</strong> Brand, model, warranty class of shingles/materials</li>
-<li><strong>Timeline:</strong> Start date, expected completion, weather contingency</li>
-<li><strong>Total Price:</strong> Broken down by labor and materials</li>
-<li><strong>Payment Terms:</strong> Deposit, progress payments, final payment</li>
-<li><strong>Warranty Information:</strong> Manufacturer warranty + workmanship warranty</li>
-<li><strong>Permit Information:</strong> Who pulls permits, what inspections included</li>
-</ul>
-
-<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Comparing Estimates</h3>
-
-<p class="text-gray-600 mb-6">The lowest price isn't always best. Compare apples-to-apples: same materials, same scope. A significantly lower bid may mean cutting corners on materials, labor, or skipping permits.</p>
-
-<h2 id="red-flags" class="text-2xl font-bold text-secondary mt-10 mb-4">Red Flags: Contractors to Avoid</h2>
-
-<ul class="list-disc pl-6 mb-6 text-gray-600 space-y-2">
-<li><strong>Door-to-Door After Storms:</strong> "Storm chasers" often do poor work and disappear</li>
-<li><strong>Large Upfront Deposits:</strong> Florida law limits deposits; legitimate contractors don't need 50%+ upfront</li>
-<li><strong>Pressure Tactics:</strong> "Price is only good today" or "Sign now" pressure</li>
-<li><strong>No Physical Address:</strong> Just a phone number or PO box</li>
-<li><strong>Cash Only:</strong> Legitimate businesses accept multiple payment methods</li>
-<li><strong>No Written Contract:</strong> Everything should be in writing</li>
-<li><strong>Won't Pull Permits:</strong> Unpermitted work creates problems</li>
-<li><strong>Out-of-State Plates:</strong> Storm chasers often travel from other states</li>
-<li><strong>Suspiciously Low Bids:</strong> 30%+ below other estimates is a warning sign</li>
-</ul>
-
-<h2 id="questions-ask" class="text-2xl font-bold text-secondary mt-10 mb-4">Questions to Ask Potential Contractors</h2>
-
-<ol class="list-decimal pl-6 mb-6 text-gray-600 space-y-2">
-<li>What is your Florida roofing license number?</li>
-<li>Can I see your certificate of insurance?</li>
-<li>How long have you been in business in Jacksonville?</li>
-<li>Will you pull the permit and schedule inspections?</li>
-<li>Who will be the project manager for my job?</li>
-<li>What materials do you recommend and why?</li>
-<li>What warranty do you offer on workmanship?</li>
-<li>How do you handle unexpected issues (rotten decking, etc.)?</li>
-<li>What's your payment schedule?</li>
-<li>Can you provide local references I can contact?</li>
-</ol>
-
-<p class="text-gray-600 mb-6">At Gimo's Roofing, we're happy to answer all these questions and provide verification of our <a href="/blog/how-to-check-florida-roofing-license" class="text-primary hover:underline">Florida roofing license</a> and insurance. We've been serving Jacksonville for over 15 years, and we offer <a href="/roof-financing-florida" class="text-primary hover:underline">roof financing options</a> to make your project affordable.</p>
-
-
-
-<div class="bg-secondary rounded-xl p-6 my-8 text-center">
-<p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
-<div class="flex flex-col sm:flex-row gap-3 justify-center">
-<a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
-<a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
-</div>
-</div>
-
-<div class="bg-gray-50 border border-gray-200 rounded-xl p-6 my-8">
-<p class="font-bold text-secondary mb-3">You Might Also Read</p>
-<ul class="space-y-2">
-<li><a href="/blog/signs-you-need-new-roof-florida" class="text-primary hover:underline font-medium">Signs You Need a New Roof</a> - <span class="text-gray-500 text-sm">Visual guide to spotting problems</span></li>
-<li><a href="/blog/how-to-choose-roofing-contractor-jacksonville" class="text-primary hover:underline font-medium">How to Choose a Roofing Contractor</a> - <span class="text-gray-500 text-sm">Avoid scams, find quality</span></li>
-<li><a href="/blog/roof-replacement-cost-jacksonville-fl" class="text-primary hover:underline font-medium">Roof Replacement Cost Jacksonville</a> - <span class="text-gray-500 text-sm">2026 pricing guide</span></li>
-</ul>
-</div>
-<div class="bg-gray-100 rounded-lg p-6 my-8">
-<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways: Choosing a Roofing Contractor</h2>
-<ul class="text-gray-700 space-y-2">
-<li>• <strong>Verify license:</strong> Check myfloridalicense.com for active CCC or RC license</li>
-<li>• <strong>Confirm insurance:</strong> Call the insurance company to verify current coverage</li>
-<li>• <strong>Check reviews:</strong> Look for patterns in Google, BBB, and other platforms</li>
-<li>• <strong>Get 3+ estimates:</strong> Written, detailed, with materials specified</li>
-<li>• <strong>Avoid red flags:</strong> Storm chasers, big deposits, pressure, no permits</li>
-<li>• <strong>Ask questions:</strong> Good contractors welcome questions and provide clear answers</li>
-</ul>
-</div>
-
-<h2 class="text-2xl font-bold text-secondary mt-10 mb-4">What Real Customers Say About Gimo's Roofing</h2>
-
-<p class="text-gray-600 mb-6">Don't just take our word for it. Here's what Jacksonville homeowners say about working with us:</p>
-
-<div class="bg-gray-50 rounded-lg p-6 my-4 border-l-4 border-primary">
-<p class="text-gray-700 italic mb-2">"Gimo's roofing company did a fantastic job for me from start to finish. There was a whole crew at my house at 0700 sharp. They completed my roof in one day and it looks great! They paid attention to every detail I requested and when they were finished, they cleaned up like they were never there."</p>
-<p class="font-semibold text-secondary">Mark Jackson, Google Review</p>
-</div>
-
-<div class="bg-gray-50 rounded-lg p-6 my-4 border-l-4 border-primary">
-<p class="text-gray-700 italic mb-2">"Ivan handled this whole experience in a timely manner from the insurance process to getting the roof done with impressive workers. As a Realtor he came highly referred by people in my field. He is a very pleasant person to work with. He is a professional."</p>
-<p class="font-semibold text-secondary">Jennifer Kirby, Google Review</p>
-</div>
-
-<div class="bg-gray-50 rounded-lg p-6 my-4 border-l-4 border-primary">
-<p class="text-gray-700 italic mb-2">"Ivan was very professional, very timely! He came out to give me a quote and addressed all my questions about my roof. Pricing for my roof was exceptional! Started as agreed and finished in one day. I would definitely recommend Gimo's to anyone."</p>
-<p class="font-semibold text-secondary">Barbara Leonard, Google Review</p>
-</div>
-
-<h3 class="text-lg font-bold text-secondary mt-8 mb-4">Visit Us</h3>
-
-<div class="rounded-lg overflow-hidden my-6">
-<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3442.71590544476!2d-81.65529292427262!3d30.359022903597385!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88e44b1e311da61b%3A0xe141a9eec11ad009!2sGimo&#39;s%20Roofing!5e0!3m2!1sen!2s!4v1771230427854!5m2!1sen!2s" width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-</div>
-
-<p class="text-gray-600 mb-6">Looking for a trusted Jacksonville roofing contractor? <a href="/contact" class="text-primary hover:underline">Contact Gimo's Roofing</a> for a free estimate. We're licensed, insured, and happy to provide references. Call <a href="tel:+19046065313" class="text-primary hover:underline">(904) 606-5313</a>.</p>`,
-    faqs: [
-      { question: "How do I find a reputable roofing contractor?", answer: "Verify their Florida roofing license (CCC or RC) at myfloridalicense.com, confirm insurance coverage, check Google reviews and BBB rating, get 3+ written estimates, and ask for local references. Avoid contractors who use pressure tactics or can't provide credentials." },
-      { question: "What should I look for in a roofing estimate?", answer: "A good estimate includes: detailed scope of work, specific materials with brands/models, timeline, total price broken down by labor and materials, payment terms, warranty information, and confirmation that permits will be pulled." },
-      { question: "How much deposit should I pay a roofing contractor?", answer: "Florida law limits contractor deposits to 10% or $1,000 (whichever is less) before work begins, unless specific materials need to be ordered. Legitimate contractors don't require large upfront deposits. Be wary of anyone asking for 50%+ upfront." },
-      { question: "Should a roofer pull permits?", answer: "Yes. In Jacksonville, roofing work requires permits. The contractor should pull the permit and schedule required inspections. Unpermitted work can void warranties, cause insurance issues, and create problems when you sell your home." },
-      { question: "What's the difference between CCC and RC licenses in Florida?", answer: "CCC (Certified Roofing Contractor) is a state-level license allowing work anywhere in Florida. RC (Registered Roofing Contractor) is registered for specific counties only. Both require passing exams and meeting financial requirements. Verify either at myfloridalicense.com." }
-    ]
-  },
-  {
     slug: "roof-replacement-cost-jacksonville-fl",
     title: "Roof Replacement Cost in Jacksonville FL for 2026",
     metaTitle: "Roof Replacement Cost in Jacksonville FL for 2026",
     excerpt: "Roof replacement in Jacksonville costs $7,900-$50,000+ depending on size and materials. Shingles start at $7,900, metal at $15,000, tile at $25,000. Get accurate pricing factors and financing options.",
     category: "Costs",
     date: "2026-03-13",
-    dateModified: "2026-03-20",
+    dateModified: "2026-12-17",
     publishDate: "2026-03-13",
     readTime: "20 min read",
     author: "Gimo's Roofing Team",
@@ -7377,7 +7077,7 @@ export const blogPosts: BlogPost[] = [
 <p class="text-gray-600 mb-6">A roof replacement is a major investment, but there are legitimate ways to reduce cost without sacrificing quality. Here are strategies Jacksonville homeowners use to get the best value.</p>
 
 <ul class="list-disc pl-6 mb-6 text-gray-600 space-y-3">
-<li><strong>Get at least 3 written estimates.</strong> Comparing quotes from multiple <a href="/blog/how-to-choose-roofing-contractor-jacksonville" class="text-primary hover:underline">licensed contractors</a> helps you understand fair market pricing and spot outliers. Be cautious of quotes that are dramatically lower than others, they may be excluding necessary work or using substandard materials</li>
+<li><strong>Get at least 3 written estimates.</strong> Comparing quotes from multiple <a href="/blog/best-roofing-companies-jacksonville-fl" class="text-primary hover:underline">licensed contractors</a> helps you understand fair market pricing and spot outliers. Be cautious of quotes that are dramatically lower than others, they may be excluding necessary work or using substandard materials</li>
 <li><strong>Time it right.</strong> <a href="/blog/best-time-replace-roof-florida" class="text-primary hover:underline">Late fall and winter</a> (October through February) are the slower season for Jacksonville roofers. Some contractors offer modest discounts or better scheduling flexibility during this period because demand is lower</li>
 <li><strong>Choose architectural shingles over premium grades.</strong> Standard architectural shingles deliver 90% of the performance of premium impact-rated shingles at 70% of the cost. Unless you need the insurance discount from impact-rated products, standard architectural is the value sweet spot</li>
 <li><strong>Bundle projects.</strong> If you also need <a href="/services/siding-installation" class="text-primary hover:underline">siding</a>, <a href="/blog/k-style-vs-half-round-gutters-jacksonville" class="text-primary hover:underline">gutters</a>, or <a href="/blog/fascia-soffit-repair-florida" class="text-primary hover:underline">fascia and soffit work</a>, doing everything together often costs less than separate projects because the crew, equipment, and scaffold are already on-site</li>
@@ -7446,7 +7146,7 @@ export const blogPosts: BlogPost[] = [
 <div class="bg-gray-50 border border-gray-200 rounded-xl p-6 my-8">
 <p class="font-bold text-secondary mb-3">You Might Also Read</p>
 <ul class="space-y-2">
-<li><a href="/blog/how-to-choose-roofing-contractor-jacksonville" class="text-primary hover:underline font-medium">How to Choose a Roofing Contractor in Jacksonville</a> - <span class="text-gray-500 text-sm">Avoid scams and find quality contractors</span></li>
+<li><a href="/blog/best-roofing-companies-jacksonville-fl" class="text-primary hover:underline font-medium">How to Choose a Roofing Contractor in Jacksonville</a> - <span class="text-gray-500 text-sm">Avoid scams and find quality contractors</span></li>
 <li><a href="/blog/roof-maintenance-tips-florida-homeowners" class="text-primary hover:underline font-medium">Roof Maintenance Tips for Florida Homeowners</a> - <span class="text-gray-500 text-sm">Extend your new roof's lifespan</span></li>
 <li><a href="/blog/cleaning-up-after-roof-replacement" class="text-primary hover:underline font-medium">How to Clean Up After a Roof Replacement</a> - <span class="text-gray-500 text-sm">What to check after the crew leaves</span></li>
 <li><a href="/blog/how-to-check-florida-roofing-license" class="text-primary hover:underline font-medium">How to Check a Florida Roofing License</a> - <span class="text-gray-500 text-sm">Verify before you hire</span></li>
@@ -7477,7 +7177,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "best-time-replace-roof-florida",
-    title: "Best Time to Replace Your Roof in Florida: Seasonal Guide",
+    title: "Best Time to Replace Your Roof in Florida - Seasonal Guide",
     metaTitle: "Best Time to Replace Your Roof in Florida by Season",
     excerpt: "The best time to replace your roof in Florida is late fall through early spring (October-April) when hurricane season ends and weather is mild. Learn why timing matters and how to plan your roof replacement.",
     category: "Homeowner Tips",
@@ -7523,19 +7223,19 @@ export const blogPosts: BlogPost[] = [
 
 <h2 id="best-months" class="text-2xl font-bold text-secondary mt-10 mb-4">Best Months for Roof Replacement by Season</h2>
 
-<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Fall (October - November): Excellent</h3>
+<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Fall (October - November) - Excellent</h3>
 
 <p class="text-gray-600 mb-4">October and November are ideal. Hurricane season winds down, temperatures cool to the 70s-80s, and humidity drops. Contractors are transitioning from emergency repairs to scheduled work, so availability improves.</p>
 
 <p class="text-gray-600 mb-6">Fall is also a smart choice because your new roof will be fully installed before winter cold fronts and spring storms arrive. The consistent dry weather means fewer delays, so projects stay on schedule. If you had storm damage during hurricane season and need a full replacement, fall is the time to get it done properly rather than relying on temporary repairs through another season.</p>
 
-<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Winter (December - February): Excellent</h3>
+<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Winter (December - February) - Excellent</h3>
 
 <p class="text-gray-600 mb-4">Florida's "winter" is perfect for roofing. Temperatures in the 50s-70s are comfortable for crews, rain is infrequent, and you'll have the widest contractor availability. Some homeowners find slightly better pricing during this slower season.</p>
 
 <p class="text-gray-600 mb-6">The cooler temperatures also benefit the installation process. Asphalt shingles are easier to handle when they're not softened by extreme heat, and crews can work longer hours without heat-related fatigue. If you're flexible on timing, December through February often provides the smoothest experience from start to finish. This is also when you're most likely to get your preferred contractor and crew, since demand is at its lowest.</p>
 
-<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Spring (March - April): Very Good</h3>
+<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Spring (March - April) - Very Good</h3>
 
 <p class="text-gray-600 mb-4">Early spring remains excellent for roof replacement in Florida, and many homeowners consider March and April the sweet spot. Dry weather continues through April, giving crews consistent working conditions day after day. As temperatures rise into the comfortable 75-85°F range, shingle adhesives activate quickly and seal properly without the extreme heat that can make summer installations tricky.</p>
 
@@ -7545,11 +7245,11 @@ export const blogPosts: BlogPost[] = [
 
 <p class="text-gray-600 mb-6">Another advantage of spring: your new roof will be fully cured and weather-tested before the first tropical systems form. That peace of mind heading into hurricane season is invaluable for Jacksonville homeowners.</p>
 
-<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Late Spring/Early Summer (May - June): Good with Caution</h3>
+<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Late Spring/Early Summer (May - June) - Good with Caution</h3>
 
 <p class="text-gray-600 mb-6">Roofing is still possible but afternoon thunderstorms become common. Contractors work around weather, which may extend your project timeline. Heat increases, making work more challenging.</p>
 
-<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Summer/Hurricane Season (July - September): Challenging</h3>
+<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Summer/Hurricane Season (July - September) - Challenging</h3>
 
 <p class="text-gray-600 mb-6">The most challenging time. Daily afternoon storms, extreme heat, and hurricane risk make scheduling difficult. Contractors focus on emergency repairs. Only replace during this period if absolutely necessary.</p>
 
@@ -7579,7 +7279,7 @@ export const blogPosts: BlogPost[] = [
 
 <h3 class="text-lg font-bold text-secondary mt-6 mb-3">Current Roof Condition</h3>
 
-<p class="text-gray-600 mb-6">If your roof is actively leaking or failing, don't wait for "perfect" timing. Water damage costs far more than any scheduling inconvenience. A failing roof is an emergency regardless of season. If you're unsure whether your roof needs replacement or just repairs, a <a href="/blog/how-to-choose-roofing-contractor-jacksonville" class="text-primary hover:underline">qualified roofing contractor in Jacksonville</a> can assess the situation and recommend the best course of action.</p>
+<p class="text-gray-600 mb-6">If your roof is actively leaking or failing, don't wait for "perfect" timing. Water damage costs far more than any scheduling inconvenience. A failing roof is an emergency regardless of season. If you're unsure whether your roof needs replacement or just repairs, a <a href="/blog/best-roofing-companies-jacksonville-fl" class="text-primary hover:underline">qualified roofing contractor in Jacksonville</a> can assess the situation and recommend the best course of action.</p>
 
 <h3 class="text-lg font-bold text-secondary mt-6 mb-3">Insurance Requirements</h3>
 
@@ -7629,7 +7329,7 @@ export const blogPosts: BlogPost[] = [
 
 <h3 class="text-lg font-bold text-secondary mt-6 mb-3">Get Multiple Quotes Early</h3>
 
-<p class="text-gray-600 mb-4">Don't wait until your roof is failing to start the quoting process. Ideally, get 2-3 estimates several months before you plan to move forward. This gives you time to compare pricing, verify credentials, and <a href="/blog/how-to-choose-roofing-contractor-jacksonville" class="text-primary hover:underline">choose the right roofing contractor</a> without feeling rushed. A good contractor will provide a detailed written estimate covering materials, labor, timeline, and warranty terms.</p>
+<p class="text-gray-600 mb-4">Don't wait until your roof is failing to start the quoting process. Ideally, get 2-3 estimates several months before you plan to move forward. This gives you time to compare pricing, verify credentials, and <a href="/blog/best-roofing-companies-jacksonville-fl" class="text-primary hover:underline">choose the right roofing contractor</a> without feeling rushed. A good contractor will provide a detailed written estimate covering materials, labor, timeline, and warranty terms.</p>
 
 <h3 class="text-lg font-bold text-secondary mt-6 mb-3">Coordinate with Other Home Projects</h3>
 
@@ -7639,7 +7339,7 @@ export const blogPosts: BlogPost[] = [
 
 <p class="text-gray-600 mb-6">Before your crew arrives, move vehicles away from the house, clear patio furniture and decorations near the roofline, and trim back any tree branches that overhang the roof. Inside, expect vibration and noise. Remove fragile items from shelves and walls. Cover attic belongings with tarps in case of dust. A little preparation goes a long way toward a smooth project.</p>
 
-<h2 id="emergency" class="text-2xl font-bold text-secondary mt-10 mb-4">Emergency Situations: Replace Any Time</h2>
+<h2 id="emergency" class="text-2xl font-bold text-secondary mt-10 mb-4">Emergency Situations - Replace Any Time</h2>
 
 <p class="text-gray-600 mb-4">Don't wait for "the right season" if:</p>
 
@@ -7668,12 +7368,12 @@ export const blogPosts: BlogPost[] = [
 <p class="font-bold text-secondary mb-3">You Might Also Read</p>
 <ul class="space-y-2">
 <li><a href="/blog/signs-you-need-new-roof-florida" class="text-primary hover:underline font-medium">Signs You Need a New Roof</a> - <span class="text-gray-500 text-sm">Visual guide to spotting problems</span></li>
-<li><a href="/blog/how-to-choose-roofing-contractor-jacksonville" class="text-primary hover:underline font-medium">How to Choose a Roofing Contractor</a> - <span class="text-gray-500 text-sm">Avoid scams, find quality</span></li>
+<li><a href="/blog/best-roofing-companies-jacksonville-fl" class="text-primary hover:underline font-medium">How to Choose a Roofing Contractor</a> - <span class="text-gray-500 text-sm">Avoid scams, find quality</span></li>
 <li><a href="/blog/roof-replacement-cost-jacksonville-fl" class="text-primary hover:underline font-medium">Roof Replacement Cost Jacksonville</a> - <span class="text-gray-500 text-sm">2026 pricing guide</span></li>
 </ul>
 </div>
 <div class="bg-gray-100 rounded-lg p-6 my-8">
-<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways: Best Time to Replace Your Florida Roof</h2>
+<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways - Best Time to Replace Your Florida Roof</h2>
 <ul class="text-gray-700 space-y-2">
 <li>• <strong>October - April is ideal</strong> for planned roof replacement in Florida</li>
 <li>• <strong>Winter months offer best conditions:</strong> mild temps, low humidity, no storms</li>
@@ -7697,7 +7397,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "roof-warranty-guide-florida",
-    title: "Understanding Roof Warranties in Florida: Complete Guide",
+    title: "Understanding Roof Warranties in Florida - Complete Guide",
     metaTitle: "Roof Warranty Guide for Florida Homeowners",
     excerpt: "Roof warranties include manufacturer material warranty (25-50 years) and contractor workmanship warranty (5-10 years). Learn what's covered, what voids warranties, and how to protect your investment.",
     category: "Homeowner Tips",
@@ -7762,7 +7462,7 @@ export const blogPosts: BlogPost[] = [
 <li><strong>Enhanced/System Warranty (50 years):</strong> Available when certified contractor uses all matching system components</li>
 </ul>
 
-<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Important: Prorated Coverage</h3>
+<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Important - Prorated Coverage</h3>
 
 <p class="text-gray-600 mb-6">Most manufacturer warranties are prorated after an initial period. A "50-year warranty" doesn't mean free replacement at year 30, you'd receive a percentage of the original value based on age. Read the fine print to understand actual coverage.</p>
 
@@ -7870,12 +7570,12 @@ export const blogPosts: BlogPost[] = [
 <p class="font-bold text-secondary mb-3">You Might Also Read</p>
 <ul class="space-y-2">
 <li><a href="/blog/signs-you-need-new-roof-florida" class="text-primary hover:underline font-medium">Signs You Need a New Roof</a> - <span class="text-gray-500 text-sm">Visual guide to spotting problems</span></li>
-<li><a href="/blog/how-to-choose-roofing-contractor-jacksonville" class="text-primary hover:underline font-medium">How to Choose a Roofing Contractor</a> - <span class="text-gray-500 text-sm">Avoid scams, find quality</span></li>
+<li><a href="/blog/best-roofing-companies-jacksonville-fl" class="text-primary hover:underline font-medium">How to Choose a Roofing Contractor</a> - <span class="text-gray-500 text-sm">Avoid scams, find quality</span></li>
 <li><a href="/blog/roof-replacement-cost-jacksonville-fl" class="text-primary hover:underline font-medium">Roof Replacement Cost Jacksonville</a> - <span class="text-gray-500 text-sm">2026 pricing guide</span></li>
 </ul>
 </div>
 <div class="bg-gray-100 rounded-lg p-6 my-8">
-<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways: Roof Warranties</h2>
+<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways - Roof Warranties</h2>
 <ul class="text-gray-700 space-y-2">
 <li>• <strong>Two warranties needed:</strong> Manufacturer (materials) AND contractor (workmanship)</li>
 <li>• <strong>Workmanship warranty is critical:</strong> Most problems are installation-related</li>
@@ -7897,7 +7597,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "emergency-roof-repair-what-to-do",
-    title: "Emergency Roof Repair: What to Do When Your Roof Is Leaking",
+    title: "Emergency Roof Repair - What to Do When Your Roof Is Leaking",
     metaTitle: "Emergency Roof Repair Steps When Your Roof Is Leaking",
     excerpt: "When your roof is leaking, contain the water, document damage, and call a professional immediately. Learn the emergency steps to minimize damage and what to expect from emergency roof repair services.",
     category: "Emergency",
@@ -7919,7 +7619,7 @@ export const blogPosts: BlogPost[] = [
       { id: "what-not-to-do", title: "What Not to Do" },
       { id: "key-takeaways", title: "Key Takeaways" }
     ],
-    content: `<p class="text-lg font-semibold text-secondary mb-6">When your roof is actively leaking: (1) Move valuables away from the leak, (2) Place buckets or containers to catch water, (3) Document the damage with photos, (4) Call an <a href="/services/emergency-roof-repair" class="text-primary hover:underline">emergency roof repair</a> professional immediately. Do not attempt to climb on a wet roof. Emergency roof repair services can typically respond within hours to prevent further damage. In the Jacksonville area, <a href="/roofing-jacksonville-fl" class="text-primary hover:underline">Gimo's Roofing crew in Jacksonville</a> is available around the clock for exactly this kind of situation.</p>
+    content: `<p class="text-lg font-semibold text-secondary mb-6">When your roof is actively leaking: (1) Move valuables away from the leak, (2) Place buckets or containers to catch water, (3) Document the damage with photos, (4) Call an <a href="/services/emergency-roof-repair" class="text-primary hover:underline">emergency roof repair</a> professional immediately. Do not attempt to climb on a wet roof. Emergency roof repair services can typically respond within hours to prevent further damage. In the Jacksonville area, <a href="/" class="text-primary hover:underline">Gimo's Roofing crew in Jacksonville</a> is available around the clock for exactly this kind of situation.</p>
 
 <div class="bg-red-50 border-l-4 border-red-500 p-6 my-8">
 <p class="text-red-700 font-semibold mb-2">Roof Emergency? Call Now</p>
@@ -8145,11 +7845,11 @@ export const blogPosts: BlogPost[] = [
 <ul class="space-y-2">
 <li><a href="/blog/roof-replacement-cost-jacksonville-fl" class="text-primary hover:underline font-medium">Roof Replacement Cost in Jacksonville FL</a> - <span class="text-gray-500 text-sm">2026 pricing guide</span></li>
 <li><a href="/blog/best-roofing-materials-florida" class="text-primary hover:underline font-medium">Best Roofing Materials for Florida</a> - <span class="text-gray-500 text-sm">Complete comparison</span></li>
-<li><a href="/blog/how-to-choose-roofing-contractor-jacksonville" class="text-primary hover:underline font-medium">How to Choose a Roofing Contractor</a> - <span class="text-gray-500 text-sm">Find quality contractors</span></li>
+<li><a href="/blog/best-roofing-companies-jacksonville-fl" class="text-primary hover:underline font-medium">How to Choose a Roofing Contractor</a> - <span class="text-gray-500 text-sm">Find quality contractors</span></li>
 </ul>
 </div>
 <div class="bg-gray-100 rounded-lg p-6 my-8">
-<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways: Emergency Roof Repair</h2>
+<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways - Emergency Roof Repair</h2>
 <ul class="text-gray-700 space-y-2">
 <li>• <strong>Act immediately:</strong> Contain water, protect valuables, call a professional</li>
 <li>• <strong>Document everything:</strong> Photos, videos, and notes for insurance</li>
@@ -8175,7 +7875,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "roof-leak-repair-guide-jacksonville",
-    title: "Roof Leak Repair in Jacksonville: Causes, Costs, and Solutions",
+    title: "Roof Leak Repair in Jacksonville - Causes, Costs, and Solutions",
     metaTitle: "Roof Leak Repair in Jacksonville FL and How to Fix Leaks",
     excerpt: "Roof leaks in Jacksonville are commonly caused by damaged flashing, worn shingles, or clogged gutters. Repairs cost $150-$1,000+ depending on severity. Learn how to identify leak sources and when to repair vs replace.",
     category: "Roof Repair",
@@ -8324,7 +8024,7 @@ export const blogPosts: BlogPost[] = [
 
 <p class="text-gray-600 mb-4">The repair vs replace decision depends on several factors:</p>
 
-<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Consider Repair When:</h3>
+<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Consider Repair When</h3>
 
 <ul class="list-disc pl-6 mb-6 text-gray-600 space-y-2">
 <li>Roof is less than 10-12 years old</li>
@@ -8333,7 +8033,7 @@ export const blogPosts: BlogPost[] = [
 <li>Repair cost is under 30% of replacement cost</li>
 </ul>
 
-<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Consider Replacement When:</h3>
+<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Consider Replacement When</h3>
 
 <ul class="list-disc pl-6 mb-6 text-gray-600 space-y-2">
 <li>Roof is over 15 years old (shingles in Florida)</li>
@@ -8373,7 +8073,7 @@ export const blogPosts: BlogPost[] = [
 </ul>
 </div>
 <div class="bg-gray-100 rounded-lg p-6 my-8">
-<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways: Roof Leak Repair</h2>
+<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways - Roof Leak Repair</h2>
 <ul class="text-gray-700 space-y-2">
 <li>• <strong>Most leaks come from flashing failure</strong>, not overall roof problems</li>
 <li>• <strong>Finding the source</strong> is often harder than fixing it</li>
@@ -8395,7 +8095,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "roof-insurance-claim-florida-guide",
-    title: "How to File a Roof Insurance Claim in Florida: Step-by-Step Guide",
+    title: "How to File a Roof Insurance Claim in Florida - Step-by-Step Guide",
     metaTitle: "Roof Insurance Claim in Florida and How to Get Approved",
     excerpt: "Filing a roof insurance claim in Florida requires documenting damage, reporting promptly, and working with adjusters. Learn the steps to file successfully and avoid common claim denial reasons.",
     category: "Insurance",
@@ -8450,9 +8150,9 @@ export const blogPosts: BlogPost[] = [
 <li>Flood damage (requires separate flood insurance)</li>
 </ul>
 
-<h2 id="steps" class="text-2xl font-bold text-secondary mt-10 mb-4">Step-By-Step: Filing Your Roof Insurance Claim</h2>
+<h2 id="steps" class="text-2xl font-bold text-secondary mt-10 mb-4">Step-By-Step - Filing Your Roof Insurance Claim</h2>
 
-<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Step 1: Document the Damage Immediately</h3>
+<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Step 1 - Document the Damage Immediately</h3>
 
 <p class="text-gray-600 mb-4">Before any cleanup or repairs:</p>
 
@@ -8463,11 +8163,11 @@ export const blogPosts: BlogPost[] = [
 <li>Save any debris that caused damage</li>
 </ul>
 
-<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Step 2: Prevent Further Damage</h3>
+<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Step 2 - Prevent Further Damage</h3>
 
 <p class="text-gray-600 mb-6">Make reasonable temporary repairs to prevent additional damage (tarping, boarding up). Keep receipts, these emergency repairs are typically covered. Don't make permanent repairs until after the adjuster visits.</p>
 
-<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Step 3: Contact Your Insurance Company</h3>
+<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Step 3 - Contact Your Insurance Company</h3>
 
 <ul class="list-disc pl-6 mb-6 text-gray-600 space-y-2">
 <li>Call within 24-48 hours of discovering damage</li>
@@ -8477,11 +8177,11 @@ export const blogPosts: BlogPost[] = [
 <li>Request everything in writing</li>
 </ul>
 
-<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Step 4: Get a Professional Roof Inspection</h3>
+<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Step 4 - Get a Professional Roof Inspection</h3>
 
 <p class="text-gray-600 mb-6">Have a licensed roofer inspect and document damage before the adjuster arrives. This gives you an independent assessment to compare with the insurance adjuster's findings.</p>
 
-<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Step 5: Meet with the Insurance Adjuster</h3>
+<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Step 5 - Meet with the Insurance Adjuster</h3>
 
 <ul class="list-disc pl-6 mb-6 text-gray-600 space-y-2">
 <li>Be present during the inspection</li>
@@ -8491,7 +8191,7 @@ export const blogPosts: BlogPost[] = [
 <li>Ask questions about anything unclear</li>
 </ul>
 
-<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Step 6: Review the Settlement Offer</h3>
+<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Step 6 - Review the Settlement Offer</h3>
 
 <ul class="list-disc pl-6 mb-6 text-gray-600 space-y-2">
 <li>Compare to your contractor's estimate</li>
@@ -8578,7 +8278,7 @@ export const blogPosts: BlogPost[] = [
 </ul>
 </div>
 <div class="bg-gray-100 rounded-lg p-6 my-8">
-<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways: Roof Insurance Claims in Florida</h2>
+<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways - Roof Insurance Claims in Florida</h2>
 <ul class="text-gray-700 space-y-2">
 <li>• <strong>Document immediately:</strong> Photos, videos, and notes before cleanup</li>
 <li>• <strong>Report quickly:</strong> Contact insurance within 24-48 hours</li>
@@ -8600,7 +8300,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "wind-damage-roof-florida",
-    title: "Wind Damage to Roofs in Florida: Signs, Repair, and Insurance",
+    title: "Wind Damage to Roofs in Florida - Signs, Repair, and Insurance",
     metaTitle: "Wind Damage to Roof Signs and Repair Costs in Florida",
     excerpt: "Florida wind damages roofs through lifted shingles, torn flashing, and structural stress. Learn to identify wind damage, understand repair costs ($200-$10,000+), and navigate insurance claims successfully.",
     category: "Storm Damage",
@@ -8796,7 +8496,7 @@ export const blogPosts: BlogPost[] = [
 </ul>
 </div>
 <div class="bg-gray-100 rounded-lg p-6 my-8">
-<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways: Wind Damage to Roofs</h2>
+<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways - Wind Damage to Roofs</h2>
 <ul class="text-gray-700 space-y-2">
 <li>• <strong>Inspect after any 50+ mph winds</strong>, damage isn't always visible from ground</li>
 <li>• <strong>Edges and corners fail first</strong>, check these areas carefully</li>
@@ -8818,7 +8518,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "hail-damage-roof-florida",
-    title: "Hail Damage to Roofs in Florida: Identification, Repair, and Claims",
+    title: "Hail Damage to Roofs in Florida - Identification, Repair, and Claims",
     metaTitle: "Hail Damage to Roofs in Florida",
     excerpt: "Learn to identify hail damage on different roofing materials, understand repair vs replacement decisions, and navigate insurance claims for hail damage in Florida.",
     date: "2026-04-03",
@@ -8972,7 +8672,7 @@ export const blogPosts: BlogPost[] = [
 </ul>
 </div>
 <div class="bg-gray-100 rounded-lg p-6 my-8">
-<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways: Hail Damage to Roofs</h2>
+<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways - Hail Damage to Roofs</h2>
 <ul class="text-gray-700 space-y-2">
 <li>• <strong>Professional inspection recommended</strong>, damage often invisible from ground</li>
 <li>• <strong>Don't delay claims</strong>, file within policy timeframes</li>
@@ -8993,7 +8693,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "roof-ventilation-importance-florida",
-    title: "Roof Ventilation in Florida: Why It Matters and How to Improve It",
+    title: "Roof Ventilation in Florida - Why It Matters and How to Improve It",
     metaTitle: "Roof Ventilation in Florida",
     excerpt: "Understand why proper roof ventilation is crucial in Florida's climate. Learn about ventilation types, signs of poor ventilation, and how to optimize your attic airflow.",
     date: "2026-04-06",
@@ -9127,7 +8827,7 @@ export const blogPosts: BlogPost[] = [
 </ul>
 </div>
 <div class="bg-gray-100 rounded-lg p-6 my-8">
-<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways: Roof Ventilation</h2>
+<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways - Roof Ventilation</h2>
 <ul class="text-gray-700 space-y-2">
 <li>• <strong>Balanced intake and exhaust</strong> is critical for effectiveness</li>
 <li>• <strong>Most Florida homes need more</strong> soffit (intake) ventilation</li>
@@ -9148,165 +8848,60 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "attic-insulation-roof-performance-florida",
-    title: "Attic Insulation and Roof Performance in Florida Homes",
-    metaTitle: "Attic Insulation and Roof Performance for Florida Homes",
-    excerpt: "Learn how attic insulation affects your roof's performance and energy efficiency. Understand insulation types, R-values, and best practices for Florida's climate.",
+    title: "How Attic Heat and Airflow Affect Roof Performance in Florida",
+    metaTitle: "How Attic Airflow Affects Roof Life in Florida",
+    excerpt: "How attic airflow, heat, and moisture affect roof life in Florida, and what a roofer should check in the attic before a roof replacement.",
     date: "2026-04-09",
+    dateModified: "2026-12-17",
     publishDate: "2026-04-09",
     author: "Gimo's Roofing Team",
     image: "/images/two-story-home-skylights-roof.webp",
     category: "Energy Efficiency",
     readTime: "3 min read",
-    content: `<h2 id="quick-answer" class="text-2xl font-bold text-secondary mt-8 mb-4">Attic Insulation in Florida</h2>
+    content: `<h2 id="quick-answer" class="text-2xl font-bold text-secondary mt-8 mb-4">Does Attic Airflow Affect Roof Life?</h2>
+<p class="text-gray-600 mb-6"><strong>Yes. An attic without enough airflow can shorten the life of a Florida roof.</strong> Trapped heat bakes shingles from below, and trapped moisture rots the decking. Balanced soffit and ridge vents let heat and damp air out. If you are planning a <a href="/services/roof-replacement" class="text-primary hover:underline">roof replacement</a>, have the airflow checked first.</p>
+<p class="text-gray-600 mb-6">Get an answer for your own attic. Call Gimo's Roofing at <a href="tel:+19046065313" id="cta-snippet-airflow-call" class="text-primary hover:underline">(904) 606-5313</a> for a free <a href="/roofing-neptune-beach-fl" class="text-primary hover:underline">roof estimate in Neptune Beach</a> or the rest of the Jacksonville area.</p>
 
-<p class="text-gray-600 mb-6"><strong>Florida homes need R-30 to R-60 attic insulation to meet energy code and optimize efficiency.</strong> Proper insulation keeps conditioned air in your home, reduces HVAC workload, and prevents moisture problems that can damage roofing. It works hand in hand with <a href="/blog/energy-efficient-roofing-florida" class="text-primary hover:underline">energy efficient roofing</a> to lower cooling costs in Florida's climate. Most Florida homes are under-insulated, adding insulation typically pays for itself in 2-4 years through energy savings. A roof inspection from <a href="/roofing-jacksonville-fl" class="text-primary hover:underline">Gimo's Roofing in the Jacksonville area</a> can confirm whether your attic ventilation and insulation are working together the way they should.</p>
+<h2 id="heat" class="text-2xl font-bold text-secondary mt-10 mb-4">What Heat Does to Shingles</h2>
+<p class="text-gray-600 mb-6">A dark roof in full Florida sun can get far hotter than the air around it. Some of that heat moves into the attic. If it has no way out, the shingles stay hot from both sides. Over time they lose flexibility and granules, and the seal strips weaken.</p>
 
-<div class="bg-primary/10 border-l-4 border-primary p-6 my-8">
-<p class="text-secondary font-semibold">Florida Insulation Facts:</p>
-<ul class="text-gray-700 mt-2 space-y-1">
-<li>• Recommended: R-38 minimum for Florida attics</li>
-<li>• Many older homes have only R-19 or less</li>
-<li>• Proper insulation reduces cooling costs 15-25%</li>
-<li>• Insulation must not block ventilation</li>
-</ul>
-</div>
+<h2 id="moisture" class="text-2xl font-bold text-secondary mt-10 mb-4">What Moisture Does to Decking</h2>
+<p class="text-gray-600 mb-6">Humid air from the house rises into the attic. Without airflow it settles on cooler wood and metal. The first signs are rusty nail tips and dark stains. Soft decking comes later, and then nails no longer hold.</p>
 
-<h2 id="why-insulation-matters" class="text-2xl font-bold text-secondary mt-10 mb-4">How Insulation Affects Your Roof</h2>
-
-<h3 class="text-xl font-semibold text-secondary mt-8 mb-4">Thermal Barrier Function</h3>
-<p class="text-gray-600 mb-6">Attic insulation creates a thermal barrier between your conditioned living space and the hot attic:</p>
+<h2 id="vents" class="text-2xl font-bold text-secondary mt-10 mb-4">Soffit, Ridge, and Roof Vents</h2>
 <ul class="list-disc pl-6 mb-6 text-gray-600 space-y-2">
-<li>Keeps cool air inside during summer</li>
-<li>Reduces heat transfer from 150°F+ attic</li>
-<li>Allows roof/attic to breathe properly</li>
-<li>Works with ventilation to manage temperature</li>
+<li><strong>Soffit vents</strong> sit under the eaves and let outside air in.</li>
+<li><strong>Ridge vents</strong> run along the peak and let hot air out along its full length.</li>
+<li><strong>Box vents</strong> are separate openings near the peak, useful on roofs with short ridges.</li>
+<li><strong>Powered or solar fans</strong> can help some attics, but they need enough soffit air to work.</li>
 </ul>
+<p class="text-gray-600 mb-6">Vents must also keep out wind-driven rain. In Florida, that means products approved for high wind and fastened to the maker's instructions.</p>
 
-<h3 class="text-xl font-semibold text-secondary mt-8 mb-4">Moisture Management</h3>
-<p class="text-gray-600 mb-6">Insulation also helps manage moisture that can damage roofing:</p>
-<ul class="list-disc pl-6 mb-6 text-gray-600 space-y-2">
-<li>Prevents warm, humid air from reaching cold surfaces</li>
-<li>Reduces condensation on roof decking</li>
-<li>Protects against mold and wood rot</li>
-<li>Maintains effectiveness of roof materials</li>
-</ul>
+<h2 id="insulation" class="text-2xl font-bold text-secondary mt-10 mb-4">Where Insulation Fits In</h2>
+<p class="text-gray-600 mb-6">Insulation on the attic floor keeps heat out of your rooms. It does not cool the roof. It can hurt the roof if it is pushed into the eaves and blocks the soffit vents. Plastic or foam baffles keep that path open.</p>
+<p class="text-gray-600 mb-6">We do roofing, not insulation contracting. During a <a href="/services/roof-inspection" class="text-primary hover:underline">roof inspection</a>, we note blocked vents or wet insulation so you know who to call.</p>
 
-
-<div class="bg-primary/5 border border-primary/20 rounded-xl p-6 my-8">
-<p class="font-bold text-secondary mb-2">Need Professional Help?</p>
-<p class="text-gray-600 mb-4">Gimo's Roofing offers free inspections and estimates throughout Jacksonville and Northeast Florida.</p>
-<div class="flex flex-col sm:flex-row gap-3">
-<a href="tel:+19046065313" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Call (904) 606-5313</a>
-<a href="/contact" class="inline-flex items-center justify-center border-2 border-primary text-primary font-bold py-3 px-6 rounded-lg hover:bg-primary/5 transition text-sm">Schedule Free Inspection</a>
-</div>
-</div>
-<h2 id="insulation-types" class="text-2xl font-bold text-secondary mt-10 mb-4">Insulation Types for Florida Attics</h2>
-
-<h3 class="text-xl font-semibold text-secondary mt-8 mb-4">Blown-In Fiberglass</h3>
-<ul class="list-disc pl-6 mb-6 text-gray-600 space-y-2">
-<li><strong>R-Value:</strong> R-2.2 to R-2.7 per inch</li>
-<li><strong>Pros:</strong> Cost-effective, fills irregular spaces, DIY-friendly</li>
-<li><strong>Cons:</strong> Settles over time, can be displaced by air movement</li>
-<li><strong>Best For:</strong> Topping up existing insulation</li>
-</ul>
-
-<h3 class="text-xl font-semibold text-secondary mt-8 mb-4">Blown-In Cellulose</h3>
-<ul class="list-disc pl-6 mb-6 text-gray-600 space-y-2">
-<li><strong>R-Value:</strong> R-3.2 to R-3.8 per inch</li>
-<li><strong>Pros:</strong> Higher R-value, made from recycled materials, settles less</li>
-<li><strong>Cons:</strong> Can absorb moisture, requires professional installation</li>
-<li><strong>Best For:</strong> Full attic insulation projects</li>
-</ul>
-
-<h3 class="text-xl font-semibold text-secondary mt-8 mb-4">Batt Insulation (Fiberglass/Mineral Wool)</h3>
-<ul class="list-disc pl-6 mb-6 text-gray-600 space-y-2">
-<li><strong>R-Value:</strong> R-3.0 to R-4.3 per inch</li>
-<li><strong>Pros:</strong> Consistent coverage, doesn't settle, easy to inspect</li>
-<li><strong>Cons:</strong> Gaps around obstacles, harder to install properly</li>
-<li><strong>Best For:</strong> New construction, accessible attics</li>
-</ul>
-
-<h3 class="text-xl font-semibold text-secondary mt-8 mb-4">Spray Foam</h3>
-<ul class="list-disc pl-6 mb-6 text-gray-600 space-y-2">
-<li><strong>R-Value:</strong> R-3.7 (open-cell) to R-6.5 (closed-cell) per inch</li>
-<li><strong>Pros:</strong> Highest R-value, air sealing, moisture barrier</li>
-<li><strong>Cons:</strong> Expensive, requires professional installation</li>
-<li><strong>Best For:</strong> Cathedral ceilings, conditioned attics</li>
-</ul>
-
-<h2 id="florida-requirements" class="text-2xl font-bold text-secondary mt-10 mb-4">Florida Insulation Requirements</h2>
-
-<p class="text-gray-600 mb-6">Florida Building Code requirements for Climate Zone 2 (Jacksonville area):</p>
-
-<ul class="list-disc pl-6 mb-6 text-gray-600 space-y-2">
-<li><strong>Ceiling/Attic:</strong> R-38 minimum (R-30 for existing homes)</li>
-<li><strong>Energy Star Recommendation:</strong> R-38 to R-60</li>
-<li><strong>Typical Existing Homes:</strong> Often only R-19 or less</li>
-</ul>
-
-<h2 id="installation-tips" class="text-2xl font-bold text-secondary mt-10 mb-4">Proper Installation Best Practices</h2>
-
-<ol class="list-decimal pl-6 mb-6 text-gray-600 space-y-2">
-<li><strong>Air Seal First:</strong> Seal gaps around penetrations, light fixtures, ductwork</li>
-<li><strong>Install Baffles:</strong> Keep insulation away from soffit vents</li>
-<li><strong>Consistent Depth:</strong> Ensure even coverage across entire attic</li>
-<li><strong>Don't Compress:</strong> Compressed insulation loses R-value</li>
-<li><strong>Avoid Covering Vents:</strong> Maintain clear airflow paths</li>
-<li><strong>Cover HVAC Ducts:</strong> Insulate ductwork if in unconditioned attic</li>
-</ol>
-
-<h2 id="common-problems" class="text-2xl font-bold text-secondary mt-10 mb-4">Common Insulation Problems</h2>
-
-<ul class="list-disc pl-6 mb-6 text-gray-600 space-y-2">
-<li><strong>Blocked Vents:</strong> Insulation covering soffit vents causes moisture problems</li>
-<li><strong>Gaps and Thin Spots:</strong> Inconsistent coverage reduces effectiveness</li>
-<li><strong>Compressed Batts:</strong> Stuffed insulation performs poorly</li>
-<li><strong>Moisture Damage:</strong> Wet insulation from leaks must be replaced</li>
-<li><strong>Pest Damage:</strong> Rodents tunnel through insulation</li>
-</ul>
-
-
-
-<div class="bg-secondary rounded-xl p-6 my-8 text-center">
-<p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
-<div class="flex flex-col sm:flex-row gap-3 justify-center">
-<a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
-<a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
-</div>
-</div>
-
-<div class="bg-gray-50 border border-gray-200 rounded-xl p-6 my-8">
-<p class="font-bold text-secondary mb-3">You Might Also Read</p>
-<ul class="space-y-2">
-<li><a href="/blog/best-roof-color-for-energy-efficiency" class="text-primary hover:underline font-medium">Best Roof Color for Energy Efficiency</a> - <span class="text-gray-500 text-sm">Save on cooling costs</span></li>
-<li><a href="/blog/roof-ventilation-importance-florida" class="text-primary hover:underline font-medium">Roof Ventilation in Florida</a> - <span class="text-gray-500 text-sm">Critical for energy savings</span></li>
-<li><a href="/blog/metal-roof-vs-shingles-florida" class="text-primary hover:underline font-medium">Metal Roof vs Shingles</a> - <span class="text-gray-500 text-sm">Energy efficiency comparison</span></li>
-</ul>
-</div>
-<div class="bg-gray-100 rounded-lg p-6 my-8">
-<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways: Attic Insulation</h2>
-<ul class="text-gray-700 space-y-2">
-<li>• <strong>R-38 minimum</strong> recommended for Florida attics</li>
-<li>• <strong>Blown-in cellulose or fiberglass</strong> most cost-effective for upgrades</li>
-<li>• <strong>Air sealing before insulating</strong> maximizes effectiveness</li>
-<li>• <strong>Don't block ventilation</strong>, use baffles at soffit vents</li>
-<li>• <strong>ROI typically 2-4 years</strong> through energy savings</li>
-</ul>
-</div>
-
-<p class="text-gray-600 mb-6">Need attic insulation assessment? <a href="/contact" class="text-primary hover:underline">Contact Gimo's Roofing</a>, we evaluate insulation during roof inspections and can coordinate upgrades with roofing projects. Call <a href="tel:+19046065313" class="text-primary hover:underline">(904) 606-5313</a>.</p>`,
+<h2 id="when-to-fix" class="text-2xl font-bold text-secondary mt-10 mb-4">When to Fix Attic Airflow</h2>
+<p class="text-gray-600 mb-6">The easiest time is during a new roof, because the ridge is already open. Small fixes, such as clearing a blocked soffit or adding a vent, can be done on their own as part of a <a href="/services/roof-repair" class="text-primary hover:underline">roof repair</a>.</p>
+<p class="text-gray-600 mb-6">For more ways to keep a house cooler, read our guide to <a href="/blog/energy-efficient-roofing-florida" class="text-primary hover:underline">energy efficient roofing in Florida</a>.</p>`,
+    tableOfContents: [
+      { id: "quick-answer", title: "Does Attic Airflow Affect Roof Life?" },
+      { id: "heat", title: "What Heat Does to Shingles" },
+      { id: "moisture", title: "What Moisture Does to Decking" },
+      { id: "vents", title: "Soffit, Ridge, and Roof Vents" },
+      { id: "insulation", title: "Where Insulation Fits In" },
+      { id: "when-to-fix", title: "When to Fix Attic Airflow" }
+    ],
     faqs: [
-      { question: "How much insulation do I need in my Florida attic?", answer: "Florida building code requires R-38 minimum for new construction (R-30 for existing homes). Energy Star recommends R-38 to R-60 for optimal efficiency. Many older Florida homes have only R-19 or less, well below recommended levels." },
-      { question: "What type of insulation is best for Florida attics?", answer: "Blown-in cellulose or fiberglass is most cost-effective for attic floors. Both achieve high R-values and fill irregular spaces well. For cathedral ceilings or conditioned attics, spray foam is often best despite higher cost." },
-      { question: "Can I add insulation myself?", answer: "Yes, blown-in fiberglass is DIY-friendly, home centers rent blowing machines. However, proper air sealing beforehand is critical and can be challenging. For best results and to ensure proper coverage without blocking ventilation, professional installation is recommended." },
-      { question: "How does insulation affect my roof?", answer: "Proper insulation keeps conditioned air in your home, not in the attic. This allows proper attic ventilation to work effectively, reducing moisture buildup that can rot decking and shorten roof life. It also reduces the temperature differential that causes condensation." },
-      { question: "Will adding insulation pay for itself?", answer: "Typically yes, within 2-4 years through reduced cooling costs. Upgrading from R-19 to R-38 can reduce cooling bills 15-25%. Insulation also extends HVAC system life by reducing workload and can increase home value." }
+      { question: "Do ridge vents work in Florida?", answer: "Yes, when the soffits are open and the vent is approved for high wind. A ridge vent needs air coming in low so hot air can leave at the peak." },
+      { question: "How much attic ventilation does a Florida roof need?", answer: "A common rule is 1 square foot of vent opening for every 150 square feet of attic floor. Some balanced systems qualify for 1 to 300." },
+      { question: "Can insulation block roof ventilation?", answer: "Yes. Insulation pushed into the eaves can cover the soffit vents. Baffles keep the air path open." },
+      { question: "Should vents be replaced with a new roof?", answer: "Usually. Old vents and their seals are as worn as the shingles, and the ridge is already open during a replacement." }
     ]
   },
   {
     slug: "gutter-systems-roofing-florida",
-    title: "Gutter Systems and Roofing: Complete Florida Homeowner's Guide",
+    title: "Gutter Systems and Roofing - Complete Florida Homeowner's Guide",
     metaTitle: "Gutter Systems and Roofing Guide",
     excerpt: "Understand how gutters protect your roof, foundation, and home. Learn about gutter types, sizing, maintenance, and common problems in Florida's rainy climate.",
     date: "2026-04-12",
@@ -9429,7 +9024,7 @@ export const blogPosts: BlogPost[] = [
 <li>Check fascia behind gutters for rot</li>
 </ul>
 
-<h2 id="gutter-guards" class="text-2xl font-bold text-secondary mt-10 mb-4">Gutter Guards: Worth It?</h2>
+<h2 id="gutter-guards" class="text-2xl font-bold text-secondary mt-10 mb-4">Gutter Guards - Worth It?</h2>
 
 <h3 class="text-xl font-semibold text-secondary mt-8 mb-4">Types of Gutter Guards</h3>
 <ul class="list-disc pl-6 mb-6 text-gray-600 space-y-2">
@@ -9465,7 +9060,7 @@ export const blogPosts: BlogPost[] = [
 </ul>
 </div>
 <div class="bg-gray-100 rounded-lg p-6 my-8">
-<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways: Gutters and Roofing</h2>
+<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways - Gutters and Roofing</h2>
 <ul class="text-gray-700 space-y-2">
 <li>• <strong>6-inch gutters recommended</strong> for Florida's heavy rainfall</li>
 <li>• <strong>Seamless aluminum</strong> offers best value and durability</li>
@@ -9487,7 +9082,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "roof-moss-algae-removal-florida",
-    title: "Roof Moss and Algae in Florida: Prevention, Removal, and Treatment",
+    title: "Roof Moss and Algae in Florida - Prevention, Removal, and Treatment",
     metaTitle: "Roof Moss and Algae Removal in Florida",
     excerpt: "Learn how to identify, prevent, and remove moss and algae from your Florida roof. Understand the causes, DIY solutions, and when to call professionals.",
     date: "2026-04-15",
@@ -9510,7 +9105,7 @@ export const blogPosts: BlogPost[] = [
 </ul>
 </div>
 
-<h2 id="algae-vs-moss" class="text-2xl font-bold text-secondary mt-10 mb-4">Algae vs Moss: What's on Your Roof?</h2>
+<h2 id="algae-vs-moss" class="text-2xl font-bold text-secondary mt-10 mb-4">Algae vs Moss - What's on Your Roof?</h2>
 
 <h3 class="text-xl font-semibold text-secondary mt-8 mb-4">Algae (Most Common in Florida)</h3>
 <ul class="list-disc pl-6 mb-6 text-gray-600 space-y-2">
@@ -9633,7 +9228,7 @@ export const blogPosts: BlogPost[] = [
 </ul>
 </div>
 <div class="bg-gray-100 rounded-lg p-6 my-8">
-<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways: Roof Algae and Moss</h2>
+<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways - Roof Algae and Moss</h2>
 <ul class="text-gray-700 space-y-2">
 <li>• <strong>Black streaks are algae</strong>, common and primarily cosmetic</li>
 <li>• <strong>Soft washing is safest</strong> removal method for shingles</li>
@@ -9654,13 +9249,14 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "solar-panels-roof-considerations-florida",
-    title: "Solar Panels and Your Roof: What Florida Homeowners Need to Know",
+    title: "Solar Panels and Your Roof - What Florida Homeowners Need to Know",
     metaTitle: "Solar Panels and Your Roof in Florida",
     excerpt: "Understand the relationship between solar panels and your roof. Learn about roof requirements, installation impacts, and what to consider before going solar in Florida.",
     date: "2026-04-21",
     publishDate: "2026-04-21",
     author: "Gimo's Roofing Team",
-    image: "/images/siding-project-closeup.webp",
+    image: "/images/roofing-contractors-jacksonville-project.webp",
+    imageAlt: "New gray shingle roof on a two-story Jacksonville FL home",
     category: "Roof Features",
     readTime: "3 min read",
     content: `<h2 id="quick-answer" class="text-2xl font-bold text-secondary mt-8 mb-4">Solar Panels and Florida Roofs</h2>
@@ -9758,7 +9354,7 @@ export const blogPosts: BlogPost[] = [
 
 <h2 id="timing-considerations" class="text-2xl font-bold text-secondary mt-10 mb-4">Should You Replace Roof Before Solar?</h2>
 
-<h3 class="text-xl font-semibold text-secondary mt-8 mb-4">Replace First If:</h3>
+<h3 class="text-xl font-semibold text-secondary mt-8 mb-4">Replace First If</h3>
 <ul class="list-disc pl-6 mb-6 text-gray-600 space-y-2">
 <li>Roof is over 10 years old</li>
 <li>Existing damage or leaks</li>
@@ -9809,11 +9405,11 @@ export const blogPosts: BlogPost[] = [
 <ul class="space-y-2">
 <li><a href="/blog/roof-replacement-cost-jacksonville-fl" class="text-primary hover:underline font-medium">Roof Replacement Cost in Jacksonville FL</a> - <span class="text-gray-500 text-sm">2026 pricing guide</span></li>
 <li><a href="/blog/best-roofing-materials-florida" class="text-primary hover:underline font-medium">Best Roofing Materials for Florida</a> - <span class="text-gray-500 text-sm">Complete comparison</span></li>
-<li><a href="/blog/how-to-choose-roofing-contractor-jacksonville" class="text-primary hover:underline font-medium">How to Choose a Roofing Contractor</a> - <span class="text-gray-500 text-sm">Find quality contractors</span></li>
+<li><a href="/blog/best-roofing-companies-jacksonville-fl" class="text-primary hover:underline font-medium">How to Choose a Roofing Contractor</a> - <span class="text-gray-500 text-sm">Find quality contractors</span></li>
 </ul>
 </div>
 <div class="bg-gray-100 rounded-lg p-6 my-8">
-<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways: Solar Panels and Your Roof</h2>
+<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways - Solar Panels and Your Roof</h2>
 <ul class="text-gray-700 space-y-2">
 <li>• <strong>Roof should have 10-15+ years</strong> of life before solar installation</li>
 <li>• <strong>Metal roofs are ideal</strong>, standing seam allows non-penetrating mounts</li>
@@ -9834,7 +9430,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "chimney-flashing-repair-florida",
-    title: "Chimney Flashing Repair in Florida: Preventing Roof Leaks",
+    title: "Chimney Flashing Repair in Florida - Preventing Roof Leaks",
     metaTitle: "Chimney Flashing Repair in Florida",
     excerpt: "Learn about chimney flashing problems, repair options, and how to prevent leaks around your chimney. Understand step flashing, counter flashing, and cricket installation.",
     date: "2026-04-24",
@@ -9969,7 +9565,7 @@ export const blogPosts: BlogPost[] = [
 </ul>
 </div>
 <div class="bg-gray-100 rounded-lg p-6 my-8">
-<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways: Chimney Flashing</h2>
+<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways - Chimney Flashing</h2>
 <ul class="text-gray-700 space-y-2">
 <li>• <strong>Chimney flashing is critical</strong>, major leak source when it fails</li>
 <li>• <strong>Proper installation uses step flashing</strong>, not single-piece metal</li>
@@ -9990,7 +9586,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "roof-decking-replacement-florida",
-    title: "Roof Decking Replacement: When Your Roof Needs New Sheathing",
+    title: "Roof Decking Replacement - When Your Roof Needs New Sheathing",
     metaTitle: "Roof Decking Replacement in Florida",
     excerpt: "Understand when roof decking needs replacement, types of decking materials, and costs. Learn about OSB vs plywood and signs your decking is failing.",
     date: "2026-04-27",
@@ -10125,7 +9721,7 @@ export const blogPosts: BlogPost[] = [
 </ul>
 </div>
 <div class="bg-gray-100 rounded-lg p-6 my-8">
-<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways: Roof Decking</h2>
+<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways - Roof Decking</h2>
 <ul class="text-gray-700 space-y-2">
 <li>• <strong>Decking is structural</strong>, damaged decking can't hold nails properly</li>
 <li>• <strong>OSB is most common</strong> but plywood handles moisture better</li>
@@ -10146,7 +9742,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "low-slope-vs-steep-slope-roofing",
-    title: "Low-Slope vs Steep-Slope Roofing: Differences and Best Applications",
+    title: "Low-Slope vs Steep-Slope Roofing - Differences and Best Applications",
     metaTitle: "Low-Slope vs Steep-Slope Roofing",
     excerpt: "Understand the differences between low-slope and steep-slope roofing systems, appropriate materials for each, and which is right for your Florida building.",
     date: "2026-04-30",
@@ -10264,7 +9860,7 @@ export const blogPosts: BlogPost[] = [
 <li>Wind uplift concerns on very steep</li>
 </ul>
 
-<h2 id="transitional-slopes" class="text-2xl font-bold text-secondary mt-10 mb-4">Transitional Slopes (2:12 to 4:12)</h2>
+<h2 id="transitional-slopes" class="text-2xl font-bold text-secondary mt-10 mb-4">Transitional Slopes From 2/12 to 4/12</h2>
 
 <p class="text-gray-600 mb-6">These "low-slope" roofs require special consideration:</p>
 
@@ -10295,7 +9891,7 @@ export const blogPosts: BlogPost[] = [
 </ul>
 </div>
 <div class="bg-gray-100 rounded-lg p-6 my-8">
-<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways: Roof Slope</h2>
+<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways - Roof Slope</h2>
 <ul class="text-gray-700 space-y-2">
 <li>• <strong>Slope determines material options</strong>, not all materials work on all pitches</li>
 <li>• <strong>Low-slope requires membrane systems</strong>, shingles will leak</li>
@@ -10316,7 +9912,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "fascia-soffit-repair-florida",
-    title: "Fascia and Soffit Repair in Florida: Protecting Your Roof Edge",
+    title: "Fascia and Soffit Repair in Florida - Protecting Your Roof Edge",
     metaTitle: "Fascia and Soffit Repair in Florida",
     excerpt: "Learn about fascia and soffit function, common problems, repair options, and costs. Understand why these components are critical to your roof's health.",
     date: "2026-05-03",
@@ -10462,7 +10058,7 @@ export const blogPosts: BlogPost[] = [
 </ul>
 </div>
 <div class="bg-gray-100 rounded-lg p-6 my-8">
-<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways: Fascia and Soffit</h2>
+<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways - Fascia and Soffit</h2>
 <ul class="text-gray-700 space-y-2">
 <li>• <strong>Critical for roof edge protection</strong>, don't ignore damage</li>
 <li>• <strong>Water damage from gutters</strong> is most common issue</li>
@@ -10483,7 +10079,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "roof-coating-options-florida",
-    title: "Roof Coating Options in Florida: Extend Your Roof's Life",
+    title: "Roof Coating Options in Florida - Extend Your Roof's Life",
     metaTitle: "Roof Coating Options in Florida",
     excerpt: "Learn about roof coating types, benefits, costs, and which coatings work best for Florida roofs. Understand when coating makes sense vs replacement.",
     date: "2026-05-06",
@@ -10614,7 +10210,7 @@ export const blogPosts: BlogPost[] = [
 </ul>
 </div>
 <div class="bg-gray-100 rounded-lg p-6 my-8">
-<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways: Roof Coatings</h2>
+<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways - Roof Coatings</h2>
 <ul class="text-gray-700 space-y-2">
 <li>• <strong>Best for flat/low-slope and metal roofs</strong>, not most shingle roofs</li>
 <li>• <strong>Silicone handles ponding water</strong>, acrylic does not</li>
@@ -10630,12 +10226,12 @@ export const blogPosts: BlogPost[] = [
       { question: "How much does roof coating cost in Florida?", answer: "Professional roof coating costs $1.50-5 per square foot depending on coating type and roof condition. For a 2,000 sq ft flat roof, expect $3,000-10,000. This is typically 50-70% less than full roof replacement while adding 10-15+ years of life." },
       { question: "How long does roof coating last?", answer: "Quality roof coatings last 10-20 years depending on product type and application quality. Silicone coatings typically last longest (15-20 years). Acrylic and elastomeric coatings average 10-15 years. Proper surface preparation and application are critical for longevity." },
       { question: "Will roof coating stop my leaks?", answer: "Roof coatings can seal minor cracks, seams, and small leaks. However, they won't fix major damage, wet insulation, or structural issues. Significant leaks need repair before coating. Think of coating as protection for a roof in fair condition, not a repair for a failing roof." },
-      { question: "Which is better: silicone or acrylic roof coating?", answer: "It depends on your roof. Silicone is better for roofs with ponding water issues, it won't break down in standing water. Acrylic is more affordable and adequate for roofs that drain properly. In Florida, silicone's superior water resistance often justifies the higher cost." }
+      { question: "Which is better, silicone or acrylic roof coating?", answer: "It depends on your roof. Silicone is better for roofs with ponding water issues, it won't break down in standing water. Acrylic is more affordable and adequate for roofs that drain properly. In Florida, silicone's superior water resistance often justifies the higher cost." }
     ]
   },
   {
     slug: "commercial-roofing-types-florida",
-    title: "Commercial Roofing Types in Florida: A Business Owner's Guide",
+    title: "Commercial Roofing Types in Florida - A Business Owner's Guide",
     metaTitle: "Commercial Roofing Types in Florida",
     excerpt: "Compare commercial roofing systems for Florida businesses. Learn about TPO, EPDM, metal, built-up, and modified bitumen roofing options, costs, and best applications.",
     date: "2026-05-09",
@@ -10778,7 +10374,7 @@ export const blogPosts: BlogPost[] = [
 </ul>
 </div>
 <div class="bg-gray-100 rounded-lg p-6 my-8">
-<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways: Commercial Roofing</h2>
+<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways - Commercial Roofing</h2>
 <ul class="text-gray-700 space-y-2">
 <li>• <strong>TPO is most popular</strong> for good reason, value and performance</li>
 <li>• <strong>Metal offers best ROI</strong> for long-term building owners</li>
@@ -10799,7 +10395,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "roof-drainage-systems-florida",
-    title: "Roof Drainage Systems in Florida: Types, Maintenance, and Problems",
+    title: "Roof Drainage Systems in Florida - Types, Maintenance, and Problems",
     metaTitle: "Roof Drainage Systems in Florida",
     excerpt: "Learn about roof drainage options for Florida homes and buildings. Understand gutters, scuppers, internal drains, and how to prevent drainage-related roof problems.",
     date: "2026-05-12",
@@ -10928,7 +10524,7 @@ export const blogPosts: BlogPost[] = [
 </ul>
 </div>
 <div class="bg-gray-100 rounded-lg p-6 my-8">
-<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways: Roof Drainage</h2>
+<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways - Roof Drainage</h2>
 <ul class="text-gray-700 space-y-2">
 <li>• <strong>Adequate drainage is critical</strong> for Florida's heavy rainfall</li>
 <li>• <strong>Ponding water indicates problems</strong>, investigate promptly</li>
@@ -10956,8 +10552,8 @@ export const blogPosts: BlogPost[] = [
     publishDate: "2026-05-15",
     dateModified: "2026-05-30",
     author: "Gimo's Roofing Team",
-    image: "/images/siding-installation-jacksonville-home.webp",
-    imageAlt: "Two-story Jacksonville home with new second-story addition and roof tie-in to the existing roofline",
+    image: "/images/two-story-home-roof-replacement.webp",
+    imageAlt: "Split-level Jacksonville FL home with shingle roofs at two heights",
     category: "Roof Replacement",
     readTime: "8 min read",
     content: `<h2 id="quick-answer" class="text-2xl font-bold text-secondary mt-8 mb-4">Second Story Addition Roofing</h2>
@@ -10992,7 +10588,7 @@ export const blogPosts: BlogPost[] = [
 
 <h2 id="roofing-options" class="text-2xl font-bold text-secondary mt-10 mb-4">Roofing Options for Additions</h2>
 
-<h3 class="text-xl font-semibold text-secondary mt-8 mb-4">Option 1: Match Existing</h3>
+<h3 class="text-xl font-semibold text-secondary mt-8 mb-4">Option 1 - Match Existing</h3>
 <ul class="list-disc pl-6 mb-6 text-gray-600 space-y-2">
 <li>Use the same or similar shingles on the new section</li>
 <li>Requires that the materials are still in production</li>
@@ -11001,7 +10597,7 @@ export const blogPosts: BlogPost[] = [
 <li>Lowest cost option</li>
 </ul>
 
-<h3 class="text-xl font-semibold text-secondary mt-8 mb-4">Option 2: Complete Reroof</h3>
+<h3 class="text-xl font-semibold text-secondary mt-8 mb-4">Option 2 - Complete Reroof</h3>
 <ul class="list-disc pl-6 mb-6 text-gray-600 space-y-2">
 <li>Replace all roofing with new materials</li>
 <li>Uniform appearance throughout</li>
@@ -11010,7 +10606,7 @@ export const blogPosts: BlogPost[] = [
 <li>Highest cost but best long-term value</li>
 </ul>
 
-<h3 class="text-xl font-semibold text-secondary mt-8 mb-4">Option 3: Different Materials</h3>
+<h3 class="text-xl font-semibold text-secondary mt-8 mb-4">Option 3 - Different Materials</h3>
 <ul class="list-disc pl-6 mb-6 text-gray-600 space-y-2">
 <li>Use complementary but different materials</li>
 <li>Common with complex additions</li>
@@ -11080,7 +10676,7 @@ export const blogPosts: BlogPost[] = [
 <li><strong>Finish roofing:</strong> Shingles, metal, or tile are installed after dry-in passes inspection, and the tie-in flashing is completed last.</li>
 </ul>
 
-<p class="text-gray-600 mb-6">The order matters because interior framing, electrical, and drywall cannot start until the roof above them is sealed. A roofer who shows up at the wrong stage either holds up the whole job or leaves the home exposed. This coordination is exactly what makes addition roofing different from a standard <a href="/roofing-jacksonville-fl" class="text-primary hover:underline">Jacksonville roofing</a> reroof on an occupied home.</p>
+<p class="text-gray-600 mb-6">The order matters because interior framing, electrical, and drywall cannot start until the roof above them is sealed. A roofer who shows up at the wrong stage either holds up the whole job or leaves the home exposed. This coordination is exactly what makes addition roofing different from a standard <a href="/" class="text-primary hover:underline">Jacksonville roofing</a> reroof on an occupied home.</p>
 
 <h2 id="timeline" class="text-2xl font-bold text-secondary mt-10 mb-4">Timeline and Weather Protection During Construction</h2>
 
@@ -11137,7 +10733,7 @@ export const blogPosts: BlogPost[] = [
 </ul>
 </div>
 <div class="bg-gray-100 rounded-lg p-6 my-8">
-<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways: Addition Roofing</h2>
+<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways - Addition Roofing</h2>
 <ul class="text-gray-700 space-y-2">
 <li>• <strong>Full reroof provides the best</strong> appearance and warranty</li>
 <li>• <strong>Tie-in areas are critical</strong>, ensure proper flashing</li>
@@ -11158,7 +10754,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "historic-home-roofing-florida",
-    title: "Historic Home Roofing in Florida: Preservation Guide",
+    title: "Historic Home Roofing in Florida - Preservation Guide",
     metaTitle: "Historic Home Roofing in Florida",
     excerpt: "Learn about roofing options for Florida historic homes. Understand preservation requirements, material choices, and how to balance authenticity with modern performance.",
     date: "2026-05-18",
@@ -11352,7 +10948,7 @@ export const blogPosts: BlogPost[] = [
 </ul>
 </div>
 <div class="bg-gray-100 rounded-lg p-6 my-8">
-<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways: Historic Roofing</h2>
+<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways - Historic Roofing</h2>
 <ul class="text-gray-700 space-y-2">
 <li>• <strong>Check district requirements</strong> and secure a certificate of appropriateness before selecting materials</li>
 <li>• <strong>Authentic materials available</strong> but expensive, with slate lasting 75 to 150 years</li>
@@ -11388,7 +10984,7 @@ export const blogPosts: BlogPost[] = [
 
 <p class="text-gray-600 mb-6"><strong>Roofing responsibility in townhomes and condos depends on your ownership structure and HOA documents.</strong> In most condos, the association maintains the roof using reserve funds or special assessments. Many townhomes have individual roof responsibility. Understanding your documents before buying, or before a leak, is essential. When the time comes, we handle condo and townhome <a href="/services/roof-replacement" class="text-primary hover:underline">roof replacement</a> across Northeast Florida.</p>
 
-<p class="text-gray-600 mb-6">Before you call any contractor, confirm who actually owns the roof above your unit, because that single fact decides whether you fund a <a href="/services/roof-replacement" class="text-primary hover:underline">roof replacement</a> yourself or wait on a board vote. Gimo's Roofing works with both individual homeowners and associations across the metro, and we routinely walk owners through their declaration language before quoting any work. If you own a fee simple townhome in our service area, our <a href="/roofing-jacksonville-fl" class="text-primary hover:underline">Jacksonville roofing</a> team can inspect and estimate your roof directly. For association-owned buildings, our <a href="/services/commercial-roofing" class="text-primary hover:underline">commercial roofing</a> crews handle multi-unit and shared-structure projects that need board approval and phased scheduling.</p>
+<p class="text-gray-600 mb-6">Before you call any contractor, confirm who actually owns the roof above your unit, because that single fact decides whether you fund a <a href="/services/roof-replacement" class="text-primary hover:underline">roof replacement</a> yourself or wait on a board vote. Gimo's Roofing works with both individual homeowners and associations across the metro, and we routinely walk owners through their declaration language before quoting any work. If you own a fee simple townhome in our service area, our <a href="/" class="text-primary hover:underline">Jacksonville roofing</a> team can inspect and estimate your roof directly. For association-owned buildings, our <a href="/services/commercial-roofing" class="text-primary hover:underline">commercial roofing</a> crews handle multi-unit and shared-structure projects that need board approval and phased scheduling.</p>
 
 <div class="bg-primary/10 border-l-4 border-primary p-6 my-8">
 <p class="text-secondary font-semibold">Key Points:</p>
@@ -11526,7 +11122,7 @@ export const blogPosts: BlogPost[] = [
 </ul>
 </div>
 <div class="bg-gray-100 rounded-lg p-6 my-8">
-<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways: Townhouse and Condo Roofing</h2>
+<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways - Townhouse and Condo Roofing</h2>
 <ul class="text-gray-700 space-y-2">
 <li>• <strong>Read your documents</strong> to understand responsibility</li>
 <li>• <strong>Condo roofs usually HOA responsibility</strong></li>
@@ -11547,7 +11143,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "multi-family-roofing-florida",
-    title: "Multi-Family Roofing in Florida: Apartments and Beyond",
+    title: "Multi-Family Roofing in Florida - Apartments and Beyond",
     metaTitle: "Multi-Family Roofing in Florida",
     excerpt: "Learn about roofing considerations for multi-family properties in Florida. Understand material choices, tenant coordination, and cost-effective solutions for landlords.",
     date: "2026-05-24",
@@ -11560,11 +11156,11 @@ export const blogPosts: BlogPost[] = [
     readTime: "9 min read",
     content: `<h2 id="quick-answer" class="text-2xl font-bold text-secondary mt-8 mb-4">Multi-Family Roofing</h2>
 
-<p class="text-gray-600 mb-6"><strong>Multi-family properties require roofing that balances durability, cost-effectiveness, and minimal tenant disruption.</strong> Material choice depends on building type, flat-roof apartments typically use commercial membrane systems while duplexes and small multi-family may use residential materials. Coordination with tenants and proper insurance documentation are essential. Most apartment re-roofs fall under <a href="/services/commercial-roofing" class="text-primary hover:underline">commercial roofing</a> systems built for low slopes, and property managers across the metro rely on <a href="/roofing-jacksonville-fl" class="text-primary hover:underline">our Jacksonville roofing team</a> for that kind of multi-building coordination.</p>
+<p class="text-gray-600 mb-6"><strong>Multi-family properties require roofing that balances durability, cost-effectiveness, and minimal tenant disruption.</strong> Material choice depends on building type, flat-roof apartments typically use commercial membrane systems while duplexes and small multi-family may use residential materials. Coordination with tenants and proper insurance documentation are essential. Most apartment re-roofs fall under <a href="/services/commercial-roofing" class="text-primary hover:underline">commercial roofing</a> systems built for low slopes, and property managers across the metro rely on <a href="/" class="text-primary hover:underline">our Jacksonville roofing team</a> for that kind of multi-building coordination.</p>
 
 <p class="text-gray-600 mb-6">For landlords and property managers across Northeast Florida, a roof is both a major capital asset and a daily liability. A failing roof on a 12-unit building can damage dozens of tenant possessions at once and idle rental income. Whether you own a single duplex or a portfolio of apartment buildings, our <a href="/services/commercial-roofing" class="text-primary hover:underline">commercial roofing</a> team approaches multi-family work as a system: the right membrane or shingle, a phasing plan that keeps tenants in place, and documentation that protects you with insurers and the county. This guide covers material choices, tenant coordination, phasing, slope decisions, budgeting, and the Florida Building Code wind requirements that govern every multi-family roof in the state.</p>
 
-<p class="text-gray-600 mb-6">Get a fast <a href="/roofing-st-augustine-fl" class="text-primary font-semibold hover:underline">roof quote in St. Augustine</a> — call Gimo's Roofing at <a href="tel:+19046065313" id="cta-snippet-multifamily-call" class="text-primary font-semibold hover:underline">(904) 606-5313</a>.</p>
+<p class="text-gray-600 mb-6">Get a fast <a href="/roofing-st-augustine-fl" class="text-primary font-semibold hover:underline">roof quote in St. Augustine</a>  -  call Gimo's Roofing at <a href="tel:+19046065313" id="cta-snippet-multifamily-call" class="text-primary font-semibold hover:underline">(904) 606-5313</a>.</p>
 
 <div class="bg-primary/10 border-l-4 border-primary p-6 my-8">
 <p class="text-secondary font-semibold">Multi-Family Roofing Priorities:</p>
@@ -11711,7 +11307,7 @@ export const blogPosts: BlogPost[] = [
 <li><strong>Permits and inspections:</strong> Pulled permits and passed inspections keep the warranty and your insurance coverage valid.</li>
 </ul>
 
-<p class="text-gray-600 mb-6">Manufacturer warranties on membrane and shingle systems often run 20 to 30 years but only stay in force when the system is installed by a certified contractor and registered after completion. Pair that material warranty with a written workmanship warranty so leaks from installation errors are covered too. As a CertainTeed Certified, FL CCC1332453 contractor, Gimo's Roofing installs to manufacturer and code specification so your warranty holds. For property-level guidance on the local market, see our <a href="/roofing-jacksonville-fl" class="text-primary hover:underline">Jacksonville roofing</a> overview.</p>
+<p class="text-gray-600 mb-6">Manufacturer warranties on membrane and shingle systems often run 20 to 30 years but only stay in force when the system is installed by a certified contractor and registered after completion. Pair that material warranty with a written workmanship warranty so leaks from installation errors are covered too. As a CertainTeed Certified, FL CCC1332453 contractor, Gimo's Roofing installs to manufacturer and code specification so your warranty holds. For property-level guidance on the local market, see our <a href="/" class="text-primary hover:underline">Jacksonville roofing</a> overview.</p>
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
@@ -11731,7 +11327,7 @@ export const blogPosts: BlogPost[] = [
 </ul>
 </div>
 <div class="bg-gray-100 rounded-lg p-6 my-8">
-<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways: Multi-Family Roofing</h2>
+<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways - Multi-Family Roofing</h2>
 <ul class="text-gray-700 space-y-2">
 <li>• <strong>Choose materials for durability</strong> and low maintenance</li>
 <li>• <strong>Coordinate carefully with tenants</strong></li>
@@ -11753,7 +11349,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "roof-load-capacity-florida",
-    title: "Roof Load Capacity: What Your Florida Roof Can Handle",
+    title: "Roof Load Capacity - What Your Florida Roof Can Handle",
     metaTitle: "Roof Load Capacity in Florida",
     excerpt: "Understand your roof's weight limits for equipment, solar panels, and additional materials. Learn about dead loads, live loads, and when structural assessment is needed.",
     date: "2026-05-27",
@@ -11768,7 +11364,7 @@ export const blogPosts: BlogPost[] = [
 
 <p class="text-gray-600 mb-6"><strong>Florida roofs are typically designed to handle 20 pounds per square foot live load plus the dead load of the roofing materials.</strong> Before adding heavy equipment, solar panels, or a second layer of roofing, verify the structure can carry the extra weight. A licensed engineer can calculate exact capacity when the change is significant. A licensed <a href="/services/roof-replacement" class="text-primary hover:underline">roof replacement</a> contractor can confirm whether your structure supports heavier materials.</p>
 
-<p class="text-gray-600 mb-6">Understanding what your roof can hold matters most during a <a href="/services/roof-replacement" class="text-primary hover:underline">roof replacement</a>, when homeowners often consider switching to heavier materials like concrete or clay tile. The framing under most Jacksonville homes was sized for a specific material and load combination. If you are planning a material change, a solar install, or rooftop equipment, the weight math needs to happen before the work starts, not after. Our <a href="/services/roof-repair" class="text-primary hover:underline">roof repair</a> crews and the <a href="/services/commercial-roofing" class="text-primary hover:underline">commercial roofing</a> team in <a href="/roofing-jacksonville-fl" class="text-primary hover:underline">Jacksonville</a> evaluate structural capacity as part of every assessment.</p>
+<p class="text-gray-600 mb-6">Understanding what your roof can hold matters most during a <a href="/services/roof-replacement" class="text-primary hover:underline">roof replacement</a>, when homeowners often consider switching to heavier materials like concrete or clay tile. The framing under most Jacksonville homes was sized for a specific material and load combination. If you are planning a material change, a solar install, or rooftop equipment, the weight math needs to happen before the work starts, not after. Our <a href="/services/roof-repair" class="text-primary hover:underline">roof repair</a> crews and the <a href="/services/commercial-roofing" class="text-primary hover:underline">commercial roofing</a> team in <a href="/" class="text-primary hover:underline">Jacksonville</a> evaluate structural capacity as part of every assessment.</p>
 
 <div class="bg-primary/10 border-l-4 border-primary p-6 my-8">
 <p class="text-secondary font-semibold">Load Types:</p>
@@ -11912,7 +11508,7 @@ export const blogPosts: BlogPost[] = [
 </ul>
 </div>
 <div class="bg-gray-100 rounded-lg p-6 my-8">
-<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways: Roof Load Capacity</h2>
+<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways - Roof Load Capacity</h2>
 <ul class="text-gray-700 space-y-2">
 <li>• <strong>Florida roofs handle 20 lbs/sq ft live load</strong> typically</li>
 <li>• <strong>Heavier materials need verification</strong> before installation</li>
@@ -11941,15 +11537,15 @@ export const blogPosts: BlogPost[] = [
     publishDate: "2026-05-30",
     dateModified: "2026-05-30",
     author: "Gimo's Roofing Team",
-    image: "/images/home-page-siding-services.webp",
-    imageAlt: "Energy efficient cool roof on a Jacksonville, Florida home reflecting summer heat to lower cooling costs",
+    image: "/images/brick-home-gray-shingle-roof.webp",
+    imageAlt: "Light gray shingle roof on a brick home in Northeast Florida",
     category: "Energy Efficiency",
     readTime: "8 min read",
     content: `<h2 id="quick-answer" class="text-2xl font-bold text-secondary mt-8 mb-4">Energy Efficient Roofing</h2>
 
 <p class="text-gray-600 mb-6"><strong>Energy efficient roofing reflects solar heat instead of absorbing it, which lowers attic temperatures and cuts air conditioning costs.</strong> In Florida, a cool roof can reduce cooling energy use by 10 to 30 percent. Common options include reflective asphalt shingles, light metal roofing with cool coatings, white single-ply membrane, and reflective tile. A cool-roof upgrade is easiest to plan during a <a href="/services/roof-replacement" class="text-primary hover:underline">roof replacement</a>.</p>
 
-<p class="text-gray-600 mb-6">Jacksonville runs the air conditioner roughly eight months a year, so the roof you choose has a direct effect on your power bill. Whether you are planning a full <a href="/services/roof-replacement" class="text-primary hover:underline">roof replacement</a> or simply weighing materials before the next storm season, picking a high-reflectance system is one of the most cost-effective energy upgrades available to a Northeast Florida homeowner. Our <a href="/roofing-jacksonville-fl" class="text-primary hover:underline">Jacksonville roofing</a> crews install cool-rated products across every material category, and the difference shows up on the first summer electric bill.</p>
+<p class="text-gray-600 mb-6">Jacksonville runs the air conditioner roughly eight months a year, so the roof you choose has a direct effect on your power bill. Whether you are planning a full <a href="/services/roof-replacement" class="text-primary hover:underline">roof replacement</a> or simply weighing materials before the next storm season, picking a high-reflectance system is one of the most cost-effective energy upgrades available to a Northeast Florida homeowner. Our <a href="/" class="text-primary hover:underline">Jacksonville roofing</a> crews install cool-rated products across every material category, and the difference shows up on the first summer electric bill.</p>
 
 <div class="bg-primary/10 border-l-4 border-primary p-6 my-8">
 <p class="text-secondary font-semibold">Cool Roof Benefits:</p>
@@ -12114,7 +11710,7 @@ export const blogPosts: BlogPost[] = [
 </ul>
 </div>
 <div class="bg-gray-100 rounded-lg p-6 my-8">
-<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways: Energy Efficient Roofing</h2>
+<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways - Energy Efficient Roofing</h2>
 <ul class="text-gray-700 space-y-2">
 <li>• <strong>Cool roofs reduce cooling costs</strong> 10-30% in Florida</li>
 <li>• <strong>Light colors and reflective coatings</strong> perform best</li>
@@ -12135,7 +11731,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "roof-flashing-types-purposes",
-    title: "Roof Flashing Types and Purposes: Complete Guide",
+    title: "Roof Flashing Types and Purposes - Complete Guide",
     metaTitle: "Roof Flashing Types and Purposes",
     excerpt: "Understand the different types of roof flashing and their critical role in preventing leaks. Learn about step flashing, valley flashing, drip edge, and more.",
     date: "2026-06-02",
@@ -12148,7 +11744,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "8 min read",
     content: `<h2 id="quick-answer" class="text-2xl font-bold text-secondary mt-8 mb-4">Roof Flashing</h2>
 
-<p class="text-gray-600 mb-6"><strong>Flashing is thin metal installed at roof intersections and penetrations to direct water away from vulnerable joints.</strong> It is the first line of defense against leaks at chimneys, walls, valleys, vents, and edges. Poor or missing flashing is the leading cause of roof leaks, which is why most <a href="/services/roof-repair" class="text-primary hover:underline">roof repair</a> calls in Jacksonville trace back to a failed flashing detail. Common materials include aluminum, galvanized steel, copper, and lead. <a href="/roofing-jacksonville-fl" class="text-primary hover:underline">Our Jacksonville roofing team</a> inspects flashing on every service call, since it's often the real source of a leak that looks like a shingle problem.</p>
+<p class="text-gray-600 mb-6"><strong>Flashing is thin metal installed at roof intersections and penetrations to direct water away from vulnerable joints.</strong> It is the first line of defense against leaks at chimneys, walls, valleys, vents, and edges. Poor or missing flashing is the leading cause of roof leaks, which is why most <a href="/services/roof-repair" class="text-primary hover:underline">roof repair</a> calls in Jacksonville trace back to a failed flashing detail. Common materials include aluminum, galvanized steel, copper, and lead. <a href="/" class="text-primary hover:underline">Our Jacksonville roofing team</a> inspects flashing on every service call, since it's often the real source of a leak that looks like a shingle problem.</p>
 
 <p class="text-gray-600 mb-6">In Jacksonville's climate, flashing earns its keep. Wind-driven rain pushes water sideways and uphill against every seam, while relentless UV bakes the sealants and rubber gaskets that hold those seams tight. A roof can have premium shingles and still leak within a few years if the flashing was rushed or reused. Understanding the types of flashing helps you spot trouble early and know when a quick <a href="/services/emergency-roof-repair" class="text-primary hover:underline">emergency roof repair</a> will hold versus when it is time for a full <a href="/services/roof-replacement" class="text-primary hover:underline">roof replacement</a>. Our team of <a href="/" class="text-primary font-semibold hover:underline">Jacksonville FL roofers</a> replaces failed flashing every week.</p>
 
@@ -12256,7 +11852,7 @@ export const blogPosts: BlogPost[] = [
 </ul>
 </div>
 <div class="bg-gray-100 rounded-lg p-6 my-8">
-<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways: Roof Flashing</h2>
+<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways - Roof Flashing</h2>
 <ul class="text-gray-700 space-y-2">
 <li>• <strong>Flashing prevents leaks</strong> at vulnerable intersections</li>
 <li>• <strong>Step and counter flashing</strong> work together at walls</li>
@@ -12280,7 +11876,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "roof-underlayment-types-florida",
-    title: "Roof Underlayment Types: Your Roof's Critical Second Layer",
+    title: "Roof Underlayment Types - Your Roof's Critical Second Layer",
     metaTitle: "Roof Underlayment Types for Florida",
     excerpt: "Understand the different types of roof underlayment and why this hidden layer is critical for protecting your Florida home from water damage.",
     date: "2026-06-05",
@@ -12295,7 +11891,7 @@ export const blogPosts: BlogPost[] = [
 
 <p class="text-gray-600 mb-6"><strong>Underlayment is the water-resistant layer installed between your roof decking and the shingles, tile, or metal covering.</strong> It is your roof's backup defense when water gets past the primary covering, and Florida code requires it on every roof. High-velocity hurricane zones require self-adhering underlayment across the entire deck for enhanced protection. Quality underlayment is standard on every <a href="/services/roof-replacement" class="text-primary hover:underline">roof replacement</a> we install.</p>
 
-<p class="text-gray-600 mb-6">Underlayment selection is one of the most consequential decisions on any <a href="/services/roof-replacement" class="text-primary hover:underline">roof replacement</a>, because it is the layer that keeps wind-driven rain out of your home after a hurricane strips shingles loose. It is also where manufacturer warranties live or die, since most shingle warranties require a specific underlayment system installed to spec. Homeowners across <a href="/roofing-jacksonville-fl" class="text-primary hover:underline">Jacksonville</a> are increasingly upgrading from basic felt to synthetic and peel-and-stick systems, and the reasons become clear once you understand what each material does under a Northeast Florida sun and a Category 2 wind load.</p>
+<p class="text-gray-600 mb-6">Underlayment selection is one of the most consequential decisions on any <a href="/services/roof-replacement" class="text-primary hover:underline">roof replacement</a>, because it is the layer that keeps wind-driven rain out of your home after a hurricane strips shingles loose. It is also where manufacturer warranties live or die, since most shingle warranties require a specific underlayment system installed to spec. Homeowners across <a href="/" class="text-primary hover:underline">Jacksonville</a> are increasingly upgrading from basic felt to synthetic and peel-and-stick systems, and the reasons become clear once you understand what each material does under a Northeast Florida sun and a Category 2 wind load.</p>
 
 <div class="bg-primary/10 border-l-4 border-primary p-6 my-8">
 <p class="text-secondary font-semibold">Underlayment Types:</p>
@@ -12421,7 +12017,7 @@ export const blogPosts: BlogPost[] = [
 </ul>
 </div>
 <div class="bg-gray-100 rounded-lg p-6 my-8">
-<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways: Roof Underlayment</h2>
+<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways - Roof Underlayment</h2>
 <ul class="text-gray-700 space-y-2">
 <li>• <strong>Underlayment is your roof's backup</strong> water barrier and the last defense against wind-driven rain</li>
 <li>• <strong>Synthetic is the upgrade</strong> from felt for most Florida homes</li>
@@ -12442,7 +12038,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "roof-valley-repair-florida",
-    title: "Roof Valley Repair in Florida: Fixing Leak-Prone Areas",
+    title: "Roof Valley Repair in Florida - Fixing Leak-Prone Areas",
     metaTitle: "Roof Valley Repair in Florida",
     excerpt: "Learn about roof valley problems, repair options, and when valleys need replacement. Understand why valleys are common leak points and how to address issues.",
     date: "2026-06-08",
@@ -12634,7 +12230,7 @@ export const blogPosts: BlogPost[] = [
 </ul>
 </div>
 <div class="bg-gray-100 rounded-lg p-6 my-8">
-<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways: Roof Valleys</h2>
+<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways - Roof Valleys</h2>
 <ul class="text-gray-700 space-y-2">
 <li>• <strong>Valleys handle concentrated water</strong>, the most leak-prone areas</li>
 <li>• <strong>Open metal valleys perform best</strong> in Florida's heavy rain</li>
@@ -12647,7 +12243,7 @@ export const blogPosts: BlogPost[] = [
 <p class="text-gray-600 mb-6">Valley leaking? <a href="/contact" class="text-primary hover:underline">Contact Gimo's Roofing</a> for assessment. Call <a href="tel:+19046065313" class="text-primary hover:underline">(904) 606-5313</a>.</p>`,
     faqs: [
       { question: "Why do roof valleys leak?", answer: "Valleys channel water from two roof slopes into one area, handling more water than any other part of your roof. This concentrated flow wears shingles faster, and any flashing failure or debris accumulation can direct water under roofing materials. Florida's heavy rains stress valleys significantly." },
-      { question: "What's better: open or closed valley?", answer: "Open valleys with exposed metal flashing are generally better, especially in Florida. They handle water better, are easier to inspect, and don't wear as quickly as shingles in a closed valley. Closed valleys can look cleaner but are more prone to problems." },
+      { question: "What's better, an open or closed valley?", answer: "Open valleys with exposed metal flashing are generally better, especially in Florida. They handle water better, are easier to inspect, and don't wear as quickly as shingles in a closed valley. Closed valleys can look cleaner but are more prone to problems." },
       { question: "How much does valley repair cost?", answer: "Minor repairs (sealing, debris removal) cost $150-400. Flashing replacement runs $400-800 per valley. Full reconstruction with new flashing, underlayment, and shingles costs $800-1,500 per valley. Get inspection to determine what's actually needed." },
       { question: "Can I repair a valley leak myself?", answer: "Minor sealing can be DIY if you're comfortable on the roof. However, proper valley repair usually requires removing shingles and working with flashing, which is best done by professionals. Improper repair can make leaks worse or void warranty." },
       { question: "Should valleys be replaced during reroofing?", answer: "Yes, valley flashing should be replaced during any full reroof. The old flashing may look okay but won't match the new roof's lifespan. This is the most cost-effective time for valley work since shingles are being replaced anyway." }
@@ -12655,7 +12251,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "drip-edge-installation-florida",
-    title: "Drip Edge Installation: Essential Roof Edge Protection",
+    title: "Drip Edge Installation - Essential Roof Edge Protection",
     metaTitle: "Drip Edge Installation in Florida",
     excerpt: "Learn why drip edge is required on Florida roofs, how it protects your home, and what proper installation looks like.",
     date: "2026-06-11",
@@ -12831,7 +12427,7 @@ export const blogPosts: BlogPost[] = [
 </div>
 
 <div class="bg-gray-100 rounded-lg p-6 my-8">
-<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways: Drip Edge</h2>
+<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways - Drip Edge</h2>
 <ul class="text-gray-700 space-y-2">
 <li>• <strong>Required by Florida building code</strong> under IRC R905.2.8.5 on shingle roofs</li>
 <li>• <strong>Protects fascia and decking</strong> from wind-driven rain and wicking</li>
@@ -12857,6 +12453,7 @@ export const blogPosts: BlogPost[] = [
     metaTitle: "Roof Ridge Caps Explained and How They Protect Your Home",
     excerpt: "Ridge caps are the finishing pieces installed along the peak of your roof. Learn what they do, why they matter, how they differ from ridge vents, and when they need replacement.",
     date: "2026-03-20",
+    dateModified: "2026-12-17",
     publishDate: "2026-03-20T14:00",
     author: "Gimo's Roofing Team",
     image: "/images/roof-contractor-near-me.webp",
@@ -12877,7 +12474,7 @@ export const blogPosts: BlogPost[] = [
     ],
     content: `<p class="text-lg text-gray-700 mb-6"><strong>A ridge cap is a specially shaped shingle or covering installed along the peak (ridge) of your roof where two sloping sides meet.</strong> It seals the gap at the highest point of your roof, preventing rain, wind, and debris from entering your attic. Without a properly installed ridge cap, every rainstorm pushes water directly into the most vulnerable point of your roofing system. If your ridge caps look damaged or worn, <a href="/services/roof-repair" class="text-primary hover:underline">Gimo's Roofing offers free inspections</a> and can assess whether repair or replacement is needed. <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" id="cta-snippet-ridgecap-estimate" class="text-primary hover:underline" target="_blank" rel="noopener">Get a free estimate here</a> or call <a href="tel:+19046065313" id="cta-snippet-ridgecap-call" class="text-primary hover:underline">(904) 606-5313</a>.</p>
 
-<p class="text-gray-600 mb-6"><a href="/roofing-jacksonville-fl" class="text-primary hover:underline">Gimo's Roofing in Jacksonville</a> has replaced ridge caps on hundreds of local homes, and we know exactly what Florida's wind and sun do to them over time. Ridge work is routine for the <a href="/" class="text-primary font-semibold hover:underline">roofing contractors in Jacksonville, FL</a> at Gimo's.</p>
+<p class="text-gray-600 mb-6"><a href="/" class="text-primary hover:underline">Gimo's Roofing in Jacksonville</a> has replaced ridge caps on hundreds of local homes, and we know exactly what Florida's wind and sun do to them over time. Ridge work is routine for the <a href="/" class="text-primary font-semibold hover:underline">roofing contractors in Jacksonville, FL</a> at Gimo's.</p>
 
 <p class="text-gray-600 mb-6">Most homeowners never think about their ridge caps until something goes wrong. But this single component sits at the very top of your roof, exposed to more wind, sun, and weather than almost any other part of your roofing system. Understanding what ridge caps do, what they look like when they fail, and when to replace them can save you from expensive water damage that starts at the peak and works its way down through your entire home.</p>
 
@@ -12923,14 +12520,13 @@ export const blogPosts: BlogPost[] = [
 <p class="text-gray-600 mb-6">Ridge caps give your roof a clean, finished look along the peak. Damaged or missing ridge caps are one of the most visible signs of roof neglect, and they are easily spotted from street level. If you are selling your home, a clean ridge line signals that the roof has been well maintained.</p>
 
 
-<div class="bg-primary/5 border border-primary/20 rounded-xl p-6 my-8">
-<p class="font-bold text-secondary mb-2">Need Professional Help?</p>
-<p class="text-gray-600 mb-4">Gimo's Roofing offers free inspections and estimates throughout Jacksonville and Northeast Florida.</p>
-<div class="flex flex-col sm:flex-row gap-3">
-<a href="tel:+19046065313" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Call (904) 606-5313</a>
-<a href="/contact" class="inline-flex items-center justify-center border-2 border-primary text-primary font-bold py-3 px-6 rounded-lg hover:bg-primary/5 transition text-sm">Schedule Free Inspection</a>
+
+<div class="border-l-4 border-primary bg-primary/10 p-6 my-8">
+<h3 class="text-xl font-bold text-secondary mb-2">Jacksonville Roof Replacement & Free Inspection</h3>
+<p class="text-gray-700 mb-3">Loose or missing ridge caps let rain in at the highest point of the roof. We replace them as <a href="/services/roof-repair" class="text-primary font-semibold hover:underline">a roof repair</a>, or as part of <a href="/services/roof-replacement" class="text-primary font-semibold hover:underline">a full roof replacement</a> if the shingles are worn out too.</p>
+<p class="text-gray-700">Call <a href="tel:+19046065313" id="cta-snippet-blog-inspection" class="text-primary font-semibold hover:underline">(904) 606-5313</a> to book a free inspection. Florida license CCC1332453.</p>
 </div>
-</div>
+
 <h2 id="ridge-cap-vs-regular-shingles" class="text-2xl font-bold text-secondary mt-10 mb-4">Ridge Cap Shingles vs Regular Shingles</h2>
 
 <p class="text-gray-600 mb-6">One of the most common mistakes in roofing, and one that even some contractors make, is using regular three-tab shingles cut into thirds as ridge caps. While this was standard practice decades ago, it creates problems.</p>
@@ -13036,19 +12632,19 @@ export const blogPosts: BlogPost[] = [
 
 <p class="text-gray-600 mb-6">Proper ridge cap installation is straightforward but demands attention to detail. Here is the general process for asphalt ridge cap shingles, which are the most common type on Jacksonville-area homes.</p>
 
-<h3 class="text-xl font-semibold text-secondary mt-8 mb-4">Step 1: Prepare the Ridge</h3>
+<h3 class="text-xl font-semibold text-secondary mt-8 mb-4">Step 1 - Prepare the Ridge</h3>
 <p class="text-gray-600 mb-6">After all field shingles are installed up to the ridge, the last course on each side should stop just short of the peak. If a ridge vent is being installed, the decking is cut back to create the ventilation slot. The ridge vent is then nailed in place over this opening.</p>
 
-<h3 class="text-xl font-semibold text-secondary mt-8 mb-4">Step 2: Determine Starting Point</h3>
+<h3 class="text-xl font-semibold text-secondary mt-8 mb-4">Step 2 - Determine Starting Point</h3>
 <p class="text-gray-600 mb-6">Ridge caps are installed starting from the end of the ridge opposite the prevailing wind direction. This means the overlapping edges face away from the wind, reducing the chance of wind catching under the cap edges and lifting them.</p>
 
-<h3 class="text-xl font-semibold text-secondary mt-8 mb-4">Step 3: Fold and Place</h3>
+<h3 class="text-xl font-semibold text-secondary mt-8 mb-4">Step 3 - Fold and Place</h3>
 <p class="text-gray-600 mb-6">Each ridge cap shingle is folded along its scored center line and placed over the ridge so that equal amounts hang down on each side. The exposure (visible portion) is typically 5 to 6 inches, with the rest overlapped by the next piece.</p>
 
-<h3 class="text-xl font-semibold text-secondary mt-8 mb-4">Step 4: Nail Properly</h3>
+<h3 class="text-xl font-semibold text-secondary mt-8 mb-4">Step 4 - Nail Properly</h3>
 <p class="text-gray-600 mb-6">Each ridge cap gets two nails minimum, one on each side, placed about 1 inch above the exposure line and 1 inch in from the edge. In high-wind zones like Florida, Gimo's Roofing uses an enhanced nailing pattern with additional nails for increased uplift resistance. Nails must be long enough to penetrate through the ridge cap, any underlying ridge vent, and into the roof deck.</p>
 
-<h3 class="text-xl font-semibold text-secondary mt-8 mb-4">Step 5: Seal the Last Piece</h3>
+<h3 class="text-xl font-semibold text-secondary mt-8 mb-4">Step 5 - Seal the Last Piece</h3>
 <p class="text-gray-600 mb-6">The final ridge cap shingle has its nails exposed. These nails are sealed with roofing cement and the last piece is often double-cemented to prevent wind lift. This last piece is the most vulnerable to wind, so thorough sealing is critical.</p>
 
 <h2 id="ridge-cap-cost" class="text-2xl font-bold text-secondary mt-10 mb-4">Ridge Cap Cost</h2>
@@ -13342,7 +12938,7 @@ export const blogPosts: BlogPost[] = [
 </ul>
 </div>
 <div class="bg-gray-100 rounded-lg p-6 my-8">
-<h2 class="text-xl font-bold text-secondary mb-4">Key Takeaways: Spring Roof Maintenance</h2>
+<h2 class="text-xl font-bold text-secondary mb-4">Key Takeaways - Spring Roof Maintenance</h2>
 <ul class="text-gray-700 space-y-2">
 <li>- <strong>March and April</strong> are the ideal months for roof maintenance in Florida</li>
 <li>- <strong>Start from the ground</strong> with binoculars before going near the roof</li>
@@ -13390,7 +12986,7 @@ export const blogPosts: BlogPost[] = [
 
 <p class="text-gray-600 mb-6">This guide breaks down the actual science behind roof color and temperature, gives you real numbers on energy savings, and helps you pick the right color for your next <a href="/services/roof-replacement" class="text-primary hover:underline">roof replacement</a>.</p>
 
-<p class="text-gray-600 mb-6">Ready to talk numbers? Call Gimo's Roofing at <a href="tel:+19046065313" class="text-primary font-semibold hover:underline">(904) 606-5313</a> for a <a href="/roofing-jacksonville-fl" class="text-primary font-semibold hover:underline">roof estimate in Jacksonville</a>.</p>
+<p class="text-gray-600 mb-6">Ready to talk numbers? Call Gimo's Roofing at <a href="tel:+19046065313" class="text-primary font-semibold hover:underline">(904) 606-5313</a> for a <a href="/" class="text-primary font-semibold hover:underline">roof estimate in Jacksonville</a>.</p>
 
 <h2 id="how-roof-color-affects-temperature" class="text-2xl font-bold text-secondary mt-10 mb-4">How Roof Color Affects Your Home Temperature</h2>
 
@@ -13555,7 +13151,7 @@ export const blogPosts: BlogPost[] = [
 </ul>
 </div>
 <div class="bg-gray-100 rounded-lg p-6 my-8">
-<h2 class="text-xl font-bold text-secondary mb-4">Key Takeaways: Roof Color and Energy Efficiency</h2>
+<h2 class="text-xl font-bold text-secondary mb-4">Key Takeaways - Roof Color and Energy Efficiency</h2>
 <ul class="text-gray-700 space-y-2">
 <li>- <strong>Light-colored roofs</strong> reflect more heat and reduce cooling costs by 10% to 25%</li>
 <li>- <strong>Light gray and tan</strong> are the best all-around choices for Florida</li>
@@ -13582,6 +13178,7 @@ export const blogPosts: BlogPost[] = [
     metaTitle: "Algae Resistant Roof Shingles for Florida's Humid Climate",
     excerpt: "Florida's humidity makes algae growth on roofs almost inevitable. Learn which algae resistant shingles actually work, how they prevent black streaks, and what to look for when choosing new shingles.",
     date: "2026-03-30",
+    dateModified: "2026-12-17",
     publishDate: "2026-03-30T14:00",
     author: "Gimo's Roofing Team",
     image: "/images/roofing-near-me.webp",
@@ -13598,13 +13195,13 @@ export const blogPosts: BlogPost[] = [
       { id: "other-algae-prevention-methods", title: "Other Ways to Prevent Roof Algae" },
       { id: "spring-algae-prevention", title: "Spring Algae Prevention Tips" }
     ],
-    content: `<p class="text-lg text-gray-700 mb-6"><strong>Algae resistant roof shingles contain copper or zinc granules embedded in the surface that slowly leach out over time, creating a hostile environment for Gloeocapsa magma, the bacteria responsible for those ugly black streaks on Florida roofs.</strong> These shingles typically provide 10 to 15 years of effective algae protection and cost about 10 to 15 percent more than standard shingles. In a humid climate like Florida, that premium pays for itself by eliminating the need for repeated roof cleaning and preventing the premature aging that algae causes. Homeowners working with a <a href="/roofing-jacksonville-fl" class="text-primary hover:underline">roofing company in Jacksonville FL</a> can expect algae resistant granules on nearly every architectural shingle line quoted today.</p>
+    content: `<p class="text-lg text-gray-700 mb-6"><strong>Algae resistant roof shingles contain copper or zinc granules embedded in the surface that slowly leach out over time, creating a hostile environment for Gloeocapsa magma, the bacteria responsible for those ugly black streaks on Florida roofs.</strong> These shingles typically provide 10 to 15 years of effective algae protection and cost about 10 to 15 percent more than standard shingles. In a humid climate like Florida, that premium pays for itself by eliminating the need for repeated roof cleaning and preventing the premature aging that algae causes. Homeowners working with a <a href="/" class="text-primary hover:underline">roofing company in Jacksonville FL</a> can expect algae resistant granules on nearly every architectural shingle line quoted today.</p>
 
 <p class="text-gray-600 mb-6">If you have ever noticed dark streaks running down a roof in your neighborhood, you have seen what Gloeocapsa magma does to standard shingles. In Northeast Florida, our combination of high humidity, warm temperatures, and frequent rainfall creates perfect conditions for algae colonization. Without protection, most roofs in the Jacksonville area will develop visible algae staining within 3 to 5 years of installation.</p>
 
 <p class="text-gray-600 mb-6">Algae resistant shingles, commonly labeled as AR shingles, were developed specifically to address this problem. They look identical to standard architectural shingles but contain a built-in defense system that keeps your roof looking clean for over a decade. Here is everything you need to know about how they work, which brands perform best, and whether they are worth the investment for your Florida home.</p>
 
-<p class="text-gray-600 mb-6">Get a fast <a href="/roofing-jacksonville-beach-fl" class="text-primary font-semibold hover:underline">roof quote in Jacksonville Beach</a> — call Gimo's Roofing at <a href="tel:+19046065313" class="text-primary font-semibold hover:underline">(904) 606-5313</a>.</p>
+<p class="text-gray-600 mb-6">Get a fast <a href="/roofing-jacksonville-beach-fl" class="text-primary font-semibold hover:underline">roof quote in Jacksonville Beach</a>  -  call Gimo's Roofing at <a href="tel:+19046065313" class="text-primary font-semibold hover:underline">(904) 606-5313</a>.</p>
 
 <h2 id="what-are-algae-resistant-shingles" class="text-2xl font-bold text-secondary mt-10 mb-4">What Are Algae Resistant Shingles</h2>
 
@@ -13644,14 +13241,13 @@ export const blogPosts: BlogPost[] = [
 <p class="text-gray-600 mb-6">If your roof already has algae, our guide on <a href="/blog/roof-moss-algae-removal-florida" class="text-primary hover:underline">roof moss and algae removal in Florida</a> covers safe cleaning methods that will not damage your shingles.</p>
 
 
-<div class="bg-primary/5 border border-primary/20 rounded-xl p-6 my-8">
-<p class="font-bold text-secondary mb-2">Need Professional Help?</p>
-<p class="text-gray-600 mb-4">Gimo's Roofing offers free inspections and estimates throughout Jacksonville and Northeast Florida.</p>
-<div class="flex flex-col sm:flex-row gap-3">
-<a href="tel:+19046065313" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Call (904) 606-5313</a>
-<a href="/contact" class="inline-flex items-center justify-center border-2 border-primary text-primary font-bold py-3 px-6 rounded-lg hover:bg-primary/5 transition text-sm">Schedule Free Inspection</a>
+
+<div class="border-l-4 border-primary bg-primary/10 p-6 my-8">
+<h3 class="text-xl font-bold text-secondary mb-2">Jacksonville Roof Replacement & Free Inspection</h3>
+<p class="text-gray-700 mb-3">Streaks alone do not mean your roof has failed. We check the shingles underneath and tell you if cleaning is enough. If it is time for <a href="/services/roof-replacement" class="text-primary font-semibold hover:underline">a new shingle roof</a>, <a href="/" class="text-primary font-semibold hover:underline">Gimo's Roofing in Jacksonville</a> can show you algae-resistant options.</p>
+<p class="text-gray-700">Call <a href="tel:+19046065313" id="cta-snippet-blog-inspection" class="text-primary font-semibold hover:underline">(904) 606-5313</a> to book a free inspection. Florida license CCC1332453.</p>
 </div>
-</div>
+
 <h2 id="how-ar-shingles-work" class="text-2xl font-bold text-secondary mt-10 mb-4">How Algae Resistant Shingles Work</h2>
 
 <p class="text-gray-600 mb-6">The science behind AR shingles is straightforward but effective. Here is the step-by-step process that keeps your roof free of black streaks.</p>
@@ -13816,7 +13412,7 @@ export const blogPosts: BlogPost[] = [
 </ul>
 </div>
 <div class="bg-gray-100 rounded-lg p-6 my-8">
-<h2 class="text-xl font-bold text-secondary mb-4">Key Takeaways: Algae Resistant Roof Shingles</h2>
+<h2 class="text-xl font-bold text-secondary mb-4">Key Takeaways - Algae Resistant Roof Shingles</h2>
 <ul class="text-gray-700 space-y-2">
 <li>- <strong>AR shingles use copper or zinc granules</strong> that kill algae bacteria on contact</li>
 <li>- <strong>Protection lasts 10 to 15 years</strong> before granules deplete</li>
@@ -14034,7 +13630,7 @@ export const blogPosts: BlogPost[] = [
 <p class="text-gray-600 mb-6">Having your roof professionally inspected every two to three years, and after every major storm, allows you to catch granule loss early. A trained inspector can identify problem areas before they become critical and recommend targeted maintenance that extends your roof's life. Gimo's Roofing offers comprehensive roof inspections for Jacksonville homeowners. Our team documents every finding with photos so you have a clear record of your roof's condition over time.</p>
 
 <div class="bg-gray-100 rounded-lg p-6 my-8">
-<h2 class="text-xl font-bold text-secondary mb-4">Spring Tip: Check Your Gutters for Granule Loss</h2>
+<h2 class="text-xl font-bold text-secondary mb-4">Spring Tip - Check Your Gutters for Granule Loss</h2>
 <p class="text-gray-700 mb-4">Spring gutter cleaning season is the ideal time to evaluate your roof's granule health. While clearing out leaves and debris, pay attention to how many granules are in the mix. Take a photo of what you find and compare it to previous years. If you notice a dramatic increase, schedule a professional inspection before summer storm season arrives. Early detection gives you time to plan and budget for any repairs or replacement that may be needed.</p>
 </div>
 
@@ -14246,27 +13842,27 @@ export const blogPosts: BlogPost[] = [
 
 <p class="text-gray-600 mb-6">If raccoons have already damaged your roof, repairs need to be thorough and strategic. Simply patching the visible damage without addressing underlying issues will result in repeated problems.</p>
 
-<h3 class="text-xl font-semibold text-secondary mt-8 mb-4">Step 1: Assess the Damage from the Attic</h3>
+<h3 class="text-xl font-semibold text-secondary mt-8 mb-4">Step 1 - Assess the Damage from the Attic</h3>
 
 <p class="text-gray-600 mb-6">Before repairing anything on the exterior, inspect your attic thoroughly. Look for daylight coming through the roof or soffit, check insulation for displacement or contamination, look for water stains on the decking, and note any odors that indicate raccoon habitation. Understanding the full scope of damage from the inside ensures your exterior repairs address everything.</p>
 
-<h3 class="text-xl font-semibold text-secondary mt-8 mb-4">Step 2: Confirm No Animals Are Present</h3>
+<h3 class="text-xl font-semibold text-secondary mt-8 mb-4">Step 2 - Confirm No Animals Are Present</h3>
 
 <p class="text-gray-600 mb-6">This step is critical and often overlooked. Never seal a raccoon entry point without first confirming that no raccoons are currently inside your attic. Trapping a raccoon inside your attic creates a desperate animal that will cause far more damage trying to escape than it caused getting in. If you suspect raccoons are currently living in your attic, contact a licensed wildlife removal professional before beginning any roof repairs. In Florida, raccoons are classified as a furbearer species and their removal must comply with Florida Fish and Wildlife Conservation Commission regulations.</p>
 
-<h3 class="text-xl font-semibold text-secondary mt-8 mb-4">Step 3: Patch Damaged Roof Decking</h3>
+<h3 class="text-xl font-semibold text-secondary mt-8 mb-4">Step 3 - Patch Damaged Roof Decking</h3>
 
 <p class="text-gray-600 mb-6">If raccoons have chewed through or weakened roof decking, the damaged sections must be cut out and replaced with new plywood or OSB of the same thickness. This is not a job for patching compound or tape. Compromised decking affects the structural integrity of your roof and will allow water infiltration. Professional <a href="/blog/roof-decking-replacement-florida" class="text-primary hover:underline">roof decking replacement</a> ensures the repaired area matches the strength and weatherproofing of the surrounding roof.</p>
 
-<h3 class="text-xl font-semibold text-secondary mt-8 mb-4">Step 4: Replace Torn Shingles and Underlayment</h3>
+<h3 class="text-xl font-semibold text-secondary mt-8 mb-4">Step 4 - Replace Torn Shingles and Underlayment</h3>
 
 <p class="text-gray-600 mb-6">Any shingles damaged by raccoon activity need to be fully replaced, not just patched. Remove the damaged shingles, inspect the underlayment beneath, replace any torn underlayment sections, and install new matching shingles. Pay special attention to the surrounding shingles as well. Raccoons often loosen adjacent shingles during their tearing activity, even if those shingles do not look obviously damaged.</p>
 
-<h3 class="text-xl font-semibold text-secondary mt-8 mb-4">Step 5: Secure Soffit Panels and Replace Vent Screens</h3>
+<h3 class="text-xl font-semibold text-secondary mt-8 mb-4">Step 5 - Secure Soffit Panels and Replace Vent Screens</h3>
 
 <p class="text-gray-600 mb-6">Replace any soffit panels that were torn or bent by raccoons. When replacing, upgrade to thicker gauge material if your original soffit was lightweight. Replace all damaged vent screens with 16-gauge hardware cloth. Consider upgrading all vent screens on the home, even those that were not damaged, since the raccoon already knows your roof is accessible.</p>
 
-<h3 class="text-xl font-semibold text-secondary mt-8 mb-4">Step 6: Reinforce Vulnerable Areas</h3>
+<h3 class="text-xl font-semibold text-secondary mt-8 mb-4">Step 6 - Reinforce Vulnerable Areas</h3>
 
 <p class="text-gray-600 mb-6">After repairing the immediate damage, reinforce areas that raccoons are likely to target again. Add hardware cloth behind soffit panels at joints and corners, install metal flashing over wooden fascia areas that show any signs of softness, and ensure all roof penetrations are tightly sealed. The goal is to make your roof harder to breach than neighboring properties so raccoons move on to easier targets.</p>
 
@@ -14318,7 +13914,7 @@ export const blogPosts: BlogPost[] = [
 <p class="font-bold text-secondary mb-3">You Might Also Read</p>
 <ul class="space-y-2">
 <li><a href="/blog/signs-you-need-new-roof-florida" class="text-primary hover:underline font-medium">Signs You Need a New Roof</a> - <span class="text-gray-500 text-sm">Visual guide to spotting problems</span></li>
-<li><a href="/blog/how-to-choose-roofing-contractor-jacksonville" class="text-primary hover:underline font-medium">How to Choose a Roofing Contractor</a> - <span class="text-gray-500 text-sm">Avoid scams, find quality</span></li>
+<li><a href="/blog/best-roofing-companies-jacksonville-fl" class="text-primary hover:underline font-medium">How to Choose a Roofing Contractor</a> - <span class="text-gray-500 text-sm">Avoid scams, find quality</span></li>
 <li><a href="/blog/roof-replacement-cost-jacksonville-fl" class="text-primary hover:underline font-medium">Roof Replacement Cost Jacksonville</a> - <span class="text-gray-500 text-sm">2026 pricing guide</span></li>
 </ul>
 </div>
@@ -15350,7 +14946,7 @@ export const blogPosts: BlogPost[] = [
 <ul class="space-y-2">
 <li><a href="/blog/roof-replacement-cost-jacksonville-fl" class="text-primary hover:underline font-medium">Roof Replacement Cost in Jacksonville FL</a> - <span class="text-gray-500 text-sm">2026 pricing by material and home size</span></li>
 <li><a href="/blog/roof-flashing-types-purposes" class="text-primary hover:underline font-medium">Roof Flashing Types and Purposes</a> - <span class="text-gray-500 text-sm">Critical for dormer waterproofing</span></li>
-<li><a href="/blog/how-to-choose-roofing-contractor-jacksonville" class="text-primary hover:underline font-medium">How to Choose a Roofing Contractor</a> - <span class="text-gray-500 text-sm">Find quality contractors in Jacksonville</span></li>
+<li><a href="/blog/best-roofing-companies-jacksonville-fl" class="text-primary hover:underline font-medium">How to Choose a Roofing Contractor</a> - <span class="text-gray-500 text-sm">Find quality contractors in Jacksonville</span></li>
 <li><a href="/blog/roof-ventilation-importance-florida" class="text-primary hover:underline font-medium">Roof Ventilation in Florida</a> - <span class="text-gray-500 text-sm">Why dormers improve attic airflow</span></li>
 </ul>
 </div>
@@ -15575,7 +15171,7 @@ export const blogPosts: BlogPost[] = [
 <ul class="space-y-2">
 <li><a href="/blog/roof-replacement-cost-jacksonville-fl" class="text-primary hover:underline font-medium">Roof Replacement Cost in Jacksonville FL</a> - <span class="text-gray-500 text-sm">2026 pricing guide</span></li>
 <li><a href="/blog/best-roofing-materials-florida" class="text-primary hover:underline font-medium">Best Roofing Materials for Florida</a> - <span class="text-gray-500 text-sm">Complete comparison</span></li>
-<li><a href="/blog/how-to-choose-roofing-contractor-jacksonville" class="text-primary hover:underline font-medium">How to Choose a Roofing Contractor</a> - <span class="text-gray-500 text-sm">Find quality contractors</span></li>
+<li><a href="/blog/best-roofing-companies-jacksonville-fl" class="text-primary hover:underline font-medium">How to Choose a Roofing Contractor</a> - <span class="text-gray-500 text-sm">Find quality contractors</span></li>
 </ul>
 </div>
 <div class="bg-gray-100 rounded-lg p-6 my-8">
@@ -15845,7 +15441,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: "Why does your roof leak only during heavy rain? Learn the 7 most common causes of rain leaks, emergency steps to take, and when to call a professional roofer in Jacksonville.",
     date: "2026-03-23",
     publishDate: "2026-03-23",
-    dateModified: "2026-10-19",
+    dateModified: "2026-12-17",
     author: "Gimo's Roofing Team",
     image: "/images/roof-near-me.webp",
     imageAlt: "Roof leak during heavy rainstorm on a Jacksonville FL home",
@@ -15863,15 +15459,15 @@ export const blogPosts: BlogPost[] = [
       { id: "cause-6", title: "Wind-Driven Rain at Vulnerable Points" },
       { id: "cause-7", title: "Improper Roof Slope or Ponding" },
       { id: "emergency-steps", title: "Emergency Steps During a Leak" },
-      { id: "forum-advice", title: "Forum Advice: What Holds Up and What Does Not" },
+      { id: "forum-advice", title: "Forum Advice - What Holds Up and What Does Not" },
       { id: "when-to-call-pro", title: "When to Call a Professional" },
       { id: "key-takeaways", title: "Key Takeaways" }
     ],
     content: `<h2 id="quick-answer" class="text-2xl font-bold text-secondary mt-8 mb-4">Quick Answer - Why Your Roof Leaks in Heavy Rain</h2>
 
-<p class="text-gray-600 mb-6"><strong>Roofs that leak only during heavy rain typically have minor vulnerabilities that light rain does not expose.</strong> Heavy rain increases water volume, wind drives water sideways under shingles, and overwhelmed gutters force water backward under the roof edge. The most common causes are damaged flashing, worn pipe boots, clogged gutters, and compromised shingle areas that only fail under heavy water flow. If you're dealing with an active leak, <a href="/roofing-jacksonville-fl" class="text-primary hover:underline">our Jacksonville, FL roofing crew</a> can diagnose the exact entry point before it causes further damage.</p>
+<p class="text-gray-600 mb-6"><strong>Roofs that leak only during heavy rain typically have minor vulnerabilities that light rain does not expose.</strong> Heavy rain increases water volume, wind drives water sideways under shingles, and overwhelmed gutters force water backward under the roof edge. The most common causes are damaged flashing, worn pipe boots, clogged gutters, and compromised shingle areas that only fail under heavy water flow. If you're dealing with an active leak, <a href="/" class="text-primary hover:underline">our Jacksonville, FL roofing crew</a> can diagnose the exact entry point before it causes further damage.</p>
 
-<p class="text-gray-600 mb-6">Get a fast <a href="/roofing-nocatee-fl" class="text-primary font-semibold hover:underline">roof quote in Nocatee</a> — call Gimo's Roofing at <a href="tel:+19046065313" class="text-primary font-semibold hover:underline">(904) 606-5313</a>.</p>
+<p class="text-gray-600 mb-6">Get a fast <a href="/roofing-nocatee-fl" class="text-primary font-semibold hover:underline">roof quote in Nocatee</a>  -  call Gimo's Roofing at <a href="tel:+19046065313" class="text-primary font-semibold hover:underline">(904) 606-5313</a>.</p>
 
 <div class="bg-primary/10 border-l-4 border-primary p-6 my-8">
 <p class="text-secondary font-semibold">7 Most Common Causes of Heavy Rain Leaks</p>
@@ -15918,6 +15514,12 @@ export const blogPosts: BlogPost[] = [
 </ul>
 
 <p class="text-gray-600 mb-6">Because metal roof leaks are almost always at a seam, fastener, or penetration rather than the panel field, a professional inspection can usually pinpoint the source in a single visit. Our <a href="/services/metal-roofing" class="text-primary hover:underline">metal roofing service</a> covers both leak repair and re-fastening for existing metal roofs across Jacksonville.</p>
+
+<div class="border-l-4 border-primary bg-primary/10 p-6 my-8">
+<h3 class="text-xl font-bold text-secondary mb-2">Jacksonville Roof Replacement & Free Inspection</h3>
+<p class="text-gray-700 mb-3">Is water coming in now? Call for <a href="/services/emergency-roof-repair" class="text-primary font-semibold hover:underline">emergency roof repair and tarping</a>, day or night. If the leak only shows up in heavy rain, book <a href="/services/roof-repair" class="text-primary font-semibold hover:underline">a leak repair visit</a> and we will trace it.</p>
+<p class="text-gray-700">Call <a href="tel:+19046065313" id="cta-snippet-blog-inspection" class="text-primary font-semibold hover:underline">(904) 606-5313</a> to book a free inspection. Florida license CCC1332453.</p>
+</div>
 
 <h2 id="cause-1" class="text-2xl font-bold text-secondary mt-10 mb-4">Cause 1 - Damaged or Missing Shingles</h2>
 
@@ -16044,7 +15646,7 @@ export const blogPosts: BlogPost[] = [
 
 <p class="text-gray-600 mb-6">Once the storm passes, call a professional roofer for an <a href="/services/emergency-roof-repair" class="text-primary hover:underline">emergency roof repair</a> assessment. Temporary tarping can prevent further damage until a permanent repair is scheduled.</p>
 
-<h2 id="forum-advice" class="text-2xl font-bold text-secondary mt-10 mb-4">Forum Advice About Roof Leaks: What Holds Up and What Does Not</h2>
+<h2 id="forum-advice" class="text-2xl font-bold text-secondary mt-10 mb-4">Forum Advice About Roof Leaks - What Holds Up and What Does Not</h2>
 
 <p class="text-gray-600 mb-6">Homeowner forums are full of roof leak threads, and a lot of the advice is genuinely good. Some of it, though, can turn a $300 repair into a $5,000 one. Here is how the most repeated tips hold up in the field.</p>
 
@@ -16062,7 +15664,7 @@ export const blogPosts: BlogPost[] = [
 
 <h2 id="when-to-call-pro" class="text-2xl font-bold text-secondary mt-10 mb-4">When to Call a Professional Roofer</h2>
 
-<p class="text-gray-600 mb-6">Some roof leak situations require immediate professional attention. Call a <a href="/blog/how-to-choose-roofing-contractor-jacksonville" class="text-primary hover:underline">licensed roofing contractor</a> right away if you experience any of these situations.</p>
+<p class="text-gray-600 mb-6">Some roof leak situations require immediate professional attention. Call a <a href="/blog/best-roofing-companies-jacksonville-fl" class="text-primary hover:underline">licensed roofing contractor</a> right away if you experience any of these situations.</p>
 
 <ul class="list-disc pl-6 mb-6 text-gray-600 space-y-2">
 <li>Water is pouring in (not just dripping), indicating a major breach</li>
@@ -16538,7 +16140,7 @@ export const blogPosts: BlogPost[] = [
 <ul class="space-y-2">
 <li><a href="/blog/roof-replacement-cost-jacksonville-fl" class="text-primary hover:underline font-medium">Roof Replacement Cost in Jacksonville FL</a> - <span class="text-gray-500 text-sm">2026 pricing guide</span></li>
 <li><a href="/blog/best-roofing-materials-florida" class="text-primary hover:underline font-medium">Best Roofing Materials for Florida</a> - <span class="text-gray-500 text-sm">Complete comparison</span></li>
-<li><a href="/blog/how-to-choose-roofing-contractor-jacksonville" class="text-primary hover:underline font-medium">How to Choose a Roofing Contractor</a> - <span class="text-gray-500 text-sm">Find quality contractors</span></li>
+<li><a href="/blog/best-roofing-companies-jacksonville-fl" class="text-primary hover:underline font-medium">How to Choose a Roofing Contractor</a> - <span class="text-gray-500 text-sm">Find quality contractors</span></li>
 </ul>
 </div>
 <div class="bg-gray-100 rounded-lg p-6 my-8">
@@ -17004,7 +16606,7 @@ export const blogPosts: BlogPost[] = [
 <ul class="space-y-2">
 <li><a href="/blog/roof-replacement-cost-jacksonville-fl" class="text-primary hover:underline font-medium">Roof Replacement Cost in Jacksonville FL</a> - <span class="text-gray-500 text-sm">2026 pricing guide</span></li>
 <li><a href="/blog/best-roofing-materials-florida" class="text-primary hover:underline font-medium">Best Roofing Materials for Florida</a> - <span class="text-gray-500 text-sm">Complete comparison</span></li>
-<li><a href="/blog/how-to-choose-roofing-contractor-jacksonville" class="text-primary hover:underline font-medium">How to Choose a Roofing Contractor</a> - <span class="text-gray-500 text-sm">Find quality contractors</span></li>
+<li><a href="/blog/best-roofing-companies-jacksonville-fl" class="text-primary hover:underline font-medium">How to Choose a Roofing Contractor</a> - <span class="text-gray-500 text-sm">Find quality contractors</span></li>
 </ul>
 </div>
 <div class="bg-gray-100 rounded-lg p-6 my-8">
@@ -17036,7 +16638,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: "How many shingles are in a bundle? How many bundles cover a square? Learn roofing math basics so you can understand estimates and order the right amount of material.",
     date: "2026-03-28",
     publishDate: "2026-03-28",
-    dateModified: "2026-03-28",
+    dateModified: "2026-12-17",
     author: "Gimo's Roofing Team",
     image: "/images/new-roof-company.webp",
     imageAlt: "Bundles of asphalt shingles ready for roof installation in Florida",
@@ -17129,6 +16731,12 @@ export const blogPosts: BlogPost[] = [
 <li>- <strong>25 squares</strong> = 2,500 sq ft = 75 bundles</li>
 <li>- <strong>30 squares</strong> = 3,000 sq ft = 90 bundles</li>
 </ul>
+</div>
+
+<div class="border-l-4 border-primary bg-primary/10 p-6 my-8">
+<h3 class="text-xl font-bold text-secondary mb-2">Jacksonville Roof Replacement & Free Inspection</h3>
+<p class="text-gray-700 mb-3">Planning a new roof? We measure it, work out the bundles, and give you one written price for <a href="/services/roof-replacement" class="text-primary font-semibold hover:underline">roof replacement in Jacksonville</a>. If only a few shingles are damaged, <a href="/services/roof-repair" class="text-primary font-semibold hover:underline">a small roof repair</a> may be all you need.</p>
+<p class="text-gray-700">Call <a href="tel:+19046065313" id="cta-snippet-blog-inspection" class="text-primary font-semibold hover:underline">(904) 606-5313</a> to book a free inspection. Florida license CCC1332453.</p>
 </div>
 
 <h2 id="bundles-per-square" class="text-2xl font-bold text-secondary mt-10 mb-4">How Many Bundles per Square - the Standard Rule</h2>
@@ -17518,6 +17126,7 @@ export const blogPosts: BlogPost[] = [
     imageAlt: "Best roofing companies in Jacksonville FL working on a residential roof replacement",
     category: "Guides",
     date: "2026-03-23",
+    dateModified: "2026-12-17",
     publishDate: "2026-03-23",
     readTime: "15 min read",
     author: "Gimo's Roofing",
@@ -17587,8 +17196,7 @@ export const blogPosts: BlogPost[] = [
 <ul class="space-y-2">
 <li><a href="/blog/how-to-check-florida-roofing-license" class="text-primary hover:underline font-medium">How to Check a Florida Roofing License</a> - <span class="text-gray-500 text-sm">Verify any contractor in minutes</span></li>
 <li><a href="/blog/questions-to-ask-roofing-contractor" class="text-primary hover:underline font-medium">Questions to Ask Your Roofing Contractor</a> - <span class="text-gray-500 text-sm">Essential questions before signing</span></li>
-<li><a href="/blog/how-to-choose-roofing-contractor-jacksonville" class="text-primary hover:underline font-medium">How to Choose a Roofing Contractor in Jacksonville</a> - <span class="text-gray-500 text-sm">Step-by-step selection guide</span></li>
-<li><a href="/blog/how-to-choose-roofing-contractor-jacksonville" class="text-primary hover:underline font-medium">Roofing Scams in Jacksonville</a> - <span class="text-gray-500 text-sm">Protect yourself from fraud</span></li>
+<li><a href="/blog/roofing-scams-red-flags-florida" class="text-primary hover:underline font-medium">Roofing Scams in Florida</a> - <span class="text-gray-500 text-sm">Protect yourself from fraud</span></li>
 </ul>
 </div>
 
@@ -17653,13 +17261,13 @@ export const blogPosts: BlogPost[] = [
 
 <p class="text-gray-600 mb-6">The biggest red flag is unsolicited door-to-door sales, especially after a storm. Legitimate, established roofing companies in Jacksonville rarely need to knock on doors to find work. Storm chasers, on the other hand, travel from state to state following severe weather events, often performing substandard work and disappearing before problems become apparent. They may offer to "waive your insurance deductible," which is actually insurance fraud under Florida law.</p>
 
-<p class="text-gray-600 mb-6">Another major warning sign is a request for a large upfront deposit. Florida law limits contractor deposits to 10% of the contract price or $1,000, whichever is less, unless specific materials need to be specially ordered. A company asking for 50% upfront or the full payment before work begins is operating outside legal boundaries and may be planning to take your money and disappear.</p>
+<p class="text-gray-600 mb-6">Another major warning sign is a request for a large upfront deposit. Under Florida Statute 489.126, a contractor who collects more than 10% of the contract price up front must apply for permits within 30 days and start work within 90 days after the permits are issued, unless you agree otherwise in writing. Be wary of a company that asks for 50% upfront or the full payment before work begins.</p>
 
 <p class="text-gray-600 mb-6">Be cautious of companies that offer prices dramatically lower than their competitors. While every homeowner wants a good deal, a quote that is 30% or more below the competition usually means corners are being cut somewhere. Common cost-cutting shortcuts include using inferior underlayment, skipping proper flashing installation, not replacing damaged decking, and using fewer nails than manufacturer specifications require. These shortcuts save the contractor money but leave you with a roof that may fail years earlier than expected.</p>
 
 <p class="text-gray-600 mb-6">Other red flags include no physical office address, reluctance to provide a written contract, cash-only payment requirements, vague or nonexistent warranty terms, inability to provide proof of insurance, and pressure to sign a contract immediately. If you encounter any of these, move on to the next company on your list. There are plenty of honest, qualified roofing contractors in Jacksonville.</p>
 
-<p class="text-gray-600 mb-6">For a comprehensive list of scams targeting Jacksonville homeowners, read our article on <a href="/blog/how-to-choose-roofing-contractor-jacksonville" class="text-primary hover:underline">roofing scams in Jacksonville</a> and learn how to protect yourself from common contractor fraud.</p>
+<p class="text-gray-600 mb-6">For a comprehensive list of scams targeting Jacksonville homeowners, read our article on <a href="/blog/roofing-scams-red-flags-florida" class="text-primary hover:underline">roofing scams in Florida</a> and learn how to protect yourself from common contractor fraud.</p>
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate Online</p>
@@ -17700,14 +17308,13 @@ export const blogPosts: BlogPost[] = [
 <p class="font-bold text-secondary mb-3">You Might Also Read</p>
 <ul class="space-y-2">
 <li><a href="/blog/best-roofing-materials-florida" class="text-primary hover:underline font-medium">Best Roofing Materials for Florida Homes</a> - <span class="text-gray-500 text-sm">Compare shingles, metal, and tile</span></li>
-<li><a href="/blog/jacksonville-roofing-contractor-guide" class="text-primary hover:underline font-medium">Jacksonville Roofing Contractor Guide</a> - <span class="text-gray-500 text-sm">Everything homeowners need to know</span></li>
 <li><a href="/blog/roof-replacement-cost-jacksonville-fl" class="text-primary hover:underline font-medium">Roof Replacement Cost Jacksonville FL</a> - <span class="text-gray-500 text-sm">Complete 2026 pricing guide</span></li>
 </ul>
 </div>
 
 <h2 id="why-gimos" class="text-2xl font-bold text-secondary mt-10 mb-4">Why Jacksonville Homeowners Choose Gimo's Roofing</h2>
 
-<p class="text-gray-600 mb-6">At <a href="/roofing-jacksonville-fl" class="text-primary hover:underline">Gimo's Roofing in Jacksonville FL</a>, we have built our reputation on the principles outlined in this guide. We are fully licensed, insured, and manufacturer-certified. We use our own trained crews, provide detailed written estimates, and offer some of the strongest warranties in the Jacksonville market. Every project is overseen by a dedicated project manager who keeps you informed from start to finish.</p>
+<p class="text-gray-600 mb-6">At <a href="/" class="text-primary hover:underline">Gimo's Roofing in Jacksonville FL</a>, we have built our reputation on the principles outlined in this guide. We are fully licensed, insured, and manufacturer-certified. We use our own trained crews, provide detailed written estimates, and offer some of the strongest warranties in the Jacksonville market. Every project is overseen by a dedicated project manager who keeps you informed from start to finish.</p>
 
 <p class="text-gray-600 mb-6">We have been serving Jacksonville homeowners across Duval County, St. Johns County, Clay County, and Nassau County for years. Our work can be found in neighborhoods throughout the city, from Arlington and Mandarin to the Beaches and Northside. We specialize in <a href="/services/roof-replacement" class="text-primary hover:underline">roof replacement</a>, <a href="/services/roof-repair" class="text-primary hover:underline">roof repair</a>, and <a href="/services/emergency-roof-repair" class="text-primary hover:underline">emergency roof repair</a> for both residential and commercial properties.</p>
 
@@ -17754,513 +17361,16 @@ export const blogPosts: BlogPost[] = [
     ]
   },
   {
-    slug: "jacksonville-roofing-contractor-guide",
-    title: "Jacksonville Roofing Contractor Guide - What Every Homeowner Needs to Know",
-    metaTitle: "Jacksonville Roofing Contractor Guide for Homeowners in 2026",
-    excerpt: "Jacksonville roofing contractor guide covering costs, materials, building codes, permits, insurance claims, and how to hire the right roofer for your home in Northeast Florida.",
-    image: "/images/siding-installation-worker-ladder.webp",
-    imageAlt: "Jacksonville roofing contractor team working on a residential home project",
-    category: "Guides",
-    date: "2026-03-23",
-    publishDate: "2026-03-23",
-    readTime: "16 min read",
-    author: "Gimo's Roofing",
-    tableOfContents: [
-      { id: "hiring-process", title: "The Roof Replacement Process Step by Step" },
-      { id: "materials-guide", title: "Roofing Materials for Jacksonville Homes" },
-      { id: "building-codes", title: "Jacksonville Building Codes and Permits" },
-      { id: "insurance-claims", title: "Navigating Insurance Claims for Roof Damage" },
-      { id: "costs-budgeting", title: "Costs and Budgeting for Your Roof Project" },
-      { id: "seasonal-timing", title: "Best Time of Year for Roofing in Jacksonville" },
-      { id: "maintenance-tips", title: "Roof Maintenance Tips for Jacksonville Homeowners" },
-      { id: "choosing-contractor", title: "How to Choose the Right Jacksonville Roofing Contractor" }
-    ],
-    content: `<p class="text-lg text-gray-700 mb-6">Jacksonville roofing contractor services are among the most frequently searched home improvement topics in Northeast Florida, and for good reason. With over 900,000 residents in the city proper and a humid subtropical climate that puts extreme demands on roofing systems, Jacksonville homeowners need reliable information about maintaining, repairing, and replacing their roofs. This comprehensive guide covers everything you need to know about working with a roofing contractor in Jacksonville FL.</p>
-
-<p class="text-gray-600 mb-6">Your roof is the most important protective system on your home. In Jacksonville, it endures relentless UV radiation, torrential summer rain, occasional tropical storms and hurricanes, salt air corrosion near the coast, and temperature swings from summer highs in the upper 90s to winter lows near freezing. These conditions demand roofing materials and installation techniques specifically suited to our environment. A roofing approach that works well in the Pacific Northwest or the Midwest may fail quickly in Jacksonville.</p>
-
-<p class="text-gray-600 mb-6">Whether you are dealing with an emergency leak, planning a proactive roof replacement, or simply want to understand what your roof needs, this guide from <a href="/roofing-jacksonville-fl" class="text-primary hover:underline">Gimo's Roofing in Jacksonville FL</a> provides the knowledge you need to make informed decisions and get the most value from your roofing investment.</p>
-
-<h2 id="hiring-process" class="text-2xl font-bold text-secondary mt-10 mb-4">The Roof Replacement Process Step by Step</h2>
-
-<p class="text-gray-600 mb-6">Understanding what a roof replacement entails from start to finish helps you evaluate contractors and set realistic expectations. A quality Jacksonville roofing contractor will guide you through each step, but knowing the process yourself puts you in a stronger position as a homeowner.</p>
-
-<p class="text-gray-600 mb-6">The process begins with an initial inspection. A qualified roofer will climb onto your roof and inspect every component including the shingles or roofing material, flashing around penetrations and valleys, ridge vents, soffit vents, gutters, and the overall structural condition. They may also inspect your attic from the inside to check for signs of leaks, inadequate ventilation, or damaged decking. This inspection should be thorough, taking at least 30 to 45 minutes for a standard residential roof. If a contractor glances at your roof from the ground for five minutes and hands you an estimate, they are not doing their job.</p>
-
-<p class="text-gray-600 mb-6">After the inspection, you will receive a detailed estimate. This should specify the materials to be used including brand and product line, the scope of work including tear-off of existing materials, the underlayment system, flashing replacement or reuse, ventilation modifications, and any structural repairs. It should also include the timeline, payment terms, warranty details, and permit information. A thorough Jacksonville roofing contractor like Gimo's Roofing will walk you through the estimate line by line and answer every question.</p>
-
-<p class="text-gray-600 mb-6">Once you accept the estimate and sign the contract, the contractor will pull the necessary building permits from the City of Jacksonville Building Inspection Division. This is a critical step that some unscrupulous contractors skip. Permitted work is inspected by the city to ensure it meets the Florida Building Code, protecting you from substandard installation. Never agree to unpermitted roofing work.</p>
-
-<p class="text-gray-600 mb-6">On installation day, the crew will typically arrive early in the morning to take advantage of cooler temperatures. They will set up tarps and protection around your home, begin tearing off the existing roofing material down to the deck, inspect and replace any damaged decking, install the new underlayment system, and then install the new roofing material according to manufacturer specifications. For a standard asphalt shingle roof on a typical Jacksonville home, this process takes one to three days depending on the roof size and complexity.</p>
-
-<p class="text-gray-600 mb-6">After installation, the crew performs cleanup including a magnetic sweep of your yard and driveway for stray nails. A final walkthrough with you ensures everything meets expectations. The contractor then schedules the city inspection, and once it passes, your project is complete with all warranty documentation provided.</p>
-
-<div class="bg-primary/5 border border-primary/20 rounded-xl p-6 my-8">
-<p class="font-bold text-secondary mb-2">Schedule Your Free Roof Inspection</p>
-<p class="text-gray-600 mb-4">Gimo's Roofing offers comprehensive free roof inspections across Jacksonville. We will assess your roof's condition, document any issues with photos, and provide honest recommendations with no obligation.</p>
-<div class="flex flex-col sm:flex-row gap-3">
-<a href="tel:+19046065313" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Call (904) 606-5313</a>
-<a href="/contact" class="inline-flex items-center justify-center border-2 border-primary text-primary font-bold py-3 px-6 rounded-lg hover:bg-primary/5 transition text-sm">Schedule Free Inspection</a>
-</div>
-</div>
-
-<h2 id="materials-guide" class="text-2xl font-bold text-secondary mt-10 mb-4">Roofing Materials for Jacksonville Homes</h2>
-
-<p class="text-gray-600 mb-6">Choosing the right roofing material for your Jacksonville home is one of the most important decisions in the replacement process. Each material has distinct advantages and trade-offs when it comes to durability, cost, aesthetics, and performance in Florida's demanding climate. Here is what you need to know about the most common options.</p>
-
-<p class="text-gray-600 mb-6"><strong>Architectural Asphalt Shingles</strong> are the most popular roofing material in Jacksonville, installed on approximately 70% of residential roofs. Modern architectural shingles (also called dimensional or laminate shingles) have come a long way from the thin three-tab shingles of decades past. Premium architectural shingles from manufacturers like GAF, Owens Corning, and CertainTeed are rated for wind speeds up to 130 mph, carry Class A fire ratings, and come with algae-resistant granules that help prevent the black streaking that is common in Florida's humid climate. They typically cost $4.50 to $7.00 per square foot installed and carry warranties of 25 to 50 years depending on the product line and installer certification.</p>
-
-<p class="text-gray-600 mb-6"><strong>Metal Roofing</strong> is growing in popularity across Jacksonville, and for good reason. Standing seam metal roofs reflect solar heat rather than absorbing it, which can reduce cooling costs by 10% to 25% compared to dark shingles. They are extremely durable with lifespans of 40 to 70 years, resist wind speeds up to 160 mph or higher, and require minimal maintenance. Metal roofing is also fully recyclable at the end of its life. The main drawback is cost, with standing seam metal roofing typically running $8.00 to $14.00 per square foot installed. However, when you factor in the longer lifespan and lower maintenance costs, metal can be more economical over time. For more details, see our guide on the <a href="/blog/best-roofing-materials-florida" class="text-primary hover:underline">best roofing materials for Florida</a>.</p>
-
-<p class="text-gray-600 mb-6"><strong>Tile Roofing</strong> including concrete and clay tile offers the longest lifespan of any common residential roofing material at 50 to 100 years. Tile is extremely resistant to fire, wind, and insects, and provides excellent insulation. It is particularly popular in certain Jacksonville neighborhoods and developments with Mediterranean or Spanish architectural styles. However, tile is heavy, often requiring structural reinforcement, and is the most expensive option at $10.00 to $18.00 per square foot installed. Tile is also more fragile when walked on, making maintenance and repairs more complex.</p>
-
-<p class="text-gray-600 mb-6"><strong>Flat Roofing Systems</strong> including TPO, EPDM, and modified bitumen are used on flat or low-slope sections common on many Jacksonville commercial buildings and some residential additions or modern architectural designs. These membrane systems are designed to be waterproof rather than water-shedding and require specialized installation techniques. Costs range from $5.00 to $9.00 per square foot installed with lifespans of 20 to 30 years.</p>
-
-<p class="text-gray-600 mb-6">Your Jacksonville roofing contractor should be able to discuss the pros and cons of each material as it relates to your specific home, neighborhood, budget, and goals. The best material for your neighbor's home may not be the best for yours, depending on roof pitch, architectural style, HOA requirements, and budget.</p>
-
-<div class="bg-gray-50 border border-gray-200 rounded-xl p-6 my-8">
-<p class="font-bold text-secondary mb-3">You Might Also Read</p>
-<ul class="space-y-2">
-<li><a href="/blog/best-roofing-materials-florida" class="text-primary hover:underline font-medium">Best Roofing Materials for Florida Homes</a> - <span class="text-gray-500 text-sm">In-depth material comparison</span></li>
-<li><a href="/blog/metal-roof-vs-shingles-florida" class="text-primary hover:underline font-medium">Metal Roof vs Shingles in Florida</a> - <span class="text-gray-500 text-sm">Side-by-side analysis</span></li>
-<li><a href="/blog/roof-replacement-cost-jacksonville-fl" class="text-primary hover:underline font-medium">Roof Replacement Cost Jacksonville FL</a> - <span class="text-gray-500 text-sm">2026 pricing breakdown</span></li>
-<li><a href="/blog/best-roofing-companies-jacksonville-fl" class="text-primary hover:underline font-medium">Best Roofing Companies in Jacksonville FL</a> - <span class="text-gray-500 text-sm">How to find the right roofer</span></li>
-</ul>
-</div>
-
-<h2 id="building-codes" class="text-2xl font-bold text-secondary mt-10 mb-4">Jacksonville Building Codes and Permits</h2>
-
-<p class="text-gray-600 mb-6">Jacksonville roofing projects are governed by the Florida Building Code, which is one of the most stringent building codes in the United States. These codes exist to protect your home from the severe weather that affects Northeast Florida, and understanding them helps you evaluate whether a contractor is doing the job correctly.</p>
-
-<p class="text-gray-600 mb-6">The current Florida Building Code, 8th Edition (2023), requires all roofing installations to meet specific wind resistance standards based on the property's location and exposure category. Jacksonville falls within a wind zone that requires roofing systems to withstand sustained wind speeds of at least 130 mph in most areas. Homes closer to the coast or with higher exposure may have stricter requirements. These wind resistance standards dictate everything from the type of underlayment used to the nail pattern and the number of fasteners per shingle.</p>
-
-<p class="text-gray-600 mb-6">Building permits are required for all roof replacements in Jacksonville and most significant repairs. The permit process involves submitting a Notice of Commencement to the Duval County Clerk of Courts, pulling the building permit from the City of Jacksonville Building Inspection Division, and scheduling inspections at required points during and after the project. Your roofing contractor should handle the entire permit process as part of their service. If a contractor suggests doing the work without a permit to save money or time, that is a serious red flag.</p>
-
-<p class="text-gray-600 mb-6">One important code requirement that affects cost is the re-roofing limitation. Florida Building Code limits the number of roofing layers to two for asphalt shingles. If your home already has two layers, the existing roofing must be completely removed down to the deck before a new roof can be installed, which adds to the project cost. Many older Jacksonville homes in areas like Arlington, Westside, and Northside have multiple layers from past re-roofing projects and will require full tear-off.</p>
-
-<p class="text-gray-600 mb-6">The code also has specific requirements for underlayment in the High Velocity Hurricane Zone and throughout Florida. As of the current code, all residential roof replacements must include a minimum of one layer of ASTM D226 Type II (30-pound) felt underlayment or an approved synthetic alternative. Enhanced underlayment systems including self-adhering modified bitumen products are required in certain areas and are recommended throughout Jacksonville for superior water protection.</p>
-
-<h2 id="insurance-claims" class="text-2xl font-bold text-secondary mt-10 mb-4">Navigating Insurance Claims for Roof Damage</h2>
-
-<p class="text-gray-600 mb-6">Many Jacksonville homeowners need a new roof because of storm damage covered by their homeowner's insurance policy. Navigating the insurance claim process can be complex, and having a knowledgeable roofing contractor on your side makes a significant difference in the outcome.</p>
-
-<p class="text-gray-600 mb-6">The process begins with documenting the damage. After a storm, inspect your property for visible signs of roof damage including missing or damaged shingles, dented metal components, cracked tile, debris impact marks, and any interior leaks or water stains. Take photos from the ground and contact a professional roofing contractor for a thorough inspection. Gimo's Roofing provides free storm damage inspections throughout Jacksonville and can document damage with detailed photos and written reports that support your insurance claim.</p>
-
-<p class="text-gray-600 mb-6">File your claim with your insurance company as soon as possible after discovering damage. Most Florida homeowner's insurance policies require prompt reporting. The insurance company will assign an adjuster to inspect your roof and prepare a damage assessment. This is where having your own contractor's inspection report becomes valuable. Insurance adjusters are often handling hundreds of claims simultaneously and may not catch all damage. Your contractor's detailed report provides a second opinion that ensures all damage is accounted for.</p>
-
-<p class="text-gray-600 mb-6">Be aware that Florida law prohibits contractors from paying or waiving your insurance deductible. Any contractor who offers to "cover your deductible" or "work with your insurance so you pay nothing out of pocket" is proposing insurance fraud, which can result in criminal charges for both the contractor and the homeowner. Legitimate Jacksonville roofing contractors will work with your insurance company, provide documentation, and even meet with the adjuster on your roof, but they will never offer to waive your deductible.</p>
-
-<p class="text-gray-600 mb-6">If your insurance claim is denied or the settlement amount seems insufficient, you have options. You can file a complaint with the Florida Office of Insurance Regulation, hire a public adjuster (who works for you, not the insurance company), or consult with an attorney who specializes in insurance claims. A reputable roofing contractor can often help by providing supplemental documentation and meeting with the insurance adjuster for a re-inspection. For emergency situations while your claim is being processed, learn about our <a href="/services/emergency-roof-repair" class="text-primary hover:underline">emergency roof repair services</a> that can protect your home from further damage.</p>
-
-<div class="bg-secondary rounded-xl p-6 my-8 text-center">
-<p class="text-white text-lg font-bold mb-2">Get Your Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">See instant pricing for your Jacksonville home or schedule a detailed in-person assessment. Financing available on approved credit.</p>
-<div class="flex flex-col sm:flex-row gap-3 justify-center">
-<a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
-<a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
-</div>
-</div>
-
-<h2 id="costs-budgeting" class="text-2xl font-bold text-secondary mt-10 mb-4">Costs and Budgeting for Your Roof Project</h2>
-
-<p class="text-gray-600 mb-6">Understanding the true cost of a roofing project in Jacksonville helps you budget appropriately and evaluate contractor estimates more effectively. The total cost of a roof replacement depends on several factors, and knowing what drives pricing puts you in control of the process.</p>
-
-<p class="text-gray-600 mb-6">The primary cost factors include the size of your roof measured in roofing squares (one square equals 100 square feet), the material you select, the complexity of your roof design including the number of valleys, hips, dormers, and penetrations, the pitch or steepness of the roof, whether existing materials need to be torn off, the condition of the decking underneath, and any code-required upgrades such as ventilation or underlayment improvements.</p>
-
-<p class="text-gray-600 mb-6">For a typical Jacksonville home with a 2,000 square foot footprint and a standard architectural shingle installation, homeowners should budget between $9,000 and $14,000 in 2026. This includes complete tear-off of existing materials, new synthetic underlayment, new flashing at all penetrations, installation of GAF or equivalent architectural shingles with proper nail patterns, ridge vent installation, cleanup, and the building permit. Additional costs may apply for decking replacement (typically $75 to $125 per sheet of plywood), additional layers of old roofing that need removal, or upgrades to premium product lines.</p>
-
-<p class="text-gray-600 mb-6">Financing is available for homeowners who prefer to spread the cost over time rather than paying in full upfront. Gimo's Roofing offers financing through a lending partner, on approved credit. You can <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">apply for financing here</a> to see what terms you qualify for.</p>
-
-<p class="text-gray-600 mb-6">For <a href="/services/roof-repair" class="text-primary hover:underline">roof repair</a> rather than full replacement, costs in Jacksonville typically range from $300 to $1,500 for minor repairs like patching a leak or replacing a few damaged shingles, $1,500 to $5,000 for moderate repairs involving larger sections or flashing work, and $5,000 or more for major repairs that address structural issues or widespread damage. Your Jacksonville roofing contractor should always explain whether repair or replacement is the more cost-effective option for your specific situation.</p>
-
-<h2 id="seasonal-timing" class="text-2xl font-bold text-secondary mt-10 mb-4">Best Time of Year for Roofing in Jacksonville</h2>
-
-<p class="text-gray-600 mb-6">Jacksonville's climate allows roofing work year-round, but some seasons are better than others. Understanding the seasonal dynamics helps you plan your project for the best outcome and potentially the best pricing.</p>
-
-<p class="text-gray-600 mb-6">The optimal months for roofing in Jacksonville are October through May. During this period, rainfall is significantly lower than the summer months, temperatures are more moderate for the installation crew, and there is less risk of afternoon thunderstorms interrupting the work. The fall months of October and November are particularly popular because hurricane season is winding down, the weather is cooling, and homeowners want to address any storm damage before the holidays.</p>
-
-<p class="text-gray-600 mb-6">Spring, specifically March through May, is also an excellent time for roofing in Jacksonville. The weather is generally dry and mild, and you can address any issues before the summer storm season arrives in June. Spring is also a great time for a <a href="/blog/roof-inspection-what-to-expect-florida" class="text-primary hover:underline">roof inspection</a> to assess your roof's condition and plan any needed work. Gimo's Roofing recommends annual spring inspections to catch small issues before they become expensive problems during storm season.</p>
-
-<p class="text-gray-600 mb-6">Summer (June through September) presents challenges including daily afternoon thunderstorms, extreme heat that can make shingle installation tricky, and the peak of hurricane season. However, summer is also when many homeowners discover they need roof work due to leak-revealing heavy rains. Experienced Jacksonville roofing contractors like Gimo's Roofing work through the summer by starting early in the morning and planning around weather patterns, but project timelines may be extended due to weather delays.</p>
-
-<p class="text-gray-600 mb-6">Winter roofing in Jacksonville is generally feasible since temperatures rarely drop below freezing. However, occasional cold snaps can affect shingle adhesion, and the cooler temperatures mean asphalt shingles take longer to seal properly. An experienced contractor will account for these conditions and adjust their installation techniques accordingly.</p>
-
-<div class="bg-gray-50 border border-gray-200 rounded-xl p-6 my-8">
-<p class="font-bold text-secondary mb-3">You Might Also Read</p>
-<ul class="space-y-2">
-<li><a href="/blog/hurricane-roof-damage-signs-florida" class="text-primary hover:underline font-medium">Hurricane Roof Damage in Jacksonville</a> - <span class="text-gray-500 text-sm">Storm preparation and recovery guide</span></li>
-<li><a href="/blog/roof-maintenance-tips-florida-homeowners" class="text-primary hover:underline font-medium">Roof Maintenance Tips for Jacksonville Homes</a> - <span class="text-gray-500 text-sm">Extend your roof's lifespan</span></li>
-<li><a href="/blog/signs-you-need-new-roof-florida" class="text-primary hover:underline font-medium">Signs You Need a New Roof</a> - <span class="text-gray-500 text-sm">Warning signs to watch for</span></li>
-</ul>
-</div>
-
-<h2 id="maintenance-tips" class="text-2xl font-bold text-secondary mt-10 mb-4">Roof Maintenance Tips for Jacksonville Homeowners</h2>
-
-<p class="text-gray-600 mb-6">Regular maintenance extends your roof's lifespan and helps you avoid expensive emergency repairs. Jacksonville's climate puts particular demands on roofing systems, and proactive maintenance is one of the best investments a homeowner can make. Here are the most important maintenance practices for Jacksonville roofs.</p>
-
-<p class="text-gray-600 mb-6">Schedule a professional roof inspection at least once per year and after any significant storm. A trained roofer can identify developing issues that are invisible from the ground, including cracked or curling shingles, deteriorating flashing, clogged or damaged ridge vents, and early signs of algae or moss growth. Catching these issues early means simple, inexpensive repairs rather than premature roof replacement. Gimo's Roofing provides <a href="/blog/roof-inspection-what-to-expect-florida" class="text-primary hover:underline">free roof inspections</a> throughout Jacksonville that include detailed photo documentation and honest recommendations.</p>
-
-<p class="text-gray-600 mb-6">Keep your gutters clean and functioning properly. Jacksonville's abundant tree cover, particularly the live oaks and pine trees common throughout the city, means gutters can clog quickly with leaves, needles, and debris. Clogged gutters cause water to back up under the roof edge, leading to fascia rot, soffit damage, and potential water intrusion into the attic. Clean your gutters at least twice a year, and consider installing gutter guards if your home is surrounded by trees.</p>
-
-<p class="text-gray-600 mb-6">Trim overhanging tree branches that extend within six feet of your roof. Branches that touch or overhang the roof create multiple problems. They deposit leaves and debris that retain moisture against the roofing material, they provide a highway for squirrels and other animals that can damage the roof, and during storms they can break and cause impact damage. Regular tree trimming is one of the simplest and most effective ways to protect your Jacksonville roof.</p>
-
-<p class="text-gray-600 mb-6">Address algae growth promptly. The black streaks that appear on many Jacksonville roofs are caused by Gloeocapsa magma, a type of blue-green algae that thrives in warm, humid environments. While algae does not immediately damage shingles, over time it can degrade the protective granules and reduce your roof's lifespan. Algae can be cleaned with appropriate solutions, and many modern shingles include algae-resistant copper granules. Ask your roofing contractor about algae-resistant options when replacing your roof.</p>
-
-<p class="text-gray-600 mb-6">Check your attic ventilation regularly. Proper ventilation prevents heat and moisture buildup that can warp decking, accelerate shingle deterioration, and encourage mold growth. Jacksonville's heat makes adequate ventilation especially critical. Your attic should have a balanced system of intake vents (typically soffit vents) and exhaust vents (ridge vents or powered ventilators). If your attic feels like an oven on a summer day, your ventilation may be inadequate.</p>
-
-<h2 id="choosing-contractor" class="text-2xl font-bold text-secondary mt-10 mb-4">How to Choose the Right Jacksonville Roofing Contractor</h2>
-
-<p class="text-gray-600 mb-6">Choosing the right roofing contractor in Jacksonville is ultimately about finding the intersection of technical competence, business integrity, fair pricing, and responsive communication. No single factor should dominate your decision. Instead, evaluate each company holistically.</p>
-
-<p class="text-gray-600 mb-6">Start by creating a shortlist of three to five companies through a combination of personal referrals, online research, and our guide to the <a href="/blog/best-roofing-companies-jacksonville-fl" class="text-primary hover:underline">best roofing companies in Jacksonville FL</a>. Verify the license, insurance, and manufacturer certifications for each company on your list. Eliminate any that cannot provide this documentation immediately.</p>
-
-<p class="text-gray-600 mb-6">Request detailed written estimates from each company on your shortlist. Compare them not just on total price but on the scope of work, materials specified, warranty terms, and timeline. The estimate process itself reveals a lot about a company. A contractor who shows up on time, performs a thorough inspection, explains their findings clearly, and delivers a detailed estimate promptly is likely to deliver that same professionalism throughout the project.</p>
-
-<p class="text-gray-600 mb-6">Pay attention to how each company communicates. Do they return calls and emails promptly? Do they answer questions thoroughly without being evasive? Do they seem genuinely interested in solving your roofing problem, or are they just trying to close a sale? The best Jacksonville roofing contractors treat the estimate process as the beginning of a relationship, not just a transaction.</p>
-
-<p class="text-gray-600 mb-6">Trust your instincts, but verify them with facts. If something feels off about a contractor, it probably is. Conversely, if a company feels professional, transparent, and competent, and their credentials check out, you have likely found a good partner for your roofing project. For more detailed guidance, read our <a href="/blog/how-to-choose-roofing-contractor-jacksonville" class="text-primary hover:underline">complete guide on choosing a roofing contractor in Jacksonville</a>.</p>
-
-<p class="text-gray-600 mb-6">At <a href="/roofing-jacksonville-fl" class="text-primary hover:underline">Gimo's Roofing</a>, we welcome the scrutiny. We are proud of our credentials, our work, our reviews, and our pricing. We invite you to put us through every evaluation step in this guide, because we are confident we will come out on top. Whether you need <a href="/services/roof-replacement" class="text-primary hover:underline">roof replacement</a>, <a href="/services/roof-repair" class="text-primary hover:underline">roof repair</a>, or <a href="/services/emergency-roof-repair" class="text-primary hover:underline">emergency roof repair</a>, we are here to serve Jacksonville homeowners with honesty and excellence.</p>
-
-<div class="bg-primary/5 border border-primary/20 rounded-xl p-6 my-8">
-<p class="font-bold text-secondary mb-2">Talk to a Jacksonville Roofing Expert</p>
-<p class="text-gray-600 mb-4">Have questions about your roof? Need an inspection or estimate? Gimo's Roofing is here to help Jacksonville homeowners with honest advice and expert service. Call us or schedule online.</p>
-<div class="flex flex-col sm:flex-row gap-3">
-<a href="tel:+19046065313" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Call (904) 606-5313</a>
-<a href="/contact" class="inline-flex items-center justify-center border-2 border-primary text-primary font-bold py-3 px-6 rounded-lg hover:bg-primary/5 transition text-sm">Schedule Free Inspection</a>
-</div>
-</div>
-
-<div class="bg-secondary rounded-xl p-6 my-8 text-center">
-<p class="text-white text-lg font-bold mb-2">Get Instant Roof Pricing</p>
-<p class="text-gray-300 text-sm mb-4">See what a new roof costs for your Jacksonville home in under 60 seconds. No commitment, no salesperson. Financing available.</p>
-<div class="flex flex-col sm:flex-row gap-3 justify-center">
-<a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
-<a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
-</div>
-</div>`,
-    faqs: [
-      { question: "How much does a Jacksonville roofing contractor charge for a new roof?", answer: "Jacksonville roofing contractors typically charge between $9,000 and $14,000 for a standard architectural shingle roof replacement on a 2,000 square foot home in 2026. Metal roofing costs $16,000 to $28,000, and tile roofing runs $20,000 to $36,000. Prices vary based on roof size, complexity, material choice, and the condition of existing decking. Always get at least three estimates for comparison." },
-      { question: "Do I need a permit for roof replacement in Jacksonville FL?", answer: "Yes, building permits are required for all roof replacements in Jacksonville FL. Your roofing contractor should handle the entire permit process including filing the Notice of Commencement with the Duval County Clerk of Courts, pulling the building permit from the City of Jacksonville Building Inspection Division, and scheduling all required inspections. Never agree to unpermitted roofing work." },
-      { question: "How long does a roof replacement take in Jacksonville?", answer: "A standard residential roof replacement in Jacksonville takes 1 to 3 days for asphalt shingles, 3 to 5 days for metal roofing, and up to a week or more for tile roofing. Factors affecting timeline include roof size and complexity, weather conditions, the number of existing layers to remove, and the extent of any decking repairs needed. Summer projects may take longer due to afternoon thunderstorms." },
-      { question: "What is the best roofing material for Jacksonville FL homes?", answer: "The best roofing material depends on your budget, aesthetic preferences, and priorities. Architectural asphalt shingles offer the best value with 25-30 year lifespans and wind ratings up to 130 mph. Standing seam metal roofing provides superior durability at 40-70 years with better energy efficiency. Tile roofing lasts 50-100 years but costs significantly more. Your Jacksonville roofing contractor can recommend the best option for your specific home." },
-      { question: "How do I file a roof insurance claim in Jacksonville?", answer: "Document all visible damage with photos, contact a professional roofing contractor for a thorough inspection and written damage report, then file your claim with your insurance company promptly. The insurer will send an adjuster to inspect your roof. Having your contractor's report ensures all damage is documented. Never accept an offer to waive your deductible as this is insurance fraud under Florida law." },
-      { question: "When is the best time to replace a roof in Jacksonville?", answer: "The best months for roof replacement in Jacksonville are October through May when rainfall is lower and temperatures are more moderate. Fall (October-November) and spring (March-May) are the most popular seasons. Summer roofing is possible but may face delays from afternoon thunderstorms and extreme heat. Winter roofing is generally feasible in Jacksonville since freezing temperatures are rare." },
-      { question: "How often should I have my Jacksonville roof inspected?", answer: "Jacksonville homeowners should have their roof professionally inspected at least once per year and after any significant storm event. Annual spring inspections are ideal for catching winter damage and preparing for summer storm season. Regular inspections identify small issues like cracked shingles, deteriorating flashing, and clogged ventilation before they become expensive problems." },
-      { question: "Does Gimo's Roofing offer financing for roof replacement?", answer: "Yes, Gimo's Roofing offers financing for roof replacement in Jacksonville through a lending partner, on approved credit. You can apply online. Financing allows you to address roofing issues immediately without waiting to save the full amount." }
-    ]
-  },
-  {
-    slug: "roof-replacement-cost-guide-jacksonville",
-    title: "Roof Replacement Cost Jacksonville FL - Complete 2026 Pricing Guide",
-    metaTitle: "Roof Replacement Cost Jacksonville FL - 2026 Pricing Guide",
-    excerpt: "Roof replacement cost in Jacksonville FL for 2026 broken down by material, home size, and complexity. See real pricing data, financing options, and how to budget for your new roof.",
-    image: "/images/yellow-siding-home-renovation.webp",
-    imageAlt: "Roof replacement project on a Jacksonville FL home in 2026",
-    category: "Costs",
-    date: "2026-03-23",
-    publishDate: "2026-03-23",
-    readTime: "15 min read",
-    author: "Gimo's Roofing",
-    tableOfContents: [
-      { id: "average-costs", title: "Average Roof Replacement Costs in Jacksonville" },
-      { id: "cost-by-material", title: "Cost Breakdown by Roofing Material" },
-      { id: "cost-by-size", title: "Cost by Home Size" },
-      { id: "factors-affecting-cost", title: "Factors That Affect Your Final Price" },
-      { id: "repair-vs-replace", title: "When to Repair vs Replace Your Roof" },
-      { id: "financing-options", title: "Financing Options for Jacksonville Homeowners" },
-      { id: "roi-home-value", title: "ROI and Home Value Impact" },
-      { id: "getting-estimates", title: "How to Get Accurate Estimates" }
-    ],
-    content: `<p class="text-lg text-gray-700 mb-6"><strong>A new roof in Jacksonville, FL costs $8,500 to $28,000 or more in 2026,</strong> depending on the size of your home, the material you choose, and the complexity of your roof. This guide provides detailed pricing data based on current Jacksonville market rates to help you budget accurately for your roofing project.</p>
-
-<p class="text-gray-600 mb-6">Need a <a href="/roofing-southside-jax-fl" class="text-primary font-semibold hover:underline">roof estimate in Southside Jacksonville</a>? Call Gimo's Roofing at <a href="tel:+19046065313" id="cta-snippet-replacementcost-call" class="text-primary font-semibold hover:underline">(904) 606-5313</a>.</p>
-
-<p class="text-gray-600 mb-6">Understanding what drives roofing costs empowers you to make better decisions, evaluate contractor estimates with confidence, and avoid overpaying or being lured by suspiciously low bids. Whether you are planning a proactive replacement, dealing with storm damage, or trying to decide between repair and replacement, this pricing guide from <a href="/roofing-jacksonville-fl" class="text-primary hover:underline">Gimo's Roofing in Jacksonville FL</a> gives you the information you need.</p>
-
-<p class="text-gray-600 mb-6">We have compiled this data from our own project history along with current material pricing and labor rates in the Jacksonville market. Keep in mind that every roof is unique, and your actual cost will depend on the specific conditions of your home. The ranges provided here represent typical Jacksonville residential projects and serve as a reliable starting point for your budgeting.</p>
-
-<h2 id="average-costs" class="text-2xl font-bold text-secondary mt-10 mb-4">Average Roof Replacement Costs in Jacksonville</h2>
-
-<p class="text-gray-600 mb-6">The average roof replacement cost in Jacksonville FL in 2026 falls between $9,500 and $15,000 for a standard single-story home with architectural asphalt shingles. This represents the most common type of residential roofing project in the Jacksonville market and includes complete tear-off of existing materials, new underlayment, new shingles, flashing replacement, ridge vent installation, cleanup, and the required building permit.</p>
-
-<p class="text-gray-600 mb-6">Get a <a href="/roofing-fernandina-beach-fl" class="text-primary font-semibold hover:underline">free roof quote in Fernandina Beach</a> by calling Gimo's Roofing at <a href="tel:+19046065313" class="text-primary font-semibold hover:underline">(904) 606-5313</a>.</p>
-
-<p class="text-gray-600 mb-6">Here is a summary of average costs by material type for a typical 2,000 square foot Jacksonville home with a standard roof complexity.</p>
-
-<div class="overflow-x-auto my-6">
-<table class="w-full border-collapse border border-gray-300 text-sm">
-<thead>
-<tr class="bg-secondary text-white">
-<th class="border border-gray-300 px-4 py-2 text-left">Roofing Material</th>
-<th class="border border-gray-300 px-4 py-2 text-left">Average Cost Range</th>
-<th class="border border-gray-300 px-4 py-2 text-left">Cost per Sq Ft</th>
-<th class="border border-gray-300 px-4 py-2 text-left">Expected Lifespan</th>
-</tr>
-</thead>
-<tbody>
-<tr class="bg-white">
-<td class="border border-gray-300 px-4 py-2">3-Tab Asphalt Shingles</td>
-<td class="border border-gray-300 px-4 py-2">$7,000 - $10,500</td>
-<td class="border border-gray-300 px-4 py-2">$3.50 - $5.25</td>
-<td class="border border-gray-300 px-4 py-2">15-20 years</td>
-</tr>
-<tr class="bg-gray-50">
-<td class="border border-gray-300 px-4 py-2">Architectural Shingles (Standard)</td>
-<td class="border border-gray-300 px-4 py-2">$9,000 - $13,000</td>
-<td class="border border-gray-300 px-4 py-2">$4.50 - $6.50</td>
-<td class="border border-gray-300 px-4 py-2">25-30 years</td>
-</tr>
-<tr class="bg-white">
-<td class="border border-gray-300 px-4 py-2">Architectural Shingles (Premium)</td>
-<td class="border border-gray-300 px-4 py-2">$12,000 - $18,000</td>
-<td class="border border-gray-300 px-4 py-2">$6.00 - $9.00</td>
-<td class="border border-gray-300 px-4 py-2">30-50 years</td>
-</tr>
-<tr class="bg-gray-50">
-<td class="border border-gray-300 px-4 py-2">Standing Seam Metal</td>
-<td class="border border-gray-300 px-4 py-2">$16,000 - $28,000</td>
-<td class="border border-gray-300 px-4 py-2">$8.00 - $14.00</td>
-<td class="border border-gray-300 px-4 py-2">40-70 years</td>
-</tr>
-<tr class="bg-white">
-<td class="border border-gray-300 px-4 py-2">Metal Shingles</td>
-<td class="border border-gray-300 px-4 py-2">$14,000 - $22,000</td>
-<td class="border border-gray-300 px-4 py-2">$7.00 - $11.00</td>
-<td class="border border-gray-300 px-4 py-2">40-60 years</td>
-</tr>
-<tr class="bg-gray-50">
-<td class="border border-gray-300 px-4 py-2">Concrete Tile</td>
-<td class="border border-gray-300 px-4 py-2">$20,000 - $32,000</td>
-<td class="border border-gray-300 px-4 py-2">$10.00 - $16.00</td>
-<td class="border border-gray-300 px-4 py-2">50-75 years</td>
-</tr>
-<tr class="bg-white">
-<td class="border border-gray-300 px-4 py-2">Clay Tile</td>
-<td class="border border-gray-300 px-4 py-2">$24,000 - $40,000</td>
-<td class="border border-gray-300 px-4 py-2">$12.00 - $20.00</td>
-<td class="border border-gray-300 px-4 py-2">75-100 years</td>
-</tr>
-<tr class="bg-gray-50">
-<td class="border border-gray-300 px-4 py-2">Flat Roof (TPO/Modified Bitumen)</td>
-<td class="border border-gray-300 px-4 py-2">$10,000 - $18,000</td>
-<td class="border border-gray-300 px-4 py-2">$5.00 - $9.00</td>
-<td class="border border-gray-300 px-4 py-2">20-30 years</td>
-</tr>
-</tbody>
-</table>
-</div>
-
-<p class="text-gray-600 mb-6">These prices reflect installed costs including materials, labor, tear-off and disposal, underlayment, flashing, and permits. They are based on Jacksonville-specific market rates and may differ from national averages due to local labor costs, material availability, and Florida Building Code requirements that often exceed national standards.</p>
-
-<div class="bg-primary/5 border border-primary/20 rounded-xl p-6 my-8">
-<p class="font-bold text-secondary mb-2">Get Your Exact Price in 60 Seconds</p>
-<p class="text-gray-600 mb-4">These are general ranges. For pricing specific to your Jacksonville home, use our free instant estimator or call for a detailed in-person assessment with Gimo's Roofing.</p>
-<div class="flex flex-col sm:flex-row gap-3">
-<a href="tel:+19046065313" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Call (904) 606-5313</a>
-<a href="/contact" class="inline-flex items-center justify-center border-2 border-primary text-primary font-bold py-3 px-6 rounded-lg hover:bg-primary/5 transition text-sm">Schedule Free Estimate</a>
-</div>
-</div>
-
-<h2 id="cost-by-material" class="text-2xl font-bold text-secondary mt-10 mb-4">Cost Breakdown by Roofing Material</h2>
-
-<p class="text-gray-600 mb-6">The roofing material you choose is the single biggest factor in your total project cost. Each material comes with different price points, lifespans, maintenance requirements, and performance characteristics. Understanding these trade-offs helps you make the best investment decision for your Jacksonville home.</p>
-
-<h3 class="text-xl font-bold text-secondary mt-8 mb-3">Asphalt Shingles - the Value Leader</h3>
-
-<p class="text-gray-600 mb-6">Asphalt shingles remain the most popular and cost-effective roofing material in Jacksonville. Within the asphalt category, there is a significant range in quality and price. Basic three-tab shingles are the most affordable option at $3.50 to $5.25 per square foot installed, but they offer the shortest lifespan at 15 to 20 years and the least wind resistance. Most Jacksonville roofing contractors, including Gimo's Roofing, recommend against three-tab shingles for new installations because the modest savings compared to architectural shingles is not worth the reduced performance and lifespan.</p>
-
-<p class="text-gray-600 mb-6">Standard architectural shingles at $4.50 to $6.50 per square foot installed offer the best balance of cost, durability, and aesthetics for most Jacksonville homeowners. Products like GAF Timberline HDZ, Owens Corning Duration, and CertainTeed Landmark carry wind ratings of 130 mph, Class A fire ratings, and algae-resistant granules. When installed by a certified contractor, these shingles carry manufacturer warranties of 30 to 50 years on the materials plus up to 25 years on workmanship.</p>
-
-<p class="text-gray-600 mb-6">Premium architectural shingles at $6.00 to $9.00 per square foot installed include designer lines like GAF Camelot, Owens Corning Berkshire, and CertainTeed Grand Manor. These products offer enhanced aesthetics that mimic natural slate or cedar shake, superior wind ratings, and the longest warranties in the asphalt category. They are ideal for homeowners who want the performance benefits of modern shingles with a more distinctive appearance.</p>
-
-<h3 class="text-xl font-bold text-secondary mt-8 mb-3">Metal Roofing - the Durability Champion</h3>
-
-<p class="text-gray-600 mb-6">Metal roofing has experienced a surge in popularity among Jacksonville homeowners over the past decade, and the trend continues in 2026. Standing seam metal roofing, the premium metal option, costs $8.00 to $14.00 per square foot installed in Jacksonville. The wide price range reflects differences in metal gauge, panel profile, coating system, and color options. Galvalume steel panels are on the lower end, while aluminum and zinc panels are on the higher end.</p>
-
-<p class="text-gray-600 mb-6">Metal shingles and metal tiles represent a middle ground at $7.00 to $11.00 per square foot installed. These products are designed to look like traditional shingles, slate, or tile while providing the durability benefits of metal. They are often a good compromise for homeowners who want metal performance but live in HOA-governed communities that restrict the standing seam aesthetic.</p>
-
-<p class="text-gray-600 mb-6">When evaluating metal roofing cost, consider the total cost of ownership over the life of the home. A metal roof at $20,000 that lasts 50 years costs $400 per year of service. An asphalt shingle roof at $11,000 that lasts 25 years costs $440 per year of service and will need replacement at least once during the same 50-year period, doubling the total expenditure. For homeowners who plan to stay in their Jacksonville home long-term, metal roofing often represents the better financial decision. Read our detailed <a href="/blog/metal-roof-vs-shingles-florida" class="text-primary hover:underline">metal roof vs shingles comparison</a> for more analysis.</p>
-
-<h3 class="text-xl font-bold text-secondary mt-8 mb-3">Tile Roofing - the Premium Option</h3>
-
-<p class="text-gray-600 mb-6">Tile roofing is the most expensive residential roofing material but also the longest lasting. Concrete tile at $10.00 to $16.00 per square foot installed and clay tile at $12.00 to $20.00 per square foot installed can last 50 to 100 years with proper maintenance. Tile is particularly popular in certain Jacksonville communities with Spanish, Mediterranean, or Southwestern architectural themes.</p>
-
-<p class="text-gray-600 mb-6">An important cost consideration with tile is the structural requirement. Tile is significantly heavier than asphalt or metal, and many Jacksonville homes were not originally built to support the weight. If your home needs structural reinforcement to accommodate tile, this can add $2,000 to $8,000 to the project cost. Your roofing contractor should assess the structural capacity of your home before recommending tile roofing.</p>
-
-<h2 id="cost-by-size" class="text-2xl font-bold text-secondary mt-10 mb-4">Cost by Home Size</h2>
-
-<p class="text-gray-600 mb-6">Your home's size is the other major cost driver for roof replacement. Larger roofs require more materials and more labor, and the relationship is roughly linear. Here is what Jacksonville homeowners can expect to pay for architectural shingle roof replacement based on home size.</p>
-
-<div class="overflow-x-auto my-6">
-<table class="w-full border-collapse border border-gray-300 text-sm">
-<thead>
-<tr class="bg-secondary text-white">
-<th class="border border-gray-300 px-4 py-2 text-left">Home Size (Sq Ft)</th>
-<th class="border border-gray-300 px-4 py-2 text-left">Approx Roof Area</th>
-<th class="border border-gray-300 px-4 py-2 text-left">Shingle Cost Range</th>
-<th class="border border-gray-300 px-4 py-2 text-left">Metal Cost Range</th>
-</tr>
-</thead>
-<tbody>
-<tr class="bg-white">
-<td class="border border-gray-300 px-4 py-2">1,000 - 1,200 sq ft</td>
-<td class="border border-gray-300 px-4 py-2">1,200 - 1,500 sq ft</td>
-<td class="border border-gray-300 px-4 py-2">$5,500 - $9,000</td>
-<td class="border border-gray-300 px-4 py-2">$10,000 - $18,000</td>
-</tr>
-<tr class="bg-gray-50">
-<td class="border border-gray-300 px-4 py-2">1,500 - 1,800 sq ft</td>
-<td class="border border-gray-300 px-4 py-2">1,800 - 2,200 sq ft</td>
-<td class="border border-gray-300 px-4 py-2">$8,000 - $13,000</td>
-<td class="border border-gray-300 px-4 py-2">$14,000 - $24,000</td>
-</tr>
-<tr class="bg-white">
-<td class="border border-gray-300 px-4 py-2">2,000 - 2,500 sq ft</td>
-<td class="border border-gray-300 px-4 py-2">2,400 - 3,000 sq ft</td>
-<td class="border border-gray-300 px-4 py-2">$10,000 - $17,000</td>
-<td class="border border-gray-300 px-4 py-2">$18,000 - $32,000</td>
-</tr>
-<tr class="bg-gray-50">
-<td class="border border-gray-300 px-4 py-2">2,500 - 3,000 sq ft</td>
-<td class="border border-gray-300 px-4 py-2">3,000 - 3,600 sq ft</td>
-<td class="border border-gray-300 px-4 py-2">$13,000 - $21,000</td>
-<td class="border border-gray-300 px-4 py-2">$23,000 - $40,000</td>
-</tr>
-<tr class="bg-white">
-<td class="border border-gray-300 px-4 py-2">3,000 - 4,000 sq ft</td>
-<td class="border border-gray-300 px-4 py-2">3,600 - 4,800 sq ft</td>
-<td class="border border-gray-300 px-4 py-2">$16,000 - $28,000</td>
-<td class="border border-gray-300 px-4 py-2">$28,000 - $55,000</td>
-</tr>
-</tbody>
-</table>
-</div>
-
-<p class="text-gray-600 mb-6">Note that roof area is typically larger than home square footage because roof area accounts for the slope of the roof, overhangs, and the fact that multi-story homes have a smaller roof footprint relative to their total living space. A roofing contractor calculates the actual roof area by measuring the roof directly or using aerial measurement technology. The table above uses approximate multipliers for typical Jacksonville roof pitches.</p>
-
-<h2 id="factors-affecting-cost" class="text-2xl font-bold text-secondary mt-10 mb-4">Factors That Affect Your Final Price</h2>
-
-<p class="text-gray-600 mb-6">Beyond material choice and home size, several factors can significantly impact the final cost of your Jacksonville roof replacement. Understanding these variables helps you anticipate potential cost additions and evaluate estimates more accurately.</p>
-
-<p class="text-gray-600 mb-6"><strong>Roof Pitch and Complexity.</strong> A simple gable roof with one or two flat planes is less expensive to roof than a complex hip roof with multiple dormers, valleys, and intersecting planes. Steeper roofs (above 7/12 pitch) require additional safety equipment and slower installation, adding a labor premium of 15% to 35%. Complex roofs require more cuts, more flashing, and more time, which all translate to higher costs. Many Jacksonville homes, particularly in newer subdivisions, have complex roof designs that increase costs. Learn more about how pitch affects pricing in our <a href="/blog/roof-pitch-guide-understanding-slopes" class="text-primary hover:underline">roof pitch guide</a>.</p>
-
-<p class="text-gray-600 mb-6"><strong>Number of Existing Layers.</strong> If your roof currently has two layers of shingles, both must be removed before a new roof can be installed per Florida Building Code. Removing multiple layers costs more in labor and disposal fees than removing a single layer. Older Jacksonville homes, especially those built in the 1960s through 1980s, commonly have two or even three layers of roofing that accumulated over decades of re-roofing projects.</p>
-
-<p class="text-gray-600 mb-6"><strong>Decking Condition.</strong> The plywood or OSB decking underneath your roofing material cannot be fully assessed until the existing roof is removed. If decking is rotted, water-damaged, or structurally compromised, it must be replaced before the new roof can be installed. Decking replacement typically costs $75 to $125 per 4x8 sheet of plywood, and a typical Jacksonville roof replacement involves replacing anywhere from zero to 20 or more sheets depending on the roof's condition. A reputable contractor will discuss their decking replacement policy before work begins so you are not surprised by additional charges.</p>
-
-<p class="text-gray-600 mb-6"><strong>Ventilation Requirements.</strong> Adequate attic ventilation is critical in Jacksonville's heat and is required by building code. If your existing ventilation system is insufficient, your contractor may need to add ridge vents, soffit vents, or powered ventilators. This typically adds $500 to $2,000 to the project but is essential for both code compliance and the longevity of your new roof. Inadequate ventilation voids most manufacturer warranties and can reduce your roof's lifespan by 25% or more.</p>
-
-<p class="text-gray-600 mb-6"><strong>Accessibility and Landscaping.</strong> Homes that are difficult to access due to steep driveways, tight property lines, extensive landscaping, or multi-story construction can cost more due to the additional labor and equipment required. If materials cannot be crane-delivered to the roof and must be carried up ladders, labor costs increase. If delicate landscaping requires extra protection measures, that adds time and cost as well.</p>
-
-<p class="text-gray-600 mb-6"><strong>Code-Required Upgrades.</strong> If your roof was installed under an older building code, a complete replacement triggers compliance with current Florida Building Code requirements. This may include upgraded underlayment, additional fasteners, improved flashing, and enhanced wind resistance measures that were not required when the original roof was installed. While these upgrades add cost, they significantly improve your roof's performance and may qualify you for insurance discounts.</p>
-
-<div class="bg-gray-50 border border-gray-200 rounded-xl p-6 my-8">
-<p class="font-bold text-secondary mb-3">You Might Also Read</p>
-<ul class="space-y-2">
-<li><a href="/blog/best-roofing-companies-jacksonville-fl" class="text-primary hover:underline font-medium">Best Roofing Companies in Jacksonville FL</a> - <span class="text-gray-500 text-sm">Find the right contractor for your project</span></li>
-<li><a href="/blog/best-roofing-materials-florida" class="text-primary hover:underline font-medium">Best Roofing Materials for Florida</a> - <span class="text-gray-500 text-sm">Detailed material comparison</span></li>
-<li><a href="/blog/metal-roof-vs-shingles-florida" class="text-primary hover:underline font-medium">Metal Roof vs Shingles in Florida</a> - <span class="text-gray-500 text-sm">Cost and performance comparison</span></li>
-<li><a href="/blog/jacksonville-roofing-contractor-guide" class="text-primary hover:underline font-medium">Jacksonville Roofing Contractor Guide</a> - <span class="text-gray-500 text-sm">Complete homeowner resource</span></li>
-</ul>
-</div>
-
-<h2 id="repair-vs-replace" class="text-2xl font-bold text-secondary mt-10 mb-4">When to Repair vs Replace Your Roof</h2>
-
-<p class="text-gray-600 mb-6">Not every roofing issue requires a full replacement. Understanding when repair is the better option and when replacement makes more financial sense can save you thousands of dollars. Here is a framework for making that decision based on your Jacksonville roof's specific situation.</p>
-
-<p class="text-gray-600 mb-6"><strong>Repair makes sense when</strong> the damage is localized to a small area, your roof is less than 15 years old for asphalt or less than 30 years for metal, the majority of the roof is in good condition with no widespread deterioration, and the cost of repair is less than 30% of what a full replacement would cost. Common repair scenarios include replacing shingles damaged by a fallen branch, fixing a leak around a plumbing vent or chimney, and repairing wind damage from a localized storm event. <a href="/services/roof-repair" class="text-primary hover:underline">Roof repair costs</a> in Jacksonville typically range from $300 to $3,000 depending on the scope.</p>
-
-<p class="text-gray-600 mb-6"><strong>Replacement makes sense when</strong> your roof is 20 or more years old for asphalt shingles, damage is widespread across multiple areas, you are experiencing recurring leaks that repairs have not resolved, the decking underneath is deteriorating, your energy bills are climbing due to poor insulation and ventilation, or you are planning to sell your home and want to maximize value. A new roof from Gimo's Roofing through our <a href="/services/roof-replacement" class="text-primary hover:underline">roof replacement service</a> resets your roof's lifespan and provides modern wind resistance, energy efficiency, and warranty protection.</p>
-
-<p class="text-gray-600 mb-6">An honest Jacksonville roofing contractor will tell you when repair is sufficient and when replacement is the better investment. Be wary of contractors who recommend full replacement for every situation. At the same time, be cautious about repeatedly repairing an aging roof when the cost of cumulative repairs approaches the cost of replacement. Multiple repairs on an old roof are often throwing good money after bad.</p>
-
-<p class="text-gray-600 mb-6">If you are unsure whether your roof needs repair or replacement, a free inspection from Gimo's Roofing can help you make an informed decision. We will give you an honest assessment based on your roof's actual condition, not a sales target. Learn more about what to expect during an inspection in our <a href="/blog/roof-inspection-what-to-expect-florida" class="text-primary hover:underline">roof inspection guide</a>.</p>
-
-<div class="bg-secondary rounded-xl p-6 my-8 text-center">
-<p class="text-white text-lg font-bold mb-2">See Your Roof Replacement Cost Instantly</p>
-<p class="text-gray-300 text-sm mb-4">Get a ballpark estimate for your Jacksonville home in under 60 seconds using our instant pricing tool. No commitment, no salesperson.</p>
-<div class="flex flex-col sm:flex-row gap-3 justify-center">
-<a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
-<a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
-</div>
-</div>
-
-<h2 id="financing-options" class="text-2xl font-bold text-secondary mt-10 mb-4">Financing Options for Jacksonville Homeowners</h2>
-
-<p class="text-gray-600 mb-6">A new roof is a significant investment, and not every homeowner has the cash on hand to pay in full upfront. That is why financing has become one of the most popular ways to fund a roof replacement in Jacksonville. Multiple financing options exist, each with different terms, requirements, and costs.</p>
-
-<p class="text-gray-600 mb-6"><strong>Contractor-Offered Financing</strong> through partnerships with lending institutions is the most convenient option. Gimo's Roofing offers <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">financing through a lending partner</a>, on approved credit. The lender sets the rate, term, and payment based on your application.</p>
-
-<p class="text-gray-600 mb-6"><strong>Home Equity Loans and HELOCs</strong> allow you to borrow against the equity in your home at typically lower interest rates than unsecured loans. These work well for larger projects but involve a longer application process and use your home as collateral. They may also have closing costs and fees that add to the total borrowing cost.</p>
-
-<p class="text-gray-600 mb-6"><strong>Personal Loans</strong> from banks, credit unions, and online lenders offer another option. These are unsecured loans with fixed payments and terms typically ranging from 3 to 7 years. Interest rates vary based on your credit score but are generally higher than home equity products. The advantage is a simpler application process with no home appraisal required.</p>
-
-<p class="text-gray-600 mb-6"><strong>Insurance Proceeds</strong> cover all or most of the replacement cost when the roof damage is caused by a covered event like a storm. In these cases, you are responsible for your deductible plus any difference between the insurance settlement and the actual cost if you choose to upgrade materials or add features not covered by the claim. Your Jacksonville roofing contractor can work with your insurance company throughout the claims process.</p>
-
-<p class="text-gray-600 mb-6">The bottom line on financing is that you should never delay a necessary roof replacement solely because of cost. A leaking or deteriorating roof causes compounding damage every day it remains unaddressed. Water damage to your attic, insulation, ceilings, and walls quickly surpasses the cost of the roof itself. Financing allows you to solve the problem now and pay over time rather than waiting for an emergency. Read our complete guide on <a href="/blog/roofing-financing-options-jacksonville" class="text-primary hover:underline">roofing financing options in Jacksonville</a> for more detailed information.</p>
-
-<h2 id="roi-home-value" class="text-2xl font-bold text-secondary mt-10 mb-4">ROI and Home Value Impact</h2>
-
-<p class="text-gray-600 mb-6">A new roof is one of the highest-ROI home improvement projects you can undertake. According to the 2025 Cost vs. Value Report from Remodeling Magazine, a new asphalt shingle roof replacement recovers approximately 61% to 68% of its cost at resale nationally. In the Southeast region, which includes Jacksonville, the ROI tends to be even higher due to the importance buyers place on a sound roof in a hurricane-prone area.</p>
-
-<p class="text-gray-600 mb-6">Beyond the direct dollar-for-dollar ROI, a new roof provides several indirect financial benefits that homeowners often overlook. A new roof can qualify you for insurance discounts of 15% to 30% on your homeowner's premium in Florida, which adds up to thousands of dollars in savings over the life of the roof. A new roof with modern reflective shingles or metal panels can reduce cooling costs by 10% to 25%, saving hundreds per year on JEA bills. And a home with a visibly new roof sells faster than one with an aging roof, reducing carrying costs if you decide to move.</p>
-
-<p class="text-gray-600 mb-6">Perhaps most importantly, a new roof prevents the cascading damage that an aging or failing roof allows. Water intrusion from a compromised roof leads to mold remediation costs of $2,000 to $10,000, ceiling and drywall repair costs of $1,000 to $5,000, insulation replacement costs of $1,500 to $4,000, and structural repair costs that can run into the tens of thousands. A $12,000 roof replacement that prevents $30,000 or more in water damage represents an excellent return on investment by any measure.</p>
-
-<p class="text-gray-600 mb-6">For Jacksonville homeowners considering selling in the next few years, a new roof is particularly valuable. Real estate agents consistently report that a new roof is one of the first things buyers look for and one of the most common negotiation points during home sales. A home with a roof that needs replacement may sell for $10,000 to $20,000 less than comparable homes with newer roofs, far exceeding the cost of proactive replacement.</p>
-
-<h2 id="getting-estimates" class="text-2xl font-bold text-secondary mt-10 mb-4">How to Get Accurate Estimates</h2>
-
-<p class="text-gray-600 mb-6">Getting accurate roof replacement estimates in Jacksonville starts with selecting the right contractors to evaluate your project. Choose three to five companies with verified licenses, good reviews, and experience with your type of roofing material. Schedule in-person inspections with each and be present during the inspection so you can ask questions and understand their findings.</p>
-
-<p class="text-gray-600 mb-6">When reviewing estimates, compare them on equal terms. Ensure each estimate covers the same scope of work including the same material type and product line, the same underlayment specification, complete tear-off versus overlay, flashing replacement, ventilation work, and permit costs. If one estimate seems much lower than the others, it may be excluding items that the other estimates include. Ask for clarification rather than assuming you have found a bargain.</p>
-
-<p class="text-gray-600 mb-6">A quality estimate from a Jacksonville roofing contractor should include a line-by-line breakdown of every component, the specific products to be used including brand and model, the projected timeline, payment terms and schedule, warranty details for both materials and workmanship, and the contractor's license number, insurance information, and manufacturer certifications. If an estimate is vague or missing these details, request a revised version before making your decision.</p>
-
-<p class="text-gray-600 mb-6">For a quick starting point before scheduling formal estimates, you can use our <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">free instant estimator</a> to get a ballpark price for your Jacksonville home based on aerial measurements. This gives you a general idea of what to expect before contractors visit your property.</p>
-
-<p class="text-gray-600 mb-6">At <a href="/roofing-jacksonville-fl" class="text-primary hover:underline">Gimo's Roofing</a>, we provide detailed, transparent estimates that cover every aspect of your project. We explain our recommendations, answer every question, and never pressure you to make an immediate decision. Our goal is to earn your trust with honesty and expertise so that when you are ready to move forward, you choose us with confidence. Call <a href="tel:+19046065313" class="text-primary hover:underline">(904) 606-5313</a> or visit our <a href="/contact" class="text-primary hover:underline">contact page</a> to schedule your free estimate today.</p>
-
-<div class="bg-primary/5 border border-primary/20 rounded-xl p-6 my-8">
-<p class="font-bold text-secondary mb-2">Ready for Your Free Estimate?</p>
-<p class="text-gray-600 mb-4">Gimo's Roofing provides free, detailed roofing estimates across Jacksonville, St. Johns, Clay, and Nassau counties. No obligation, no pressure. Just honest pricing from a trusted local contractor.</p>
-<div class="flex flex-col sm:flex-row gap-3">
-<a href="tel:+19046065313" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Call (904) 606-5313</a>
-<a href="/contact" class="inline-flex items-center justify-center border-2 border-primary text-primary font-bold py-3 px-6 rounded-lg hover:bg-primary/5 transition text-sm">Schedule Free Estimate</a>
-</div>
-</div>
-
-<div class="bg-secondary rounded-xl p-6 my-8 text-center">
-<p class="text-white text-lg font-bold mb-2">Get Instant Roof Pricing</p>
-<p class="text-gray-300 text-sm mb-4">See what your new roof will cost in under 60 seconds. No salesperson, no commitment. Financing available on approved credit.</p>
-<div class="flex flex-col sm:flex-row gap-3 justify-center">
-<a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
-<a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
-</div>
-</div>`,
-    faqs: [
-      { question: "How much does a roof replacement cost in Jacksonville FL?", answer: "The average roof replacement cost in Jacksonville FL in 2026 ranges from $9,000 to $15,000 for architectural asphalt shingles on a standard 2,000 sq ft home. Metal roofing costs $16,000 to $28,000, and tile roofing ranges from $20,000 to $40,000. The final price depends on home size, material choice, roof complexity, the number of existing layers, decking condition, and code-required upgrades." },
-      { question: "How much does a new roof cost for a 2000 sq ft house in Jacksonville?", answer: "For a 2,000 sq ft home in Jacksonville, a new architectural shingle roof typically costs $9,000 to $14,000 installed. Standard metal roofing runs $16,000 to $28,000. These prices include complete tear-off, new underlayment, materials, labor, flashing, ridge vents, cleanup, and building permits. Premium materials and complex roof designs will push costs toward the higher end." },
-      { question: "What is the cheapest type of roof to replace in Jacksonville?", answer: "Three-tab asphalt shingles are the cheapest roofing material at $3.50 to $5.25 per sq ft installed, but most Jacksonville contractors recommend architectural shingles at $4.50 to $6.50 per sq ft for their superior durability, wind resistance, and longer 25-30 year lifespan. The modest additional cost of architectural shingles is well worth the improved performance in Jacksonville's demanding climate." },
-      { question: "Can I finance a new roof in Jacksonville FL?", answer: "Yes, most reputable Jacksonville roofing companies offer financing. Gimo's Roofing offers financing through a lending partner, on approved credit, and you can apply online. Other options include home equity loans, HELOCs, and personal loans from banks and credit unions." },
-      { question: "Does a new roof increase home value in Jacksonville?", answer: "Yes, a new roof typically recovers 61-68% of its cost at resale nationally, and often more in Jacksonville due to the importance buyers place on storm protection. Beyond direct ROI, a new roof can reduce insurance premiums by 15-30%, lower energy costs by 10-25%, prevent thousands in water damage, and help your home sell faster when listed." },
-      { question: "How do I know if I need a roof replacement or just repair?", answer: "Repair is usually sufficient when damage is localized, your roof is under 15 years old, and the cost is less than 30% of replacement. Replacement is better when the roof is 20+ years old, damage is widespread, you have recurring leaks, decking is deteriorating, or you plan to sell soon. A free inspection from a reputable Jacksonville roofing contractor can help you decide." },
-      { question: "What factors increase the cost of roof replacement in Jacksonville?", answer: "Major cost factors include roof pitch (steeper costs more), roof complexity (more valleys and dormers), number of existing layers requiring removal, rotted decking requiring replacement, code-required ventilation upgrades, accessibility challenges, and choice of premium materials. Complex roofs with multiple layers and extensive decking damage can add $3,000 to $8,000 or more to the base price." },
-      { question: "How long does a roof replacement last in Jacksonville FL?", answer: "Asphalt shingle roofs last 20-30 years in Jacksonville, architectural shingles with proper installation last 25-30 years, standing seam metal roofs last 40-70 years, and tile roofs last 50-100 years. Jacksonville's UV exposure, humidity, and storm activity can reduce lifespans compared to milder climates, making proper installation and ventilation critical for maximum longevity." }
-    ]
-  },
-  {
     slug: "25-percent-roof-rule-florida",
-    title: "The 25% Roof Rule in Florida: What It Actually Means in 2026",
+    title: "The 25% Roof Rule in Florida - What It Actually Means in 2026",
     metaTitle: "What Is the 25% Roof Rule in Florida? (2026 Update)",
     excerpt: "Florida's 25% roof rule used to force full roof replacements after minor damage. Here's how SB 4-D changed the law, when the rule still applies to your home, and what it means for insurance claims.",
     date: "2026-04-08",
     publishDate: "2026-04-08",
     dateModified: "2026-04-08",
     author: "Gimo's Roofing Team",
-    image: "/images/siding-jacksonville.webp",
-    imageAlt: "Florida home roof replacement showing 25 percent roof rule application",
+    image: "/images/roof-replacement-jacksonville-fl-project.webp",
+    imageAlt: "Roof decking exposed during a Jacksonville FL roof replacement",
     category: "Florida Roofing Laws",
     readTime: "6 min read",
     tableOfContents: [
@@ -18318,7 +17428,7 @@ export const blogPosts: BlogPost[] = [
 
 <p class="text-gray-600 mb-6">There are still situations where the 25% rule kicks in. Here is how to figure out where you stand.</p>
 
-<h3 class="text-xl font-semibold text-secondary mt-8 mb-4">You Are Exempt from the 25% Rule If:</h3>
+<h3 class="text-xl font-semibold text-secondary mt-8 mb-4">You Are Exempt from the 25% Rule If</h3>
 
 <ul class="list-disc pl-6 mb-6 text-gray-600 space-y-2">
 <li>Your roof was permitted on or after March 1, 2009 (the 2007 Florida Building Code effective date)</li>
@@ -18326,7 +17436,7 @@ export const blogPosts: BlogPost[] = [
 <li>The work being performed is repair-only, not a voluntary upgrade or recover</li>
 </ul>
 
-<h3 class="text-xl font-semibold text-secondary mt-8 mb-4">You May Still Be Subject to the 25% Rule If:</h3>
+<h3 class="text-xl font-semibold text-secondary mt-8 mb-4">You May Still Be Subject to the 25% Rule If</h3>
 
 <ul class="list-disc pl-6 mb-6 text-gray-600 space-y-2">
 <li>Your roof was installed before 2009 and has never been fully replaced</li>
@@ -18405,7 +17515,7 @@ export const blogPosts: BlogPost[] = [
       { id: "physics", title: "What Lightning Actually Targets" },
       { id: "myth-origin", title: "Why the Myth Won't Die" },
       { id: "what-happens", title: "What Happens If a Metal Roof Is Struck" },
-      { id: "florida-context", title: "Florida: The Lightning Capital" },
+      { id: "florida-context", title: "Florida - The Lightning Capital" },
       { id: "insurance-data", title: "What Insurance Data Actually Shows" },
       { id: "grounding", title: "Should You Ground a Metal Roof?" },
       { id: "key-takeaways", title: "Key Takeaways" }
@@ -18502,7 +17612,7 @@ export const blogPosts: BlogPost[] = [
 </div>
 </div>
 
-<h2 id="florida-context" class="text-2xl font-bold text-secondary mt-10 mb-4">Florida: The Lightning Capital of the United States</h2>
+<h2 id="florida-context" class="text-2xl font-bold text-secondary mt-10 mb-4">Florida - The Lightning Capital of the United States</h2>
 
 <p class="text-gray-600 mb-6">Florida averages around 1.45 million cloud-to-ground lightning strikes per year - more than any other U.S. state by a wide margin. Central Florida, from Tampa across to Cape Canaveral, holds the highest strike density in the country, but Northeast Florida is not far behind. Jacksonville and the surrounding metro see roughly 80-100 thunderstorm days per year, with the heaviest activity from May through September.</p>
 
@@ -18681,11 +17791,11 @@ export const blogPosts: BlogPost[] = [
     tableOfContents: [
       { id: "quick-answer", title: "Quick Answer" },
       { id: "why-it-matters", title: "Why Roof Age Matters" },
-      { id: "method-1", title: "Method 1: Closing Documents" },
-      { id: "method-2", title: "Method 2: Pull the Permit History" },
-      { id: "method-3", title: "Method 3: Ask the Previous Owner" },
-      { id: "method-4", title: "Method 4: Visual Age Indicators" },
-      { id: "method-5", title: "Method 5: Hire an Inspector" },
+      { id: "method-1", title: "Method 1 - Closing Documents" },
+      { id: "method-2", title: "Method 2 - Pull the Permit History" },
+      { id: "method-3", title: "Method 3 - Ask the Previous Owner" },
+      { id: "method-4", title: "Method 4 - Visual Age Indicators" },
+      { id: "method-5", title: "Method 5 - Hire an Inspector" },
       { id: "florida-permit-search", title: "Permit Search by County" },
       { id: "key-takeaways", title: "Key Takeaways" }
     ],
@@ -18716,7 +17826,7 @@ export const blogPosts: BlogPost[] = [
 
 <p class="text-gray-600 mb-6"><strong>Replacement planning:</strong> Most architectural shingle roofs in Northeast Florida last 18-25 years. Knowing where your roof is in that life cycle lets you budget for <a href="/services/roof-replacement" class="text-primary hover:underline">a planned roof replacement</a>, time the work for a slow season, and avoid emergency replacements after a leak or storm. If your roof is closer to the middle of its life and just needs targeted attention, a single <a href="/services/roof-repair" class="text-primary hover:underline">roof repair</a> can buy you several more years before full replacement is necessary.</p>
 
-<h2 id="method-1" class="text-2xl font-bold text-secondary mt-10 mb-4">Method 1: Check Your Closing Documents</h2>
+<h2 id="method-1" class="text-2xl font-bold text-secondary mt-10 mb-4">Method 1 - Check Your Closing Documents</h2>
 
 <p class="text-gray-600 mb-6">When you bought your home, the seller filled out a disclosure form (in Florida this is typically the Seller's Property Disclosure form). One of the questions on that form asks about the age and condition of the roof, and most honest sellers fill it in - sometimes with a specific year, sometimes with a range like "approximately 10 years."</p>
 
@@ -18731,7 +17841,7 @@ export const blogPosts: BlogPost[] = [
 
 <p class="text-gray-600 mb-6">Worth noting: a seller's disclosure is not always accurate. Sellers sometimes guess, and sometimes they round down to make the home look better. Treat this as a starting point, not a final answer.</p>
 
-<h2 id="method-2" class="text-2xl font-bold text-secondary mt-10 mb-4">Method 2: Pull the Permit History (the Most Reliable Method)</h2>
+<h2 id="method-2" class="text-2xl font-bold text-secondary mt-10 mb-4">Method 2 - Pull the Permit History (the Most Reliable Method)</h2>
 
 <p class="text-gray-600 mb-6">Every legitimate roof replacement in Florida requires a permit pulled with the local building department. Permits are public records, and they include the installation date, the contractor name, the roofing material, and (in most jurisdictions) the inspection records confirming the work passed final inspection.</p>
 
@@ -18748,7 +17858,7 @@ export const blogPosts: BlogPost[] = [
 </div>
 </div>
 
-<h2 id="method-3" class="text-2xl font-bold text-secondary mt-10 mb-4">Method 3: Ask the Previous Owner</h2>
+<h2 id="method-3" class="text-2xl font-bold text-secondary mt-10 mb-4">Method 3 - Ask the Previous Owner</h2>
 
 <p class="text-gray-600 mb-6">If you can find your home's previous owner - and you are still on reasonably good terms - just ask. Most homeowners remember major projects like a roof replacement, especially if it was within the past 10-15 years. They may also still have receipts, warranty documents, or photos that document the exact installation date.</p>
 
@@ -18764,7 +17874,7 @@ export const blogPosts: BlogPost[] = [
 
 <p class="text-gray-600 mb-6">If the previous owner has roof receipts or warranty documents, ask them to email you a copy. Manufacturer warranty documents (from GAF, CertainTeed, Owens Corning, etc.) are particularly valuable because they often include the exact installation date and the contractor name, and they may be transferable to you as the new owner.</p>
 
-<h2 id="method-4" class="text-2xl font-bold text-secondary mt-10 mb-4">Method 4: Visual Age Indicators</h2>
+<h2 id="method-4" class="text-2xl font-bold text-secondary mt-10 mb-4">Method 4 - Visual Age Indicators</h2>
 
 <p class="text-gray-600 mb-6">If permits, closing documents, and previous owner contact all come up empty, you can estimate roof age by visual inspection. This is the least precise method, but it gives you a useful range. Walk around your home and look for these signs:</p>
 
@@ -18774,9 +17884,9 @@ export const blogPosts: BlogPost[] = [
 
 <p class="text-gray-600 mb-6"><strong>Roof age 15-22 years:</strong> Visible color fading. Some shingles starting to curl at the edges or corners. Noticeable granule loss with bare spots forming. Algae or moss streaks on north-facing slopes. The roof is approaching end-of-life and should be evaluated for replacement.</p>
 
-<p class="text-gray-600 mb-6"><strong>Roof age 22+ years:</strong> Curling shingles across multiple slopes. Bare patches where granules have washed away entirely. Cracking, lifting, or missing shingles. Moss growth in valleys. Sagging in spots. This roof is past its lifespan and at high risk of leaking - it is time to plan a <a href="/services/roof-replacement" class="text-primary hover:underline">full roof replacement</a> before the next major storm forces the issue. We see this category most often in the older 1980s and 1990s subdivisions across <a href="/roofing-jacksonville-fl" class="text-primary hover:underline">Jacksonville</a>, <a href="/roofing-mandarin-fl" class="text-primary hover:underline">Mandarin</a>, and <a href="/roofing-orange-park-fl" class="text-primary hover:underline">Orange Park</a>.</p>
+<p class="text-gray-600 mb-6"><strong>Roof age 22+ years:</strong> Curling shingles across multiple slopes. Bare patches where granules have washed away entirely. Cracking, lifting, or missing shingles. Moss growth in valleys. Sagging in spots. This roof is past its lifespan and at high risk of leaking - it is time to plan a <a href="/services/roof-replacement" class="text-primary hover:underline">full roof replacement</a> before the next major storm forces the issue. We see this category most often in the older 1980s and 1990s subdivisions across <a href="/" class="text-primary hover:underline">Jacksonville</a>, <a href="/roofing-mandarin-fl" class="text-primary hover:underline">Mandarin</a>, and <a href="/roofing-orange-park-fl" class="text-primary hover:underline">Orange Park</a>.</p>
 
-<h2 id="method-5" class="text-2xl font-bold text-secondary mt-10 mb-4">Method 5: Hire a Professional Inspector</h2>
+<h2 id="method-5" class="text-2xl font-bold text-secondary mt-10 mb-4">Method 5 - Hire a Professional Inspector</h2>
 
 <p class="text-gray-600 mb-6">A licensed roofing contractor or home inspector can assess your roof's age within a year or two by examining the shingle condition, the underlayment, the flashing, and the overall installation. We do this on every free inspection at Gimo's Roofing as part of telling homeowners where their roof is in its lifecycle.</p>
 
@@ -18835,7 +17945,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "gable-roof-types",
-    title: "Gable Roof Types: A Visual Guide for Florida Homeowners",
+    title: "Gable Roof Types - A Visual Guide for Florida Homeowners",
     metaTitle: "Gable Roof Types Explained (Florida Guide 2026)",
     excerpt: "From standard open gables to Dutch and jerkinhead variations, here are the most common gable roof types in Florida construction, what they cost, and how each one performs against hurricane winds.",
     date: "2026-04-08",
@@ -19094,7 +18204,7 @@ export const blogPosts: BlogPost[] = [
 
 <p class="text-gray-600 mb-6">Jacksonville's tree cover is dominated by live oaks and pines, and each drops a different kind of debris. Live oaks shed small leaves nearly year-round plus catkins and acorns in spring. Pines drop long needles, also called pine straw, in fall, and those needles are the hardest thing for a guard to stop. Fine pine straw slips through screen and standard mesh openings and only stainless micro-mesh reliably blocks it.</p>
 
-<p class="text-gray-600 mb-6">Neighborhoods with mature canopy, like Mandarin, Riverside, and Avondale, see the heaviest debris load. If you live in a shaded older neighborhood, micro-mesh is almost always the right call. Homeowners in those areas can read our local page on <a href="/roofing-mandarin-fl" class="text-primary hover:underline">roofing in Mandarin</a> for context on how the canopy affects roof and gutter performance, and our main <a href="/roofing-jacksonville-fl" class="text-primary hover:underline">Jacksonville roofing</a> page covers full-system service across the metro.</p>
+<p class="text-gray-600 mb-6">Neighborhoods with mature canopy, like Mandarin, Riverside, and Avondale, see the heaviest debris load. If you live in a shaded older neighborhood, micro-mesh is almost always the right call. Homeowners in those areas can read our local page on <a href="/roofing-mandarin-fl" class="text-primary hover:underline">roofing in Mandarin</a> for context on how the canopy affects roof and gutter performance, and our main <a href="/" class="text-primary hover:underline">Jacksonville roofing</a> page covers full-system service across the metro.</p>
 
 <h2 id="worth-it" class="text-2xl font-bold text-secondary mt-8 mb-4">When Gutter Guards Are Worth It</h2>
 
@@ -19139,7 +18249,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "roof-waterproofing-vs-replacement-florida",
-    title: "Roof Waterproofing vs Replacement: Which Does Your Florida Roof Need?",
+    title: "Roof Waterproofing vs Replacement - Which Does Your Florida Roof Need?",
     metaTitle: "Roof Waterproofing vs Replacement in Florida",
     excerpt: "A roofer's honest decision guide for Florida homeowners weighing roof waterproofing against full replacement, with focus on flat and low-slope recurring leaks.",
     content: `<p class="text-lg text-gray-700 mb-6">Your flat or low-slope roof keeps leaking after every heavy Florida rain. One contractor says a waterproof coating will fix it for a few thousand dollars. Another says you need a full tear-off. Both can't be right, so which does your roof actually need?</p>
@@ -19241,7 +18351,7 @@ export const blogPosts: BlogPost[] = [
 
 <p class="text-gray-600 mb-6">Get the moisture map in writing. If the survey shows scattered wet pockets covering only a small share of the roof, some systems allow cutting out and replacing just those sections before coating the rest. If the wet area is large, that partial approach stops making sense and full replacement wins on cost and warranty. The map turns a judgment call into a measurement.</p>
 
-<p class="text-gray-600 mb-6">If your problem is a single nagging leak rather than a whole-roof question, a targeted <a href="/services/roof-repair" class="text-primary hover:underline">roof repair</a> may be all you need before deciding on coating or replacement. And if you want both options priced on your specific roof, our team serving <a href="/roofing-jacksonville-fl" class="text-primary hover:underline">Jacksonville and the surrounding beaches</a> inspects first and tells you which one your roof actually needs, even when the answer is the cheaper one.</p>
+<p class="text-gray-600 mb-6">If your problem is a single nagging leak rather than a whole-roof question, a targeted <a href="/services/roof-repair" class="text-primary hover:underline">roof repair</a> may be all you need before deciding on coating or replacement. And if you want both options priced on your specific roof, our team serving <a href="/" class="text-primary hover:underline">Jacksonville and the surrounding beaches</a> inspects first and tells you which one your roof actually needs, even when the answer is the cheaper one.</p>
 
 <h2 id="key-takeaways" class="text-2xl font-bold text-secondary mt-8 mb-4">Key Takeaways</h2>
 
@@ -19273,9 +18383,9 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "metal-roof-cost-jacksonville-2026",
-    title: "Metal Roof Cost in Jacksonville FL: 2026 Price Guide",
+    title: "Metal Roof Cost in Jacksonville FL - 2026 Price Guide",
     metaTitle: "Metal Roof Cost in Jacksonville FL (2026 Guide)",
-    excerpt: "What a metal roof costs in Jacksonville in 2026: $9 to $16 per square foot installed, broken down by panel type, house size, price drivers, and financing.",
+    excerpt: "What a metal roof costs in Jacksonville in 2026 - $9 to $16 per square foot installed, broken down by panel type, house size, price drivers, and financing.",
     category: "Roof Replacement",
     date: "2026-06-22",
     publishDate: "2026-06-22",
@@ -19384,7 +18494,7 @@ export const blogPosts: BlogPost[] = [
 
 <p class="text-gray-600 mb-6">When you compare a financed metal roof to a financed shingle roof, look at the full term, not just the monthly payment. A metal roof financed over a longer term can carry a payment close to a shingle roof financed over a shorter one, while delivering two to three times the service life. Pairing that payment against the recurring wind-mitigation insurance credit and the lower cooling bills closes much of the gap between the two upfront prices.</p>
 
-<p class="text-gray-600 mb-6">Every estimate should be tied to a real roof measurement and a written scope. If you want a local number for your address, our <a href="/roofing-jacksonville-fl" class="text-primary hover:underline">Jacksonville roofing</a> team provides free inspections and itemized quotes.</p>
+<p class="text-gray-600 mb-6">Every estimate should be tied to a real roof measurement and a written scope. If you want a local number for your address, our <a href="/" class="text-primary hover:underline">Jacksonville roofing</a> team provides free inspections and itemized quotes.</p>
 
 <h2 id="key-takeaways" class="text-2xl font-bold text-secondary mt-10 mb-4">Key Takeaways</h2>
 
@@ -19410,7 +18520,7 @@ export const blogPosts: BlogPost[] = [
     slug: "hurricane-season-roof-prep-checklist-florida",
     title: "Hurricane Season Roof Prep Checklist for Florida Homes",
     metaTitle: "Hurricane Season Roof Prep Checklist (Florida 2026)",
-    excerpt: "A step-by-step hurricane season roof prep checklist for Florida homeowners: pre-season inspections, roof-to-wall connections, gutters, insurance documentation, and a 48-hour countdown plan before landfall.",
+    excerpt: "A step-by-step hurricane season roof prep checklist for Florida homeowners - pre-season inspections, roof-to-wall connections, gutters, insurance documentation, and a 48-hour countdown plan before landfall.",
     date: "2026-07-09",
     publishDate: "2026-07-09",
     dateModified: "2026-07-09",
@@ -19422,14 +18532,14 @@ export const blogPosts: BlogPost[] = [
     tableOfContents: [
       { id: "quick-answer", title: "Quick Answer" },
       { id: "why-it-matters", title: "Why Hurricane Prep Matters for Your Roof" },
-      { id: "pre-season-inspection", title: "Step 1: Schedule a Pre-Season Roof Inspection" },
-      { id: "roof-to-wall-connections", title: "Step 2: Check Roof-to-Wall Connections" },
-      { id: "gutters-downspouts", title: "Step 3: Clear Gutters and Downspouts" },
-      { id: "trees-loose-items", title: "Step 4: Trim Trees and Secure Loose Items" },
-      { id: "document-for-insurance", title: "Step 5: Document Your Roof for Insurance" },
-      { id: "wind-mitigation", title: "Step 6: Review Insurance and Wind Mitigation Credits" },
-      { id: "48-hours-before", title: "48 Hours Before Landfall: Last-Minute Checklist" },
-      { id: "after-the-storm", title: "After the Storm: What to Check First" },
+      { id: "pre-season-inspection", title: "Step 1 - Schedule a Pre-Season Roof Inspection" },
+      { id: "roof-to-wall-connections", title: "Step 2 - Check Roof-to-Wall Connections" },
+      { id: "gutters-downspouts", title: "Step 3 - Clear Gutters and Downspouts" },
+      { id: "trees-loose-items", title: "Step 4 - Trim Trees and Secure Loose Items" },
+      { id: "document-for-insurance", title: "Step 5 - Document Your Roof for Insurance" },
+      { id: "wind-mitigation", title: "Step 6 - Review Insurance and Wind Mitigation Credits" },
+      { id: "48-hours-before", title: "48 Hours Before Landfall - Last-Minute Checklist" },
+      { id: "after-the-storm", title: "After the Storm - What to Check First" },
       { id: "when-to-call-a-pro", title: "When to Call a Professional" },
       { id: "key-takeaways", title: "Key Takeaways" }
     ],
@@ -19461,33 +18571,33 @@ export const blogPosts: BlogPost[] = [
 
 <p class="text-gray-600 mb-6">Northeast Florida's coastal exposure adds another wrinkle. Homes within a few miles of the Atlantic or the St. Johns River deal with salt air that accelerates corrosion on flashing, fasteners, and roof-to-wall connections year-round, so hardware that looked fine last season can be noticeably weaker by the time this year's first storm forms. That is one more reason a visual-only, do-it-yourself check is not a substitute for a hands-on professional inspection before the season gets underway.</p>
 
-<h2 id="pre-season-inspection" class="text-2xl font-bold text-secondary mt-10 mb-4">Step 1: Schedule a Pre-Season Roof Inspection</h2>
+<h2 id="pre-season-inspection" class="text-2xl font-bold text-secondary mt-10 mb-4">Step 1 - Schedule a Pre-Season Roof Inspection</h2>
 
 <p class="text-gray-600 mb-6">Book your inspection in May, before the seasonal rush. A pre-season inspection checks for lifted or curling shingle tabs, cracked or missing pipe boots, deteriorated sealant around vents and skylights, and soft spots in the decking, all things that a 60 mph gust will find on its own if you do not find them first. Any <a href="/services/roof-repair" class="text-primary hover:underline">roof repair</a> identified in May is a routine appointment. The same repair identified during an active storm watch is an emergency call competing with hundreds of other homeowners.</p>
 
 <p class="text-gray-600 mb-6">A thorough inspection also covers the parts of the roof you cannot see from the driveway: the attic side of the decking, the underlayment at valleys and penetrations, and the condition of the ridge vent. Ask for a written report, not just a verbal thumbs-up. A written report with photos becomes part of your insurance documentation and gives you something concrete to compare against after the season's first named storm passes through.</p>
 
-<h2 id="roof-to-wall-connections" class="text-2xl font-bold text-secondary mt-10 mb-4">Step 2: Check Roof-to-Wall Connections</h2>
+<h2 id="roof-to-wall-connections" class="text-2xl font-bold text-secondary mt-10 mb-4">Step 2 - Check Roof-to-Wall Connections</h2>
 
 <p class="text-gray-600 mb-6">Roof-to-wall connections, the hurricane straps, clips, and truss anchors that tie your roof structure to your walls, are one of the biggest factors in whether a roof stays put in high wind. Homes built before Florida adopted statewide hurricane straps requirements in the 1990s and early 2000s often have weaker or missing connections, and even homes built to code can have straps that have corroded over decades near the coast. Our guide to <a href="/blog/hurricane-straps-roof-jacksonville" class="text-primary hover:underline">hurricane straps and roof-to-wall connections</a> covers what inspectors look for and how the different strap types compare. This is also one of the line items a wind mitigation inspection documents for your insurer.</p>
 
-<h2 id="gutters-downspouts" class="text-2xl font-bold text-secondary mt-10 mb-4">Step 3: Clear Gutters and Downspouts</h2>
+<h2 id="gutters-downspouts" class="text-2xl font-bold text-secondary mt-10 mb-4">Step 3 - Clear Gutters and Downspouts</h2>
 
 <p class="text-gray-600 mb-6">A single named storm can drop 6 to 12 inches of rain in Northeast Florida over a day or two. Gutters clogged with leaves, pine needles, and granules cannot move that volume of water, and the overflow backs up under the shingle edge, behind the fascia, and eventually into the soffit and attic. Clear gutters and downspouts every spring, and again as any storm approaches. If your gutters are pulling away from the fascia, sagging, or leaking at the seams, get them addressed through <a href="/services/roof-gutter" class="text-primary hover:underline">gutter repair or replacement</a> before, not after, the season's first storm.</p>
 
-<h2 id="trees-loose-items" class="text-2xl font-bold text-secondary mt-10 mb-4">Step 4: Trim Trees and Secure Loose Items</h2>
+<h2 id="trees-loose-items" class="text-2xl font-bold text-secondary mt-10 mb-4">Step 4 - Trim Trees and Secure Loose Items</h2>
 
 <p class="text-gray-600 mb-6">Overhanging branches are one of the most common causes of impact damage and punctures during high wind, and they also deposit the debris that clogs your gutters in the first place. Trim back any branches within 6 to 10 feet of the roofline, and remove dead or weak limbs anywhere on the property. Walk the yard and secure or store anything that wind could turn into a projectile: patio furniture, potted plants, trash cans, grills, and loose fencing all belong inside or tied down once a storm watch is issued.</p>
 
-<h2 id="document-for-insurance" class="text-2xl font-bold text-secondary mt-10 mb-4">Step 5: Document Your Roof for Insurance</h2>
+<h2 id="document-for-insurance" class="text-2xl font-bold text-secondary mt-10 mb-4">Step 5 - Document Your Roof for Insurance</h2>
 
 <p class="text-gray-600 mb-6">Take dated, well-lit photos of every roof plane, your gutters, your soffits, and any existing wear before the season starts, and again before any storm that is forecast to affect your area. Save them somewhere other than your phone alone, such as email or cloud storage, so they survive even if your phone does not. This baseline record is exactly what separates a fast, well-supported insurance claim from a drawn-out dispute over what damage existed beforehand. Our <a href="/blog/roof-insurance-claim-florida-guide" class="text-primary hover:underline">Florida roof insurance claim guide</a> walks through what to document and how the claims process typically unfolds.</p>
 
-<h2 id="wind-mitigation" class="text-2xl font-bold text-secondary mt-10 mb-4">Step 6: Review Insurance and Wind Mitigation Credits</h2>
+<h2 id="wind-mitigation" class="text-2xl font-bold text-secondary mt-10 mb-4">Step 6 - Review Insurance and Wind Mitigation Credits</h2>
 
 <p class="text-gray-600 mb-6">Confirm your homeowners policy is current and that you understand your hurricane deductible, which in Florida is typically a percentage of your dwelling coverage rather than a flat dollar amount. If you have not had a wind mitigation inspection in the last few years, or if you have made roof improvements since your last one (a new roof, added straps, upgraded shingles), schedule a new inspection and send the completed form to your carrier. Wind mitigation credits can meaningfully lower your premium, and they only apply once your insurer has the updated form on file. Our overview of <a href="/blog/storm-damage-roofing-insurance" class="text-primary hover:underline">storm damage and roofing insurance</a> covers how these credits interact with your coverage.</p>
 
-<h2 id="48-hours-before" class="text-2xl font-bold text-secondary mt-10 mb-4">48 Hours Before Landfall: Last-Minute Checklist</h2>
+<h2 id="48-hours-before" class="text-2xl font-bold text-secondary mt-10 mb-4">48 Hours Before Landfall - Last-Minute Checklist</h2>
 
 <p class="text-gray-600 mb-6">Once a storm is tracking toward Northeast Florida, the prep work shifts from routine to urgent. In the final 48 hours:</p>
 
@@ -19500,7 +18610,7 @@ export const blogPosts: BlogPost[] = [
 <li>Save Gimo's Roofing's number, <a href="tel:+19046065313" class="text-primary hover:underline">(904) 606-5313</a>, in case you need emergency tarping once the storm passes</li>
 </ul>
 
-<h2 id="after-the-storm" class="text-2xl font-bold text-secondary mt-10 mb-4">After the Storm: What to Check First</h2>
+<h2 id="after-the-storm" class="text-2xl font-bold text-secondary mt-10 mb-4">After the Storm - What to Check First</h2>
 
 <p class="text-gray-600 mb-6">Once local authorities confirm it is safe, do a ground-level walk of your property before going anywhere near a ladder. Look for missing or displaced shingles, dented or punctured roof sections, gutters pulled away from the fascia, and any visible daylight or sagging when you look up from inside the attic. Our guide to <a href="/blog/hurricane-roof-damage-signs-florida" class="text-primary hover:underline">signs of hurricane roof damage</a> covers exactly what to look for, and our <a href="/blog/wind-damage-roof-florida" class="text-primary hover:underline">wind damage roof guide</a> explains how wind-driven damage differs from what a hailstorm leaves behind. If you find active leaks or missing sections, do not wait. <a href="/services/emergency-roof-repair" class="text-primary hover:underline">Emergency roof repair</a> and tarping stop a manageable problem from becoming a much more expensive one.</p>
 
@@ -19555,7 +18665,7 @@ export const blogPosts: BlogPost[] = [
       { id: "quick-answer", title: "Quick Answer" },
       { id: "what-is-wind-mitigation", title: "What Is a Wind Mitigation Inspection" },
       { id: "what-is-4-point", title: "What Is a 4-Point Inspection" },
-      { id: "comparison-table", title: "Wind Mitigation vs 4-Point: Side by Side" },
+      { id: "comparison-table", title: "Wind Mitigation vs 4-Point - Side by Side" },
       { id: "who-requires-each", title: "Who Requires Each Inspection" },
       { id: "cost-and-validity", title: "Cost and How Long Each Report Lasts" },
       { id: "do-you-need-both", title: "Do You Need Both" },
@@ -19608,7 +18718,7 @@ export const blogPosts: BlogPost[] = [
 
 <p class="text-gray-600 mb-6">Unlike wind mitigation, a 4-point inspection can result in a flat "no." A roof rated with little remaining life, visible damage, or multiple layers of shingles can get an application declined or a policy non-renewed outright, not just priced higher. Our deep dive on <a href="/blog/florida-roof-insurance-old-roof-dropped" class="text-primary hover:underline">Florida roof insurance age limits and non-renewal</a> covers exactly where insurers draw that line by roof age.</p>
 
-<h2 id="comparison-table" class="text-2xl font-bold text-secondary mt-10 mb-4">Wind Mitigation vs 4-Point: Side by Side</h2>
+<h2 id="comparison-table" class="text-2xl font-bold text-secondary mt-10 mb-4">Wind Mitigation vs 4-Point - Side by Side</h2>
 
 <div class="bg-gray-50 p-6 rounded-xl mb-6 overflow-x-auto">
 <table class="w-full text-left">
@@ -19703,11 +18813,11 @@ export const blogPosts: BlogPost[] = [
     tableOfContents: [
       { id: "quick-answer", title: "Quick Answer" },
       { id: "timeline-at-a-glance", title: "The Roofing Timeline at a Glance" },
-      { id: "material-selection", title: "Phase 1: Material Selection" },
-      { id: "dry-in", title: "Phase 2: Dry-In" },
-      { id: "mid-construction-inspections", title: "Phase 3: Mid-Construction Inspections" },
-      { id: "final-install", title: "Phase 4: Final Roof Covering Installation" },
-      { id: "final-inspection-co", title: "Phase 5: Final Inspection and Certificate of Occupancy" },
+      { id: "material-selection", title: "Phase 1 - Material Selection" },
+      { id: "dry-in", title: "Phase 2 - Dry-In" },
+      { id: "mid-construction-inspections", title: "Phase 3 - Mid-Construction Inspections" },
+      { id: "final-install", title: "Phase 4 - Final Roof Covering Installation" },
+      { id: "final-inspection-co", title: "Phase 5 - Final Inspection and Certificate of Occupancy" },
       { id: "working-with-your-builder", title: "Working With Your Builder or General Contractor" },
       { id: "common-delays", title: "Common Causes of Roofing Delays" },
       { id: "key-takeaways", title: "Key Takeaways" }
@@ -19732,13 +18842,13 @@ export const blogPosts: BlogPost[] = [
 
 <p class="text-gray-600 mb-6">On a typical single-family build, these five phases stretch across most of a 4 to 8 month construction schedule, though the roof itself is only actively worked on during two or three of those visits.</p>
 
-<h2 id="material-selection" class="text-2xl font-bold text-secondary mt-10 mb-4">Phase 1: Material Selection</h2>
+<h2 id="material-selection" class="text-2xl font-bold text-secondary mt-10 mb-4">Phase 1 - Material Selection</h2>
 
 <p class="text-gray-600 mb-6">Roofing material gets decided early, often before permits are even pulled, because it affects the structural design. Asphalt shingles are the lightest and most common choice in new Florida subdivisions, running 25 to 30 years of service life. Metal roofing adds upfront cost but delivers 50 to 70 years of life and stronger wind performance, which matters for both hurricane resilience and long-term insurance costs. Tile is common on Mediterranean and Spanish-style builds and typically outlasts the home's first owner, but it is heavier and requires the trusses to be engineered for the additional load from the start, not added after the fact.</p>
 
 <p class="text-gray-600 mb-6">This is also when <a href="/blog/roof-pitch-guide-understanding-slopes" class="text-primary hover:underline">roof pitch</a>, hip versus <a href="/blog/gable-roof-types" class="text-primary hover:underline">gable design</a>, and any dormers or complex rooflines get locked in on the architectural plans, all of which affect both material choice and final cost.</p>
 
-<h2 id="dry-in" class="text-2xl font-bold text-secondary mt-10 mb-4">Phase 2: Dry-In</h2>
+<h2 id="dry-in" class="text-2xl font-bold text-secondary mt-10 mb-4">Phase 2 - Dry-In</h2>
 
 <p class="text-gray-600 mb-6">Once the trusses are set and the roof decking is nailed down, the home needs to be dried in fast. Dry-in means installing the <a href="/blog/roof-underlayment-types-florida" class="text-primary hover:underline">underlayment</a>, and in Florida's High-Velocity Hurricane Zone or wherever the builder specifies it, a self-adhered secondary water barrier, so that wind-driven rain cannot reach the framing, insulation, or drywall that go in next. A home that sits with exposed decking through a summer thunderstorm risks swollen sheathing, mold, and delays to every trade waiting to start interior work.</p>
 
@@ -19746,7 +18856,7 @@ export const blogPosts: BlogPost[] = [
 
 <p class="text-gray-600 mb-6">Underlayment choice matters here too. A synthetic underlayment alone protects against normal weather delays during construction, but many Florida builders now specify a self-adhered secondary water barrier at every seam and penetration as standard practice, not just in coastal zones. It costs more upfront, but it is far cheaper to install correctly during dry-in than to retrofit after the roof covering and interior finishes are already in place.</p>
 
-<h2 id="mid-construction-inspections" class="text-2xl font-bold text-secondary mt-10 mb-4">Phase 3: Mid-Construction Inspections</h2>
+<h2 id="mid-construction-inspections" class="text-2xl font-bold text-secondary mt-10 mb-4">Phase 3 - Mid-Construction Inspections</h2>
 
 <p class="text-gray-600 mb-6">Before the final roof covering goes on, the local building department typically inspects the roof deck nailing pattern, strapping and roof-to-wall connections, and, where required, the secondary water barrier, since all three become invisible once shingles, tile, or metal panels cover them. Getting this inspection right the first time avoids a costly rework where a finished roof has to be partially opened back up to correct a failed item.</p>
 
@@ -19754,13 +18864,13 @@ export const blogPosts: BlogPost[] = [
 
 <p class="text-gray-600 mb-6">Ask for copies of the inspection report and any photos taken before the roof covering went on. Years from now, when you or a future owner orders a wind mitigation inspection, having documented proof of double-wrap straps or a fully sealed deck can be the difference between an inspector estimating conservatively from visible clues and confirming the stronger connection outright.</p>
 
-<h2 id="final-install" class="text-2xl font-bold text-secondary mt-10 mb-4">Phase 4: Final Roof Covering Installation</h2>
+<h2 id="final-install" class="text-2xl font-bold text-secondary mt-10 mb-4">Phase 4 - Final Roof Covering Installation</h2>
 
 <p class="text-gray-600 mb-6">The visible shingles, metal panels, or tile typically go on later in the schedule than most homeowners expect, often after brick, stucco, or siding trades have done their rough work, so the roofing crew is not damaged by scaffolding, staging, or overspray from other trades working around the exterior. Flashing at chimneys, vents, skylights, and roof-to-wall transitions gets finished at this stage, along with ridge caps, drip edge, and gutters.</p>
 
 <p class="text-gray-600 mb-6">If you selected <a href="/services/metal-roofing" class="text-primary hover:underline">metal roofing</a> for your new build, this phase also includes panel seaming and fastening details that differ meaningfully by installer, so verifying manufacturer-certified installation matters as much here as material choice did in Phase 1.</p>
 
-<h2 id="final-inspection-co" class="text-2xl font-bold text-secondary mt-10 mb-4">Phase 5: Final Inspection and Certificate of Occupancy</h2>
+<h2 id="final-inspection-co" class="text-2xl font-bold text-secondary mt-10 mb-4">Phase 5 - Final Inspection and Certificate of Occupancy</h2>
 
 <p class="text-gray-600 mb-6">The roof gets a final inspection as part of the overall building final that leads to your certificate of occupancy. Inspectors confirm the covering material matches the approved plans, flashing and penetrations are properly sealed, and gutters and drainage direct water away from the foundation. Keep every permit, inspection record, and material invoice from this process. They are exactly what you will need years later for warranty claims, a wind mitigation inspection, or proving your roof's age and code compliance to an insurer or a future buyer.</p>
 
@@ -19993,8 +19103,8 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "how-to-compare-roofing-quotes",
-    title: "How to Compare Roofing Quotes: A Homeowner's Side-by-Side Guide (2026)",
-    metaTitle: "How to Compare Roofing Quotes: Complete 2026 Guide",
+    title: "How to Compare Roofing Quotes - A Homeowner's Side-by-Side Guide (2026)",
+    metaTitle: "How to Compare Roofing Quotes - Complete 2026 Guide",
     excerpt: "Two roofing quotes for the same job can differ by thousands of dollars. Here is how to compare scope of work, warranty terms, license verification, and payment schedules so you know what you are actually paying for.",
     date: "2026-07-29",
     publishDate: "2026-07-29",
@@ -20017,7 +19127,7 @@ export const blogPosts: BlogPost[] = [
     ],
     content: `<h2 id="quick-answer" class="text-2xl font-bold text-secondary mt-8 mb-4">Quick Answer - How to Compare Roofing Quotes</h2>
 
-<p class="text-gray-600 mb-6"><strong>Two roofing quotes for the identical job can differ by $5,000 or more, and price alone will not tell you why.</strong> The gap usually comes down to five things: what scope of work is actually included, what warranty backs the labor versus the materials, whether the contractor's license and insurance are current and verifiable, how the payment schedule is structured, and who is responsible for cleanup and disposal. Line up every quote against those five categories before you compare the bottom-line number. A properly licensed <a href="/roofing-jacksonville-fl" class="text-primary hover:underline">roofing company in Jacksonville</a> should be able to explain every line item without hesitation.</p>
+<p class="text-gray-600 mb-6"><strong>Two roofing quotes for the identical job can differ by $5,000 or more, and price alone will not tell you why.</strong> The gap usually comes down to five things: what scope of work is actually included, what warranty backs the labor versus the materials, whether the contractor's license and insurance are current and verifiable, how the payment schedule is structured, and who is responsible for cleanup and disposal. Line up every quote against those five categories before you compare the bottom-line number. A properly licensed <a href="/" class="text-primary hover:underline">roofing company in Jacksonville</a> should be able to explain every line item without hesitation.</p>
 
 <p class="text-gray-600 mb-6">Ready to see how a real bid stacks up? Call Gimo's Roofing at <a href="tel:+19046065313" class="text-primary font-semibold hover:underline">(904) 606-5313</a> for a <a href="/roofing-ponte-vedra-beach-fl" class="text-primary font-semibold hover:underline">roof quote in Ponte Vedra Beach</a> and compare it line by line against what you've already been offered.</p>
 
@@ -20052,7 +19162,7 @@ export const blogPosts: BlogPost[] = [
 
 <p class="text-gray-600 mb-6">Every quote should list a Florida contractor license number, and you should verify it yourself rather than take it on faith. Certified roofing contractor licenses in Florida use the prefix CCC followed by seven digits, for example Gimo's Roofing's license number, FL CCC1332453. A registered contractor's license uses the prefix RC or RF instead, and registered contractors are restricted to the county where they're registered, unlike a certified license, which is valid statewide. You can confirm any Florida contractor's license status directly through the state's <a href="https://www.myfloridalicense.com/" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">DBPR license search</a> in under a minute.</p>
 
-<p class="text-gray-600 mb-6">Ask for a current certificate of insurance showing both general liability and workers' compensation coverage, not just a verbal assurance. If a roofing crew is injured on your property and the contractor isn't carrying workers' compensation, the homeowner can be held liable. Our guide on <a href="/blog/how-to-choose-roofing-contractor-jacksonville" class="text-primary hover:underline">how to choose a roofing contractor in Jacksonville</a> covers how to request and read that certificate.</p>
+<p class="text-gray-600 mb-6">Ask for a current certificate of insurance showing both general liability and workers' compensation coverage, not just a verbal assurance. If a roofing crew is injured on your property and the contractor isn't carrying workers' compensation, the homeowner can be held liable. Our guide on <a href="/blog/best-roofing-companies-jacksonville-fl" class="text-primary hover:underline">how to choose a roofing contractor in Jacksonville</a> covers how to request and read that certificate.</p>
 
 <h2 id="permits-payment" class="text-2xl font-bold text-secondary mt-10 mb-4">Permits, payment schedule, and deposit terms</h2>
 
@@ -20110,7 +19220,7 @@ export const blogPosts: BlogPost[] = [
 <li>Get at least two, ideally three, written quotes with a full scope of work before comparing price alone</li>
 </ul>
 
-<p class="text-gray-600 mb-6">Once you have quotes in hand, a <a href="/roofing-jacksonville-fl" class="text-primary hover:underline">licensed Jacksonville roofing contractor</a> can walk through them with you and explain where the numbers diverge. Gimo's Roofing is FL licensed CCC1332453 and CertainTeed Certified, and every written estimate lists scope of work, warranty terms, and payment schedule up front.</p>`,
+<p class="text-gray-600 mb-6">Once you have quotes in hand, a <a href="/" class="text-primary hover:underline">licensed Jacksonville roofing contractor</a> can walk through them with you and explain where the numbers diverge. Gimo's Roofing is FL licensed CCC1332453 and CertainTeed Certified, and every written estimate lists scope of work, warranty terms, and payment schedule up front.</p>`,
     faqs: [
       { question: "Is the cheapest roofing quote always the worst choice?", answer: "Not necessarily, but a quote priced well below the others usually means something is missing from the scope, such as a thinner underlayment, a recover instead of a full tear-off, or a shorter workmanship warranty. Compare the scope of work line by line before assuming a low price is a red flag or a bargain, since the gap usually comes from what's included, not the labor rate." },
       { question: "Should every roofing quote cover the same scope of work?", answer: "No, and that's exactly why comparing bottom-line prices alone is misleading. One contractor might quote a full tear-off with premium underlayment and a 25-year enhanced warranty, while another quotes a recover with standard materials and a 10-year workmanship warranty. Ask each contractor for a written, itemized scope so you can compare the same categories side by side rather than two different projects." },
@@ -20121,9 +19231,9 @@ export const blogPosts: BlogPost[] = [
 
   {
     slug: "roofing-scams-red-flags-florida",
-    title: "Roofing Scams in Florida: How to Spot the Red Flags (2026)",
-    metaTitle: "Roofing Scams in Florida: How to Spot the Red Flags (2026)",
-    excerpt: "How to recognize a roofing scam in Florida before you sign: storm chaser tactics, insurance fraud, license fraud, and what to do if you've already been scammed.",
+    title: "Roofing Scams in Florida - How to Spot the Red Flags (2026)",
+    metaTitle: "Roofing Scams in Florida - How to Spot the Red Flags (2026)",
+    excerpt: "How to recognize a roofing scam in Florida before you sign - storm chaser tactics, insurance fraud, license fraud, and what to do if you've already been scammed.",
     date: "2026-08-21",
     publishDate: "2026-08-21",
     dateModified: "2026-08-21",
@@ -20168,7 +19278,7 @@ export const blogPosts: BlogPost[] = [
 
 <p class="text-gray-600 mb-6">Florida certified roofing contractor licenses use the prefix CCC followed by seven digits, Gimo's Roofing's license is CCC1332453, and you can verify any Florida license in under a minute at the state's <a href="https://www2.myfloridalicense.com/" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">DBPR license search</a>. Two specific fraud patterns show up around licensing. The first is "license lending," where an unlicensed crew operates under a licensed contractor's name and permit, sometimes with that contractor's knowledge and sometimes without it. The second is a crew claiming a license number that either doesn't exist, belongs to a different company, or is listed as delinquent or revoked when you actually search it.</p>
 
-<p class="text-gray-600 mb-6">The license search tells you more than whether a number is real. It also shows the license type, certified versus registered, and certified licenses are valid statewide while registered licenses are restricted to the county where they're registered. It will also show any disciplinary action, complaint history, or an expired or delinquent status, none of which shows up just by asking the crew standing in your driveway. Our guide on <a href="/blog/how-to-choose-roofing-contractor-jacksonville" class="text-primary hover:underline">how to choose a roofing contractor in Jacksonville</a> covers what to check beyond the license itself, including insurance certificates and local references.</p>
+<p class="text-gray-600 mb-6">The license search tells you more than whether a number is real. It also shows the license type, certified versus registered, and certified licenses are valid statewide while registered licenses are restricted to the county where they're registered. It will also show any disciplinary action, complaint history, or an expired or delinquent status, none of which shows up just by asking the crew standing in your driveway. Our guide on <a href="/blog/best-roofing-companies-jacksonville-fl" class="text-primary hover:underline">how to choose a roofing contractor in Jacksonville</a> covers what to check beyond the license itself, including insurance certificates and local references.</p>
 
 <p class="text-gray-600 mb-6">License lending is worth understanding because it's often invisible from the homeowner's side. A legitimately licensed contractor allows an unrelated crew, sometimes a company that couldn't get licensed on its own, to pull permits and sign contracts under that license for a fee. The homeowner sees a real, verifiable license number and assumes the crew on the roof is the same business that holds it. If the work fails or the crew disappears, the license holder can claim they never performed the work themselves, leaving the homeowner with a real license number attached to work nobody licensed actually stands behind. Asking whether the crew on your roof is the same company listed on the permit, and confirming the name matches what you searched on DBPR, closes this gap.</p>
 
@@ -20222,8 +19332,8 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "home-remodel-order-of-operations-roof-first",
-    title: "Home Remodel Order of Operations: Start With the Roof (2026)",
-    metaTitle: "Home Remodel Order of Operations: Start With the Roof (2026)",
+    title: "Home Remodel Order of Operations - Start With the Roof (2026)",
+    metaTitle: "Home Remodel Order of Operations - Start With the Roof (2026)",
     excerpt: "Planning a multi-project home remodel? Here is the right order of operations, why the roof and envelope should come before cosmetic work, and how to budget it.",
     date: "2026-08-21",
     publishDate: "2026-08-21",
@@ -20391,7 +19501,7 @@ export const blogPosts: BlogPost[] = [
 
   {
     slug: "church-roof-replacement-project",
-    title: "Church Roof Replacement: A Recent Jacksonville Project",
+    title: "Church Roof Replacement - A Recent Jacksonville Project",
     metaTitle: "Church Roof Replacement Project - Gimo's Roofing",
     excerpt: "A look at a recent church roof replacement completed by Gimo's Roofing, from tear-off through a finished dimensional shingle roof, plus what churches and other religious buildings should know before re-roofing.",
     category: "Project Spotlight",
@@ -20450,7 +19560,7 @@ export const blogPosts: BlogPost[] = [
 
   {
     slug: "commercial-roof-replacement-hotel-palms-video",
-    title: "Watch: Commercial Roof Replacement at Hotel Palms in Atlantic Beach",
+    title: "Watch - Commercial Roof Replacement at Hotel Palms in Atlantic Beach",
     metaTitle: "Hotel Palms Commercial Roof Replacement Video - Gimo's Roofing",
     excerpt: "Video of the commercial roof replacement Gimo's Roofing completed at Hotel Palms, a retro-chic 1947 motor court boutique hotel in Atlantic Beach, FL.",
     category: "Project Spotlight",
@@ -20526,12 +19636,12 @@ export const blogPosts: BlogPost[] = [
 
 <div class="grid grid-cols-2 gap-4 my-6">
 <img src="/images/residential-shingle-reroof-in-progress-jacksonville-fl.webp" alt="Roofing crew mid-installation on a residential re-roof in Jacksonville FL" title="Re-roof in progress" class="w-full rounded-xl shadow-lg" loading="lazy" width="800" height="450" />
-<img src="/images/roof-work-in-progress.webp" alt="Roofing crew mid-project in Jacksonville FL" title="Roof work in progress" class="w-full rounded-xl shadow-lg" loading="lazy" width="800" height="450" />
+<img src="/images/roof-installation-mandarin-jacksonville-fl.webp" alt="Roofing crew mid-project in Jacksonville FL" title="Roof work in progress" class="w-full rounded-xl shadow-lg" loading="lazy" width="800" height="450" />
 </div>
 
 <h2 id="who-we-are" class="text-2xl font-bold text-secondary mt-10 mb-4">Who We Are</h2>
 
-<p class="text-gray-600 mb-4">Gimo's Roofing is a Jacksonville-based roofing and siding contractor, FL License #CCC1332453 and CertainTeed Certified, handling <a href="/services/roof-replacement" class="text-primary hover:underline">roof replacement</a>, <a href="/services/roof-repair" class="text-primary hover:underline">roof repair</a>, and siding work across Duval, St. Johns, Clay, and Nassau counties. We film jobsite video like this one so homeowners can see our actual crew and workmanship before hiring, not just finished photos.</p>
+<p class="text-gray-600 mb-4">Gimo's Roofing is a Jacksonville-based roofing and siding contractor, FL License CCC1332453 and CertainTeed Certified, handling <a href="/services/roof-replacement" class="text-primary hover:underline">roof replacement</a>, <a href="/services/roof-repair" class="text-primary hover:underline">roof repair</a>, and siding work across Duval, St. Johns, Clay, and Nassau counties. We film jobsite video like this one so homeowners can see our actual crew and workmanship before hiring, not just finished photos.</p>
 
 <div class="rounded-2xl overflow-hidden shadow-xl my-6">
 <div class="relative aspect-video">
@@ -20551,7 +19661,7 @@ export const blogPosts: BlogPost[] = [
 
   {
     slug: "shingle-reroof-project-video",
-    title: "Watch: Another Shingle Re-Roof Project",
+    title: "Watch - Another Shingle Re-Roof Project",
     metaTitle: "Shingle Re-Roof Project Video - Gimo's Roofing",
     excerpt: "Video of a shingle re-roof completed by Gimo's Roofing, from tear-off to finished dimensional shingle roof.",
     category: "Project Spotlight",
@@ -20688,7 +19798,7 @@ export const blogPosts: BlogPost[] = [
 
   {
     slug: "new-construction-roofing-project-spotlight",
-    title: "New Construction Roofing: A Recent Jacksonville Project",
+    title: "New Construction Roofing - A Recent Jacksonville Project",
     metaTitle: "New Construction Roofing Project - Gimo's Roofing",
     excerpt: "A look at a recent new-build roofing project Gimo's Roofing completed in the Jacksonville area, and how new construction roofing differs from a re-roof.",
     category: "Project Spotlight",
@@ -20737,7 +19847,7 @@ export const blogPosts: BlogPost[] = [
 
   {
     slug: "metal-roof-installation-project-spotlight",
-    title: "Metal Roof Installation: Two Recent Jacksonville Projects",
+    title: "Metal Roof Installation - Two Recent Jacksonville Projects",
     metaTitle: "Metal Roof Installation Projects - Gimo's Roofing",
     excerpt: "A look at two recent standing seam metal roof installations Gimo's Roofing completed in the Jacksonville area, and what makes standing seam a strong long-term choice in Florida.",
     category: "Project Spotlight",
@@ -20786,7 +19896,7 @@ export const blogPosts: BlogPost[] = [
 
   {
     slug: "tile-roof-installation-project-spotlight",
-    title: "Tile Roof Installation: A Recent Jacksonville-Area Project",
+    title: "Tile Roof Installation - A Recent Jacksonville-Area Project",
     metaTitle: "Tile Roof Installation Project - Gimo's Roofing",
     excerpt: "A look at a recent concrete tile roof installation Gimo's Roofing completed on a Jacksonville-area home, and why tile remains a top choice for Florida's Mediterranean and coastal-style homes.",
     category: "Project Spotlight",
@@ -20830,7 +19940,7 @@ export const blogPosts: BlogPost[] = [
 
   {
     slug: "flat-roof-replacement-project-spotlight",
-    title: "Flat Roof Replacement: Recent Jacksonville Projects",
+    title: "Flat Roof Replacement - Recent Jacksonville Projects",
     metaTitle: "Flat Roof Replacement Projects - Gimo's Roofing",
     excerpt: "A look at recent flat and low-slope roof replacements Gimo's Roofing completed in the Jacksonville area, and what to expect from a flat roof tear-off and replacement.",
     category: "Project Spotlight",
@@ -20879,7 +19989,7 @@ export const blogPosts: BlogPost[] = [
 
   {
     slug: "board-and-batten-siding-project-spotlight",
-    title: "Board and Batten Siding: A Recent Jacksonville Project",
+    title: "Board and Batten Siding - A Recent Jacksonville Project",
     metaTitle: "Board and Batten Siding Project - Gimo's Roofing",
     excerpt: "A look at a recent board and batten siding installation Gimo's Roofing completed on a Jacksonville-area home, and what the vertical panel-and-strip look offers homeowners.",
     category: "Project Spotlight",
@@ -20928,7 +20038,7 @@ export const blogPosts: BlogPost[] = [
 
   {
     slug: "vinyl-siding-installation-project-spotlight",
-    title: "Vinyl Siding Installation: Two Recent Jacksonville Projects",
+    title: "Vinyl Siding Installation - Two Recent Jacksonville Projects",
     metaTitle: "Vinyl Siding Installation Projects - Gimo's Roofing",
     excerpt: "A look at two recent vinyl siding installations Gimo's Roofing completed on Jacksonville-area homes, and why vinyl remains the most popular siding choice for homeowners on a budget.",
     category: "Project Spotlight",
@@ -20974,7 +20084,7 @@ export const blogPosts: BlogPost[] = [
 
   {
     slug: "aerial-roof-inspection-project-spotlight",
-    title: "Aerial Roof Inspections: How Drone Photos Help Catch Problems Early",
+    title: "Aerial Roof Inspections - How Drone Photos Help Catch Problems Early",
     metaTitle: "Aerial Roof Inspection Photos - Gimo's Roofing",
     excerpt: "A look at how Gimo's Roofing uses drone photography for aerial roof inspections in Jacksonville, and why an aerial view catches issues a ground-level look can miss.",
     category: "Project Spotlight",
@@ -21020,7 +20130,7 @@ export const blogPosts: BlogPost[] = [
 
   {
     slug: "completed-roof-replacement-project-spotlight",
-    title: "Completed Roof Replacement: A Recent Jacksonville-Area Project",
+    title: "Completed Roof Replacement - A Recent Jacksonville-Area Project",
     metaTitle: "Completed Roof Replacement Project - Gimo's Roofing",
     excerpt: "A look at a recently completed architectural shingle roof replacement Gimo's Roofing finished on a Jacksonville-area home.",
     category: "Project Spotlight",
@@ -21072,7 +20182,7 @@ export const blogPosts: BlogPost[] = [
     publishDate: "2026-09-07",
     dateModified: "2026-09-07",
     readTime: "10 min read",
-    image: "/images/roof-inspection-project-jacksonville-fl.jpg",
+    image: "/images/roof-inspection-project-jacksonville-fl.webp",
     imageAlt: "Roofer inspecting a residential shingle roof in Jacksonville FL",
     author: "Gimo's Roofing Team",
     tableOfContents: [
@@ -21220,7 +20330,7 @@ export const blogPosts: BlogPost[] = [
 </div>
 
 <div class="bg-gray-100 rounded-lg p-6 my-8">
-<h2 class="text-xl font-bold text-secondary mb-4">Key Takeaways: Fall and Winter Roof Maintenance</h2>
+<h2 class="text-xl font-bold text-secondary mb-4">Key Takeaways - Fall and Winter Roof Maintenance</h2>
 <ul class="text-gray-700 space-y-2">
 <li>- <strong>Fall and winter follow hurricane season</strong>, making them the right time to check for storm damage that never got reported</li>
 <li>- <strong>October through April</strong> is Florida's mildest, most predictable roofing weather window</li>
@@ -21254,7 +20364,7 @@ export const blogPosts: BlogPost[] = [
     publishDate: "2026-09-10",
     dateModified: "2026-09-10",
     author: "Gimo's Roofing Team",
-    image: "/images/metal-roof-installation-jacksonville-fl-2.jpg",
+    image: "/images/metal-roof-installation-jacksonville-fl-2.webp",
     imageAlt: "Aerial drone view of a metal roof installation in progress on a Jacksonville FL home, dark standing seam panels installed over solid decking next to unfinished sections still showing underlayment",
     category: "Metal Roofing",
     readTime: "10 min read",
@@ -21419,7 +20529,7 @@ export const blogPosts: BlogPost[] = [
     publishDate: "2026-09-13",
     dateModified: "2026-09-13",
     readTime: "10 min read",
-    image: "/images/aerial-roof-inspection-jacksonville-fl-4.jpg",
+    image: "/images/aerial-roof-inspection-jacksonville-fl-4.webp",
     imageAlt: "Aerial drone view of a Jacksonville-area home with a multi-hip asphalt shingle roof and screened pool enclosure",
     author: "Gimo's Roofing Team",
     tableOfContents: [
@@ -21557,7 +20667,7 @@ export const blogPosts: BlogPost[] = [
 <p class="text-gray-600 mb-6">Whatever the material, an experienced local roofer should be able to tell you, based on your specific address and distance from the water, whether a standard specification is adequate or whether it's worth stepping up to coastal-grade hardware and coatings. That assessment costs nothing to ask for, and it can meaningfully change how long a new roof actually lasts.</p>
 
 <div class="bg-gray-100 rounded-lg p-6 my-8">
-<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways: Roofing Materials for Coastal Florida</h2>
+<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways - Roofing Materials for Coastal Florida</h2>
 <ul class="text-gray-700 space-y-2">
 <li>- <strong>Salt spray accelerates corrosion</strong> on metal, fasteners, and flashing far more than it affects tile or the asphalt binder itself</li>
 <li>- <strong>Aluminum and quality coated steel</strong> outperform plain galvanized steel in salt air because they resist chloride attack more effectively</li>
@@ -21595,13 +20705,13 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "roof-over-old-roof-recover-vs-tear-off-florida",
     title: "Can You Put a New Roof Over an Old One? Recover vs. Tear-Off for Florida Homes",
-    metaTitle: "Roof Recover vs. Tear-Off: Florida Homeowner Guide",
+    metaTitle: "Roof Recover vs. Tear-Off - Florida Homeowner Guide",
     excerpt: "Find out when a shingle recover is actually allowed on a Florida roof, why most Jacksonville reroofs still end up as full tear-offs, and how the real cost and warranty tradeoffs stack up before you decide.",
     date: "2026-09-16",
     publishDate: "2026-09-16",
     dateModified: "2026-09-16",
     author: "Gimo's Roofing Team",
-    image: "/images/residential-shingle-reroof-in-progress-jacksonville-fl.jpg",
+    image: "/images/residential-shingle-reroof-in-progress-jacksonville-fl.webp",
     imageAlt: "Aerial view of a full roof tear-off and reshingle in progress on a Jacksonville, FL home, with a debris dumpster for old roofing material and new shingles going down over fresh decking",
     category: "Roof Replacement",
     readTime: "10 min read",
@@ -21610,11 +20720,11 @@ export const blogPosts: BlogPost[] = [
       { id: "what-is-a-recover", title: "What a Roof Recover Actually Means" },
       { id: "when-recover-is-allowed", title: "When a Recover Is Allowed on a Florida Home" },
       { id: "why-tear-off-more-common", title: "Why Most Florida Reroofs Are Full Tear-Offs" },
-      { id: "tradeoffs", title: "Recover vs Tear-Off: The Real Tradeoffs" },
+      { id: "tradeoffs", title: "Recover vs Tear-Off - The Real Tradeoffs" },
       { id: "commercial-different", title: "Commercial Roofs Follow a Different Rule" },
       { id: "key-takeaways", title: "Key Takeaways" }
     ],
-    content: `<h2 id="quick-answer" class="text-2xl font-bold text-secondary mt-8 mb-4">Quick Answer: Recover vs Tear-Off</h2>
+    content: `<h2 id="quick-answer" class="text-2xl font-bold text-secondary mt-8 mb-4">Quick Answer - Recover vs Tear-Off</h2>
 
 <p class="text-gray-600 mb-6"><strong>A new layer of asphalt shingles can only be installed directly over an existing roof, called a recover, when the existing roof has one layer of asphalt shingles in reasonably sound condition, and even then most Florida homes are better served by a full tear-off once wind performance, insurance, and warranty requirements are factored in.</strong> A licensed <a href="/services/roof-replacement" class="text-primary hover:underline">roof replacement</a> contractor can check your existing layer count and deck condition in one visit and tell you honestly whether a recover is even realistic for your specific roof.</p>
 
@@ -21628,7 +20738,7 @@ export const blogPosts: BlogPost[] = [
 
 <p class="text-gray-600 mb-6">The appeal is straightforward. A recover skips the tear-off labor, skips the dumpster and disposal fees for the old material, and finishes faster because there is no deck sitting exposed to weather mid-project. On a straightforward single-layer asphalt roof in reasonable shape, that can genuinely shave real money and real time off a reroofing project.</p>
 
-<p class="text-gray-600 mb-6">The savings are real but modest relative to the overall project, since material cost, usually the largest single line item on any reroof regardless of method, stays about the same either way. The difference is concentrated almost entirely in labor and disposal. For a fuller sense of what either type of project actually runs on a typical Jacksonville home, our <a href="/blog/roof-replacement-cost-guide-jacksonville" class="text-primary hover:underline">roof replacement cost guide</a> breaks pricing down by material and home size.</p>
+<p class="text-gray-600 mb-6">The savings are real but modest relative to the overall project, since material cost, usually the largest single line item on any reroof regardless of method, stays about the same either way. The difference is concentrated almost entirely in labor and disposal. For a fuller sense of what either type of project actually runs on a typical Jacksonville home, our <a href="/blog/roof-replacement-cost-jacksonville-fl" class="text-primary hover:underline">roof replacement cost guide</a> breaks pricing down by material and home size.</p>
 
 <h2 id="when-recover-is-allowed" class="text-2xl font-bold text-secondary mt-10 mb-4">When a Recover Is Allowed on a Florida Home</h2>
 
@@ -21656,7 +20766,7 @@ export const blogPosts: BlogPost[] = [
 
 <p class="text-gray-600 mb-6">Taken together, these are the reasons most Jacksonville roofing contractors default to recommending a full tear-off once a homeowner is already committing to new roofing material, even on homes that would technically qualify for a recover under the code minimum.</p>
 
-<h2 id="tradeoffs" class="text-2xl font-bold text-secondary mt-10 mb-4">Recover vs Tear-Off: The Real Tradeoffs</h2>
+<h2 id="tradeoffs" class="text-2xl font-bold text-secondary mt-10 mb-4">Recover vs Tear-Off - The Real Tradeoffs</h2>
 
 <p class="text-gray-600 mb-6">Neither option is universally right for every roof. Here is how the two compare on the factors that actually matter to a Florida homeowner making this decision.</p>
 
@@ -21761,7 +20871,7 @@ export const blogPosts: BlogPost[] = [
     publishDate: "2026-09-19",
     dateModified: "2026-09-19",
     readTime: "10 min read",
-    image: "/images/jacksonvilleroofleakrepair.jpg",
+    image: "/images/roof-leak-repair-jacksonville-fl-aerial.webp",
     imageAlt: "Aerial drone photo of a newly completed shingle roof replacement on a Jacksonville FL home with a debris dumpster from the project",
     author: "Gimo's Roofing Team",
     tableOfContents: [
@@ -21940,15 +21050,15 @@ export const blogPosts: BlogPost[] = [
 
   {
     slug: "diy-roof-repair-safe-vs-call-a-pro",
-    title: "DIY Roof Repair: What's Safe to Do Yourself and What to Leave to a Pro",
-    metaTitle: "DIY Roof Repair: What's Safe vs Call a Pro",
+    title: "DIY Roof Repair - What's Safe to Do Yourself and What to Leave to a Pro",
+    metaTitle: "DIY Roof Repair - What's Safe vs Call a Pro",
     excerpt: "Some roof repairs are safe for a careful homeowner to try, but many jobs carry real fall risk, warranty problems, and hidden damage if done wrong. Here's an honest breakdown of what to DIY and what to leave to a licensed roofer.",
     category: "Homeowner Tips",
     date: "2026-09-22",
     publishDate: "2026-09-22",
     dateModified: "2026-09-22",
     readTime: "11 min read",
-    image: "/images/roofing-crew-shingle-installation-jacksonville-fl.jpg",
+    image: "/images/roofing-crew-shingle-installation-jacksonville-fl.webp",
     imageAlt: "Gimo's Roofing crew installing asphalt shingles on a Jacksonville FL roof, the kind of roof work best left to trained professionals",
     author: "Gimo's Roofing Team",
     tableOfContents: [
@@ -22056,7 +21166,7 @@ export const blogPosts: BlogPost[] = [
 <p class="text-gray-600 mb-6">Any of these point to a repair that's either urgent, structurally involved, or larger in scope than it first appears, exactly the kind of job where a licensed roofer's training and equipment matter most.</p>
 
 <div class="bg-gray-100 rounded-lg p-6 my-8">
-<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways: DIY Roof Repair vs Calling a Pro</h2>
+<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways - DIY Roof Repair vs Calling a Pro</h2>
 <ul class="text-gray-700 space-y-2">
 <li>Safe DIY tasks are ground-level or low-risk: gutter cleaning, visual inspections from the ground, and minor sealant touch-ups on accessible, single-story, low-pitch flashing</li>
 <li>Shingle matching, flashing repair, steep or multi-story roof work, wet-weather work, tarping, and structural issues belong to a licensed professional</li>
@@ -22110,13 +21220,13 @@ export const blogPosts: BlogPost[] = [
     publishDate: "2026-11-08",
     dateModified: "2026-11-08",
     readTime: "10 min read",
-    image: "/images/emergency-roof-repair-jacksonville-fl.jpg",
+    image: "/images/emergency-roof-repair-jacksonville-fl.webp",
     imageAlt: "Gimo's Roofing crew working on a home roof in Jacksonville FL with underlayment and shingles being installed",
     author: "Gimo's Roofing Team",
     tableOfContents: [
       { id: "quick-answer", title: "Can You Get Emergency Roof Repair Without Paying Everything Upfront?" },
       { id: "emergency-repair-costs", title: "What Emergency Roof Repair Costs in Jacksonville" },
-      { id: "stop-the-damage-first", title: "Step One: Stop the Water Before You Sort Out Payment" },
+      { id: "stop-the-damage-first", title: "Step One - Stop the Water Before You Sort Out Payment" },
       { id: "insurance-first", title: "Check Insurance Before You Pay Out of Pocket" },
       { id: "payment-options", title: "Ways to Pay for an Emergency Roof Repair, Compared" },
       { id: "how-financing-works", title: "How Roof Financing Works for an Emergency Repair" },
@@ -22149,7 +21259,7 @@ export const blogPosts: BlogPost[] = [
 
 <p class="text-gray-600 mb-6">Three things move the number most: how much of the roof is damaged, how hard the roof is to reach (steep pitch, two stories), and whether water has already reached the decking underneath. For a deeper look at the repair-versus-replacement decision, see our guide on <a href="/blog/roof-repair-vs-replacement-jacksonville" class="text-primary hover:underline">roof repair vs replacement in Jacksonville</a>.</p>
 
-<h2 id="stop-the-damage-first" class="text-2xl font-bold text-secondary mt-10 mb-4">Step One: Stop the Water Before You Sort Out Payment</h2>
+<h2 id="stop-the-damage-first" class="text-2xl font-bold text-secondary mt-10 mb-4">Step One - Stop the Water Before You Sort Out Payment</h2>
 
 <p class="text-gray-600 mb-6">The most expensive way to handle an emergency leak is to wait until you have a payment plan lined up. Water that keeps entering the home soaks insulation, stains and weakens drywall, and can start mold growth within 24 to 48 hours of getting wet. A tarp costing a few hundred dollars today can prevent a repair that costs several thousand later. Here is what to do right away:</p>
 
@@ -22233,7 +21343,7 @@ export const blogPosts: BlogPost[] = [
 </ol>
 
 <div class="bg-gray-100 rounded-lg p-6 my-8">
-<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways: Paying for Emergency Roof Repair in Florida</h2>
+<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways - Paying for Emergency Roof Repair in Florida</h2>
 <ul class="text-gray-700 space-y-2">
 <li>Stop the water first. Emergency tarping typically costs $300 to $800 and prevents far larger repairs</li>
 <li>Minor permanent repairs run about $150 to $600, and major repairs about $1,500 to $3,500 and up</li>
@@ -22279,14 +21389,14 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "how-much-does-emergency-roof-repair-cost-florida",
     title: "How Much Does Emergency Roof Repair Cost? Tarping, Patching, and Full Repairs",
-    metaTitle: "Emergency Roof Repair Cost: Tarping to Full Repair",
+    metaTitle: "Emergency Roof Repair Cost - Tarping to Full Repair",
     excerpt: "Emergency roof repair usually runs $300 to $800 for tarping, $150 to $600 for minor repairs, and $1,500 to $3,500 or more for major work. Here is what drives each price and how to read an estimate.",
     category: "Emergency",
     date: "2026-11-11",
     publishDate: "2026-11-11",
     dateModified: "2026-11-11",
     readTime: "9 min read",
-    image: "/images/roof-inspection-and-repair-near-me-jacksonville-fl.jpg",
+    image: "/images/roof-inspection-and-repair-near-me-jacksonville-fl.webp",
     imageAlt: "Aerial view of a gray asphalt shingle hip roof on a single-story home with two skylights and a Gimo's Roofing van parked on the street",
     author: "Gimo's Roofing Team",
     tableOfContents: [
@@ -22328,15 +21438,15 @@ export const blogPosts: BlogPost[] = [
 
 <p class="text-gray-600 mb-6">These are planning ranges, not quotes. A roofer still has to look at your actual roof before giving you a firm number, and anyone who quotes a fixed price sight unseen is guessing.</p>
 
-<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Stage One: Emergency Tarping ($300 to $800)</h3>
+<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Stage One - Emergency Tarping ($300 to $800)</h3>
 
 <p class="text-gray-600 mb-6">Tarping is the stop-the-bleeding step. A crew secures heavy-duty waterproof sheeting over the damaged area, anchored so wind cannot peel it back, which keeps rain out of your attic and ceiling until the permanent repair can happen. It is a temporary measure, not a fix, but it is often the most valuable money you spend in an emergency because it prevents the interior damage that costs far more than the roof itself.</p>
 
-<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Stage Two: Minor Permanent Repairs ($150 to $600)</h3>
+<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Stage Two - Minor Permanent Repairs ($150 to $600)</h3>
 
 <p class="text-gray-600 mb-6">If the damage is small and caught early, you may be able to skip straight to a permanent fix. Typical jobs in this range include replacing a handful of missing or lifted shingles, resealing a cracked pipe boot, or repairing a small stretch of flashing. This is the stage where a standard <a href="/services/roof-repair" class="text-primary hover:underline">roof repair</a> visit solves the problem for good.</p>
 
-<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Stage Three: Major Repairs ($1,500 to $3,500 and Up)</h3>
+<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Stage Three - Major Repairs ($1,500 to $3,500 and Up)</h3>
 
 <p class="text-gray-600 mb-6">Major repairs happen when damage is wide, when water has been getting in for a while, or when a storm opened up a large section. This stage often includes replacing wet or rotted decking, rebuilding a valley, or replacing a large run of shingles and underlayment. The range has an open top because the biggest swing factor is what the crew finds once the damaged material is pulled back.</p>
 
@@ -22419,7 +21529,7 @@ export const blogPosts: BlogPost[] = [
 </ol>
 
 <div class="bg-gray-100 rounded-lg p-6 my-8">
-<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways: Emergency Roof Repair Cost</h2>
+<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways - Emergency Roof Repair Cost</h2>
 <ul class="text-gray-700 space-y-2">
 <li>Emergency tarping typically costs $300 to $800, minor permanent repairs $150 to $600, and major repairs $1,500 to $3,500 and up</li>
 <li>Damage extent, access and pitch, decking condition, materials, and time of day are the main price drivers</li>
@@ -22465,24 +21575,24 @@ export const blogPosts: BlogPost[] = [
 
   {
     slug: "roof-financing-vs-home-equity-loan-vs-credit-card-vs-cash",
-    title: "Roof Financing vs. Home Equity Loan vs. Credit Card vs. Cash: What's Best for a Roof?",
+    title: "Roof Financing vs. Home Equity Loan vs. Credit Card vs. Cash - What's Best for a Roof?",
     metaTitle: "Roof Financing vs Equity Loan vs Credit Card vs Cash",
-    excerpt: "Four ways to pay for a roof, compared honestly: roof financing, a home equity loan or HELOC, a credit card, and cash. See when each one wins, how fast each is, and which fits your situation.",
+    excerpt: "Four ways to pay for a roof, compared honestly - roof financing, a home equity loan or HELOC, a credit card, and cash. See when each one wins, how fast each is, and which fits your situation.",
     category: "Costs",
     date: "2026-11-14",
     publishDate: "2026-11-14",
     dateModified: "2026-11-14",
     readTime: "10 min read",
-    image: "/images/tile-roof-installation-jacksonville-fl.jpg",
+    image: "/images/tile-roof-installation-jacksonville-fl.webp",
     imageAlt: "Aerial view of a large Jacksonville home with a tan concrete tile roof, a stone turret topped with a green metal cone, and two chimneys",
     author: "Gimo's Roofing Team",
     tableOfContents: [
       { id: "quick-answer", title: "Which Way of Paying for a Roof Is Best?" },
       { id: "four-options-compared", title: "The Four Options Side by Side" },
-      { id: "roof-financing", title: "Roof Financing: Fast and Built for the Job" },
-      { id: "home-equity", title: "Home Equity Loan or HELOC: Lower Cost, More Paperwork" },
-      { id: "credit-card", title: "Credit Card: Convenient, Usually Expensive" },
-      { id: "cash", title: "Cash or Savings: The Cheapest Route When You Can Afford It" },
+      { id: "roof-financing", title: "Roof Financing - Fast and Built for the Job" },
+      { id: "home-equity", title: "Home Equity Loan or HELOC - Lower Cost, More Paperwork" },
+      { id: "credit-card", title: "Credit Card - Convenient, Usually Expensive" },
+      { id: "cash", title: "Cash or Savings - The Cheapest Route When You Can Afford It" },
       { id: "insurance", title: "Where Insurance Fits In" },
       { id: "emergency-vs-planned", title: "Emergency Repair vs. Planned Replacement" },
       { id: "which-fits-you", title: "Which Option Fits You?" },
@@ -22511,7 +21621,7 @@ export const blogPosts: BlogPost[] = [
 <tr class="bg-gray-50"><td class="py-2 px-3">Cash or savings</td><td class="py-2 px-3">Immediate</td><td class="py-2 px-3">No interest</td><td class="py-2 px-3">Draining your emergency fund</td></tr>
 </table>
 
-<h2 id="roof-financing" class="text-2xl font-bold text-secondary mt-10 mb-4">Roof Financing: Fast and Built for the Job</h2>
+<h2 id="roof-financing" class="text-2xl font-bold text-secondary mt-10 mb-4">Roof Financing - Fast and Built for the Job</h2>
 
 <p class="text-gray-600 mb-6">Roof financing is an installment loan set up specifically for roofing work, usually arranged through your contractor. With Gimo's Roofing, financing is available on approved credit, and the lender sets your rate, term, and payment.</p>
 
@@ -22530,7 +21640,7 @@ export const blogPosts: BlogPost[] = [
 
 <p class="text-gray-600 mb-6">If you have plenty of equity, strong credit, and weeks to spare, a home equity product may carry a lower rate, and you can shop several banks. And if you have the cash and your emergency fund stays healthy afterward, paying outright avoids interest entirely. We would rather tell you that than push a loan you do not need.</p>
 
-<h2 id="home-equity" class="text-2xl font-bold text-secondary mt-10 mb-4">Home Equity Loan or HELOC: Lower Cost, More Paperwork</h2>
+<h2 id="home-equity" class="text-2xl font-bold text-secondary mt-10 mb-4">Home Equity Loan or HELOC - Lower Cost, More Paperwork</h2>
 
 <p class="text-gray-600 mb-6">A home equity loan gives you a lump sum against the value you have built in your house. A home equity line of credit, or HELOC, works more like a card you draw on as needed. Both use your home as collateral, which is exactly why lenders often offer lower interest than unsecured borrowing. It is also the biggest thing to weigh: if you cannot repay, the lender has a claim on the house.</p>
 
@@ -22546,15 +21656,15 @@ export const blogPosts: BlogPost[] = [
 
 <p class="text-gray-600 mb-6">For tax questions, such as whether interest on a home equity product is deductible, ask a qualified tax professional. We do not offer tax advice.</p>
 
-<h2 id="credit-card" class="text-2xl font-bold text-secondary mt-10 mb-4">Credit Card: Convenient, Usually Expensive</h2>
+<h2 id="credit-card" class="text-2xl font-bold text-secondary mt-10 mb-4">Credit Card - Convenient, Usually Expensive</h2>
 
 <p class="text-gray-600 mb-6">A credit card is the fastest way to pay, and for a small repair it can be perfectly reasonable, especially if you pay the balance in full by the due date or the card offers a promotional period you can realistically beat. The problem is scale. Credit card interest is typically higher than interest on an installment loan, and a roof-sized balance that lingers can cost far more over time than the same amount financed. Card limits also tend to fall well short of a full replacement. The simple rule is to use a card only for amounts you can clear quickly, and to avoid it as the main way to fund a reroof. Some contractors also add a processing fee for card payments, so ask first.</p>
 
-<h2 id="cash" class="text-2xl font-bold text-secondary mt-10 mb-4">Cash or Savings: The Cheapest Route When You Can Afford It</h2>
+<h2 id="cash" class="text-2xl font-bold text-secondary mt-10 mb-4">Cash or Savings - The Cheapest Route When You Can Afford It</h2>
 
 <p class="text-gray-600 mb-6">Paying cash means no interest, no application, and no monthly payment afterward. If you can write the check and still have a healthy emergency fund, it is often the best financial choice, and we will say so plainly. The question is what the cash costs you indirectly. Draining savings to zero before hurricane season leaves you exposed to the next surprise, whether that is a deductible, a car repair, or a medical bill. A common middle path is to put down what you comfortably can and finance the rest, which lowers the borrowed amount without emptying your reserves.</p>
 
-<p class="text-gray-600 mb-6">For help judging the price side of the decision, see our guide to <a href="/blog/roof-replacement-cost-guide-jacksonville" class="text-primary hover:underline">roof replacement costs in Jacksonville</a>.</p>
+<p class="text-gray-600 mb-6">For help judging the price side of the decision, see our guide to <a href="/blog/roof-replacement-cost-jacksonville-fl" class="text-primary hover:underline">roof replacement costs in Jacksonville</a>.</p>
 
 <h2 id="insurance" class="text-2xl font-bold text-secondary mt-10 mb-4">Where Insurance Fits In</h2>
 
@@ -22613,7 +21723,7 @@ export const blogPosts: BlogPost[] = [
 <p class="text-gray-600 mb-6">We have been roofing in Northeast Florida since 2001. Gimo's Roofing is a state-licensed roofing contractor (FL CCC1332453) and a CertainTeed Certified installer, and our crews handle everything from a single repair to a full reroof. If cash or equity is the better choice for you, we will tell you that.</p>
 
 <div class="bg-gray-100 rounded-lg p-6 my-8">
-<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways: Paying for a New Roof</h2>
+<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways - Paying for a New Roof</h2>
 <ul class="text-gray-700 space-y-2">
 <li>Cash is usually the cheapest route because there is no interest, as long as it does not drain your emergency fund</li>
 <li>Roof financing is the fastest borrowing option and keeps your home from being used as collateral</li>
@@ -22642,7 +21752,7 @@ export const blogPosts: BlogPost[] = [
 <ul class="space-y-2">
 <li><a href="/blog/cant-afford-emergency-roof-repair-florida" class="text-primary hover:underline font-medium">Can't Afford an Emergency Roof Repair?</a> - <span class="text-gray-500 text-sm">Your payment options in Florida</span></li>
 <li><a href="/blog/roofing-financing-options-jacksonville" class="text-primary hover:underline font-medium">Roofing Financing Options in Jacksonville</a> - <span class="text-gray-500 text-sm">How the plans work</span></li>
-<li><a href="/blog/roof-replacement-cost-guide-jacksonville" class="text-primary hover:underline font-medium">Roof Replacement Cost Guide</a> - <span class="text-gray-500 text-sm">What drives the price</span></li>
+<li><a href="/blog/roof-replacement-cost-jacksonville-fl" class="text-primary hover:underline font-medium">Roof Replacement Cost Guide</a> - <span class="text-gray-500 text-sm">What drives the price</span></li>
 <li><a href="/blog/how-to-compare-roofing-quotes" class="text-primary hover:underline font-medium">How to Compare Roofing Quotes</a> - <span class="text-gray-500 text-sm">Line up bids fairly</span></li>
 </ul>
 </div>`,
@@ -22668,13 +21778,13 @@ export const blogPosts: BlogPost[] = [
     publishDate: "2026-11-17",
     dateModified: "2026-11-17",
     readTime: "11 min read",
-    image: "/images/aerial-roof-inspection-jacksonville-fl-1.jpg",
+    image: "/images/aerial-roof-inspection-jacksonville-fl-1.webp",
     imageAlt: "Aerial top-down view of several newly shingled gray roofs on a Jacksonville area street, with a debris dumpster in the driveway and palm trees around the homes",
     author: "Gimo's Roofing Team",
     tableOfContents: [
       { id: "quick-answer", title: "Can You Wait on an Insurance Claim With an Active Roof Leak?" },
       { id: "why-not-wait", title: "Why the Water Cannot Wait for the Claim" },
-      { id: "temporary-repairs", title: "Temporary Repairs First: What to Do and What It Costs" },
+      { id: "temporary-repairs", title: "Temporary Repairs First - What to Do and What It Costs" },
       { id: "document-everything", title: "Document Everything From the First Drip" },
       { id: "notify-insurer", title: "Notify Your Insurer Promptly" },
       { id: "what-you-sign", title: "Be Careful What You Sign Over to a Contractor" },
@@ -22700,7 +21810,7 @@ export const blogPosts: BlogPost[] = [
 
 <p class="text-gray-600 mb-6">There is also a claim reason to act fast. Most homeowners policies include language about duties after a loss, and that generally includes protecting the property from further damage. If a leak is left open for weeks and the damage grows, an insurer may argue that the added damage was avoidable. Policies differ, so read the section of yours that covers what you must do after a loss. In general, a temporary repair is both the cheapest move and the safest one for your claim.</p>
 
-<h2 id="temporary-repairs" class="text-2xl font-bold text-secondary mt-10 mb-4">Temporary Repairs First: What to Do and What It Costs</h2>
+<h2 id="temporary-repairs" class="text-2xl font-bold text-secondary mt-10 mb-4">Temporary Repairs First - What to Do and What It Costs</h2>
 
 <p class="text-gray-600 mb-6">A temporary repair is meant to keep water out until the permanent work can be approved and scheduled. It is not a substitute for fixing the roof, but it buys you time without letting damage spread. In practice it usually means one of these:</p>
 
@@ -22812,7 +21922,7 @@ export const blogPosts: BlogPost[] = [
 </ul>
 
 <div class="bg-gray-100 rounded-lg p-6 my-8">
-<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways: Active Roof Leak While Waiting on a Claim</h2>
+<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways - Active Roof Leak While Waiting on a Claim</h2>
 <ul class="text-gray-700 space-y-2">
 <li>Stop the water first. Emergency tarping typically costs $300 to $800, and most policies expect reasonable steps to prevent further damage</li>
 <li>Photograph everything, keep every receipt, and log every call from day one</li>
@@ -22865,7 +21975,7 @@ export const blogPosts: BlogPost[] = [
     publishDate: "2026-11-20",
     dateModified: "2026-11-20",
     readTime: "10 min read",
-    image: "/images/new-construction-roofing-jacksonville-fl-2.jpg",
+    image: "/images/new-construction-roofing-jacksonville-fl-2.webp",
     imageAlt: "Aerial view of a Florida home mid-reroof with new dark shingles going on, underlayment exposed on some sections, and crew trucks and a dumpster parked in the yard",
     author: "Gimo's Roofing Team",
     tableOfContents: [
@@ -22935,7 +22045,7 @@ export const blogPosts: BlogPost[] = [
 <li><strong>Make every payment on time.</strong> Even one new late payment can hurt, so set reminders or autopay for the minimums.</li>
 <li><strong>Hold off on new credit.</strong> Skip new card or car loan applications right before you apply for roof financing.</li>
 <li><strong>Do not close old accounts.</strong> Closing a long-standing card can shorten your history and raise your utilization.</li>
-<li><strong>Gather your numbers.</strong> Know your monthly income, your current debts, and the project amount from your written estimate. Our post on <a href="/blog/roof-replacement-cost-guide-jacksonville" class="text-primary hover:underline">roof replacement costs in Jacksonville</a> helps you see what a realistic amount looks like.</li>
+<li><strong>Gather your numbers.</strong> Know your monthly income, your current debts, and the project amount from your written estimate. Our post on <a href="/blog/roof-replacement-cost-jacksonville-fl" class="text-primary hover:underline">roof replacement costs in Jacksonville</a> helps you see what a realistic amount looks like.</li>
 </ol>
 
 <p class="text-gray-600 mb-6">Be realistic about what a few weeks can do. Late payments and collections stay on a report for years, so a fast fix is usually about utilization and errors, not rewriting history.</p>
@@ -22992,7 +22102,7 @@ export const blogPosts: BlogPost[] = [
 </ul>
 
 <div class="bg-gray-100 rounded-lg p-6 my-8">
-<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways: Credit Scores and Roof Financing</h2>
+<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways - Credit Scores and Roof Financing</h2>
 <ul class="text-gray-700 space-y-2">
 <li>Stronger scores usually get better rates, and each lender sets its own minimum</li>
 <li>Lenders also weigh income, existing debt, payment history, and the loan amount, not only the score</li>
@@ -23019,7 +22129,7 @@ export const blogPosts: BlogPost[] = [
 <p class="font-bold text-secondary mb-3">You Might Also Read</p>
 <ul class="space-y-2">
 <li><a href="/blog/roofing-financing-options-jacksonville" class="text-primary hover:underline font-medium">Roofing Financing Options in Jacksonville</a> - <span class="text-gray-500 text-sm">Compare ways to pay</span></li>
-<li><a href="/blog/roof-replacement-cost-guide-jacksonville" class="text-primary hover:underline font-medium">Roof Replacement Cost Guide</a> - <span class="text-gray-500 text-sm">What a new roof costs</span></li>
+<li><a href="/blog/roof-replacement-cost-jacksonville-fl" class="text-primary hover:underline font-medium">Roof Replacement Cost Guide</a> - <span class="text-gray-500 text-sm">What a new roof costs</span></li>
 <li><a href="/blog/how-to-compare-roofing-quotes" class="text-primary hover:underline font-medium">How to Compare Roofing Quotes</a> - <span class="text-gray-500 text-sm">Read bids with confidence</span></li>
 </ul>
 </div>`,
@@ -23038,23 +22148,23 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "what-does-a-new-roof-cost-per-month-florida",
     title: "What Does a New Roof Cost per Month? What Sets Your Payment",
-    metaTitle: "New Roof Cost per Month: What Sets Your Payment",
+    metaTitle: "New Roof Cost per Month - What Sets Your Payment",
     excerpt: "A new roof does not have one monthly price. Learn the four things that set your payment, how loan term changes the total you repay, and how to compare two financing offers before you sign.",
     category: "Costs",
     date: "2026-11-23",
     publishDate: "2026-11-23",
     dateModified: "2026-11-23",
     readTime: "10 min read",
-    image: "/images/new-construction-roofing-jacksonville-fl-3.jpg",
+    image: "/images/new-construction-roofing-jacksonville-fl-3.webp",
     imageAlt: "Aerial view of a waterfront home under construction with teal roof underlayment installed and roofers working on the roof",
     author: "Gimo's Roofing Team",
     tableOfContents: [
       { id: "quick-answer", title: "What Does a New Roof Cost per Month?" },
       { id: "four-levers", title: "The Four Things That Set Your Monthly Payment" },
-      { id: "project-total", title: "Lever One: The Total Project Cost" },
-      { id: "term-length", title: "Lever Two: Loan Term Length" },
-      { id: "rate-and-credit", title: "Lever Three: Interest Rate and Credit" },
-      { id: "down-payment", title: "Lever Four: Down Payment" },
+      { id: "project-total", title: "Lever One - The Total Project Cost" },
+      { id: "term-length", title: "Lever Two - Loan Term Length" },
+      { id: "rate-and-credit", title: "Lever Three - Interest Rate and Credit" },
+      { id: "down-payment", title: "Lever Four - Down Payment" },
       { id: "total-cost-of-borrowing", title: "Why the Total Cost of Borrowing Matters More Than the Payment" },
       { id: "worksheet", title: "A Worksheet You Can Fill In With Your Quote" },
       { id: "compare-offers", title: "What to Compare Between Two Financing Offers" },
@@ -23083,7 +22193,7 @@ export const blogPosts: BlogPost[] = [
 
 <p class="text-gray-600 mb-6">We are deliberately not printing a chart of dollar payments for different loan sizes here. Real payments depend on a lender's approval and your credit, and a generic table would look more precise than it is. What you can do is understand each lever and then get a real number from a real quote.</p>
 
-<h2 id="project-total" class="text-2xl font-bold text-secondary mt-10 mb-4">Lever One: The Total Project Cost</h2>
+<h2 id="project-total" class="text-2xl font-bold text-secondary mt-10 mb-4">Lever One - The Total Project Cost</h2>
 
 <p class="text-gray-600 mb-6">The single biggest driver is simply how much the job costs, because that is the amount you are spreading over time. Four factors shape the project total on almost every home:</p>
 
@@ -23094,11 +22204,11 @@ export const blogPosts: BlogPost[] = [
 <li><strong>Condition underneath.</strong> Rotted decking or damaged flashing found during tear-off adds repair work that was not visible from the ground.</li>
 </ul>
 
-<p class="text-gray-600 mb-6">For the actual price numbers, we keep them in dedicated guides so they stay current. Our <a href="/blog/roof-replacement-cost-guide-jacksonville" class="text-primary hover:underline">Jacksonville roof replacement cost guide</a> and the companion piece on <a href="/blog/roof-replacement-cost-jacksonville-fl" class="text-primary hover:underline">roof replacement cost in Jacksonville, FL</a> break down what drives price locally. If you are weighing metal, the <a href="/blog/metal-roof-cost-jacksonville-2026" class="text-primary hover:underline">metal roof cost breakdown for Jacksonville</a> covers that material specifically, and the post on <a href="/blog/roofing-labor-cost-per-square" class="text-primary hover:underline">roofing labor cost per square</a> explains how the labor side is priced.</p>
+<p class="text-gray-600 mb-6">For the actual price numbers, we keep them in dedicated guides so they stay current. Our <a href="/blog/roof-replacement-cost-jacksonville-fl" class="text-primary hover:underline">Jacksonville roof replacement cost guide</a> and the companion piece on <a href="/blog/roof-replacement-cost-jacksonville-fl" class="text-primary hover:underline">roof replacement cost in Jacksonville, FL</a> break down what drives price locally. If you are weighing metal, the <a href="/blog/metal-roof-cost-jacksonville-2026" class="text-primary hover:underline">metal roof cost breakdown for Jacksonville</a> covers that material specifically, and the post on <a href="/blog/roofing-labor-cost-per-square" class="text-primary hover:underline">roofing labor cost per square</a> explains how the labor side is priced.</p>
 
 <p class="text-gray-600 mb-6">Not every roofing need is a full replacement, and smaller jobs mean smaller loans or no loan at all. For context, emergency tarping typically costs $300 to $800, minor repairs about $150 to $600, and major repairs about $1,500 to $3,500 and up. If your roof is borderline, our <a href="/services/roof-repair" class="text-primary hover:underline">roof repair service</a> may solve the problem at a fraction of the cost of a new roof, and our <a href="/services/roof-replacement" class="text-primary hover:underline">roof replacement service</a> is the right call when repairs would only delay the inevitable.</p>
 
-<h2 id="term-length" class="text-2xl font-bold text-secondary mt-10 mb-4">Lever Two: Loan Term Length</h2>
+<h2 id="term-length" class="text-2xl font-bold text-secondary mt-10 mb-4">Lever Two - Loan Term Length</h2>
 
 <p class="text-gray-600 mb-6">Term is the number of months you take to repay. Here is the tradeoff in plain language:</p>
 
@@ -23110,13 +22220,13 @@ export const blogPosts: BlogPost[] = [
 
 <p class="text-gray-600 mb-6">Neither choice is automatically better. A tight monthly budget might call for a longer term, while a homeowner with room in the budget may prefer a shorter one. If your loan allows early payoff without a penalty, you can choose a longer term for a comfortable payment and still pay extra when you can, which shortens the loan and cuts interest. That flexibility is worth asking about with any lender.</p>
 
-<h2 id="rate-and-credit" class="text-2xl font-bold text-secondary mt-10 mb-4">Lever Three: Interest Rate and Credit</h2>
+<h2 id="rate-and-credit" class="text-2xl font-bold text-secondary mt-10 mb-4">Lever Three - Interest Rate and Credit</h2>
 
 <p class="text-gray-600 mb-6">Your interest rate is set by the lender based on your credit profile and the loan amount. We cannot quote a rate in a blog post, and you should be wary of any contractor who promises one before you apply. What is true in general is that stronger credit tends to earn better terms, and the same project can produce a different monthly payment for two different homeowners.</p>
 
 <p class="text-gray-600 mb-6">The practical takeaway is that applying is the only way to learn your real numbers. The lender makes the credit decision, and the rates and terms you see depend on your credit and loan amount. Checking what you qualify for is a normal step in comparing options, not a commitment to proceed.</p>
 
-<h2 id="down-payment" class="text-2xl font-bold text-secondary mt-10 mb-4">Lever Four: Down Payment</h2>
+<h2 id="down-payment" class="text-2xl font-bold text-secondary mt-10 mb-4">Lever Four - Down Payment</h2>
 
 <p class="text-gray-600 mb-6">A down payment reduces the amount you borrow, which reduces your monthly payment and the interest charged. Ask the lender whether a down payment is required for your loan. If you do have cash available, putting some toward the project is a simple way to lower the payment further.</p>
 
@@ -23191,7 +22301,7 @@ export const blogPosts: BlogPost[] = [
 <p class="text-gray-600 mb-6">If the numbers still feel tight, that is useful information too. Sometimes a repair now and a replacement later is the right sequence, and a good roofer will tell you so honestly.</p>
 
 <div class="bg-gray-100 rounded-lg p-6 my-8">
-<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways: New Roof Payments in Florida</h2>
+<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways - New Roof Payments in Florida</h2>
 <ul class="text-gray-700 space-y-2">
 <li>Your monthly payment is set by the project total, the loan term, your rate, and your down payment</li>
 <li>Gimo's Roofing financing is available on approved credit</li>
@@ -23218,7 +22328,7 @@ export const blogPosts: BlogPost[] = [
 <p class="font-bold text-secondary mb-3">You Might Also Read</p>
 <ul class="space-y-2">
 <li><a href="/blog/cant-afford-emergency-roof-repair-florida" class="text-primary hover:underline font-medium">Can't Afford an Emergency Roof Repair?</a> - <span class="text-gray-500 text-sm">Your payment options in Florida</span></li>
-<li><a href="/blog/roof-replacement-cost-guide-jacksonville" class="text-primary hover:underline font-medium">Roof Replacement Cost Guide for Jacksonville</a> - <span class="text-gray-500 text-sm">What drives the project price</span></li>
+<li><a href="/blog/roof-replacement-cost-jacksonville-fl" class="text-primary hover:underline font-medium">Roof Replacement Cost Guide for Jacksonville</a> - <span class="text-gray-500 text-sm">What drives the project price</span></li>
 <li><a href="/blog/roofing-labor-cost-per-square" class="text-primary hover:underline font-medium">Roofing Labor Cost per Square</a> - <span class="text-gray-500 text-sm">How labor is priced</span></li>
 <li><a href="/blog/how-to-compare-roofing-quotes" class="text-primary hover:underline font-medium">How to Compare Roofing Quotes</a> - <span class="text-gray-500 text-sm">Line up bids fairly</span></li>
 </ul>
@@ -23245,7 +22355,7 @@ export const blogPosts: BlogPost[] = [
     publishDate: "2026-11-26",
     dateModified: "2026-11-26",
     readTime: "9 min read",
-    image: "/images/aerial-roof-inspection-jacksonville-fl-2.jpg",
+    image: "/images/aerial-roof-inspection-jacksonville-fl-2.webp",
     imageAlt: "Aerial view of a single-story Jacksonville FL home with a newly shingled roof, a green dumpster of old shingles in the driveway, and tall pine trees behind the house",
     author: "Gimo's Roofing Team",
     tableOfContents: [
@@ -23293,23 +22403,23 @@ export const blogPosts: BlogPost[] = [
 
 <p class="text-gray-600 mb-6">Leaks rarely cause one kind of damage. They cause a chain of it, and each link costs more than the one before.</p>
 
-<h3 class="text-xl font-bold text-secondary mt-6 mb-3">Link One: Wet Insulation</h3>
+<h3 class="text-xl font-bold text-secondary mt-6 mb-3">Link One - Wet Insulation</h3>
 
 <p class="text-gray-600 mb-6">The first thing water meets under the roof is usually attic insulation. Wet insulation compresses, loses much of its ability to slow heat, and holds moisture against the framing and decking for a long time. You may notice nothing except a slightly higher cooling bill. It generally has to be replaced rather than dried in place, but the cost is small compared with what comes next.</p>
 
-<h3 class="text-xl font-bold text-secondary mt-6 mb-3">Link Two: Rotting Decking and Framing</h3>
+<h3 class="text-xl font-bold text-secondary mt-6 mb-3">Link Two - Rotting Decking and Framing</h3>
 
 <p class="text-gray-600 mb-6">Roof decking is the plywood or boards your shingles are nailed to. When it stays damp, it softens, swells, and eventually rots, and soft decking no longer holds nails well, which matters in a Florida wind event. Once decking is compromised, a simple shingle repair becomes a <a href="/blog/roof-decking-replacement-florida" class="text-primary hover:underline">decking replacement</a>, and long-term moisture can reach rafters and trusses too. This is the link that most often turns a few hundred dollars into a few thousand.</p>
 
-<h3 class="text-xl font-bold text-secondary mt-6 mb-3">Link Three: Ceiling and Drywall Damage</h3>
+<h3 class="text-xl font-bold text-secondary mt-6 mb-3">Link Three - Ceiling and Drywall Damage</h3>
 
 <p class="text-gray-600 mb-6">Water that gets past the insulation reaches the ceiling. First comes a stain, often yellow or brown. Then paint bubbles and peels, drywall sags, and eventually a section can fall. Water-soaked drywall usually must be cut out and replaced, then taped, textured, and repainted. If you already see a stain, our post on <a href="/blog/yellow-spots-ceiling-causes" class="text-primary hover:underline">yellow spots on the ceiling</a> explains what it usually means.</p>
 
-<h3 class="text-xl font-bold text-secondary mt-6 mb-3">Link Four: Mold Risk</h3>
+<h3 class="text-xl font-bold text-secondary mt-6 mb-3">Link Four - Mold Risk</h3>
 
 <p class="text-gray-600 mb-6">The EPA's guidance on water-damaged buildings says wet materials should be dried within 24 to 48 hours to help prevent mold growth. The agency describes that as a guideline rather than a guarantee: mold does not always appear after 48 hours, and it can sometimes develop even when materials are dried within that window. A slow roof leak rarely gets dried at all. It re-wets the same attic and ceiling materials with every rain, which is exactly the repeated moisture mold needs, and in a humid state like Florida that makes it a realistic risk of waiting.</p>
 
-<h3 class="text-xl font-bold text-secondary mt-6 mb-3">Link Five: Electrical and Attic Hazards</h3>
+<h3 class="text-xl font-bold text-secondary mt-6 mb-3">Link Five - Electrical and Attic Hazards</h3>
 
 <p class="text-gray-600 mb-6">Attics hold wiring, junction boxes, recessed lights, and sometimes HVAC equipment. Water near any of these is a safety concern, not just a repair cost. If a ceiling fixture is dripping or a bulging ceiling sits near one, stay away, keep the power off to that area if you can do so safely, and call a licensed professional.</p>
 
@@ -23368,7 +22478,7 @@ export const blogPosts: BlogPost[] = [
 </ol>
 
 <div class="bg-gray-100 rounded-lg p-6 my-8">
-<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways: What a Small Roof Leak Costs If You Wait</h2>
+<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways - What a Small Roof Leak Costs If You Wait</h2>
 <ul class="text-gray-700 space-y-2">
 <li>An early repair typically runs $150 to $600, while a leak left for weeks or months can reach $1,500 to $3,500 and up</li>
 <li>The damage chain runs from wet insulation to rotting decking, ceiling damage, mold risk, and attic electrical concerns</li>
@@ -23414,25 +22524,25 @@ export const blogPosts: BlogPost[] = [
 
   {
     slug: "tarp-now-replace-later-spread-roof-repair-costs",
-    title: "Tarp Now, Replace Later: How to Spread Out Roof Repair Costs",
-    metaTitle: "Tarp Now, Replace Later: Spread Roof Repair Costs",
-    excerpt: "Cannot afford a full roof replacement today? Here is a staged plan: emergency tarp, a targeted repair or inspection, then a funded replacement, plus the signs that staging is a bad idea.",
+    title: "Tarp Now, Replace Later - How to Spread Out Roof Repair Costs",
+    metaTitle: "Tarp Now, Replace Later - Spread Roof Repair Costs",
+    excerpt: "Cannot afford a full roof replacement today? Here is a staged plan - emergency tarp, a targeted repair or inspection, then a funded replacement, plus the signs that staging is a bad idea.",
     category: "Emergency",
     date: "2026-11-29",
     publishDate: "2026-11-29",
     dateModified: "2026-11-29",
     readTime: "10 min read",
-    image: "/images/roof-inspection-near-me-jacksonville-fl.jpg",
+    image: "/images/roof-inspection-near-me-jacksonville-fl.webp",
     imageAlt: "Aerial view of a two-story Jacksonville home with a dark gray shingle roof and a green dumpster parked in the driveway",
     author: "Gimo's Roofing Team",
     tableOfContents: [
       { id: "quick-answer", title: "Can You Tarp Now and Replace the Roof Later?" },
       { id: "why-stage-it", title: "Why Staging Can Make Financial Sense" },
       { id: "staged-plan", title: "The Staged Plan at a Glance" },
-      { id: "stage-one", title: "Stage One: Emergency Tarp" },
+      { id: "stage-one", title: "Stage One - Emergency Tarp" },
       { id: "how-long-tarp-lasts", title: "How Long Is a Roof Tarp Meant to Last?" },
-      { id: "stage-two", title: "Stage Two: Targeted Repair or Inspection" },
-      { id: "stage-three", title: "Stage Three: Plan and Fund the Replacement" },
+      { id: "stage-two", title: "Stage Two - Targeted Repair or Inspection" },
+      { id: "stage-three", title: "Stage Three - Plan and Fund the Replacement" },
       { id: "documenting-stages", title: "How to Document Each Stage for Insurance" },
       { id: "staging-bad-idea", title: "Signs Staging Is a Bad Idea" },
       { id: "timeline", title: "What a Reasonable Staged Timeline Looks Like" },
@@ -23463,7 +22573,7 @@ export const blogPosts: BlogPost[] = [
 <tr><td class="py-2 px-3">3. Replacement</td><td class="py-2 px-3">A new roof, planned and funded</td><td class="py-2 px-3">Varies by size and material</td><td class="py-2 px-3">Insurance, financing, or savings</td></tr>
 </table>
 
-<h2 id="stage-one" class="text-2xl font-bold text-secondary mt-10 mb-4">Stage One: Emergency Tarp</h2>
+<h2 id="stage-one" class="text-2xl font-bold text-secondary mt-10 mb-4">Stage One - Emergency Tarp</h2>
 
 <p class="text-gray-600 mb-6">The first stage is purely defensive. A crew covers the damaged area with a properly secured tarp so rain stops entering the house. In Jacksonville, that usually runs $300 to $800, depending on how big the area is, how steep the roof is, and how hard it is to reach.</p>
 
@@ -23484,7 +22594,7 @@ export const blogPosts: BlogPost[] = [
 
 <p class="text-gray-600 mb-6">Ask the crew who installs it to check it again after the first heavy rain or wind event. If the tarp shifts, tears, or pools water, it is no longer doing its job, and you should call right away rather than hoping it holds. Set yourself a decision date for stage two the day the tarp goes on.</p>
 
-<h2 id="stage-two" class="text-2xl font-bold text-secondary mt-10 mb-4">Stage Two: Targeted Repair or Inspection</h2>
+<h2 id="stage-two" class="text-2xl font-bold text-secondary mt-10 mb-4">Stage Two - Targeted Repair or Inspection</h2>
 
 <p class="text-gray-600 mb-6">Once the house is protected, the next question is whether a repair can realistically buy you more years. A professional inspection answers that. The inspector looks at the damaged area, the surrounding shingles, the flashing, and the decking underneath, and gives you an honest read on whether this is an isolated problem or a symptom of a roof near the end of its life.</p>
 
@@ -23507,7 +22617,7 @@ export const blogPosts: BlogPost[] = [
 <li>Ask whether decking work now would carry over into the later replacement scope. Our post on <a href="/blog/roof-decking-replacement-florida" class="text-primary hover:underline">roof decking replacement in Florida</a> explains why decking is often the deciding factor</li>
 </ul>
 
-<h2 id="stage-three" class="text-2xl font-bold text-secondary mt-10 mb-4">Stage Three: Plan and Fund the Replacement</h2>
+<h2 id="stage-three" class="text-2xl font-bold text-secondary mt-10 mb-4">Stage Three - Plan and Fund the Replacement</h2>
 
 <p class="text-gray-600 mb-6">The last stage is the new roof itself, and it is the one most homeowners worry about because of the size of the bill. The goal of staging is to make this stage a planned purchase instead of a panic. There are three main ways to fund it, and many homeowners use a mix.</p>
 
@@ -23612,9 +22722,9 @@ export const blogPosts: BlogPost[] = [
 
   {
     slug: "roof-financing-red-flags-florida",
-    title: "Roof Financing Red Flags: Dealer Fees, Teaser Rates, and Pressure Tactics",
-    metaTitle: "Roof Financing Red Flags: Fees, Teaser Rates, Pressure",
-    excerpt: "How to evaluate a contractor-arranged roof loan: total cost of borrowing, fees built into the price, promotional rate traps, and a red flag checklist.",
+    title: "Roof Financing Red Flags - Dealer Fees, Teaser Rates, and Pressure Tactics",
+    metaTitle: "Roof Financing Red Flags - Fees, Teaser Rates, Pressure",
+    excerpt: "How to evaluate a contractor-arranged roof loan - total cost of borrowing, fees built into the price, promotional rate traps, and a red flag checklist.",
     date: "2026-12-02",
     publishDate: "2026-12-02",
     dateModified: "2026-12-02",
@@ -23804,7 +22914,7 @@ export const blogPosts: BlogPost[] = [
 </div>
 
 <div class="bg-gray-100 rounded-lg p-6 my-8">
-<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways: Roof Financing Red Flags</h2>
+<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways - Roof Financing Red Flags</h2>
 <ul class="text-gray-700 space-y-2">
 <li>The total of all payments and the APR matter more than the monthly payment</li>
 <li>Always compare a written cash price against a written financed price for the same scope</li>
@@ -23855,7 +22965,7 @@ export const blogPosts: BlogPost[] = [
     publishDate: "2026-12-05",
     dateModified: "2026-12-05",
     readTime: "10 min read",
-    image: "/images/aerial-roof-inspection-jacksonville-fl-5.jpg",
+    image: "/images/aerial-roof-inspection-jacksonville-fl-5.webp",
     imageAlt: "Aerial view of a single-story blue home with a newly installed gray shingle roof beside a lake, with a green dumpster in the driveway in Jacksonville FL",
     author: "Gimo's Roofing Team",
     tableOfContents: [
@@ -23974,7 +23084,7 @@ export const blogPosts: BlogPost[] = [
 <p class="text-gray-600 mb-6">This article is general information, not legal or insurance advice. Insurance rules and company practices change, so confirm the details that affect you with your agent or the Florida Office of Insurance Regulation at floir.com.</p>
 
 <div class="bg-gray-100 rounded-lg p-6 my-8">
-<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways: Financing a Roof on an Older Florida Home</h2>
+<h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways - Financing a Roof on an Older Florida Home</h2>
 <ul class="text-gray-700 space-y-2">
 <li>Older roofs often bring higher premiums, inspection requests, and reduced or denied claims for wear</li>
 <li>For roofs 15 years or older, Florida law lets you get an inspection, and 5 or more years of remaining life limits non-renewal based solely on age</li>

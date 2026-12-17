@@ -3,8 +3,8 @@ import Link from 'next/link'
 import Image from 'next/image'
 
 export const metadata: Metadata = {
-  title: "Roofing & Siding Services Jacksonville FL",
-  description: "Call (904) 606-5313 for professional roofing & siding services in Jacksonville FL. Roof repair, replacement, installation & siding. Free estimates.",
+  title: { absolute: "Roofing Services in Jacksonville FL - Gimo's Roofing" },
+  description: "Roofing services in Jacksonville FL, from leak repair and inspections to full replacement, metal, and commercial roofs. FL CCC1332453. Call (904) 606-5313.",
   alternates: { canonical: "https://www.gimosroofing.com/services" },
 }
 
@@ -12,7 +12,7 @@ const roofingServices = [
   {
     title: "Emergency Roof Repair",
     slug: "emergency-roof-repair",
-    description: "24/7 emergency roof repair Jacksonville FL homeowners call for active leaks, storm damage, and urgent roofing situations. Same-day response throughout Jacksonville.",
+    description: "24/7 help with active leaks and storm damage, including same-day tarping.",
     features: ["24/7 Response", "Storm Damage", "Active Leaks", "Insurance Help"],
   },
   {
@@ -30,7 +30,7 @@ const roofingServices = [
   {
     title: "Roof Repair",
     slug: "roof-repair",
-    description: "Roof repair Jacksonville FL homeowners trust for leaks, storm damage, and general wear. We diagnose issues quickly and provide lasting solutions.",
+    description: "Repairs for leaks, flashing, pipe boots, and worn shingles, starting at $500.",
     features: ["Leak Detection", "Storm Damage", "Shingle Repair", "Emergency Service"],
   },
   {
@@ -58,10 +58,10 @@ const roofingServices = [
     features: ["Roof Coatings", "Flat Roofs", "Leak Sealing", "Flashing"],
   },
   {
-    title: "Chimney Repair",
+    title: "Chimney Flashing Repair",
     slug: "chimney-repair",
-    description: "Chimney cap replacement, flashing repair, crown repair, and repointing to stop the leaks that start where the chimney meets the roof.",
-    features: ["Cap Replacement", "Flashing Repair", "Crown Repair", "Repointing"],
+    description: "Flashing repair and cap replacement to stop the leaks that start where the chimney meets the roof.",
+    features: ["Flashing Repair", "Cap Replacement", "Leak Tracing"],
   },
   {
     title: "Roof Inspection",
@@ -97,8 +97,8 @@ const services = [...roofingServices, ...sidingServices]
 const schemaData = {
   "@context": "https://schema.org",
   "@type": "ItemList",
-  "name": "Roofing & Siding Services in Jacksonville FL",
-  "description": "Professional roofing and siding services offered by Gimo's Roofing in Jacksonville, Florida.",
+  "name": "Roofing Services in Jacksonville FL",
+  "description": "Roofing services offered by Gimo's Roofing in Jacksonville, Florida.",
   "itemListElement": services.map((service, index) => ({
     "@type": "ListItem",
     "position": index + 1,
@@ -107,7 +107,7 @@ const schemaData = {
       "name": service.title,
       "description": service.description,
       "url": `https://www.gimosroofing.com/services/${service.slug}`,
-      "provider": { "@id": "https://www.gimosroofing.com/#organization" }
+      "provider": { "@id": "https://www.gimosroofing.com/#business" }
     }
   }))
 }
@@ -135,10 +135,10 @@ export default function ServicesPage() {
         <div className="relative max-w-7xl mx-auto px-4">
           <div className="text-center max-w-3xl mx-auto">
             <h1 className="text-3xl md:text-4xl font-bold mb-4">
-              Roofing & Siding Services Jacksonville FL
+              Roofing Services in Jacksonville FL
             </h1>
             <p className="text-lg text-gray-200 mb-6">
-              Jacksonville&apos;s trusted contractor for quality roof installation, repair, replacement, and siding services. Serving residential and commercial properties.
+              Jacksonville&apos;s roofing contractor since 2001. We repair, replace, and inspect roofs for homes and businesses.
             </p>
             <div className="flex flex-wrap justify-center gap-4">
               <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" className="btn btn-primary">
@@ -158,7 +158,7 @@ export default function ServicesPage() {
           <div className="text-center mb-12">
             <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-3">Our Services</h2>
             <p className="text-gray-600 max-w-2xl mx-auto">
-              From minor repairs to complete roof replacements, we provide comprehensive roofing and siding solutions for homes and businesses throughout Jacksonville.
+              From minor repairs to complete roof replacements, our crews work on homes and businesses throughout Jacksonville.
             </p>
           </div>
 
@@ -253,7 +253,7 @@ export default function ServicesPage() {
                 Why Choose Gimo&apos;s Roofing?
               </h2>
               <p className="text-gray-600 mb-6">
-                When you need roofing or siding services in Jacksonville, you want a contractor you can trust. Here&apos;s why homeowners and businesses choose us:
+                When you need roofing work in Jacksonville, you want a contractor you can trust. Here&apos;s why homeowners and businesses choose us:
               </p>
               <ul className="space-y-4">
                 {[
@@ -290,7 +290,7 @@ export default function ServicesPage() {
             Ready to Start Your Project?
           </h2>
           <p className="text-secondary/80 mb-6">
-            Get a free, no-obligation estimate for your roofing or siding project today.
+            Get a free, no-obligation estimate for your roof today.
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" className="btn bg-secondary text-white hover:bg-secondary/90">

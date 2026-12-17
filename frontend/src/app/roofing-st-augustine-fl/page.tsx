@@ -1,19 +1,22 @@
 import { Metadata } from 'next'
 import Link from 'next/link'
-import Image from 'next/image'
 import FAQ from '@/components/FAQ'
 import AreaProjectPhotos from '@/components/AreaProjectPhotos'
 import PageHero from '@/components/PageHero'
 import ReviewRibbon from '@/components/ReviewRibbon'
 import ServiceCards from '@/components/ServiceCards'
 import FinancingBand from '@/components/FinancingBand'
+import CityAnswer from '@/components/CityAnswer'
+import { cities, cityGraph } from '@/lib/cities'
+
+const city = cities['st-augustine']
 
 export const metadata: Metadata = {
-  title: { absolute: "Roofing St Augustine FL - Gimo's Roofing" },
-  description: "Roofing contractor St Augustine FL. Roofing services in St Augustine FL for historic homes, Anastasia Island, Davis Shores. Metal roofing St Augustine FL. Call (904) 606-5313.",
+  title: { absolute: city.title },
+  description: city.meta,
   openGraph: {
-    title: "Roofing St Augustine FL - Gimo's Roofing",
-    description: "Roofing companies in St Augustine FL. Historic and coastal specialists. Call (904) 606-5313.",
+    title: city.title,
+    description: city.meta,
     url: "https://www.gimosroofing.com/roofing-st-augustine-fl",
   },
   alternates: { canonical: "https://www.gimosroofing.com/roofing-st-augustine-fl" },
@@ -25,7 +28,7 @@ const phone = "(904) 606-5313"
 const estimateUrl = 'https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing'
 
 const nearbyAreas = [
-  { name: "Jacksonville", href: "/roofing-jacksonville-fl" },
+  { name: "Jacksonville", href: "/" },
   { name: "Ponte Vedra Beach", href: "/roofing-ponte-vedra-beach-fl" },
   { name: "Jacksonville Beach", href: "/roofing-jacksonville-beach-fl" },
   { name: "Nocatee", href: "/roofing-nocatee-fl" },
@@ -34,37 +37,19 @@ const nearbyAreas = [
 ]
 
 const faqs = [
-  { question: "Can you work on historic homes in St. Augustine's Historic District?", answer: "Yes  --  and St. Augustine's Historic District is the strictest preservation environment in Florida. Any roofing work on a contributing structure within the HP-1, HP-2, or HP-3 zoning overlays needs a Certificate of Appropriateness from the city's Historic Architectural Review Board (HARB), which meets twice a month. In-kind replacement (same material, same color, same profile as the existing roof) is usually approved at the staff level in 7-14 days. Anything that changes material  --  say, going from a 5V crimp metal to architectural shingle, or vice versa  --  has to go to the full HARB board, and they're rigorous about it. We've handled COA submittals for homes on Aviles Street, Marine Street, Charlotte Street, and the streets around the Castillo, and we know which products HARB will approve and which ones get rejected. We bring your packet through the process for you." },
-  { question: "What is barrel tile and which St. Augustine homes actually have it?", answer: "Barrel tile is the curved clay or concrete S-shaped tile most people associate with Spanish Colonial architecture, but actual original barrel tile is rarer in St. Augustine than people think. The truly historic Spanish Colonial structures downtown  --  the ones built before 1900  --  typically had flat tile or coquina-supported wood roofs, not barrel tile. The Mediterranean Revival homes built between 1915 and 1940 in Davis Shores, the Lincolnville fringes, and a handful of King Street and Magnolia Avenue properties are where you find original barrel tile. The newer concrete S-tile roofs in Palencia, World Golf Village, and the Anastasia Island communities are modern installations using Eagle Roofing or Boral concrete tile. We work on all of them, but the repair approach is completely different between a 1925 clay tile roof in Davis Shores and a 2008 concrete tile roof in Palencia." },
-  { question: "How much does a roof replacement actually cost in St. Augustine?", answer: "In St. Augustine the price spread is wide because the housing stock is. A standard 1,800-2,400 sq ft architectural shingle re-roof in Palencia, World Golf Village, or the Crescent Beach neighborhoods runs $11,000 to $19,000. A 2,500-3,500 sq ft home on Anastasia Island or in St. Augustine Beach with the salt-grade hardware upgrade runs $15,000 to $26,000. Concrete S-tile in Palencia or the Mediterranean homes in Davis Shores runs $32,000 to $58,000. The historic district homes on Aviles, Marine, Cordova, and the downtown side streets are by far the most expensive  --  often $45,000-$110,000  --  because of HARB material requirements, the difficulty of access on narrow streets, and the structural surprises in 80-150-year-old framing. Free written estimates with line-item pricing." },
-  { question: "How does Anastasia Island and Vilano Beach salt exposure affect my roof?", answer: "Anastasia Island and Vilano Beach are barrier islands, which means salt-laden air from both the Atlantic and the Matanzas River  --  and the corrosion damage on roofs there is significantly worse than even Jacksonville Beach. Standard galvanized fasteners corrode within 5-8 years on island properties. Aluminum flashing pits and discolors. The shingles on the windward east-facing slopes of homes in Davis Shores, A Street, and the Vilano stretches off May Street lose granules years ahead of schedule. We use stainless steel fasteners, aluminum (not galvanized) flashing, and impact-rated shingles with stainless ridge cap nails on every barrier island roof in 32080 and 32084. For homes within 1,000 feet of the Atlantic, we strongly recommend aluminum standing seam metal  --  it'll outlast any shingle by 25+ years in that environment." },
-  { question: "How exposed is St. Augustine to hurricanes and nor'easters?", answer: "St. Augustine sits in one of the most hurricane-exposed positions on Florida's east coast. Hurricane Matthew (2016) and Hurricane Irma (2017) caused widespread roof damage citywide; Hurricane Ian (2022) and Hurricane Nicole (2022) hit again before many homes had fully recovered. The barrier islands  --  Anastasia, Vilano, Crescent Beach, Summer Haven  --  take the worst of it because there's nothing between them and open Atlantic. The historic district downtown also gets hit hard by storm surge from the Matanzas Bay. Florida Building Code requires roofs in St. Johns County to be rated for 130+ mph wind, but on island properties we recommend exceeding that with 150 mph rated shingles, 6d ring-shank nails on a 6/12 pattern, and a fully self-adhered peel-and-stick underlayment as a secondary water barrier. We also document everything for insurance the day we install." },
-  { question: "Do you work with HOAs in Palencia, World Golf Village, and St. Augustine Beach communities?", answer: "Yes. We've completed projects in Palencia, World Golf Village (Cascades, Independence, Las Calinas, King and Bear), Marsh Creek, Sea Colony, Treaty Oaks, Anastasia Dunes, and the Crescent Beach communities. Each one has its own architectural review board with its own material and color matrix  --  Palencia and WGV especially are strict about shingle color blends and tile color ranges. We maintain current sample packets for all the major St. Johns County HOAs and we prep your ARB submittal before we order materials. Most boards turn around in 2-4 weeks. We also handle the St. Johns County building permit (required for every roof replacement) and schedule the in-progress and final inspections so you don't have to coordinate any of it. Free estimates throughout 32080, 32084, 32086, 32092, and 32095." },
-  { question: "Do I need a permit to replace my roof in St. Augustine?", answer: "Yes. St. Johns County requires a building permit for every roof replacement and for most repairs over a few squares of material. Properties inside the city of St. Augustine also require city-level permitting, and properties in the historic district require HARB approval before the permit will issue. We pull all the paperwork: county permit, city permit if applicable, HOA submittal if applicable, HARB COA if applicable. We schedule the dry-in inspection (after underlayment, before shingles or tile go on) and the final inspection. Permit fees in St. Johns County run roughly $150-$400 for a residential roof replacement and we include that in the quote so there are no surprises. Out-of-area roofers frequently skip the permit, which voids your insurance claim if anything happens later  --  we never do." },
-  { question: "Do you provide 24/7 emergency roof repair after storms in St. Augustine?", answer: "Yes -- and we run dedicated crews into St. Johns County after every named storm. After Hurricane Matthew, Hurricane Irma, Hurricane Ian, and Hurricane Nicole, we worked St. Augustine for weeks. The most common emergency calls are wind-stripped shingles on the Anastasia Island east-facing slopes, slipped barrel tiles on the historic Davis Shores and downtown Mediterranean homes, fallen branches through the deck on the heavily-canopied Lincolnville and Palencia properties, and water intrusion through chimney flashing on the older 19th-century homes. We carry tarps, plywood for emergency deck patches, salvage barrel tile for the Davis Shores repairs, and stock architectural shingle in the most common St. Augustine colors. We are typically on-site within a few hours of a call, and we handle the insurance documentation as we go. Call (904) 606-5313." },
+  { question: "Can you work on historic homes in St. Augustine's Historic District?", answer: "Yes - and St. Augustine's Historic District is the strictest preservation environment in Florida. Any roofing work on a contributing structure within the HP-1, HP-2, or HP-3 zoning overlays needs a Certificate of Appropriateness from the city's Historic Architectural Review Board (HARB), which meets twice a month. In-kind replacement (same material, same color, same profile as the existing roof) is usually approved at the staff level in 7-14 days. Anything that changes material - say, going from a 5V crimp metal to architectural shingle, or vice versa - has to go to the full HARB board, and they're rigorous about it. We've handled COA submittals for homes on Aviles Street, Marine Street, Charlotte Street, and the streets around the Castillo, and we know which products HARB will approve and which ones get rejected. We bring your packet through the process for you." },
+  { question: "What is barrel tile and which St. Augustine homes actually have it?", answer: "Barrel tile is the curved clay or concrete S-shaped tile most people associate with Spanish Colonial architecture, but actual original barrel tile is rarer in St. Augustine than people think. The truly historic Spanish Colonial structures downtown - the ones built before 1900 - typically had flat tile or coquina-supported wood roofs, not barrel tile. The Mediterranean Revival homes built between 1915 and 1940 in Davis Shores, the Lincolnville fringes, and a handful of King Street and Magnolia Avenue properties are where you find original barrel tile. The newer concrete S-tile roofs in Palencia, World Golf Village, and the Anastasia Island communities are modern installations using Eagle Roofing or Boral concrete tile. We work on all of them, but the repair approach is completely different between a 1925 clay tile roof in Davis Shores and a 2008 concrete tile roof in Palencia." },
+  { question: "How much does a roof replacement actually cost in St. Augustine?", answer: "In St. Augustine the price spread is wide because the housing stock is. A standard 1,800-2,400 sq ft architectural shingle re-roof in Palencia, World Golf Village, or the Crescent Beach neighborhoods runs $11,000 to $19,000. A 2,500-3,500 sq ft home on Anastasia Island or in St. Augustine Beach with the salt-grade hardware upgrade runs $15,000 to $26,000. Concrete S-tile in Palencia or the Mediterranean homes in Davis Shores runs $32,000 to $58,000. The historic district homes on Aviles, Marine, Cordova, and the downtown side streets are by far the most expensive - often $45,000-$110,000 - because of HARB material requirements, the difficulty of access on narrow streets, and the structural surprises in 80-150-year-old framing. Free written estimates with line-item pricing." },
+  { question: "How does Anastasia Island and Vilano Beach salt exposure affect my roof?", answer: "Anastasia Island and Vilano Beach are barrier islands, which means salt-laden air from both the Atlantic and the Matanzas River - and the corrosion damage on roofs there is significantly worse than even Jacksonville Beach. Standard galvanized fasteners corrode within 5-8 years on island properties. Aluminum flashing pits and discolors. The shingles on the windward east-facing slopes of homes in Davis Shores, A Street, and the Vilano stretches off May Street lose granules years ahead of schedule. We use stainless steel fasteners, aluminum (not galvanized) flashing, and impact-rated shingles with stainless ridge cap nails on every barrier island roof in 32080 and 32084. For homes within 1,000 feet of the Atlantic, we strongly recommend aluminum standing seam metal - it'll outlast any shingle by 25+ years in that environment." },
+  { question: "How exposed is St. Augustine to hurricanes and nor'easters?", answer: "St. Augustine sits in one of the most hurricane-exposed positions on Florida's east coast. Hurricane Matthew (2016) and Hurricane Irma (2017) caused widespread roof damage citywide; Hurricane Ian (2022) and Hurricane Nicole (2022) hit again before many homes had fully recovered. The barrier islands - Anastasia, Vilano, Crescent Beach, Summer Haven - take the worst of it because there's nothing between them and open Atlantic. The historic district downtown also gets hit hard by storm surge from the Matanzas Bay. Florida Building Code requires roofs in St. Johns County to be rated for 130+ mph wind, but on island properties we recommend exceeding that with 150 mph rated shingles, 6d ring-shank nails on a 6/12 pattern, and a fully self-adhered peel-and-stick underlayment as a secondary water barrier. We also document everything for insurance the day we install." },
+  { question: "Do you work with HOAs in Palencia, World Golf Village, and St. Augustine Beach communities?", answer: "Yes. We've completed projects in Palencia, World Golf Village (Cascades, Independence, Las Calinas, King and Bear), Marsh Creek, Sea Colony, Treaty Oaks, Anastasia Dunes, and the Crescent Beach communities. Each one has its own architectural review board with its own material and color matrix - Palencia and WGV especially are strict about shingle color blends and tile color ranges. We maintain current sample packets for all the major St. Johns County HOAs and we prep your ARB submittal before we order materials. Most boards turn around in 2-4 weeks. We also handle the St. Johns County building permit (required for every roof replacement) and schedule the in-progress and final inspections so you don't have to coordinate any of it. Free estimates throughout 32080, 32084, 32086, 32092, and 32095." },
+  { question: "Do I need a permit to replace my roof in St. Augustine?", answer: "Yes. St. Johns County requires a building permit for every roof replacement and for most repairs over a few squares of material. Properties inside the city of St. Augustine also require city-level permitting, and properties in the historic district require HARB approval before the permit will issue. We pull all the paperwork: county permit, city permit if applicable, HOA submittal if applicable, HARB COA if applicable. We schedule the dry-in inspection (after underlayment, before shingles or tile go on) and the final inspection. Permit fees in St. Johns County run roughly $150-$400 for a residential roof replacement and we include that in the quote so there are no surprises. Out-of-area roofers frequently skip the permit, which voids your insurance claim if anything happens later - we never do." },
+  { question: "Do you provide 24/7 emergency roof repair after storms in St. Augustine?", answer: "Yes - and we run dedicated crews into St. Johns County after every named storm. After Hurricane Matthew, Hurricane Irma, Hurricane Ian, and Hurricane Nicole, we worked St. Augustine for weeks. The most common emergency calls are wind-stripped shingles on the Anastasia Island east-facing slopes, slipped barrel tiles on the historic Davis Shores and downtown Mediterranean homes, fallen branches through the deck on the heavily-canopied Lincolnville and Palencia properties, and water intrusion through chimney flashing on the older 19th-century homes. We carry tarps, plywood for emergency deck patches, salvage barrel tile for the Davis Shores repairs, and stock architectural shingle in the most common St. Augustine colors. We are typically on-site within a few hours of a call, and we handle the insurance documentation as we go. Call (904) 606-5313." },
   { question: "What does HARB require for re-roofing in St. Augustine's Historic District?", answer: "The Historic Architectural Review Board (HARB) requires a Certificate of Appropriateness for any roofing work on a contributing structure within the HP-1, HP-2, or HP-3 overlay zones. In-kind replacement using the same material, color, and profile as your existing roof is usually approved at the staff level within 7-14 days without a full board hearing. Material changes (going from metal to shingle, or from flat tile to barrel tile) require a full HARB hearing, and the board evaluates whether the proposed material is historically appropriate for the period and style of your home. HARB also reviews color changes and will reject anything that does not fit the approved palette for the district. We have handled COA submittals on Aviles Street, Marine Street, Charlotte Street, and throughout the Lincolnville Historic District, and we know which products clear review on the first pass." },
   { question: "How do nor'easters affect St. Augustine roofs differently than hurricanes?", answer: "Hurricanes hit fast with extreme wind speeds and storm surge, but nor'easters grind on St. Augustine roofs for 2-4 days straight with sustained 40-60 mph winds and heavy rain from the northeast. That prolonged wind-driven rain is what makes nor'easters so damaging to roofs. The rain pushes water sideways under ridge caps, through aging flashing seals, and up under shingles on the north and east slopes of homes in Davis Shores, Vilano Beach, and the Anastasia Island oceanfront. Hurricanes strip shingles off in one event, but a nor'easter slowly saturates the underlayment and decking over days, causing hidden water damage that does not show up until weeks later. After any nor'easter, we recommend a professional inspection focused on the north and east roof slopes where the wind-driven rain hits hardest." }
 ]
 
-const faqSchema = {
-  "@context": "https://schema.org",
-  "@id": "https://www.gimosroofing.com/roofing-st-augustine-fl#faq",
-  "@type": "FAQPage",
-  "mainEntityOfPage": "https://www.gimosroofing.com/roofing-st-augustine-fl",
-  "publisher": { "@id": "https://www.gimosroofing.com/#organization" },
-  "mainEntity": faqs.map(faq => ({ "@type": "Question", "name": faq.question, "acceptedAnswer": { "@type": "Answer", "text": faq.answer } }))
-}
-
-const breadcrumbSchema = {
-  "@context": "https://schema.org",
-  "@id": "https://www.gimosroofing.com/roofing-st-augustine-fl#breadcrumb",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.gimosroofing.com" },
-    { "@type": "ListItem", "position": 2, "name": "Service Areas", "item": "https://www.gimosroofing.com/service-areas" },
-    { "@type": "ListItem", "position": 3, "name": "St. Augustine", "item": "https://www.gimosroofing.com/roofing-st-augustine-fl" }
-  ]
-}
+const pageSchema = cityGraph('st-augustine', faqs)
 
 const services = [
   { title: "Roof Replacement", href: "/services/roof-replacement", text: "Complete tear-off and replacement with materials suited to your home's style: barrel tile for historic homes, coastal-grade shingles for Anastasia Island, or metal for modern properties.", image: "/images/residential-shingle-reroof-dumpster-jacksonville-fl.webp", alt: "New gray shingle roof with cleanup under way" },
@@ -76,28 +61,29 @@ const services = [
   { title: "Metal Roofing", href: "/services/metal-roofing", text: "Aluminum 5V crimp and standing seam metal roofs that shrug off Anastasia Island and Vilano Beach salt air. Rated past 140 mph with a 40-70 year lifespan, and HARB-friendly for many historic downtown homes.", image: "/images/metal-roof-installation-jacksonville-fl-3.webp", alt: "Brown metal roof panels and ridge cap" },
   { title: "Gutters", href: "/services/roof-gutter", text: "Seamless aluminum gutter installation, repair, and replacement for St. Augustine homes facing nor'easter downpours and live oak debris. We channel water away from coquina walls and aging downtown foundations.", image: "/images/completed-roof-project-jacksonville.webp", alt: "Roof edges on a two-story home with new shingles" },
   { title: "Roof Waterproofing", href: "/services/roof-waterproofing", text: "Roof coatings and leak sealing for the flat and low-slope roofs on downtown commercial buildings and historic additions. We seal flashing and tile valleys against the wind-driven rain that nor'easters push under ridge caps.", image: "/images/flat-roof-replacement-residential-jacksonville-fl-2.webp", alt: "White low-slope roof on a single-story home" },
-  { title: "Chimney Repair", href: "/services/chimney-repair", text: "Chimney repointing, crown repair, and cap replacement for St. Augustine's historic downtown homes, where old masonry and nor'easter-driven rain make chimney flashing a frequent source of hidden leaks.", image: "/images/chimney-cap-flashing-jacksonville-fl.webp", alt: "Chimney with a new metal cap" },
+  { title: "Chimney Repair", href: "/services/chimney-repair", text: "Chimney flashing repair and cap replacement for St. Augustine's historic downtown homes, where old masonry and nor'easter-driven rain make chimney flashing a frequent source of hidden leaks.", image: "/images/chimney-cap-flashing-jacksonville-fl.webp", alt: "Chimney with a new metal cap" },
 ]
 
 export default function StAugustinePage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(pageSchema) }} />
 
       <PageHero
-        image="/images/roof-replacement-project-1.webp"
+        image="/images/roof-replacement-st-augustine-fl.webp"
         alt="New gray shingle roof on a two-story home"
         imageTitle="Roofing St Augustine FL"
         imagePosition="object-[50%_40%]"
         eyebrow={<>Serving {location}, {county}</>}
-        title="Roofing St Augustine FL"
+        title={city.h1}
         formLocation="St. Augustine"
       >
-        <p className="text-lg md:text-xl text-gray-600">Roofing for historic and coastal homes</p>
+        <p className="text-base md:text-lg text-gray-700">{city.lead}</p>
       </PageHero>
 
       <ReviewRibbon />
+
+      <CityAnswer slug="st-augustine" />
 
       {/* Local intro + map */}
       <section className="py-16 bg-white">
@@ -140,7 +126,7 @@ export default function StAugustinePage() {
           <h2 className="section-title mb-5">Your {location}{' '}Roofing Experts</h2>
           <div className="space-y-4 text-gray-600">
             <p>
-              Founded in 1565, {location}{' '}holds the distinction of being the oldest continuously occupied European settlement in the United States. From the coquina walls of the Castillo de San Marcos to the Spanish Colonial homes lining St. George Street, the city&apos;s architecture tells a story spanning nearly five centuries. Roofing in {location}{' '}demands more than standard skills  --  it requires an understanding of historical materials, preservation standards, and the unique challenges of maintaining structures that define America&apos;s oldest city.
+              Founded in 1565, {location}{' '}holds the distinction of being the oldest continuously occupied European settlement in the United States. From the coquina walls of the Castillo de San Marcos to the Spanish Colonial homes lining St. George Street, the city&apos;s architecture tells a story spanning nearly five centuries. Roofing in {location}{' '}demands more than standard skills - it requires an understanding of historical materials, preservation standards, and the unique challenges of maintaining structures that define America&apos;s oldest city.
             </p>
             <p>
               Anastasia Island and the barrier beaches add a second layer of complexity. Properties in Davis Shores, {location}{' '}Beach, and along the Matanzas River face relentless salt spray, coastal winds, and direct hurricane exposure. The combination of historic preservation requirements downtown and harsh coastal conditions on the islands means {location}{' '}homeowners face roofing challenges found nowhere else in Northeast Florida. {location}{' '}and Anastasia Island fall within the St. Johns County School District, consistently ranked among Florida&apos;s top-performing districts.
@@ -203,7 +189,7 @@ export default function StAugustinePage() {
             </div>
             <div className="bg-gray-50 border-t-4 border-primary p-6">
               <h3 className="text-lg font-bold text-secondary mb-2">Aging Historic Structures</h3>
-              <p className="text-gray-600 text-sm">Many downtown homes are 80-150+ years old with original roof framing that may not meet modern code. Reroofing these structures often requires reinforcing decking, upgrading underlayment, and addressing decades of deferred maintenance  --  all while preserving historic character.</p>
+              <p className="text-gray-600 text-sm">Many downtown homes are 80-150+ years old with original roof framing that may not meet modern code. Reroofing these structures often requires reinforcing decking, upgrading underlayment, and addressing decades of deferred maintenance - all while preserving historic character.</p>
             </div>
           </div>
         </div>
@@ -211,7 +197,7 @@ export default function StAugustinePage() {
 
       <FinancingBand heading="Roof Financing in St. Augustine" covers="roof replacement, roof repair, and siding projects" applyId="cta-st-augustine-financing-apply" />
 
-      <AreaProjectPhotos area="st-augustine" exclude={["/images/roof-replacement-project-1.webp"]} />
+      <AreaProjectPhotos area="st-augustine" exclude={["/images/roof-replacement-st-augustine-fl.webp"]} />
 
       {/* Customer Review */}
       <section className="py-16">
@@ -239,7 +225,7 @@ export default function StAugustinePage() {
         </div>
       </section>
 
-      {/* Nearby Areas & ZIP Coverage (merged — was two separate "where we serve" sections saying the same thing) */}
+      {/* Nearby Areas & ZIP Coverage (merged - was two separate "where we serve" sections saying the same thing) */}
       <section className="py-16 bg-gray-50">
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="section-title mb-6 text-center">Nearby Service Areas</h2>
@@ -256,23 +242,8 @@ export default function StAugustinePage() {
         </div>
       </section>
 
-      {/* CTA — real Gimo's job-site footage as a desktop background; mobile keeps the poster frame as a static image, same pattern as the homepage hero */}
+      {/* CTA */}
       <section className="relative overflow-hidden bg-secondary py-16">
-        <div className="absolute inset-0">
-          <Image src="/images/in-progress-reroof-jacksonville-fl-bg-poster.webp" alt="Gimo's Roofing crew reroofing a Jacksonville FL home" fill className="object-cover" />
-          <video
-            autoPlay
-            muted
-            loop
-            playsInline
-            preload="none"
-            poster="/images/in-progress-reroof-jacksonville-fl-bg-poster.webp"
-            className="absolute inset-0 w-full h-full object-cover hidden lg:block"
-          >
-            <source src="/images/roofer-installing-shingles-jacksonville-fl-bg.mp4" type="video/mp4" />
-          </video>
-          <div className="absolute inset-0 bg-secondary/75" />
-        </div>
         <div className="relative max-w-4xl mx-auto px-4 text-center text-white">
           <h2 className="text-2xl md:text-3xl font-bold mb-3">Ready for a Free Estimate?</h2>
           <p className="text-gray-300 mb-6">Contact us today for expert roofing services in {location}{' '}and {county}.</p>

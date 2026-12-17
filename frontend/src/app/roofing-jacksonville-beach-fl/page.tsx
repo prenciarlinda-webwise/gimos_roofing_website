@@ -1,19 +1,22 @@
 import { Metadata } from 'next'
 import Link from 'next/link'
-import Image from 'next/image'
 import FAQ from '@/components/FAQ'
 import AreaProjectPhotos from '@/components/AreaProjectPhotos'
 import PageHero from '@/components/PageHero'
 import ReviewRibbon from '@/components/ReviewRibbon'
 import ServiceCards from '@/components/ServiceCards'
 import FinancingBand from '@/components/FinancingBand'
+import CityAnswer from '@/components/CityAnswer'
+import { cities, cityGraph } from '@/lib/cities'
+
+const city = cities['jacksonville-beach']
 
 export const metadata: Metadata = {
-  title: { absolute: "Roofing Jacksonville Beach FL - Gimo's Roofing" },
-  description: "Roofing in Jacksonville Beach FL from Gimo's Roofing. Salt-resistant coastal roof repair, replacement, and 24/7 storm response for beach homes. Call (904) 606-5313.",
+  title: { absolute: city.title },
+  description: city.meta,
   openGraph: {
-    title: "Roofing Jacksonville Beach FL - Gimo's Roofing",
-    description: "Coastal roofing in Jacksonville Beach FL. Salt-resistant materials and hurricane-rated installation. Call (904) 606-5313.",
+    title: city.title,
+    description: city.meta,
     url: "https://www.gimosroofing.com/roofing-jacksonville-beach-fl",
   },
   alternates: { canonical: "https://www.gimosroofing.com/roofing-jacksonville-beach-fl" },
@@ -28,7 +31,7 @@ const nearbyAreas = [
   { name: "Neptune Beach", href: "/roofing-neptune-beach-fl" },
   { name: "Atlantic Beach", href: "/roofing-atlantic-beach-fl" },
   { name: "Ponte Vedra Beach", href: "/roofing-ponte-vedra-beach-fl" },
-  { name: "Jacksonville", href: "/roofing-jacksonville-fl" },
+  { name: "Jacksonville", href: "/" },
   { name: "St. Augustine", href: "/roofing-st-augustine-fl" },
   { name: "Nocatee", href: "/roofing-nocatee-fl" },
   { name: "San Marco", href: "/roofing-san-marco-fl" },
@@ -36,38 +39,19 @@ const nearbyAreas = [
 ]
 
 const faqs = [
-  { question: "How much does roof replacement cost in Jacksonville Beach FL?", answer: "Roof replacement in Jacksonville Beach typically runs $9,500 to $32,000 for the salt-exposed homes east of Penman Road, with most 1,800-2,400 sq ft beach houses falling between $12,000 and $19,000 for impact-rated architectural shingles. Oceanfront properties on 1st Street North or 1st Street South often need aluminum standing seam, which pushes the range to $24,000-$38,000. We provide free quotes and financing on approved credit." },
+  ...(city.faqs ?? []),
   { question: "What's the best roofing material for an oceanfront home on 1st Street?", answer: "For oceanfront homes within a mile of the Atlantic (including 1st Street, 2nd Avenue North, and South Beach Parkway), aluminum standing seam is the gold standard. Aluminum doesn't rust like galvanized steel and holds up to direct salt spray for 40-60 years. The next best option is impact-rated architectural shingles (Class 4) with stainless steel fasteners. We strongly advise against any galvanized steel product within a mile of the dunes." },
   { question: "How long do shingle roofs actually last in Jacksonville Beach?", answer: "In ZIP code 32250, salt air and UV exposure shave years off any shingle roof. Standard 3-tab shingles often fail at 12 to 15 years here, compared to 18 to 22 for inland Duval homes. Architectural shingles run 18-22 years on the beach side, and 22-25 years for homes west of 3rd Street. Metal roofing remains the longest-lasting option at 40-60 years even directly on the coast." },
   { question: "Do you handle hurricane damage and tarping in Jax Beach?", answer: "Yes. We run 24/7 emergency response throughout Jacksonville Beach during and after every named storm. Our crews are typically on-site within hours for tarping, board-up, and damage documentation. Every Jax Beach roof must meet the Florida Building Code 130+ mph wind requirement, and we document all repairs to that standard so your insurance claim doesn't get denied for code non-compliance. Call (904) 606-5313 day or night." },
-  { question: "How does salt air specifically damage my Jacksonville Beach roof?", answer: "Salt air attacks roofs in three ways: it corrodes metal flashing and fasteners (causing leaks at penetrations), it accelerates shingle granule loss on the windward side facing the ocean, and it feeds algae growth in the persistent humidity. Homes in 32250 east of 3rd Street and the older neighborhoods in 32240 see this most aggressively. We recommend annual washdowns and a professional inspection every spring before hurricane season." },
   { question: "Will a new roof lower my insurance in Jacksonville Beach?", answer: "Yes, often dramatically. Coastal Florida insurers offer wind mitigation credits of 15-45% for newer roofs with impact-rated shingles, properly nailed sheathing, secondary water barriers, and hip roof shapes. Most Jax Beach homes built before 2002 are paying inflated premiums on roofs that don't qualify for any credits. We provide a wind mitigation inspection report with every replacement so you can pass it to your insurance carrier the same week." },
   { question: "How often should I inspect my roof in a beach environment?", answer: "Twice a year minimum for any home east of A1A, once in early spring before storm season, and once in November after the last named storm. Salt damage and storm wear show up gradually, and what looks fine from the ground is often hiding corroded flashing or lifted shingles up close. We offer free annual inspections for past customers and reduced-rate inspections for new clients in 32250 and 32240." },
   { question: "Can you work with the Neptune Beach and Atlantic Beach HOAs?", answer: "Yes. Many of our Jax Beach customers have homes that fall within HOAs in neighboring Neptune Beach and Atlantic Beach, and the architectural review boards each have their own approved materials lists. We carry samples of every commonly-approved shingle color and metal finish for these communities, and we handle the HOA submittal paperwork as part of every project. We've completed roofs for homes in Sandcastle, Beachwalker, and the older Beach Avenue district." }
 ]
 
-const faqSchema = {
-  "@context": "https://schema.org",
-  "@id": "https://www.gimosroofing.com/roofing-jacksonville-beach-fl#faq",
-  "@type": "FAQPage",
-  "mainEntityOfPage": "https://www.gimosroofing.com/roofing-jacksonville-beach-fl",
-  "publisher": { "@id": "https://www.gimosroofing.com/#organization" },
-  "mainEntity": faqs.map(faq => ({ "@type": "Question", "name": faq.question, "acceptedAnswer": { "@type": "Answer", "text": faq.answer } }))
-}
-
-const breadcrumbSchema = {
-  "@context": "https://schema.org",
-  "@id": "https://www.gimosroofing.com/roofing-jacksonville-beach-fl#breadcrumb",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.gimosroofing.com" },
-    { "@type": "ListItem", "position": 2, "name": "Service Areas", "item": "https://www.gimosroofing.com/service-areas" },
-    { "@type": "ListItem", "position": 3, "name": "Jacksonville Beach", "item": "https://www.gimosroofing.com/roofing-jacksonville-beach-fl" }
-  ]
-}
+const pageSchema = cityGraph('jacksonville-beach', faqs)
 
 const services = [
-  { title: "Beach Roof Replacement", href: "/services/roof-replacement", text: "Complete tear-off with coastal-grade materials rated for salt exposure and 130+ mph winds. Starting at $8,500.", image: "/images/residential-shingle-reroof-dumpster-jacksonville-fl.webp", alt: "New gray shingle roof with cleanup under way" },
+  { title: "Beach Roof Replacement", href: "/services/roof-replacement", text: "Complete tear-off with coastal-grade materials rated for salt exposure and 130+ mph winds. Starting at $7,900.", image: "/images/residential-shingle-reroof-dumpster-jacksonville-fl.webp", alt: "New gray shingle roof with cleanup under way" },
   { title: "Emergency Roof Repair in Jacksonville Beach, FL", href: "/services/emergency-roof-repair", text: "24/7 emergency response for hurricane and tropical storm damage. Tarping, repairs, and insurance claim assistance.", image: "/images/emergency-roof-repair-jacksonville-fl.webp", alt: "Crew working on a large shingle roof" },
   { title: "Roof Repair in Jacksonville Beach, FL", href: "/services/roof-repair", text: "Fix salt-corroded flashing, wind-lifted shingles, leaks, and UV damage with materials built for beach conditions.", image: "/images/roof-repair-in-progress-jacksonville.webp", alt: "Roof sections meeting at a valley" },
   { title: "Metal Roofing", href: "/services/metal-roofing", text: "Aluminum standing seam for maximum salt resistance. 40-60 year lifespan, ideal for oceanfront properties.", image: "/images/metal-roof-installation-jacksonville-fl-3.webp", alt: "Brown metal roof panels and ridge cap" },
@@ -81,22 +65,23 @@ const services = [
 export default function JacksonvilleBeachPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(pageSchema) }} />
 
       <PageHero
-        image="/images/aerial-roof-inspection-jacksonville-fl-6.webp"
-        alt="New shingle roofs on neighboring homes near the water"
+        image="/images/coastal-roof-replacement-jacksonville-beach-fl.webp"
+        alt="Roofer working on exposed roof decking in Jacksonville Beach FL"
         imageTitle="Roofing Jacksonville Beach FL"
         imagePosition="object-[50%_55%]"
         eyebrow={<>Serving {location}{' '}& The Beaches</>}
-        title="Roofing Jacksonville Beach FL"
+        title={city.h1}
         formLocation="Jacksonville Beach"
       >
-        <p className="text-lg md:text-xl text-gray-600">Coastal roofing built for Jax Beach homes</p>
+        <p className="text-base md:text-lg text-gray-700">{city.lead}</p>
       </PageHero>
 
       <ReviewRibbon />
+
+      <CityAnswer slug="jacksonville-beach" />
 
       {/* Local intro + map */}
       <section className="py-16 bg-white">
@@ -210,7 +195,7 @@ export default function JacksonvilleBeachPage() {
 
       <FinancingBand heading="Roof Financing in Jacksonville Beach" covers="roof replacement, roof repair, and siding projects" applyId="cta-jacksonville-beach-financing-apply" />
 
-      <AreaProjectPhotos area="jacksonville-beach" exclude={["/images/aerial-roof-inspection-jacksonville-fl-6.webp"]} />
+      <AreaProjectPhotos area="jacksonville-beach" exclude={["/images/coastal-roof-replacement-jacksonville-beach-fl.webp"]} />
 
       {/* Reviews CTA */}
       <section className="py-16">
@@ -239,7 +224,7 @@ export default function JacksonvilleBeachPage() {
         </div>
       </section>
 
-      {/* Nearby Areas & ZIP Coverage (merged — was two separate "where we serve" sections saying the same thing) */}
+      {/* Nearby Areas & ZIP Coverage (merged - was two separate "where we serve" sections saying the same thing) */}
       <section className="py-16 bg-gray-50">
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="section-title mb-6 text-center">Nearby Service Areas</h2>
@@ -256,23 +241,8 @@ export default function JacksonvilleBeachPage() {
         </div>
       </section>
 
-      {/* CTA — real Gimo's job-site footage as a desktop background; mobile keeps the poster frame as a static image, same pattern as the homepage hero */}
+      {/* CTA */}
       <section className="relative overflow-hidden bg-secondary py-16">
-        <div className="absolute inset-0">
-          <Image src="/images/in-progress-reroof-jacksonville-fl-bg-poster.webp" alt="Gimo's Roofing crew reroofing a Jacksonville FL home" fill className="object-cover" />
-          <video
-            autoPlay
-            muted
-            loop
-            playsInline
-            preload="none"
-            poster="/images/in-progress-reroof-jacksonville-fl-bg-poster.webp"
-            className="absolute inset-0 w-full h-full object-cover hidden lg:block"
-          >
-            <source src="/images/roofer-installing-shingles-jacksonville-fl-bg.mp4" type="video/mp4" />
-          </video>
-          <div className="absolute inset-0 bg-secondary/75" />
-        </div>
         <div className="relative max-w-4xl mx-auto px-4 text-center text-white">
           <h2 className="text-2xl md:text-3xl font-bold mb-3">Ready for a Free Estimate?</h2>
           <p className="text-gray-300 mb-6">Contact us today for expert coastal roofing services in {location}.</p>

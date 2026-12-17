@@ -22,7 +22,7 @@ const estimateUrl = 'https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-
 const phone = "(904) 606-5313"
 
 const serviceAreas = [
-  { name: "Jacksonville", slug: "roofing-jacksonville-fl", county: "Duval" },
+  { name: "Jacksonville", slug: "", county: "Duval" },
   { name: "Jacksonville Beach", slug: "roofing-jacksonville-beach-fl", county: "Duval" },
   { name: "Atlantic Beach", slug: "roofing-atlantic-beach-fl", county: "Duval" },
   { name: "Neptune Beach", slug: "roofing-neptune-beach-fl", county: "Duval" },
@@ -79,7 +79,7 @@ const faqSchema = {
   "@id": "https://www.gimosroofing.com/services/siding-installation#faq",
   "@type": "FAQPage",
   "mainEntityOfPage": "https://www.gimosroofing.com/services/siding-installation",
-  "publisher": { "@id": "https://www.gimosroofing.com/#organization" },
+  "publisher": { "@id": "https://www.gimosroofing.com/#business" },
   "mainEntity": faqs.map(faq => ({ "@type": "Question", "name": faq.question, "acceptedAnswer": { "@type": "Answer", "text": faq.answer } }))
 }
 

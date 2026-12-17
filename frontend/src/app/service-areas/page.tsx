@@ -3,14 +3,14 @@ import Link from 'next/link'
 import Image from 'next/image'
 
 export const metadata: Metadata = {
-  title: "Service Areas - Roofing Company Jacksonville & NE Florida",
-  description: "Call (904) 606-5313. Gimo's Roofing serves Jacksonville, Ponte Vedra, St. Augustine, Orange Park & all of Northeast Florida.",
+  title: { absolute: "Roofing Service Areas in Northeast Florida - Gimo's Roofing" },
+  description: "See the Northeast Florida cities Gimo's Roofing serves, from the Beaches to St. Augustine, Orange Park, and Amelia Island. Call (904) 606-5313.",
+  alternates: { canonical: "https://www.gimosroofing.com/service-areas" },
 }
 
 const estimateUrl = 'https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing'
 
 const serviceAreas = [
-  { name: "Jacksonville", slug: "roofing-jacksonville-fl", county: "Duval County", description: "Jacksonville's top-rated roofing company. Roof replacement, repair, and emergency services throughout Duval County." },
   { name: "Jacksonville Beach", slug: "roofing-jacksonville-beach-fl", county: "Duval County", description: "Coastal roofing specialists protecting beach homes from salt air and hurricane conditions." },
   { name: "Atlantic Beach", slug: "roofing-atlantic-beach-fl", county: "Duval County", description: "Salt-resistant coastal roofing for Selva Marina, Atlantic Beach Country Club, and Beach Avenue homes." },
   { name: "Neptune Beach", slug: "roofing-neptune-beach-fl", county: "Duval County", description: "Coastal roofing specialists for Neptune Beach, Beaches Town Center, and 1st Street oceanfront homes." },
@@ -26,7 +26,7 @@ const serviceAreas = [
 ]
 
 const counties = [
-  { name: "Duval County", areas: ["Jacksonville", "Jacksonville Beach", "Atlantic Beach", "Neptune Beach", "Riverside", "San Marco", "Mandarin", "Southside Jax"] },
+  { name: "Duval County", areas: ["Jacksonville Beach", "Atlantic Beach", "Neptune Beach", "Riverside", "San Marco", "Mandarin", "Southside Jax"] },
   { name: "St. Johns County", areas: ["Ponte Vedra Beach", "St. Augustine", "Nocatee"] },
   { name: "Clay County", areas: ["Orange Park"] },
   { name: "Nassau County", areas: ["Fernandina Beach"] }
@@ -38,7 +38,7 @@ const schemaData = {
   "name": "Roofing Service Areas in Northeast Florida",
   "description": "Professional roofing services throughout Northeast Florida including Duval, St. Johns, Clay, and Nassau counties.",
   "url": "https://www.gimosroofing.com/service-areas",
-  "mainEntity": { "@id": "https://www.gimosroofing.com/#organization" },
+  "mainEntity": { "@id": "https://www.gimosroofing.com/#business" },
   "about": serviceAreas.map(area => ({ "@type": "City", "name": area.name + ", FL" }))
 }
 
@@ -77,7 +77,7 @@ export default function ServiceAreasPage() {
               Gimo&apos;s Roofing proudly serves homeowners throughout Jacksonville and the surrounding Northeast Florida region. From the beaches to the suburbs, we deliver quality roofing services to every community we serve.
             </p>
             <p className="text-lg text-gray-300 mb-8">
-              Select your city below to learn more about our services in your area, or call us directly for immediate assistance.
+              Our office is in Brentwood, so <Link href="/" className="text-primary underline">roofing in Jacksonville</Link> is where we work most. Select your city below to learn more about our services in your area, or call us directly for immediate assistance.
             </p>
             <div className="flex flex-wrap gap-4">
               <a href={estimateUrl} target="_blank" rel="noopener noreferrer" className="btn btn-primary text-lg px-8 py-3">Get Your Free Estimate</a>

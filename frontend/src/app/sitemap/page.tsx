@@ -3,7 +3,7 @@ import Link from 'next/link'
 import { mainPages, servicePages, locationPages, blogSearchEntries as blogPosts } from '@/lib/searchIndex'
 
 export const metadata: Metadata = {
-  title: "Sitemap | Gimo's Roofing Jacksonville FL",
+  title: { absolute: "Site Map of All Pages - Gimo's Roofing Jacksonville FL" },
   description: "Complete sitemap for Gimo's Roofing website. Find all our pages including services, locations, and blog posts.",
 }
 

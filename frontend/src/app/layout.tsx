@@ -52,12 +52,11 @@ export const metadata: Metadata = {
 // used by the visible /sitemap page, so the target URL actually performs the search rather
 // than being decorative schema.
 const websiteSchema = {
-  "@context": "https://schema.org",
   "@type": "WebSite",
   "@id": "https://www.gimosroofing.com/#website",
-  "url": "https://www.gimosroofing.com",
+  "url": "https://www.gimosroofing.com/",
   "name": "Gimo's Roofing",
-  "publisher": { "@id": "https://www.gimosroofing.com/#organization" },
+  "publisher": { "@id": "https://www.gimosroofing.com/#business" },
   "potentialAction": {
     "@type": "SearchAction",
     "target": {
@@ -69,11 +68,9 @@ const websiteSchema = {
 }
 
 const structuredData = {
-  "@context": "https://schema.org",
   "@type": "RoofingContractor",
-  "@id": "https://www.gimosroofing.com/#organization",
+  "@id": "https://www.gimosroofing.com/#business",
   "name": "Gimo's Roofing",
-  "alternateName": "Gimo's Roofing",
   "image": "https://www.gimosroofing.com/gimos-roofing-logo.webp",
   "logo": {
     "@type": "ImageObject",
@@ -81,7 +78,7 @@ const structuredData = {
     "width": 400,
     "height": 100
   },
-  "url": "https://www.gimosroofing.com",
+  "url": "https://www.gimosroofing.com/",
   "telephone": "(904) 606-5313",
   "email": "management@gimosroofing.com",
   "identifier": {
@@ -114,7 +111,7 @@ const structuredData = {
     { "@type": "AdministrativeArea", "name": "St. Johns County, FL", "sameAs": "https://en.wikipedia.org/wiki/St._Johns_County,_Florida" },
     { "@type": "AdministrativeArea", "name": "Clay County, FL", "sameAs": "https://en.wikipedia.org/wiki/Clay_County,_Florida" },
     { "@type": "AdministrativeArea", "name": "Nassau County, FL", "sameAs": "https://en.wikipedia.org/wiki/Nassau_County,_Florida" },
-    { "@type": "City", "name": "Jacksonville, FL", "url": "https://www.gimosroofing.com/roofing-jacksonville-fl", "sameAs": "https://en.wikipedia.org/wiki/Jacksonville,_Florida", "containedInPlace": { "@type": "AdministrativeArea", "name": "Duval County, FL" } },
+    { "@type": "City", "name": "Jacksonville, FL", "url": "https://www.gimosroofing.com/", "sameAs": "https://en.wikipedia.org/wiki/Jacksonville,_Florida", "containedInPlace": { "@type": "AdministrativeArea", "name": "Duval County, FL" } },
     { "@type": "City", "name": "Jacksonville Beach, FL", "url": "https://www.gimosroofing.com/roofing-jacksonville-beach-fl", "sameAs": "https://en.wikipedia.org/wiki/Jacksonville_Beach,_Florida", "containedInPlace": { "@type": "AdministrativeArea", "name": "Duval County, FL" } },
     { "@type": "City", "name": "Atlantic Beach, FL", "url": "https://www.gimosroofing.com/roofing-atlantic-beach-fl", "sameAs": "https://en.wikipedia.org/wiki/Atlantic_Beach,_Florida", "containedInPlace": { "@type": "AdministrativeArea", "name": "Duval County, FL" } },
     { "@type": "City", "name": "Neptune Beach, FL", "url": "https://www.gimosroofing.com/roofing-neptune-beach-fl", "sameAs": "https://en.wikipedia.org/wiki/Neptune_Beach,_Florida", "containedInPlace": { "@type": "AdministrativeArea", "name": "Duval County, FL" } },
@@ -130,7 +127,7 @@ const structuredData = {
   ],
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
-    "name": "Roofing & Siding Services",
+    "name": "Roofing Services",
     "itemListElement": [
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Emergency Roof Repair", "url": "https://www.gimosroofing.com/services/emergency-roof-repair" } },
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Roof Replacement", "url": "https://www.gimosroofing.com/services/roof-replacement" } },
@@ -142,17 +139,10 @@ const structuredData = {
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Metal Roofing", "url": "https://www.gimosroofing.com/services/metal-roofing" } },
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Gutter Installation, Repair and Replacement", "url": "https://www.gimosroofing.com/services/roof-gutter" } },
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Roof Waterproofing", "url": "https://www.gimosroofing.com/services/roof-waterproofing" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Chimney Repair and Cap Replacement", "url": "https://www.gimosroofing.com/services/chimney-repair" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Chimney Flashing and Cap Repair", "url": "https://www.gimosroofing.com/services/chimney-repair" } },
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Roof Inspection", "url": "https://www.gimosroofing.com/services/roof-inspection" } },
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Skylight Installation and Repair", "url": "https://www.gimosroofing.com/services/skylight-installation" } }
     ]
-  },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "5.0",
-    "reviewCount": "114",
-    "bestRating": "5",
-    "worstRating": "1"
   },
   "priceRange": "$$",
   "paymentAccepted": ["Cash", "Credit Card", "Financing Available"],
@@ -240,21 +230,9 @@ export default function RootLayout({
         <link rel="dns-prefetch" href="https://tile.openstreetmap.org" />
         <link rel="dns-prefetch" href="https://www.youtube.com" />
 
-        {/* Preload hero image for faster LCP */}
-        <link
-          rel="preload"
-          href="/images/roofing-jacksonville-hero.webp"
-          as="image"
-          type="image/webp"
-        />
-
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
-        />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema) }}
+          dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@graph": [websiteSchema, structuredData] }) }}
         />
 
         {/* Google Tag Manager */}

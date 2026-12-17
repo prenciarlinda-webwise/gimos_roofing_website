@@ -2,16 +2,19 @@ import { Metadata } from 'next'
 import Link from 'next/link'
 import Image from 'next/image'
 import FAQ from '@/components/FAQ'
+import AnswerTable from '@/components/AnswerTable'
+import ServiceAreaLinks from '@/components/ServiceAreaLinks'
+import { serviceGraph } from '@/lib/serviceSchema'
 import PageHero from '@/components/PageHero'
 import ReviewRibbon from '@/components/ReviewRibbon'
 import FinancingBand from '@/components/FinancingBand'
 
 export const metadata: Metadata = {
-  title: { absolute: "Roof Waterproofing in Jacksonville FL - Gimo's Roofing" },
-  description: "Roof waterproofing in Jacksonville FL from Gimo's Roofing. Elastomeric roof coatings, silicone, flashing sealant, and flat-roof membranes that stop leaks. Call (904) 606-5313.",
+  title: { absolute: "Roof Waterproofing Services Jacksonville FL - Gimo's Roofing" },
+  description: "Roof waterproofing in Jacksonville FL for flat and low-slope roofs. Silicone and elastomeric coatings, membranes, and flashing seals. Call (904) 606-5313.",
   openGraph: {
-    title: "Roof Waterproofing in Jacksonville FL - Gimo's Roofing",
-    description: "Roof waterproofing for flat, low-slope, and leak-prone roofs. Coatings, membranes, and sealant that stop water before it spreads. Call (904) 606-5313.",
+    title: "Roof Waterproofing Services Jacksonville FL - Gimo's Roofing",
+    description: "Roof waterproofing in Jacksonville FL for flat and low-slope roofs. Silicone and elastomeric coatings, membranes, and flashing seals. Call (904) 606-5313.",
     url: "https://www.gimosroofing.com/services/roof-waterproofing",
     images: ["https://www.gimosroofing.com/images/roof-leak-emergency-repair.webp"],
   },
@@ -20,27 +23,6 @@ export const metadata: Metadata = {
 
 const estimateUrl = 'https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing'
 const phone = "(904) 606-5313"
-
-const serviceAreas = [
-  { name: "Jacksonville", slug: "roofing-jacksonville-fl", county: "Duval" },
-  { name: "Jacksonville Beach", slug: "roofing-jacksonville-beach-fl", county: "Duval" },
-  { name: "Atlantic Beach", slug: "roofing-atlantic-beach-fl", county: "Duval" },
-  { name: "Neptune Beach", slug: "roofing-neptune-beach-fl", county: "Duval" },
-  { name: "Riverside", slug: "roofing-riverside-fl", county: "Duval" },
-  { name: "San Marco", slug: "roofing-san-marco-fl", county: "Duval" },
-  { name: "Mandarin", slug: "roofing-mandarin-fl", county: "Duval" },
-  { name: "Southside", slug: "roofing-southside-jax-fl", county: "Duval" },
-  { name: "St. Augustine", slug: "roofing-st-augustine-fl", county: "St. Johns" },
-  { name: "Ponte Vedra Beach", slug: "roofing-ponte-vedra-beach-fl", county: "St. Johns" },
-  { name: "Nocatee", slug: "roofing-nocatee-fl", county: "St. Johns" },
-  { name: "Orange Park", slug: "roofing-orange-park-fl", county: "Clay" },
-  { name: "Fernandina Beach", slug: "roofing-fernandina-beach-fl", county: "Nassau" }
-]
-
-const serviceAreasByCounty = serviceAreas.reduce<Record<string, typeof serviceAreas>>((acc, area) => {
-  (acc[area.county] = acc[area.county] || []).push(area)
-  return acc
-}, {})
 
 const faqs = [
   { question: "How do I find a reliable roof waterproofing contractor in Jacksonville?", answer: "Flat and low-slope roofs fail fast when a coating or membrane is applied by someone who doesn't understand ponding and drainage. Gimo's Roofing is FL licensed (CCC1332453) and CertainTeed Certified, and treats waterproofing as roofing work, not a paint-on afterthought, we trace the water path before we seal anything. Call (904) 606-5313." },
@@ -57,31 +39,13 @@ const faqs = [
   { question: "Can you waterproof a concrete or flat roof?", answer: "Yes. Flat and concrete roofs are some of the best candidates for waterproofing because they hold water longer than sloped roofs. We clean and prime the surface, seal cracks and joints, and apply a silicone or elastomeric membrane that creates a seamless waterproof layer. This is common on the flat and low-slope commercial roofs around downtown Jacksonville and the Southside." }
 ]
 
-const breadcrumbSchema = {
-  "@context": "https://schema.org",
-  "@id": "https://www.gimosroofing.com/services/roof-waterproofing#breadcrumb",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.gimosroofing.com" },
-    { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://www.gimosroofing.com/services" },
-    { "@type": "ListItem", "position": 3, "name": "Roof Waterproofing", "item": "https://www.gimosroofing.com/services/roof-waterproofing" }
-  ]
-}
+const pageSchema = serviceGraph({ path: '/services/roof-waterproofing', name: "Roof Waterproofing", title: "Roof Waterproofing Services Jacksonville FL - Gimo's Roofing", description: metadata.description as string, faqs })
 
-const faqSchema = {
-  "@context": "https://schema.org",
-  "@id": "https://www.gimosroofing.com/services/roof-waterproofing#faq",
-  "@type": "FAQPage",
-  "mainEntityOfPage": "https://www.gimosroofing.com/services/roof-waterproofing",
-  "publisher": { "@id": "https://www.gimosroofing.com/#organization" },
-  "mainEntity": faqs.map(faq => ({ "@type": "Question", "name": faq.question, "acceptedAnswer": { "@type": "Answer", "text": faq.answer } }))
-}
 
 export default function RoofWaterproofingPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(pageSchema) }} />
 
       <PageHero
         image="/images/commercial-flat-roof-coating-project-florida.webp"
@@ -97,21 +61,34 @@ export default function RoofWaterproofingPage() {
             <span className="text-secondary">Roof Waterproofing</span>
           </nav>
         }
-        title="Roof Waterproofing - Coatings, Sealant & Membranes"
+        title="Roof Waterproofing Services in Jacksonville FL"
         formLocation="Jacksonville"
         formHeading="Get a Waterproofing Quote"
         formService="Roofing - Waterproofing"
       >
-        <p className="text-lg md:text-xl text-gray-600">Protection for flat and low-slope roofs</p>
+        <p className="text-lg text-gray-600">Gimo&apos;s Roofing waterproofs flat and low-slope roofs in Jacksonville with silicone and elastomeric coatings, membranes, and new flashing seals. A coating costs about $1.50 to $4.00 per square foot and can add years to a roof that is still sound. If yours is past saving, we tell you. Florida license CCC1332453.</p>
       </PageHero>
 
       <ReviewRibbon />
+
+      <AnswerTable
+        id="costs"
+        heading="Roof Waterproofing Costs in Jacksonville"
+        columns={["Option", "Typical price", "Expected life", "Best for"]}
+        rows={[
+          ["Acrylic or elastomeric coating", "$1.50 to $4.00 per sq ft", "Recoat as it wears", "Sound roofs that need UV protection"],
+          ["Silicone coating", "High end of the coating range", "15 to 20 years", "Flat roofs where water ponds"],
+          ["Flashing and penetration seals", "From a few hundred dollars", "Varies by location", "Leaks at vents, skylights, and chimneys"],
+          ["New TPO membrane", "$7 to $13 per sq ft", "15 to 30 years", "Flat roofs too worn to coat"],
+        ]}
+        note={<>Coating a failing roof traps moisture, so we inspect first. <a href={estimateUrl} id="cta-waterproofing-table-estimate" target="_blank" rel="noopener" className="text-secondary underline decoration-primary decoration-2 underline-offset-2">Get a free estimate</a> or call <a href="tel:+19046065313" id="cta-waterproofing-table-call" className="text-secondary underline decoration-primary decoration-2 underline-offset-2">(904) 606-5313</a>.</>}
+      />
 
       {/* Intro */}
       <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4">
             <div className="grid lg:grid-cols-3 gap-10">
-              <p className="lg:col-span-2 text-lg text-gray-700">Searching for roof waterproofing services near me? Gimo&apos;s Roofing, a <Link href="/roofing-jacksonville-fl" className="font-semibold text-secondary underline decoration-primary decoration-2 underline-offset-2">licensed roofing contractor in Jacksonville FL</Link>, seals leak-prone, flat, and low-slope roofs across Duval, St. Johns, Clay, and Nassau counties. With roughly 50 inches of rain a year and a long hurricane season, Jacksonville roofs take a beating, and the right waterproofing system stops water before it reaches your insulation, drywall, and framing.</p>
+              <p className="lg:col-span-2 text-lg text-gray-700">Searching for roof waterproofing services near me? Gimo&apos;s Roofing, a <Link href="/" className="font-semibold text-secondary underline decoration-primary decoration-2 underline-offset-2">licensed roofing contractor in Jacksonville FL</Link>, seals leak-prone, flat, and low-slope roofs across Duval, St. Johns, Clay, and Nassau counties. With roughly 50 inches of rain a year and a long hurricane season, Jacksonville roofs take a beating, and the right waterproofing system stops water before it reaches your insulation, drywall, and framing.</p>
               <div className="self-start bg-gray-50 border-l-4 border-primary p-6 text-secondary">
                 <ul className="space-y-3 font-medium">
                   <li className="flex items-start gap-3"><span className="text-primary font-bold" aria-hidden="true">&#10003;</span> Licensed, insured, and locally owned</li>
@@ -284,51 +261,6 @@ export default function RoofWaterproofingPage() {
         </div>
       </section>
 
-      {/* Pricing */}
-      <section className="py-16 bg-white">
-        <div className="max-w-7xl mx-auto px-4">
-          <div className="text-center mb-12">
-            <h2 className="section-title mb-3">Roof Waterproofing Costs in Jacksonville</h2>
-            <p className="text-gray-600 max-w-3xl mx-auto">Pricing depends on roof size, type, condition, and the system we recommend. We provide a free inspection and a written estimate before any work begins.</p>
-          </div>
-
-          <div className="grid md:grid-cols-3 gap-6 mb-8">
-            <div className="card p-6 text-center">
-              <h3 className="font-bold text-secondary mb-2">Roof Coatings</h3>
-              <p className="text-3xl font-bold text-primary mb-2">$1.50 - $4.00</p>
-              <p className="text-gray-600 text-sm mb-3">per square foot installed</p>
-              <ul className="text-gray-600 text-sm text-left space-y-1">
-                <li>&#8226; Acrylic and elastomeric systems</li>
-                <li>&#8226; Reflective white finish</li>
-                <li>&#8226; Single or multi-coat options</li>
-              </ul>
-            </div>
-            <div className="card p-6 text-center border-2 border-primary">
-              <h3 className="font-bold text-secondary mb-2">Silicone Systems</h3>
-              <p className="text-3xl font-bold text-primary mb-2">Upper range</p>
-              <p className="text-gray-600 text-sm mb-3">at the high end of coating pricing</p>
-              <ul className="text-gray-600 text-sm text-left space-y-1">
-                <li>&#8226; Best for ponding flat roofs</li>
-                <li>&#8226; 15 to 20 year service life</li>
-                <li>&#8226; Strong UV and moisture resistance</li>
-              </ul>
-            </div>
-            <div className="card p-6 text-center">
-              <h3 className="font-bold text-secondary mb-2">Flashing and Sealant</h3>
-              <p className="text-3xl font-bold text-primary mb-2">From a few hundred</p>
-              <p className="text-gray-600 text-sm mb-3">per penetration area</p>
-              <ul className="text-gray-600 text-sm text-left space-y-1">
-                <li>&#8226; Vent, skylight, and chimney sealing</li>
-                <li>&#8226; Valley reinforcement</li>
-                <li>&#8226; Targeted leak-point work</li>
-              </ul>
-            </div>
-          </div>
-
-          <p className="text-gray-600 text-center text-sm">Ranges are typical for Jacksonville projects. Actual cost depends on roof access, condition, and the system chosen. Financing is available so you can seal your roof now and pay over time. <Link href="/roof-financing-florida" className="text-primary hover:underline">See our roof financing options</Link>.</p>
-        </div>
-      </section>
-
       <FinancingBand heading="Roof Waterproofing Financing" covers="roof waterproofing and repairs" applyId="cta-roof-waterproofing-financing-apply" />
 
       {/* Commercial / Local */}
@@ -338,7 +270,7 @@ export default function RoofWaterproofingPage() {
             <div>
               <h2 className="section-title mb-4">Built for Jacksonville&apos;s Climate and Flat Roofs</h2>
               <p className="text-gray-600 mb-4">Jacksonville sees roughly 50 inches of rain a year, high year-round humidity, and wind-driven rain through a hurricane season that runs June through November. Those conditions punish flat and low-slope roofs the hardest, which is why so many of the flat commercial roofs downtown and on Southside need a reliable waterproofing system rather than another patch.</p>
-              <p className="text-gray-600 mb-4">We waterproof homes and businesses across Duval, St. Johns, Clay, and Nassau counties, from <Link href="/roofing-san-marco-fl" className="text-primary hover:underline">San Marco</Link>{' '}and <Link href="/roofing-riverside-fl" className="text-primary hover:underline">Riverside</Link>{' '}to <Link href="/roofing-southside-jax-fl" className="text-primary hover:underline">Southside</Link>{' '}and <Link href="/roofing-mandarin-fl" className="text-primary hover:underline">Mandarin</Link>. Wherever you are in the metro, our <Link href="/roofing-jacksonville-fl" className="text-primary hover:underline">Jacksonville roofing</Link>{' '}crews bring the same system-based approach.</p>
+              <p className="text-gray-600 mb-4">We waterproof homes and businesses across Duval, St. Johns, Clay, and Nassau counties, from <Link href="/roofing-san-marco-fl" className="text-primary hover:underline">San Marco</Link>{' '}and <Link href="/roofing-riverside-fl" className="text-primary hover:underline">Riverside</Link>{' '}to <Link href="/roofing-southside-jax-fl" className="text-primary hover:underline">Southside</Link>{' '}and <Link href="/roofing-mandarin-fl" className="text-primary hover:underline">Mandarin</Link>. Wherever you are in the metro, our <Link href="/" className="text-primary hover:underline">Jacksonville roofing</Link>{' '}crews bring the same system-based approach.</p>
               <p className="text-gray-600">For property managers and business owners, sealing a flat roof avoids the disruption and cost of a full tear-off. Pair waterproofing with our <Link href="/services/commercial-roofing" className="text-primary hover:underline">commercial roofing services</Link>{' '}to keep older buildings dry and in service for years longer.</p>
             </div>
             <div className="relative aspect-square overflow-hidden border-b-8 border-primary">
@@ -348,31 +280,11 @@ export default function RoofWaterproofingPage() {
         </div>
       </section>
 
-      {/* Service Areas */}
-      <section className="py-16 bg-gray-50">
-        <div className="max-w-7xl mx-auto px-4">
-          <div className="text-center mb-12">
-            <h2 className="section-title mb-3">Roof Waterproofing Service Areas in Northeast Florida</h2>
-            <p className="text-gray-600 max-w-2xl mx-auto">
-              We provide roof waterproofing across Duval, St. Johns, Clay, and Nassau counties.
-            </p>
-          </div>
-          <div className="space-y-8">
-            {Object.entries(serviceAreasByCounty).map(([county, areas]) => (
-              <div key={county}>
-                <h3 className="text-lg md:text-xl font-bold text-primary mb-4 text-center md:text-left">{county} County</h3>
-                <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3">
-                  {areas.map((area) => (
-                    <Link key={area.slug} href={`/${area.slug}`} title={`Roof Waterproofing in ${area.name}, FL`} className="group card hover:bg-primary p-4 text-center">
-                      <span className="block text-sm font-semibold text-secondary group-hover:text-secondary">{area.name}</span>
-                    </Link>
-                  ))}
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      <ServiceAreaLinks
+        heading="Where We Waterproof Roofs"
+        intro="Flat and low-slope sections are common on beach townhomes, older homes, and shops."
+        cities={[{"href": "/roofing-atlantic-beach-fl", "label": "Flat roofs in Atlantic Beach", "text": "Selva Marina, Mayport Road, and 32233."}, {"href": "/roofing-san-marco-fl", "label": "Flat roofs in San Marco", "text": "Tile roofs and flat sections behind parapets."}, {"href": "/roofing-neptune-beach-fl", "label": "Flat roofs in Neptune Beach", "text": "Older beach homes a short walk from the ocean."}]}
+      />
 
       {/* FAQ Section */}
       <section className="py-16 bg-white">

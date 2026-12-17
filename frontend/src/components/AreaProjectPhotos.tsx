@@ -22,7 +22,7 @@ export default function AreaProjectPhotos({ area, exclude = [] }: { area: keyof 
   const cfg = areas[area]
   if (!cfg) return null
   const photos = projects
-    .filter((p) => cfg.locations.includes(p.location) && !exclude.includes(p.image))
+    .filter((p) => p.type !== 'Siding' && cfg.locations.includes(p.location) && !exclude.includes(p.image))
     .slice(0, cfg.limit)
   if (photos.length === 0) return null
 
@@ -30,13 +30,13 @@ export default function AreaProjectPhotos({ area, exclude = [] }: { area: keyof 
     '@context': 'https://schema.org',
     '@type': 'ImageGallery',
     name: `Recent roofing projects in ${cfg.name}`,
-    publisher: { '@id': 'https://www.gimosroofing.com/#organization' },
+    publisher: { '@id': 'https://www.gimosroofing.com/#business' },
     associatedMedia: photos.map((p) => ({
       '@type': 'ImageObject',
       contentUrl: `https://www.gimosroofing.com${p.image}`,
       name: p.imgTitle,
       description: p.alt,
-      creator: { '@id': 'https://www.gimosroofing.com/#organization' },
+      creator: { '@id': 'https://www.gimosroofing.com/#business' },
       contentLocation: {
         '@type': 'Place',
         name: p.location,

@@ -1,19 +1,22 @@
 import { Metadata } from 'next'
 import Link from 'next/link'
-import Image from 'next/image'
 import FAQ from '@/components/FAQ'
 import AreaProjectPhotos from '@/components/AreaProjectPhotos'
 import PageHero from '@/components/PageHero'
 import ReviewRibbon from '@/components/ReviewRibbon'
 import ServiceCards from '@/components/ServiceCards'
 import FinancingBand from '@/components/FinancingBand'
+import CityAnswer from '@/components/CityAnswer'
+import { cities, cityGraph } from '@/lib/cities'
+
+const city = cities['ponte-vedra-beach']
 
 export const metadata: Metadata = {
-  title: { absolute: "Roofing Ponte Vedra Beach FL - Gimo's Roofing" },
-  description: "Roofing company Ponte Vedra Beach FL. Roofing contractors Ponte Vedra Beach FL for TPC Sawgrass, Marsh Landing, and luxury homes. HOA-compliant. Call (904) 606-5313.",
+  title: { absolute: city.title },
+  description: city.meta,
   openGraph: {
-    title: "Roofing Ponte Vedra Beach FL - Gimo's Roofing",
-    description: "Roofing contractors Ponte Vedra Beach FL. Luxury home and HOA specialists. Call (904) 606-5313.",
+    title: city.title,
+    description: city.meta,
     url: "https://www.gimosroofing.com/roofing-ponte-vedra-beach-fl",
   },
   alternates: { canonical: "https://www.gimosroofing.com/roofing-ponte-vedra-beach-fl" },
@@ -30,45 +33,26 @@ const nearbyAreas = [
   { name: "Atlantic Beach", href: "/roofing-atlantic-beach-fl" },
   { name: "Nocatee", href: "/roofing-nocatee-fl" },
   { name: "St. Augustine", href: "/roofing-st-augustine-fl" },
-  { name: "Jacksonville", href: "/roofing-jacksonville-fl" },
+  { name: "Jacksonville", href: "/" },
   { name: "San Marco", href: "/roofing-san-marco-fl" },
   { name: "Southside Jacksonville", href: "/roofing-southside-jax-fl" }
 ]
 
 const faqs = [
-  { question: "Does Gimo's Roofing work with HOAs and ARBs in TPC Sawgrass and Marsh Landing?", answer: "Yes  --  we've completed projects in nearly every gated community in 32082, including Marsh Landing Country Club, The Plantation at Ponte Vedra, Sawgrass Players Club, Sawgrass Country Club, Old Ponte Vedra, and The Sea Colony. Each community has its own architectural review board with its own approved materials matrix, color palette, and submittal requirements, and we maintain a current binder for each one. For Marsh Landing, that means submitting GAF Grand Sequoia or CertainTeed Landmark Premium in approved color blends; for The Plantation, it usually means concrete S-tile in the community-approved color range. We prepare your ARB packet  --  product spec sheets, color samples, contractor insurance, scope of work  --  and walk it through approval before we order materials. Most boards turn around within 2-3 weeks. We've never had a Ponte Vedra ARB submittal rejected." },
-  { question: "How much does a roof replacement actually cost in Ponte Vedra Beach?", answer: "Most Ponte Vedra Beach roofs land between $22,000 and $85,000, with a wide range driven by material and complexity. A 3,500 sq ft architectural shingle re-roof in Sawgrass Players Club or the older Sawgrass Country Club homes typically runs $22,000-$32,000. The 5,000-7,000 sq ft homes in Marsh Landing with complex hip-and-valley layouts run $38,000-$58,000 in premium architectural shingle. Concrete S-tile on a Mediterranean-style home in The Plantation runs $55,000-$95,000. The estate homes along Ponte Vedra Boulevard, Neck Road, and the oceanfront stretches off A1A often hit $90,000-$160,000+ when you're looking at clay barrel tile, copper accents, or natural slate. We line-item every quote  --  tear-off, decking, underlayment, drip edge, ridge vent, materials, labor, dump fees  --  so you can see exactly where the money goes." },
-  { question: "What roofing materials are actually approved in Marsh Landing and TPC Sawgrass communities?", answer: "For Marsh Landing, the standard approvals are GAF Grand Sequoia, CertainTeed Landmark Premium, and Atlas StormMaster Slate in the community color matrix (typically Weathered Wood, Driftwood, or Estate Gray). Concrete S-tile is approved but only in the original community color range. Sawgrass Players Club allows the same architectural shingle list plus standing seam metal in matte dark bronze or charcoal. The Plantation at Ponte Vedra requires concrete or clay tile on most lots  --  shingle is typically not approved at all. Sawgrass Country Club has the most variation by section. Old Ponte Vedra and the older A1A oceanfront properties have the loosest restrictions but the highest standards in practice. We bring physical samples of every commonly-approved product to the estimate and we'll tell you straight if what you want isn't going to clear your ARB." },
-  { question: "How does salt air affect homes in Ponte Vedra even though they're inland of the dunes?", answer: "Ponte Vedra Beach gets salt corrosion in waves that drop off sharply with distance from the Atlantic. Homes east of A1A  --  Old Ponte Vedra, the streets off Neck Road, the oceanfront stretches  --  get the same salt exposure as Jacksonville Beach, and we use the same stainless steel and aluminum hardware on those roofs. Homes a mile to two miles inland in Sawgrass Players Club and the eastern half of Marsh Landing still see meaningful salt corrosion on standard galvanized fasteners and flashing within 8-12 years, so we recommend hot-dipped galvanized at minimum. Homes west of US 1, in The Plantation and Nocatee-side Marsh Landing sections, are inland enough that standard fasteners are fine. We'll tell you on the estimate which zone your house sits in and what hardware grade actually makes sense for your specific location." },
-  { question: "Will a new roof actually lower my Ponte Vedra insurance premium?", answer: "Yes, and the savings on Ponte Vedra homes are larger than almost anywhere else in the metro because the underlying premiums are so high. Citizens, Universal, and the few private carriers still writing in 32082 give wind mitigation credits of 15-45% for newer roofs that have impact-rated shingles, 6d ring-shank nails on a 6/12 pattern, secondary water barrier (peel-and-stick under the entire roof), and a hip roof shape. On a $4,500/year premium  --  typical for a Marsh Landing home  --  that's $675 to $2,000 of annual savings, every year, for the life of the roof. We provide a notarized wind mitigation inspection report (form OIR-B1-1802) with every replacement so you can hand it to your carrier the same week. For most Ponte Vedra homeowners the insurance savings alone pay back the difference between a basic and an impact-rated roof in 4-6 years." },
+  ...(city.faqs ?? []),
+  { question: "What roofing materials are actually approved in Marsh Landing and TPC Sawgrass communities?", answer: "For Marsh Landing, the standard approvals are GAF Grand Sequoia, CertainTeed Landmark Premium, and Atlas StormMaster Slate in the community color matrix (typically Weathered Wood, Driftwood, or Estate Gray). Concrete S-tile is approved but only in the original community color range. Sawgrass Players Club allows the same architectural shingle list plus standing seam metal in matte dark bronze or charcoal. The Plantation at Ponte Vedra requires concrete or clay tile on most lots - shingle is typically not approved at all. Sawgrass Country Club has the most variation by section. Old Ponte Vedra and the older A1A oceanfront properties have the loosest restrictions but the highest standards in practice. We bring physical samples of every commonly-approved product to the estimate and we'll tell you straight if what you want isn't going to clear your ARB." },
+  { question: "How does salt air affect homes in Ponte Vedra even though they're inland of the dunes?", answer: "Ponte Vedra Beach gets salt corrosion in waves that drop off sharply with distance from the Atlantic. Homes east of A1A - Old Ponte Vedra, the streets off Neck Road, the oceanfront stretches - get the same salt exposure as Jacksonville Beach, and we use the same stainless steel and aluminum hardware on those roofs. Homes a mile to two miles inland in Sawgrass Players Club and the eastern half of Marsh Landing still see meaningful salt corrosion on standard galvanized fasteners and flashing within 8-12 years, so we recommend hot-dipped galvanized at minimum. Homes west of US 1, in The Plantation and Nocatee-side Marsh Landing sections, are inland enough that standard fasteners are fine. We'll tell you on the estimate which zone your house sits in and what hardware grade actually makes sense for your specific location." },
+  { question: "Will a new roof actually lower my Ponte Vedra insurance premium?", answer: "Yes, and the savings on Ponte Vedra homes are larger than almost anywhere else in the metro because the underlying premiums are so high. Citizens, Universal, and the few private carriers still writing in 32082 give wind mitigation credits of 15-45% for newer roofs that have impact-rated shingles, 6d ring-shank nails on a 6/12 pattern, secondary water barrier (peel-and-stick under the entire roof), and a hip roof shape. On a $4,500/year premium - typical for a Marsh Landing home - that's $675 to $2,000 of annual savings, every year, for the life of the roof. We provide a notarized wind mitigation inspection report (form OIR-B1-1802) with every replacement so you can hand it to your carrier the same week. For most Ponte Vedra homeowners the insurance savings alone pay back the difference between a basic and an impact-rated roof in 4-6 years." },
   { question: "Can you source matching tile for my Ponte Vedra concrete or clay tile roof?", answer: "Yes. The vast majority of Ponte Vedra tile roofs are Eagle Roofing concrete S-tile or Boral concrete tile, both of which are still in production and color-matchable for new tile. For the older clay barrel tile roofs on the original Old Ponte Vedra and some of The Plantation estates, we source through Ludowici and MCA for new clay tile, and through salvage yards in Tampa and Miami for exact matches on out-of-production profiles. For partial repairs after storm damage, we typically pull replacement tiles from the rear roof slopes (where they're not visible from the street) and use the new color-matched tile in those rear areas, so the visible front of your house stays perfectly uniform. We've done this technique on dozens of Marsh Landing and Sawgrass tile repairs after Hurricane Matthew and Hurricane Ian." },
   { question: "What happens if my Ponte Vedra ARB rejects my roofing material choice?", answer: "It depends on the community. In Marsh Landing, a rejection usually means the color blend or shingle line you selected is not on their current approved list, and the fix is straightforward: we swap to an approved product in a similar color and resubmit. In The Plantation at Ponte Vedra, rejections are more common because the board requires concrete or clay tile on most lots and will not approve shingle regardless of quality. In Sawgrass Players Club, we have occasionally seen rejections on standing seam metal in non-approved finishes. In every case we handle the resubmission at no extra cost. We have never had a Ponte Vedra project stall permanently over an ARB issue because we pre-screen the product selection before the first submittal." },
-  { question: "Are there different roofing requirements for Ponte Vedra homes east vs west of A1A?", answer: "Yes, and the difference is hardware grade and material durability. Homes east of A1A in Old Ponte Vedra, along Ponte Vedra Boulevard, and the streets off Neck Road sit within direct salt spray range of the Atlantic. We use stainless steel fasteners, aluminum flashing, and impact-rated shingles or aluminum standing seam on every roof in that zone. West of A1A in the Sawgrass and Marsh Landing communities, the salt exposure drops significantly and hot-dipped galvanized hardware is usually sufficient. The line is not perfectly at A1A -- some homes in the eastern sections of Sawgrass Players Club still get enough salt to justify stainless. We evaluate your specific lot during the estimate and recommend accordingly." },
-  { question: "Do you provide 24/7 emergency response in Ponte Vedra Beach?", answer: "Yes. After every named storm we run dedicated crews into 32082 and 32081  --  Marsh Landing, Sawgrass, The Plantation, the A1A oceanfront stretches, and the Palm Valley side  --  and we're typically on-site within a few hours of a call. The most common emergency calls in Ponte Vedra are slipped or shattered ridge cap tiles, broken concrete S-tile from flying debris, water intrusion through chimney flashing on the larger Marsh Landing homes, and full-tarp jobs after live oak limbs come through the deck. We carry stock of the most common Eagle and Boral tile profiles on the truck so we can lock the roof down properly instead of just throwing a tarp. We also handle the insurance documentation in real time  --  photos, written scope, and the OIR-B1-1802  --  so your claim moves the same week. Call (904) 606-5313." }
+  { question: "Are there different roofing requirements for Ponte Vedra homes east vs west of A1A?", answer: "Yes, and the difference is hardware grade and material durability. Homes east of A1A in Old Ponte Vedra, along Ponte Vedra Boulevard, and the streets off Neck Road sit within direct salt spray range of the Atlantic. We use stainless steel fasteners, aluminum flashing, and impact-rated shingles or aluminum standing seam on every roof in that zone. West of A1A in the Sawgrass and Marsh Landing communities, the salt exposure drops significantly and hot-dipped galvanized hardware is usually sufficient. The line is not perfectly at A1A - some homes in the eastern sections of Sawgrass Players Club still get enough salt to justify stainless. We evaluate your specific lot during the estimate and recommend accordingly." },
+  { question: "Do you provide 24/7 emergency response in Ponte Vedra Beach?", answer: "Yes. After every named storm we run dedicated crews into 32082 and 32081 - Marsh Landing, Sawgrass, The Plantation, the A1A oceanfront stretches, and the Palm Valley side - and we're typically on-site within a few hours of a call. The most common emergency calls in Ponte Vedra are slipped or shattered ridge cap tiles, broken concrete S-tile from flying debris, water intrusion through chimney flashing on the larger Marsh Landing homes, and full-tarp jobs after live oak limbs come through the deck. We carry stock of the most common Eagle and Boral tile profiles on the truck so we can lock the roof down properly instead of just throwing a tarp. We also handle the insurance documentation in real time - photos, written scope, and the OIR-B1-1802 - so your claim moves the same week. Call (904) 606-5313." }
 ]
 
-const faqSchema = {
-  "@context": "https://schema.org",
-  "@id": "https://www.gimosroofing.com/roofing-ponte-vedra-beach-fl#faq",
-  "@type": "FAQPage",
-  "mainEntityOfPage": "https://www.gimosroofing.com/roofing-ponte-vedra-beach-fl",
-  "publisher": { "@id": "https://www.gimosroofing.com/#organization" },
-  "mainEntity": faqs.map(faq => ({ "@type": "Question", "name": faq.question, "acceptedAnswer": { "@type": "Answer", "text": faq.answer } }))
-}
-
-const breadcrumbSchema = {
-  "@context": "https://schema.org",
-  "@id": "https://www.gimosroofing.com/roofing-ponte-vedra-beach-fl#breadcrumb",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.gimosroofing.com" },
-    { "@type": "ListItem", "position": 2, "name": "Service Areas", "item": "https://www.gimosroofing.com/service-areas" },
-    { "@type": "ListItem", "position": 3, "name": "Ponte Vedra Beach", "item": "https://www.gimosroofing.com/roofing-ponte-vedra-beach-fl" }
-  ]
-}
+const pageSchema = cityGraph('ponte-vedra-beach', faqs)
 
 const services = [
-  { title: "Luxury Roof Replacement", href: "/services/roof-replacement", text: "Complete tear-off and replacement with HOA-approved premium materials. Engineered for large-scale homes with complex roof designs. Starting at $15,000.", image: "/images/residential-shingle-roof-installation-jacksonville.webp", alt: "Light gray shingle roof on a home surrounded by trees" },
+  { title: "Luxury Roof Replacement", href: "/services/roof-replacement", text: "Complete tear-off and replacement with HOA-approved premium materials. Engineered for large-scale homes with complex roof designs. Starting at $10,500.", image: "/images/residential-shingle-roof-installation-jacksonville.webp", alt: "Light gray shingle roof on a home surrounded by trees" },
   { title: "Emergency Roof Repair in Ponte Vedra Beach, FL", href: "/services/emergency-roof-repair", text: "24/7 emergency response for hurricane and tropical storm damage. Rapid tarping, structural assessment, and full insurance claim documentation for high-value properties.", image: "/images/emergency-roof-repair-jacksonville-fl.webp", alt: "Crew working on a large shingle roof" },
   { title: "Roof Repair in Ponte Vedra Beach, FL", href: "/services/roof-repair", text: "Targeted repairs for tile, slate, metal, and architectural shingle roofs. We match existing materials to maintain your home's appearance and HOA compliance.", image: "/images/roof-repair-in-progress-jacksonville.webp", alt: "Roof sections meeting at a valley" },
   { title: "Tile & Slate Roofing", text: "Concrete tile, clay tile, and natural slate installation and restoration for Ponte Vedra's Mediterranean and estate-style homes. 30-75 year lifespan.", image: "/images/tile-roof-installation-jacksonville-fl.webp", alt: "Tile roof on a large Florida home" },
@@ -76,28 +60,29 @@ const services = [
   { title: "HOA Roof Inspections", href: "/services/roof-inspection", text: "Comprehensive inspections with detailed reports for HOA compliance, insurance renewals, and real estate transactions. We document every component for your records.", image: "/images/aerial-roof-inspection-jacksonville-fl-4.webp", alt: "Aerial inspection view of a shingle roof" },
   { title: "Gutters", href: "/services/roof-gutter", text: "Seamless copper and aluminum gutter installation, repair, and replacement sized for the large rooflines in Marsh Landing and TPC Sawgrass. We clear live oak leaf debris and protect estate-home foundations.", image: "/images/completed-roof-project-jacksonville.webp", alt: "Roof edges on a two-story home with new shingles" },
   { title: "Roof Waterproofing", href: "/services/roof-waterproofing", text: "Roof coatings, leak sealing, and flashing repair for the flat sections, balconies, and tile valleys common on Ponte Vedra estates. We seal chimney and skylight penetrations against coastal salt air and wind-driven rain.", image: "/images/flat-roof-replacement-residential-jacksonville-fl-2.webp", alt: "White low-slope roof on a single-story home" },
-  { title: "Chimney Repair", href: "/services/chimney-repair", text: "Chimney cap replacement, flashing repair, and crown repair for Ponte Vedra estates, where coastal salt air and wind-driven rain corrode caps and open flashing seams faster than inland homes.", image: "/images/chimney-cap-flashing-jacksonville-fl.webp", alt: "Chimney with a new metal cap" },
+  { title: "Chimney Repair", href: "/services/chimney-repair", text: "Chimney cap replacement and flashing repair for Ponte Vedra estates, where coastal salt air and wind-driven rain corrode caps and open flashing seams faster than inland homes.", image: "/images/chimney-cap-flashing-jacksonville-fl.webp", alt: "Chimney with a new metal cap" },
 ]
 
 export default function PonteVedraBeachPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(pageSchema) }} />
 
       <PageHero
-        image="/images/roofing-contractor-at-work.webp"
+        image="/images/roof-installation-ponte-vedra-beach-fl.webp"
         alt="Roofing crew working on a home with a front porch and gable"
         imageTitle="Roofing Ponte Vedra Beach FL"
         imagePosition="object-[50%_35%]"
         eyebrow={<>Serving {location}{' '}&amp; {county}</>}
-        title="Roofing Ponte Vedra Beach FL"
+        title={city.h1}
         formLocation="Ponte Vedra Beach"
       >
-        <p className="text-lg md:text-xl text-gray-600">Premium roofing for Ponte Vedra Beach communities</p>
+        <p className="text-base md:text-lg text-gray-700">{city.lead}</p>
       </PageHero>
 
       <ReviewRibbon />
+
+      <CityAnswer slug="ponte-vedra-beach" />
 
       {/* Local intro + map */}
       <section className="py-16 bg-white">
@@ -203,7 +188,7 @@ export default function PonteVedraBeachPage() {
             </div>
             <div className="bg-gray-50 border-t-4 border-primary p-6">
               <h3 className="text-lg font-bold text-secondary mb-2">Tile &amp; Slate Maintenance</h3>
-              <p className="text-gray-600 text-sm">Many Ponte Vedra estates feature concrete tile, clay tile, or natural slate. These premium materials last 30-75 years but require specialized maintenance &mdash; cracked tiles, failed underlayment beneath tiles, and shifted ridge caps all need experienced hands to repair correctly.</p>
+              <p className="text-gray-600 text-sm">Many Ponte Vedra estates feature concrete tile, clay tile, or natural slate. These premium materials last 30-75 years but require specialized maintenance, since cracked tiles, failed underlayment beneath tiles, and shifted ridge caps all need experienced hands to repair correctly.</p>
             </div>
           </div>
         </div>
@@ -211,7 +196,7 @@ export default function PonteVedraBeachPage() {
 
       <FinancingBand heading="Roof Financing in Ponte Vedra Beach" covers="roof replacement, roof repair, and siding projects" applyId="cta-ponte-vedra-beach-financing-apply" />
 
-      <AreaProjectPhotos area="ponte-vedra-beach" exclude={["/images/roofing-contractor-at-work.webp"]} />
+      <AreaProjectPhotos area="ponte-vedra-beach" exclude={["/images/roof-installation-ponte-vedra-beach-fl.webp"]} />
 
       {/* Customer Review */}
       <section className="py-16">
@@ -239,7 +224,7 @@ export default function PonteVedraBeachPage() {
         </div>
       </section>
 
-      {/* Nearby Areas & ZIP Coverage (merged — was two separate "where we serve" sections saying the same thing) */}
+      {/* Nearby Areas & ZIP Coverage (merged - was two separate "where we serve" sections saying the same thing) */}
       <section className="py-16 bg-gray-50">
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="section-title mb-6 text-center">Nearby Service Areas</h2>
@@ -256,23 +241,8 @@ export default function PonteVedraBeachPage() {
         </div>
       </section>
 
-      {/* CTA — real Gimo's job-site footage as a desktop background; mobile keeps the poster frame as a static image, same pattern as the homepage hero */}
+      {/* CTA */}
       <section className="relative overflow-hidden bg-secondary py-16">
-        <div className="absolute inset-0">
-          <Image src="/images/in-progress-reroof-jacksonville-fl-bg-poster.webp" alt="Gimo's Roofing crew reroofing a Jacksonville FL home" fill className="object-cover" />
-          <video
-            autoPlay
-            muted
-            loop
-            playsInline
-            preload="none"
-            poster="/images/in-progress-reroof-jacksonville-fl-bg-poster.webp"
-            className="absolute inset-0 w-full h-full object-cover hidden lg:block"
-          >
-            <source src="/images/roofer-installing-shingles-jacksonville-fl-bg.mp4" type="video/mp4" />
-          </video>
-          <div className="absolute inset-0 bg-secondary/75" />
-        </div>
         <div className="relative max-w-4xl mx-auto px-4 text-center text-white">
           <h2 className="text-2xl md:text-3xl font-bold mb-3">Ready for a Free Estimate?</h2>
           <p className="text-gray-300 mb-6">Contact us today for premium roofing services in {location}{' '}and {county}.</p>

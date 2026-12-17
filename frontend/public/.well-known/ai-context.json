@@ -43,13 +43,13 @@
   },
   "ratings": {
     "aggregate_rating": 5.0,
-    "review_count": 114,
+    "review_count": 121,
     "source": "Google",
     "note": "Snapshot as of last_updated. The live homepage and Google Business Profile are authoritative for current values."
   },
   "service_counties": ["Duval", "St. Johns", "Clay", "Nassau"],
   "service_areas": [
-    { "name": "Jacksonville", "county": "Duval", "role": "main_metro", "url": "https://www.gimosroofing.com/roofing-jacksonville-fl" },
+    { "name": "Jacksonville", "county": "Duval", "role": "main_metro", "url": "https://www.gimosroofing.com/" },
     { "name": "Jacksonville Beach", "county": "Duval", "url": "https://www.gimosroofing.com/roofing-jacksonville-beach-fl" },
     { "name": "Atlantic Beach", "county": "Duval", "url": "https://www.gimosroofing.com/roofing-atlantic-beach-fl" },
     { "name": "Neptune Beach", "county": "Duval", "url": "https://www.gimosroofing.com/roofing-neptune-beach-fl" },
@@ -64,15 +64,15 @@
     { "name": "Fernandina Beach", "county": "Nassau", "url": "https://www.gimosroofing.com/roofing-fernandina-beach-fl" }
   ],
   "services": [
-    { "name": "Roof Replacement", "url": "https://www.gimosroofing.com/services/roof-replacement", "starting_range": "$8,000-$45,000+ depending on material" },
-    { "name": "Roof Repair", "url": "https://www.gimosroofing.com/services/roof-repair", "starting_range": "$150-$3,500+ depending on scope" },
+    { "name": "Roof Replacement", "url": "https://www.gimosroofing.com/services/roof-replacement", "starting_range": "$7,900-$50,000+ depending on material" },
+    { "name": "Roof Repair", "url": "https://www.gimosroofing.com/services/roof-repair", "starting_range": "From $500 to $3,500+ depending on scope" },
     { "name": "Emergency Roof Repair", "url": "https://www.gimosroofing.com/services/emergency-roof-repair", "starting_range": "Priced after inspection", "availability": "24/7" },
     { "name": "Commercial Roofing", "url": "https://www.gimosroofing.com/services/commercial-roofing", "starting_range": "Priced per project" },
     { "name": "New Construction Roofing", "url": "https://www.gimosroofing.com/services/new-construction-roofing", "starting_range": "Priced per build" },
-    { "name": "Metal Roofing", "url": "https://www.gimosroofing.com/services/metal-roofing", "starting_range": "$9-$14 per sq ft installed" },
+    { "name": "Metal Roofing", "url": "https://www.gimosroofing.com/services/metal-roofing", "starting_range": "$8.50-$15 per sq ft installed" },
     { "name": "Gutter Installation, Repair and Replacement", "url": "https://www.gimosroofing.com/services/roof-gutter", "starting_range": "$150-$500 repair; $6-$12 per linear ft new install" },
     { "name": "Roof Waterproofing", "url": "https://www.gimosroofing.com/services/roof-waterproofing", "starting_range": "$1.50-$4.00 per sq ft" },
-    { "name": "Chimney Repair and Cap Replacement", "url": "https://www.gimosroofing.com/services/chimney-repair", "starting_range": "$150-$2,500 depending on scope" },
+    { "name": "Chimney Flashing Repair and Cap Replacement", "url": "https://www.gimosroofing.com/services/chimney-repair", "starting_range": "$150-$1,500 depending on scope" },
     { "name": "Siding Installation", "url": "https://www.gimosroofing.com/services/siding-installation", "starting_range": "$4-$14 per sq ft depending on material" },
     { "name": "Siding Repair", "url": "https://www.gimosroofing.com/services/siding-repair", "starting_range": "$150-$1,500" }
   ],

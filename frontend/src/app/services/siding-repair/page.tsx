@@ -42,7 +42,7 @@ const signs = [
 ]
 
 const serviceAreas = [
-  { name: "Jacksonville", slug: "roofing-jacksonville-fl", county: "Duval" },
+  { name: "Jacksonville", slug: "", county: "Duval" },
   { name: "Jacksonville Beach", slug: "roofing-jacksonville-beach-fl", county: "Duval" },
   { name: "Atlantic Beach", slug: "roofing-atlantic-beach-fl", county: "Duval" },
   { name: "Neptune Beach", slug: "roofing-neptune-beach-fl", county: "Duval" },
@@ -81,7 +81,7 @@ const faqSchema = {
   "@id": "https://www.gimosroofing.com/services/siding-repair#faq",
   "@type": "FAQPage",
   "mainEntityOfPage": "https://www.gimosroofing.com/services/siding-repair",
-  "publisher": { "@id": "https://www.gimosroofing.com/#organization" },
+  "publisher": { "@id": "https://www.gimosroofing.com/#business" },
   "mainEntity": faqs.map(faq => ({ "@type": "Question", "name": faq.question, "acceptedAnswer": { "@type": "Answer", "text": faq.answer } }))
 }
 
@@ -335,7 +335,7 @@ export default function SidingRepairPage() {
 
           <div className="grid lg:grid-cols-2 gap-8">
             <div className="bg-white shadow-sm border-t-4 border-primary p-8">
-              <h3 className="text-xl font-bold text-green-600 mb-4">Repair Makes Sense When:</h3>
+              <h3 className="text-xl font-bold text-green-600 mb-4">When Repair Makes Sense</h3>
               <ul className="space-y-3 text-gray-600">
                 <li className="flex items-start gap-3">
                   <span className="text-green-600 mt-1">&#10003;</span>
@@ -361,7 +361,7 @@ export default function SidingRepairPage() {
             </div>
 
             <div className="bg-white shadow-sm border-t-4 border-primary p-8">
-              <h3 className="text-xl font-bold text-red-600 mb-4">Replace Is Better When:</h3>
+              <h3 className="text-xl font-bold text-red-600 mb-4">When Replacement Is Better</h3>
               <ul className="space-y-3 text-gray-600">
                 <li className="flex items-start gap-3">
                   <span className="text-red-600 mt-1">&#10007;</span>
@@ -456,7 +456,7 @@ export default function SidingRepairPage() {
           <div className="text-center mb-12">
             <h2 className="section-title mb-3">Siding Repair Service Areas in Northeast Florida</h2>
             <p className="text-gray-600 max-w-2xl mx-auto">
-              We provide siding repair across Duval, St. Johns, Clay, and Nassau counties, including <Link href="/roofing-jacksonville-fl" className="text-primary hover:underline">Jacksonville</Link>{' '}and the surrounding beaches.
+              We provide siding repair across Duval, St. Johns, Clay, and Nassau counties, including <Link href="/" className="text-primary hover:underline">Jacksonville</Link>{' '}and the surrounding beaches.
             </p>
           </div>
           <div className="space-y-8">

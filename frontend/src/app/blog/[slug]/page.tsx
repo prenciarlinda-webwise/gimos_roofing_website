@@ -4,6 +4,8 @@ import Image from 'next/image'
 import { notFound } from 'next/navigation'
 import { blogPosts, getBlogPost, getRelatedPosts, formatDate } from '@/lib/blogData'
 import FAQ from '@/components/FAQ'
+import RedirectNotice from '@/components/RedirectNotice'
+import { blogRedirects } from '@/lib/blogRedirects'
 
 const estimateUrl = 'https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing'
 const phone = "(904) 606-5313"
@@ -11,9 +13,7 @@ const phone = "(904) 606-5313"
 const emergencyCategories = ['Emergency', 'Storm Damage', 'Storm & Insurance', 'Roof Repair']
 
 export async function generateStaticParams() {
-  return blogPosts.map((post) => ({
-    slug: post.slug,
-  }))
+  return [...blogPosts.map((post) => post.slug), ...Object.keys(blogRedirects)].map((slug) => ({ slug }))
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
@@ -21,6 +21,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const post = getBlogPost(slug)
 
   if (!post) {
+    const moved = blogRedirects[slug]
+    if (moved) return { title: { absolute: "Page Moved - Gimo's Roofing" }, alternates: { canonical: `https://www.gimosroofing.com${moved.to}` } }
     return { title: 'Post Not Found' }
   }
 
@@ -75,6 +77,8 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
   const post = getBlogPost(slug)
 
   if (!post) {
+    const moved = blogRedirects[slug]
+    if (moved) return <RedirectNotice to={moved.to} label={moved.label} />
     notFound()
   }
 
@@ -83,14 +87,14 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
   // future-dated post would be frozen as a permanent soft-404 and would never
   // recover once its date passed (only a rebuild would fix it). Instead, the
   // publish "drip" is handled by withholding the post from the index
-  // (BlogClient, client-side date) and the sitemap (sitemap.ts, build-time
+  // (BlogClient, client-side date) and the sitemap (lib/sitemaps.ts, build-time
   // date). The page itself always renders for any post present in the data,
   // so it can never 404 after its date passes.
 
   const relatedPosts = getRelatedPosts(slug, 3)
   const isEmergencyTopic = emergencyCategories.includes(post.category) || /leak|emergency|storm|hurricane/.test(post.slug)
 
-  // Organization is defined canonically in root layout.tsx via @id: https://www.gimosroofing.com/#organization.
+  // Organization is defined canonically in root layout.tsx via @id: https://www.gimosroofing.com/#business.
   // Publisher references it by @id to avoid duplication. Article author is an embedded Person
   // block for Ivan (E-E-A-T authorship signal) per the CLAUDE.md schema strategy; full surname
   // is schema-only, the visible byline below uses first name only.
@@ -109,7 +113,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
     "height": 630,
     ...(partnerOrganizations.length > 0 ? {
       "creditText": `Photography includes equipment from ${partnerOrganizations.map(p => p.name).join(", ")}`,
-      "copyrightHolder": { "@id": "https://www.gimosroofing.com/#organization" },
+      "copyrightHolder": { "@id": "https://www.gimosroofing.com/#business" },
       "contributor": partnerOrganizations
     } : {})
   } : null
@@ -130,7 +134,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
     "uploadDate": `${post.date}T08:00:00.000Z`,
     "contentUrl": `https://www.youtube.com/watch?v=${videoId}`,
     "embedUrl": `https://www.youtube.com/embed/${videoId}`,
-    "publisher": { "@id": "https://www.gimosroofing.com/#organization" }
+    "publisher": { "@id": "https://www.gimosroofing.com/#business" }
   } : null
 
   const articleSchema: Record<string, unknown> = {
@@ -149,9 +153,9 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
       "@type": "Person",
       "name": "Ivan Hysaj",
       "jobTitle": "Owner",
-      "worksFor": { "@id": "https://www.gimosroofing.com/#organization" }
+      "worksFor": { "@id": "https://www.gimosroofing.com/#business" }
     },
-    "publisher": { "@id": "https://www.gimosroofing.com/#organization" },
+    "publisher": { "@id": "https://www.gimosroofing.com/#business" },
     "articleSection": post.category,
     // Speakable signals to Google AI Overview / voice assistants which sections are most "quotable"
     "speakable": {
@@ -173,7 +177,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
     "@context": "https://schema.org",
     "@type": "FAQPage",
     "mainEntityOfPage": `https://www.gimosroofing.com/blog/${post.slug}`,
-    "publisher": { "@id": "https://www.gimosroofing.com/#organization" },
+    "publisher": { "@id": "https://www.gimosroofing.com/#business" },
     "mainEntity": post.faqs.map(faq => ({
       "@type": "Question",
       "name": faq.question,
@@ -290,7 +294,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
             </div>
             <div>
               <p className="font-semibold text-secondary">Written by Ivan, Owner - Gimo&apos;s Roofing</p>
-              <p className="text-sm text-gray-600">FL License #CCC1332453 &middot; CertainTeed Certified &middot; 25 years of Jacksonville roofing experience.</p>
+              <p className="text-sm text-gray-600">FL License CCC1332453 &middot; CertainTeed Certified &middot; 25 years of Jacksonville roofing experience.</p>
             </div>
           </div>
         </div>
@@ -338,7 +342,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
               <p className="text-gray-300 mb-5">
                 {isEmergencyTopic
                   ? 'Call us to stop the leak first. Financing for the repair or replacement is available on approved credit.'
-                  : 'Financing for roof replacement, roof repair, and siding is available on approved credit.'}
+                  : 'Financing for roof replacement and roof repair is available on approved credit.'}
               </p>
               <div className="flex flex-wrap gap-3">
                 <Link id="cta-blog-financing-apply" href="/roof-financing-florida" className="cta-pulse-gold inline-flex items-center gap-2 bg-primary text-white font-bold px-6 py-3 rounded-lg hover:bg-primary/90 transition">
@@ -509,7 +513,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                 <h3 className="text-secondary font-bold mb-4">Service Areas</h3>
                 <p className="text-xs text-gray-500 mb-3">Roofing throughout Northeast Florida</p>
                 <div className="flex flex-wrap gap-2">
-                  <Link href="/roofing-jacksonville-fl" className="px-2.5 py-1 bg-gray-50 rounded-full text-xs text-gray-600 hover:bg-primary hover:text-white transition">Jacksonville</Link>
+                  <Link href="/" className="px-2.5 py-1 bg-gray-50 rounded-full text-xs text-gray-600 hover:bg-primary hover:text-white transition">Jacksonville</Link>
                   <Link href="/roofing-jacksonville-beach-fl" className="px-2.5 py-1 bg-gray-50 rounded-full text-xs text-gray-600 hover:bg-primary hover:text-white transition">Jax Beach</Link>
                   <Link href="/roofing-atlantic-beach-fl" className="px-2.5 py-1 bg-gray-50 rounded-full text-xs text-gray-600 hover:bg-primary hover:text-white transition">Atlantic Beach</Link>
                   <Link href="/roofing-neptune-beach-fl" className="px-2.5 py-1 bg-gray-50 rounded-full text-xs text-gray-600 hover:bg-primary hover:text-white transition">Neptune Beach</Link>

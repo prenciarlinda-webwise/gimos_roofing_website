@@ -2,17 +2,20 @@ import { Metadata } from 'next'
 import Link from 'next/link'
 import Image from 'next/image'
 import FAQ from '@/components/FAQ'
+import AnswerTable from '@/components/AnswerTable'
+import ServiceAreaLinks from '@/components/ServiceAreaLinks'
+import { serviceGraph } from '@/lib/serviceSchema'
 import PageHero from '@/components/PageHero'
 import ReviewRibbon from '@/components/ReviewRibbon'
 import FinancingBand from '@/components/FinancingBand'
 import ProcessSteps from '@/components/ProcessSteps'
 
 export const metadata: Metadata = {
-  title: { absolute: "Chimney Repair & Cap Replacement Jacksonville FL - Gimo's Roofing" },
-  description: "Chimney repair, cap replacement, and chimney flashing service in Jacksonville FL. Repointing, crown repair, leak fixes, free estimates, and financing. Call (904) 606-5313.",
+  title: { absolute: "Chimney Flashing Repair Jacksonville FL - Gimo's Roofing" },
+  description: "Chimney flashing repair in Jacksonville FL. We stop leaks where the chimney meets the roof and replace rusted caps. Free estimates. Call (904) 606-5313.",
   openGraph: {
-    title: "Chimney Repair & Cap Replacement in Jacksonville FL - Gimo's Roofing",
-    description: "Chimney repair, cap replacement, and flashing service in Jacksonville FL. Repointing, crown repair, and leak fixes. Free estimates. Call (904) 606-5313.",
+    title: "Chimney Flashing Repair Jacksonville FL - Gimo's Roofing",
+    description: "Chimney flashing repair in Jacksonville FL. We stop leaks where the chimney meets the roof and replace rusted caps. Free estimates. Call (904) 606-5313.",
     url: "https://www.gimosroofing.com/services/chimney-repair",
     images: ["https://www.gimosroofing.com/images/chimney-cap-flashing-jacksonville-fl-2.webp"],
   },
@@ -23,65 +26,25 @@ const estimateUrl = 'https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-
 const financingUrl = 'https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt='
 const phone = "(904) 606-5313"
 
-const serviceAreas = [
-  { name: "Jacksonville", slug: "roofing-jacksonville-fl", county: "Duval" },
-  { name: "Jacksonville Beach", slug: "roofing-jacksonville-beach-fl", county: "Duval" },
-  { name: "Atlantic Beach", slug: "roofing-atlantic-beach-fl", county: "Duval" },
-  { name: "Neptune Beach", slug: "roofing-neptune-beach-fl", county: "Duval" },
-  { name: "Riverside", slug: "roofing-riverside-fl", county: "Duval" },
-  { name: "San Marco", slug: "roofing-san-marco-fl", county: "Duval" },
-  { name: "Mandarin", slug: "roofing-mandarin-fl", county: "Duval" },
-  { name: "Southside", slug: "roofing-southside-jax-fl", county: "Duval" },
-  { name: "St. Augustine", slug: "roofing-st-augustine-fl", county: "St. Johns" },
-  { name: "Ponte Vedra Beach", slug: "roofing-ponte-vedra-beach-fl", county: "St. Johns" },
-  { name: "Nocatee", slug: "roofing-nocatee-fl", county: "St. Johns" },
-  { name: "Orange Park", slug: "roofing-orange-park-fl", county: "Clay" },
-  { name: "Fernandina Beach", slug: "roofing-fernandina-beach-fl", county: "Nassau" }
-]
-
-const serviceAreasByCounty = serviceAreas.reduce<Record<string, typeof serviceAreas>>((acc, area) => {
-  (acc[area.county] = acc[area.county] || []).push(area)
-  return acc
-}, {})
-
 const faqs = [
-  { question: "How do I find a reliable chimney repair contractor in Jacksonville?", answer: "Chimney work often gets handled by whoever's cheapest after a storm, but flashing and cap work done wrong just creates a new leak. Gimo's Roofing is FL licensed (CCC1332453) and CertainTeed Certified, with the same roofing crew handling the chimney-to-roof tie-in rather than a separate masonry sub who's never seen your roof deck. Call (904) 606-5313 for a free inspection." },
-  { question: "How much does chimney repair cost in Jacksonville?", answer: "Most chimney repairs in Jacksonville run $300 to $2,500 depending on the problem. Chimney cap replacement is usually $150 to $500, flashing repair runs $200 to $600, crown repair or recoating is $300 to $900, and full repointing (repairing the mortar joints) on a typical brick chimney runs $1,000 to $2,500 depending on height and how much mortar has failed. We inspect first and give a firm written estimate." },
+  { question: "Who repairs chimney flashing in Jacksonville?", answer: "A roofer does, because flashing is part of the roof. Gimo's Roofing is FL licensed (CCC1332453) and CertainTeed Certified, and our own crew does the work. Call (904) 606-5313 for a free inspection." },
+  { question: "How much does chimney flashing repair cost in Jacksonville?", answer: "Chimney flashing repair usually runs $500 to $1,500, depending on chimney size and whether the decking underneath is damaged. A new chimney cap runs $150 to $500. We inspect first and give you a written price." },
   { question: "How much does a chimney cap replacement cost?", answer: "A new chimney cap typically costs $150 to $500 installed, depending on chimney size, material, and whether it is a single-flue or multi-flue cap. Stainless steel caps cost more upfront but resist Jacksonville's humidity and salt air better than galvanized steel, which is why we recommend stainless or copper for most coastal and near-coastal homes." },
   { question: "Why do I need a chimney cap?", answer: "A chimney cap keeps rain, wind-driven debris, birds, squirrels, and other animals out of the flue. Without one, water runs straight down the chimney interior, saturates the masonry from the inside, and accelerates spalling and mortar failure. On a wood-burning chimney, the cap's mesh sides also act as a spark arrestor. A missing or damaged cap is one of the most common causes of chimney leaks we find in Jacksonville." },
-  { question: "What causes a chimney to leak?", answer: "Most chimney leaks trace back to one of four things: failed flashing where the chimney meets the roof, a cracked or missing chimney crown (the concrete cap on top of the masonry), a missing or damaged rain cap, or deteriorated mortar joints that let water soak into the brick. Jacksonville's heavy rain and humidity accelerate all four, which is why chimney leaks often show up as ceiling stains near the fireplace wall rather than at the chimney itself." },
+  { question: "What causes a chimney to leak?", answer: "Most chimney leaks come from failed flashing, a missing or rusted cap, or cracks in the crown and mortar. We fix the flashing, cap, and roof around the chimney. If the crown or mortar is the source, we show you photos so you can hire a mason." },
   { question: "What is chimney flashing and why does it fail?", answer: "Chimney flashing is the metal barrier where the chimney meets the roof deck, typically a combination of step flashing along the sides and counter-flashing embedded in the mortar joint. It fails when the metal corrodes, the sealant dries out and cracks, or the flashing was never properly stepped and sealed during the original install. Because it sits at a penetration point, failed chimney flashing is one of the most common sources of roof leaks we repair in Jacksonville." },
-  { question: "What is chimney repointing and when do I need it?", answer: "Repointing (also called tuckpointing) is removing deteriorated mortar from between the bricks and replacing it with fresh mortar. You need it when you see crumbling or missing mortar joints, mortar that has washed out to more than about a half inch deep, or visible gaps between bricks. Left alone, failed mortar lets water into the chimney structure and accelerates brick spalling and structural movement. Most Jacksonville chimneys need some repointing every 20 to 25 years." },
-  { question: "What is a chimney crown and how do you repair it?", answer: "The chimney crown is the concrete or mortar cap on top of the masonry stack that sheds water away from the flue and the top course of brick. Cracks in the crown let water directly into the chimney structure. Minor cracking is repaired with a flexible crown coating or sealant; a crown that is significantly cracked or spalling needs to be rebuilt in concrete with a proper wash (slope) and drip edge so water sheds clear of the brick." },
-  { question: "Can you repair a leaning or cracked chimney?", answer: "It depends on the cause and extent. Minor cracking and settling in the mortar joints can often be repaired through repointing and crown repair. A chimney that is visibly leaning, separating from the house, or has structural cracks running through the brick itself needs a structural evaluation, and in some cases a licensed contractor recommends partial rebuild or removal rather than repair. We inspect and give you an honest assessment rather than patching a structural problem." },
-  { question: "Do you repair chimneys on homes you didn't build the roof for?", answer: "Yes. Chimney flashing, cap, crown, and mortar repair are roof-adjacent work we handle on any Jacksonville home, regardless of who installed the original roof or chimney. If the chimney leak is actually a roof flashing or shingle problem near the chimney, we diagnose that as part of the same visit so you are not paying two contractors to find one leak." }
+  { question: "Do you repair chimney brick, mortar, or crowns?", answer: "No. Brick, mortar, and crown repairs need a mason. We handle the roof side, which means the flashing, the cap, and the shingles and decking around the chimney. Many leaks blamed on brick turn out to be flashing, so it helps to have the roof checked first." },
+  { question: "Can you remove a chimney when you replace the roof?", answer: "Often, yes. If you no longer use the chimney, ask about removing it above the roofline and closing the opening while the roof is off. We check how it was built before we price the work." },
+  { question: "Do you repair chimney flashing on roofs you didn't install?", answer: "Yes. We repair flashing and caps on any Jacksonville home, no matter who installed the roof." }
 ]
 
-const breadcrumbSchema = {
-  "@context": "https://schema.org",
-  "@id": "https://www.gimosroofing.com/services/chimney-repair#breadcrumb",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.gimosroofing.com" },
-    { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://www.gimosroofing.com/services" },
-    { "@type": "ListItem", "position": 3, "name": "Chimney Repair and Cap Replacement", "item": "https://www.gimosroofing.com/services/chimney-repair" }
-  ]
-}
+const pageSchema = serviceGraph({ path: '/services/chimney-repair', name: "Chimney Flashing Repair", title: "Chimney Flashing Repair Jacksonville FL - Gimo's Roofing", description: metadata.description as string, faqs })
 
-const faqSchema = {
-  "@context": "https://schema.org",
-  "@id": "https://www.gimosroofing.com/services/chimney-repair#faq",
-  "@type": "FAQPage",
-  "mainEntityOfPage": "https://www.gimosroofing.com/services/chimney-repair",
-  "publisher": { "@id": "https://www.gimosroofing.com/#organization" },
-  "mainEntity": faqs.map(faq => ({ "@type": "Question", "name": faq.question, "acceptedAnswer": { "@type": "Answer", "text": faq.answer } }))
-}
 
 export default function ChimneyRepairPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(pageSchema) }} />
 
       <PageHero
         image="/images/chimney-flashing-worker-commercial-roof-florida.webp"
@@ -97,25 +60,37 @@ export default function ChimneyRepairPage() {
             <span className="text-secondary">Chimney Repair</span>
           </nav>
         }
-        title="Chimney Repair & Cap Replacement - Jacksonville, FL"
+        title="Chimney Flashing Repair in Jacksonville FL"
         formLocation="Jacksonville"
         formHeading="Get a Free Chimney Quote"
         formService="Chimney"
       >
-        <p className="text-lg md:text-xl text-gray-600">Caps, flashing, crowns and mortar</p>
+        <p className="text-lg text-gray-600">Gimo&apos;s Roofing fixes leaks where chimneys meet the roof in Jacksonville. We replace failed flashing, rusted caps, and the shingles around them. Flashing repairs usually cost $500 to $1,500, and a new cap runs $150 to $500. We&apos;re roofers, so brick and mortar work goes to a mason. Florida license CCC1332453.</p>
       </PageHero>
 
       <ReviewRibbon />
+
+      <AnswerTable
+        id="costs"
+        heading="Chimney Flashing and Cap Costs"
+        columns={["Work", "Typical price", "Signs you need it", "What we do"]}
+        rows={[
+          ["Chimney flashing repair", "$500 to $1,500", "Ceiling stains near the chimney", "Replace step and counter flashing and seal it"],
+          ["Chimney cap replacement", "$150 to $500", "Rust, missing cap, or rain in the flue", "Fit a stainless steel or copper cap"],
+          ["Shingles and decking around the chimney", "Quoted after inspection", "Soft or lifted roof at the base", "Replace damaged decking, underlayment, and shingles"],
+        ]}
+        note={<>Cracked crowns, loose mortar, and damaged brick need a mason. We tell you if that is the source. <a href={estimateUrl} id="cta-snippet-chimney-estimate" target="_blank" rel="noopener" className="text-secondary underline decoration-primary decoration-2 underline-offset-2">Get a free estimate</a> or call <a href="tel:+19046065313" id="cta-snippet-chimney-call" className="text-secondary underline decoration-primary decoration-2 underline-offset-2">(904) 606-5313</a>.</>}
+      />
 
       {/* Intro */}
       <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4">
             <div className="grid lg:grid-cols-3 gap-10">
-              <p className="lg:col-span-2 text-lg text-gray-700">Gimo&apos;s Roofing repairs and replaces chimney caps, flashing, crowns, and mortar joints across Jacksonville and Northeast Florida. Chimneys take the worst of Jacksonville&apos;s humidity, salt air, and summer storms, and a failed cap or flashing detail is one of the most common sources of a roof leak that shows up nowhere near the actual chimney. We diagnose the real cause first, then fix it.</p>
+              <p className="lg:col-span-2 text-lg text-gray-700">Gimo&apos;s Roofing repairs chimney flashing and replaces chimney caps across Jacksonville and Northeast Florida. Chimneys take the worst of Jacksonville&apos;s humidity, salt air, and summer storms, and a failed cap or flashing detail is one of the most common sources of a roof leak that shows up nowhere near the actual chimney. We diagnose the real cause first, then fix it.</p>
               <div className="self-start bg-gray-50 border-l-4 border-primary p-6 text-secondary">
                 <ul className="space-y-3 font-medium">
                   <li className="flex items-start gap-3"><span className="text-primary font-bold" aria-hidden="true">&#10003;</span> Licensed FL CCC1332453 and insured</li>
-                  <li className="flex items-start gap-3"><span className="text-primary font-bold" aria-hidden="true">&#10003;</span> Cap, flashing, crown, and repointing work</li>
+                  <li className="flex items-start gap-3"><span className="text-primary font-bold" aria-hidden="true">&#10003;</span> Flashing, caps, and the roof around the chimney</li>
                   <li className="flex items-start gap-3"><span className="text-primary font-bold" aria-hidden="true">&#10003;</span> Free estimates and honest assessments</li>
                   <li className="flex items-start gap-3"><span className="text-primary font-bold" aria-hidden="true">&#10003;</span> CertainTeed Certified roofing contractor</li>
                 </ul>
@@ -132,17 +107,17 @@ export default function ChimneyRepairPage() {
             <div>
               <h2 className="section-title mb-4">Why Chimneys Fail Faster in Jacksonville</h2>
               <p className="text-gray-600 mb-4">A chimney is a masonry or metal structure sitting exposed on top of your roof, taking direct sun, driving rain, and salt air with no shingle or membrane protecting it the way the rest of the roof is protected. Jacksonville&apos;s combination of high humidity, more than 50 inches of annual rain, and a coastal air corridor that reaches well inland accelerates mortar breakdown, brick spalling, and corrosion on caps and flashing far faster than in drier climates. Chimney work is handled by the same crew behind our full range of <Link href="/" className="text-primary hover:underline">roofing in Jacksonville FL</Link>.</p>
-              <p className="text-gray-600 mb-4">Most of the chimney leaks we diagnose are not coming from the flue itself. They come from a missing or rusted-through cap, a cracked crown, or flashing that has pulled away from the masonry at the roofline. Those leaks often show up as a stain on the ceiling or wall several feet from the actual chimney, which is why chimney problems get misdiagnosed as roof leaks, and roof leaks near the chimney get misdiagnosed as chimney problems, until someone traces the water to its actual source.</p>
-              <p className="text-gray-600">We treat chimney and roof flashing as one system. If your leak is at the chimney, we check the cap, crown, mortar, and flashing together rather than guessing at one component, the same way we trace hidden leak sources during <Link href="/services/roof-repair" className="text-primary hover:underline">roof repair in Jacksonville, FL</Link>.</p>
+              <p className="text-gray-600 mb-4">Most of the chimney leaks we diagnose are not coming from the flue itself. They come from a missing or rusted-through cap or flashing that has pulled away from the masonry at the roofline. Those leaks often show up as a stain on the ceiling or wall several feet from the actual chimney, which is why chimney problems get misdiagnosed as roof leaks, and roof leaks near the chimney get misdiagnosed as chimney problems, until someone traces the water to its actual source.</p>
+              <p className="text-gray-600">We treat chimney and roof flashing as one system. If your leak is at the chimney, we check the cap, the flashing, and the shingles together, the same way we trace hidden leak sources during <Link href="/services/roof-repair" className="text-primary hover:underline">roof repair in Jacksonville, FL</Link>.</p>
             </div>
             <div className="bg-gray-50 rounded-xl p-8">
               <h3 className="text-xl font-bold text-secondary mb-4">Where Chimney Leaks Start</h3>
               <ul className="space-y-3 text-gray-600">
                 <li className="flex items-start gap-3"><span className="text-primary mt-1">&#8226;</span><span><strong>Missing or damaged cap:</strong>{' '}Rain runs straight down the flue and soaks the interior.</span></li>
-                <li className="flex items-start gap-3"><span className="text-primary mt-1">&#8226;</span><span><strong>Cracked crown:</strong>{' '}Water enters the top of the masonry stack directly.</span></li>
+                <li className="flex items-start gap-3"><span className="text-primary mt-1">&#8226;</span><span><strong>Cracked crown:</strong>{' '}Water enters at the top of the chimney. A mason repairs this.</span></li>
                 <li className="flex items-start gap-3"><span className="text-primary mt-1">&#8226;</span><span><strong>Failed flashing:</strong>{' '}The chimney-to-roof seam opens where metal meets shingle.</span></li>
-                <li className="flex items-start gap-3"><span className="text-primary mt-1">&#8226;</span><span><strong>Deteriorated mortar:</strong>{' '}Water wicks into the brick through open joints.</span></li>
-                <li className="flex items-start gap-3"><span className="text-primary mt-1">&#8226;</span><span><strong>Spalling brick:</strong>{' '}Trapped moisture freezes and thaws or expands, popping the brick face off.</span></li>
+                <li className="flex items-start gap-3"><span className="text-primary mt-1">&#8226;</span><span><strong>Deteriorated mortar:</strong>{' '}Water soaks into open joints. A mason repairs this.</span></li>
+                <li className="flex items-start gap-3"><span className="text-primary mt-1">&#8226;</span><span><strong>Spalling brick:</strong>{' '}A sign that water is already in the masonry. This one needs a mason.</span></li>
               </ul>
             </div>
           </div>
@@ -185,7 +160,7 @@ export default function ChimneyRepairPage() {
                 <h3 className="text-2xl md:text-3xl font-bold text-secondary mb-4">Chimney Flashing Repair</h3>
                   <p className="text-gray-600 mb-4">Chimney flashing is the metal barrier at the seam where the chimney meets the roof deck, usually step flashing along the sides and counter-flashing set into a mortar joint above it. It is one of the most failure-prone details on any roof because it combines a roof penetration, a material transition, and constant thermal movement in one spot.</p>
                   <p className="text-gray-600 mb-4">We reflash chimneys with corrosion-resistant metal, properly step and lace it into the shingle courses, and set counter-flashing into a fresh mortar reglet so it sheds water instead of relying on sealant alone. Sealant-only repairs are a short-term patch; a correctly stepped and counter-flashed chimney is the actual fix.</p>
-                  <p className="text-gray-600"><strong>Typical cost:</strong> $200 to $600, depending on chimney size and whether the surrounding shingles or mortar need to be opened up to do it correctly.</p>
+                  <p className="text-gray-600"><strong>Typical cost:</strong> $500 to $1,500, depending on chimney size and the condition of the decking and shingles around it.</p>
                 <h4 className="font-bold text-secondary mt-6 mb-2">Flashing at a Glance</h4>
                   <ul className="grid sm:grid-cols-2 gap-x-6 gap-y-1 text-sm text-gray-600">
                     <li>&#8226; Step flashing along the sides</li>
@@ -195,43 +170,6 @@ export default function ChimneyRepairPage() {
                   </ul>
               </div>
             </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Masonry Repair */}
-      <section className="py-16 bg-gray-50">
-        <div className="max-w-7xl mx-auto px-4">
-          <div className="text-center mb-12">
-            <h2 className="section-title mb-3">Masonry Repair - Crown, Repointing, and Spalling Brick</h2>
-            <p className="text-gray-600 max-w-3xl mx-auto">The masonry itself takes years of Jacksonville rain, humidity, and UV before it starts showing damage. Here is how we fix it once it does.</p>
-          </div>
-
-          <div className="grid md:grid-cols-2 gap-8">
-            <div className="bg-white shadow-sm border-t-4 border-primary p-8">
-              <h3 className="text-xl font-bold text-secondary mb-3">Chimney Crown Repair</h3>
-              <p className="text-gray-600 mb-3">The crown is the concrete or mortar cap on top of the masonry stack that sheds water away from the flue and the top course of brick. Once it cracks, water gets directly into the chimney structure, often before you notice a cap or flashing problem.</p>
-              <p className="text-gray-600">Minor cracking gets a flexible crown coating or sealant. A crown that is badly cracked or spalling gets rebuilt in concrete with a proper slope and drip edge so water actually sheds clear of the brick instead of running down the face.</p>
-            </div>
-            <div className="bg-white shadow-sm border-t-4 border-primary p-8">
-              <h3 className="text-xl font-bold text-secondary mb-3">Repointing and Tuckpointing</h3>
-              <p className="text-gray-600 mb-3">Mortar joints are the weakest link in any masonry chimney. Once they crumble or wash out, water wicks straight into the brick and the joint behind it, which is how a small mortar problem becomes a structural one.</p>
-              <p className="text-gray-600">We grind out failed mortar to the correct depth and repoint with a mortar mix matched to the original, so the repair holds and does not trap moisture behind a mismatched, harder patch. Most Jacksonville chimneys need some repointing every 20 to 25 years.</p>
-            </div>
-            <div className="bg-white shadow-sm border-t-4 border-primary p-8">
-              <h3 className="text-xl font-bold text-secondary mb-3">Spalling Brick Repair</h3>
-              <p className="text-gray-600 mb-3">Spalling is when the face of a brick pops off or flakes away, usually because water got into the brick through failed mortar or a missing cap and then pushed the surface off as it moved. It is a visible sign that water has already been getting in for a while.</p>
-              <p className="text-gray-600">We replace the damaged brick, correct the moisture source that caused the spalling in the first place, such as a missing cap or open mortar joint, and reseal the masonry so the repair does not just repeat itself in a few years.</p>
-            </div>
-            <div className="bg-white shadow-sm border-t-4 border-primary p-8">
-              <h3 className="text-xl font-bold text-secondary mb-3">Leaning or Structurally Damaged Chimneys</h3>
-              <p className="text-gray-600 mb-3">Minor settling and cracked mortar joints are repairable. A chimney that is visibly leaning, separating from the exterior wall, or has cracks running through the brick itself, not just the joints, is a structural issue rather than a maintenance one.</p>
-              <p className="text-gray-600">We inspect and give you a straight answer. Some structural chimney problems are repairable; others need partial rebuild. We will not sell you a cosmetic patch on a structural problem.</p>
-            </div>
-          </div>
-
-          <div className="mt-8 card p-6 bg-gray-50 text-center">
-            <p className="text-gray-600"><strong>Typical masonry repair cost:</strong>{' '}Crown repair or recoating runs $300 to $900. Full repointing on a typical residential chimney runs $1,000 to $2,500 depending on height and how much mortar has failed. We give a firm price after inspecting the chimney in person.</p>
           </div>
         </div>
       </section>
@@ -254,97 +192,31 @@ export default function ChimneyRepairPage() {
         </div>
       </section>
 
-      {/* Pricing + CTA */}
-      <section className="py-16 bg-gray-50">
-        <div className="max-w-7xl mx-auto px-4">
-          <div className="text-center mb-12">
-            <p className="text-gray-600 max-w-3xl mx-auto mb-4"><strong>Gimo&apos;s Roofing diagnoses chimney leaks by checking the cap, crown, flashing, and mortar together, then fixes the actual source instead of patching the symptom.</strong>{' '}A free inspection tells you exactly what your chimney needs before any work starts. <a href={estimateUrl} id="cta-snippet-chimney-estimate" target="_blank" rel="noopener" className="text-primary font-semibold hover:underline">Get a free estimate</a>{' '}or call <a href="tel:+19046065313" id="cta-snippet-chimney-call" className="text-primary font-semibold hover:underline">(904) 606-5313</a>.</p>
-          </div>
-
-          <div className="grid md:grid-cols-3 gap-6 mb-8">
-            <div className="card p-6 text-center">
-              <h3 className="font-bold text-secondary mb-2">Cap Replacement</h3>
-              <p className="text-3xl font-bold text-primary mb-2">$150 - $500</p>
-              <ul className="text-gray-600 text-sm text-left space-y-1">
-                <li>&#8226; Stainless, copper, or galvanized</li>
-                <li>&#8226; Single or multi-flue caps</li>
-                <li>&#8226; Keeps out rain, debris, animals</li>
-              </ul>
-            </div>
-            <div className="card p-6 text-center border-2 border-primary">
-              <h3 className="font-bold text-secondary mb-2">Flashing &amp; Crown Repair</h3>
-              <p className="text-3xl font-bold text-primary mb-2">$200 - $900</p>
-              <ul className="text-gray-600 text-sm text-left space-y-1">
-                <li>&#8226; Step and counter-flashing</li>
-                <li>&#8226; Crown crack repair or recoat</li>
-                <li>&#8226; Fixes the most common leak source</li>
-              </ul>
-            </div>
-            <div className="card p-6 text-center">
-              <h3 className="font-bold text-secondary mb-2">Repointing</h3>
-              <p className="text-3xl font-bold text-primary mb-2">$1,000 - $2,500</p>
-              <ul className="text-gray-600 text-sm text-left space-y-1">
-                <li>&#8226; Mortar joint restoration</li>
-                <li>&#8226; Matched mortar mix</li>
-                <li>&#8226; Stops water intrusion into brick</li>
-              </ul>
-            </div>
-          </div>
-
-          <p className="text-gray-600 text-center text-sm">Ranges are estimates for typical Jacksonville chimneys. Actual cost depends on chimney height, material, extent of damage, and access. We provide free estimates and detailed written quotes.</p>
-
-          <div className="mt-8 text-center">
-            <p className="text-gray-600 mb-4">Chimney work can be financed alongside a larger roofing project.</p>
-            <Link href="/roof-financing-florida" className="text-primary font-semibold hover:underline">See roofing and chimney financing options &rarr;</Link>
-          </div>
-        </div>
-      </section>
-
       <FinancingBand heading="Chimney Repair Financing" covers="chimney and roof repairs" applyId="cta-chimney-repair-financing-apply" />
 
       {/* Process */}
       <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4">
           <div className="text-center">
-            <h2 className="section-title mb-3">Our Chimney Repair Process</h2>
+            <h2 className="section-title mb-3">How We Repair Chimney Flashing</h2>
             <p className="text-gray-600 max-w-3xl mx-auto">From first call to finished repair, here is what to expect when Gimo&apos;s Roofing handles your chimney.</p>
           </div>
           <ProcessSteps
             steps={[
               { title: "Contact us", text: <>Call (904) 606-5313 or request an estimate online. Tell us what you are seeing, a leak, visible damage, or a missing cap.</> },
-              { title: "Inspect and diagnose", text: <>We check the cap, crown, flashing, and mortar together to find the actual source, not just the visible symptom.</> },
-              { title: "Repair or replace", text: <>We fix the cap, flashing, crown, or mortar with materials matched to your chimney and Jacksonville's climate.</> },
+              { title: "Inspect and diagnose", text: <>We check the cap, flashing, and roof together to find the actual source, not just the visible symptom.</> },
+              { title: "Repair or replace", text: <>We replace the failed flashing or cap and any damaged shingles or decking around it. If the brick is the problem, we tell you.</> },
               { title: "Test and clean up", text: <>We confirm the repair sheds water correctly, clean up all debris, and explain any warranty and maintenance recommendations.</> },
             ]}
           />
         </div>
       </section>
 
-      {/* Service Areas */}
-      <section className="py-16 bg-gray-50">
-        <div className="max-w-7xl mx-auto px-4">
-          <div className="text-center mb-12">
-            <h2 className="section-title mb-3">Chimney Repair Service Areas in Northeast Florida</h2>
-            <p className="text-gray-600 max-w-2xl mx-auto">
-              We repair and replace chimney caps, flashing, crowns, and mortar across Duval, St. Johns, Clay, and Nassau counties. Explore our roofing pages in <Link href="/roofing-jacksonville-fl" className="text-primary hover:underline">Jacksonville</Link>, <Link href="/roofing-riverside-fl" className="text-primary hover:underline">Riverside</Link>, <Link href="/roofing-san-marco-fl" className="text-primary hover:underline">San Marco</Link>, <Link href="/roofing-st-augustine-fl" className="text-primary hover:underline">St. Augustine</Link>, and <Link href="/roofing-orange-park-fl" className="text-primary hover:underline">Orange Park</Link>.
-            </p>
-          </div>
-          <div className="space-y-8">
-            {Object.entries(serviceAreasByCounty).map(([county, areas]) => (
-              <div key={county}>
-                <h3 className="text-lg md:text-xl font-bold text-primary mb-4 text-center md:text-left">{county} County</h3>
-                <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3">
-                  {areas.map((area) => (
-                    <Link key={area.slug} href={`/${area.slug}`} title={`Chimney Repair Services in ${area.name}, FL`} className="group card hover:bg-primary p-4 text-center">
-                      <span className="block text-sm font-semibold text-secondary group-hover:text-secondary">{area.name}</span>
-                    </Link>
-                  ))}
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      <ServiceAreaLinks
+        heading="Where We Repair Chimney Flashing"
+        intro="Older homes with brick chimneys need this most."
+        cities={[{"href": "/roofing-riverside-fl", "label": "Chimney flashing in Riverside", "text": "Steep historic roofs and brick chimneys."}, {"href": "/roofing-san-marco-fl", "label": "Chimney flashing in San Marco", "text": "Tile roofs and flat sections behind parapets."}, {"href": "/roofing-st-augustine-fl", "label": "Chimney flashing in St. Augustine", "text": "Historic homes and St. Johns County suburbs."}]}
+      />
 
       {/* FAQ Section */}
       <section className="py-16 bg-white">
@@ -408,7 +280,7 @@ export default function ChimneyRepairPage() {
       {/* CTA Section */}
       <section className="py-16 bg-primary">
         <div className="max-w-4xl mx-auto px-4 text-center">
-          <h2 className="section-title mb-3">Need a Chimney Cap, Flashing, or Masonry Repair?</h2>
+          <h2 className="section-title mb-3">Is Your Chimney Leaking?</h2>
           <p className="text-secondary/80 mb-6">Get a free estimate from a licensed, CertainTeed Certified Jacksonville roofing contractor. FL License CCC1332453.</p>
           <div className="flex flex-wrap justify-center gap-4">
             <a href={estimateUrl} target="_blank" rel="noopener noreferrer" className="btn-notch bg-secondary text-white hover:bg-secondary-light">Get Free Estimate</a>

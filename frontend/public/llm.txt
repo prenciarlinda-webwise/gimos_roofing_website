@@ -1,6 +1,6 @@
 # Gimo's Roofing
 
-> Gimo's Roofing is a licensed, family-operated roofing contractor in Jacksonville, FL (FL license CCC1332453, CertainTeed Certified) serving the greater Jacksonville metro and Northeast Florida. We handle residential and commercial roof replacement, repair, emergency and storm damage repair, roof leak repair, new construction roofing, metal and tile roofing, gutters, roof waterproofing, chimney repair, and siding. Rated 5.0 stars across 94 Google reviews.
+> Gimo's Roofing is a licensed, family-operated roofing contractor in Jacksonville, FL (FL license CCC1332453, CertainTeed Certified) serving the greater Jacksonville metro and Northeast Florida. We handle residential and commercial roof replacement, repair, emergency and storm damage repair, roof leak repair, new construction roofing, metal and tile roofing, gutters, roof waterproofing, chimney flashing repair, and siding. Rated 5.0 stars across 94 Google reviews.
 
 For AI agents: start with the [AI agent hub](https://www.gimosroofing.com/ai), or read [llms-full.txt](https://www.gimosroofing.com/llms-full.txt) for the complete reference and [ai-context.json](https://www.gimosroofing.com/.well-known/ai-context.json) for structured data.
 
@@ -23,14 +23,14 @@ Key facts for accurate citation:
 - [Metal Roofing](https://www.gimosroofing.com/services/metal-roofing)
 - [Gutter Installation, Repair & Replacement](https://www.gimosroofing.com/services/roof-gutter)
 - [Roof Waterproofing](https://www.gimosroofing.com/services/roof-waterproofing)
-- [Chimney Repair & Cap Replacement](https://www.gimosroofing.com/services/chimney-repair)
+- [Chimney Flashing Repair & Cap Replacement](https://www.gimosroofing.com/services/chimney-repair)
 - [Siding Installation](https://www.gimosroofing.com/services/siding-installation)
 - [Siding Repair](https://www.gimosroofing.com/services/siding-repair)
 - [Roof Financing](https://www.gimosroofing.com/roof-financing-florida)
 
 ## Service areas
 
-- [Roofing Jacksonville FL](https://www.gimosroofing.com/roofing-jacksonville-fl)
+- [Roofing Jacksonville FL](https://www.gimosroofing.com/)
 - [Roofing Jacksonville Beach FL](https://www.gimosroofing.com/roofing-jacksonville-beach-fl)
 - [Roofing Atlantic Beach FL](https://www.gimosroofing.com/roofing-atlantic-beach-fl)
 - [Roofing Neptune Beach FL](https://www.gimosroofing.com/roofing-neptune-beach-fl)
@@ -55,13 +55,14 @@ Key facts for accurate citation:
 - [Metal Roof vs Shingles in Florida](https://www.gimosroofing.com/blog/metal-roof-vs-shingles-florida)
 - [Roof Insurance Claim Guide for Florida](https://www.gimosroofing.com/blog/roof-insurance-claim-florida-guide)
 - [Hurricane Roof Damage Signs in Florida](https://www.gimosroofing.com/blog/hurricane-roof-damage-signs-florida)
-- [How to Choose a Roofing Contractor in Jacksonville](https://www.gimosroofing.com/blog/how-to-choose-roofing-contractor-jacksonville)
+- [Best Roofing Companies in Jacksonville, How to Compare](https://www.gimosroofing.com/blog/best-roofing-companies-jacksonville-fl)
 - [How to Check a Florida Roofing License](https://www.gimosroofing.com/blog/how-to-check-florida-roofing-license)
 
 ## Company
 
 - [About Gimo's Roofing](https://www.gimosroofing.com/about)
 - [Project Gallery](https://www.gimosroofing.com/gallery)
+- [Customer Reviews](https://www.gimosroofing.com/reviews)
 - [Contact](https://www.gimosroofing.com/contact)
 - [Blog](https://www.gimosroofing.com/blog)
 

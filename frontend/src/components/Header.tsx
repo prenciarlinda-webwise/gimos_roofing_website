@@ -6,7 +6,7 @@ import Image from 'next/image'
 
 const navLinks = [
   { name: "Home", href: "/", title: "Gimo's Roofing Home" },
-  { name: "Services", href: "/services", hasDropdown: true, title: "Roofing & Siding Services" },
+  { name: "Services", href: "/services", hasDropdown: true, title: "Roofing Services in Jacksonville FL" },
   { name: "Service Areas", href: "/service-areas", hasDropdown: true, title: "Jacksonville Roofing Service Areas" },
   { name: "Financing", href: "/roof-financing-florida", title: "Roof Financing Florida" },
   { name: "About", href: "/about", title: "About Gimo's Roofing" },
@@ -38,7 +38,6 @@ const sidingLinks = [
 ]
 
 const locationLinks = [
-  { name: "Jacksonville", href: "/roofing-jacksonville-fl", title: "Roofing Jacksonville FL" },
   { name: "Jacksonville Beach", href: "/roofing-jacksonville-beach-fl", title: "Roofing Jacksonville Beach FL" },
   { name: "Atlantic Beach", href: "/roofing-atlantic-beach-fl", title: "Roofing Atlantic Beach FL" },
   { name: "Neptune Beach", href: "/roofing-neptune-beach-fl", title: "Roofing Neptune Beach FL" },

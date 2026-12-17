@@ -1,19 +1,22 @@
 import { Metadata } from 'next'
 import Link from 'next/link'
-import Image from 'next/image'
 import FAQ from '@/components/FAQ'
 import AreaProjectPhotos from '@/components/AreaProjectPhotos'
 import PageHero from '@/components/PageHero'
 import ReviewRibbon from '@/components/ReviewRibbon'
 import ServiceCards from '@/components/ServiceCards'
 import FinancingBand from '@/components/FinancingBand'
+import CityAnswer from '@/components/CityAnswer'
+import { cities, cityGraph } from '@/lib/cities'
+
+const city = cities['fernandina-beach']
 
 export const metadata: Metadata = {
-  title: { absolute: "Roofing Fernandina Beach FL - Gimo's Roofing" },
-  description: "Roofing Fernandina Beach FL. Amelia Island Victorian home and coastal specialists. Nassau County's trusted roofers for repair and replacement. Call (904) 606-5313.",
+  title: { absolute: city.title },
+  description: city.meta,
   openGraph: {
-    title: "Roofing Fernandina Beach FL - Gimo's Roofing",
-    description: "Roofing Fernandina Beach FL. Amelia Island coastal roofing specialists. Call (904) 606-5313.",
+    title: city.title,
+    description: city.meta,
     url: "https://www.gimosroofing.com/roofing-fernandina-beach-fl",
   },
   alternates: { canonical: "https://www.gimosroofing.com/roofing-fernandina-beach-fl" },
@@ -25,7 +28,7 @@ const phone = "(904) 606-5313"
 const estimateUrl = 'https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing'
 
 const nearbyAreas = [
-  { name: "Jacksonville", href: "/roofing-jacksonville-fl" },
+  { name: "Jacksonville", href: "/" },
   { name: "Jacksonville Beach", href: "/roofing-jacksonville-beach-fl" },
   { name: "Riverside", href: "/roofing-riverside-fl" },
   { name: "San Marco", href: "/roofing-san-marco-fl" },
@@ -35,65 +38,48 @@ const nearbyAreas = [
 
 const faqs = [
   { question: "How much does a roof replacement cost in Fernandina Beach?", answer: "Most Fernandina Beach roof replacements run $11,000 to $42,000, with the spread driven by location on the island and material. A standard 1,800-2,400 sq ft architectural shingle roof in the newer subdivisions off Sadler Road or Bailey Road runs $13,000-$19,000. Homes in Amelia Island Plantation and Summer Beach with the salt-grade hardware upgrade and HOA-approved premium shingle run $18,000-$28,000. The Victorian homes in the historic downtown along South 7th Street, Atlantic Avenue, and the streets around Centre Street run $24,000-$48,000 because of the steep pitches, multiple gables, and turret elements typical of Victorian architecture. Aluminum standing seam metal on the oceanfront properties along Fletcher Avenue and South Fletcher pushes the range to $32,000-$70,000. We provide free written estimates and financing on approved credit throughout 32034 and 32035." },
-  { question: "What roofing materials actually hold up on Amelia Island?", answer: "On a barrier island like Amelia Island, you have three real choices and one to avoid. The best option for oceanfront and near-ocean homes (within roughly 1 mile of the Atlantic  --  Fletcher Avenue, the streets off Sadler Beach, the eastern half of Amelia Island Plantation) is aluminum standing seam metal. Aluminum doesn't rust like galvanized steel, holds up to direct salt spray for 40-60 years, and survives the wind. Second is impact-rated architectural shingle (Class 4) with stainless steel ring-shank fasteners  --  fine for the western half of the island and the downtown historic district. Third is concrete tile for the Mediterranean-style homes in the resort communities. The one to avoid: standard galvanized steel and any product fastened with electro-galvanized nails. Both will fail within 8 years anywhere on Amelia Island." },
-  { question: "Do you work on historic Victorian homes in downtown Fernandina Beach?", answer: "Yes  --  and Fernandina's Victorian downtown is one of the more interesting historic districts in Florida because the housing stock is so cohesive. The streets around Centre Street, South 7th Street, Atlantic Avenue, and Beech Street are full of 1880s-1910s Victorian and Queen Anne homes with the steep pitches, multiple cross-gables, decorative bargeboards, octagonal turret elements, and original 5V crimp metal that defines the style. The Fernandina Beach Historic District requires a Certificate of Appropriateness from the Historic District Council for any visible roof change, and they're particular about material and color. We've handled COAs for properties all over the historic core and we know which products clear review (5V crimp galvalume in dark colors, certain heavy architectural shingles, standing seam metal in approved profiles) and which ones get rejected (light colors, smooth-look shingles, exposed-fastener metal in bright finishes)." },
-  { question: "Why does Amelia Island weather wear roofs faster than the mainland?", answer: "Amelia Island is a true barrier island  --  it has the Atlantic on the east side, the Amelia River and Intracoastal on the west, and the Cumberland Sound to the north  --  so salt-laden air hits roofs from every direction with no inland buffering. We measure roof deterioration on Amelia Island as roughly 25-35% faster than equivalent properties on the Nassau County mainland. The damage shows up as accelerated granule loss on shingles, corroded fasteners and flashing, premature sealant failure on ridge caps, and aggressive algae growth in the constant humidity. The exposure is worst on the eastern (Atlantic) side and the northern tip near Fort Clinch, slightly better in the middle of the island, and least bad on the western side near the Amelia River. We adjust the hardware grade and material recommendation to where on the island your home actually sits." },
+  { question: "What roofing materials actually hold up on Amelia Island?", answer: "On a barrier island like Amelia Island, you have three real choices and one to avoid. The best option for oceanfront and near-ocean homes (within roughly 1 mile of the Atlantic - Fletcher Avenue, the streets off Sadler Beach, the eastern half of Amelia Island Plantation) is aluminum standing seam metal. Aluminum doesn't rust like galvanized steel, holds up to direct salt spray for 40-60 years, and survives the wind. Second is impact-rated architectural shingle (Class 4) with stainless steel ring-shank fasteners - fine for the western half of the island and the downtown historic district. Third is concrete tile for the Mediterranean-style homes in the resort communities. The one to avoid: standard galvanized steel and any product fastened with electro-galvanized nails. Both will fail within 8 years anywhere on Amelia Island." },
+  { question: "Do you work on historic Victorian homes in downtown Fernandina Beach?", answer: "Yes - and Fernandina's Victorian downtown is one of the more interesting historic districts in Florida because the housing stock is so cohesive. The streets around Centre Street, South 7th Street, Atlantic Avenue, and Beech Street are full of 1880s-1910s Victorian and Queen Anne homes with the steep pitches, multiple cross-gables, decorative bargeboards, octagonal turret elements, and original 5V crimp metal that defines the style. The Fernandina Beach Historic District requires a Certificate of Appropriateness from the Historic District Council for any visible roof change, and they're particular about material and color. We've handled COAs for properties all over the historic core and we know which products clear review (5V crimp galvalume in dark colors, certain heavy architectural shingles, standing seam metal in approved profiles) and which ones get rejected (light colors, smooth-look shingles, exposed-fastener metal in bright finishes)." },
+  { question: "Why does Amelia Island weather wear roofs faster than the mainland?", answer: "Amelia Island is a true barrier island - it has the Atlantic on the east side, the Amelia River and Intracoastal on the west, and the Cumberland Sound to the north - so salt-laden air hits roofs from every direction with no inland buffering. We measure roof deterioration on Amelia Island as roughly 25-35% faster than equivalent properties on the Nassau County mainland. The damage shows up as accelerated granule loss on shingles, corroded fasteners and flashing, premature sealant failure on ridge caps, and aggressive algae growth in the constant humidity. The exposure is worst on the eastern (Atlantic) side and the northern tip near Fort Clinch, slightly better in the middle of the island, and least bad on the western side near the Amelia River. We adjust the hardware grade and material recommendation to where on the island your home actually sits." },
   { question: "Do you provide 24/7 emergency repair on Amelia Island after storms?", answer: "Yes. We run dedicated crews into Nassau County after every named storm. Amelia Island sits exposed to direct Atlantic hurricane landfall, and after Hurricane Matthew (2016) and Hurricane Irma (2017) we worked Fernandina Beach for weeks straight. The most common after-storm calls on the island are wind-stripped shingles on east-facing slopes (the Atlantic side gets hit first and worst), broken 5V crimp metal panels on the Victorian historic homes, slipped concrete tile in the Plantation and Summer Beach communities, and full-tarp jobs after live oak limbs come through the deck on the older streets near Centre Street. We carry tarps, salvage 5V metal, stock architectural shingle, and emergency deck plywood on the truck. We're typically on-site within a few hours of a call and we handle insurance documentation in real time. Call (904) 606-5313." },
-  { question: "What are the historic preservation requirements for downtown Fernandina Beach?", answer: "The Fernandina Beach Historic District is governed by the Historic District Council (HDC), and any roofing change visible from a public street on a contributing structure needs a Certificate of Appropriateness. The HDC strongly prefers in-kind replacement  --  if you have a 5V crimp metal roof now, they want a new 5V crimp metal roof, in the same color family, or as close as you can get in modern product. Material changes (going from metal to shingle, or vice versa) are sometimes approved but require a full HDC hearing. Color is also strictly reviewed; the HDC's approved palette is mostly dark, weathered tones (charcoal, weathered bronze, dark gray) and they reject bright or light colors that don't fit the Victorian period character. We prep your COA packet  --  product specs, color samples, installation drawings  --  and present it to staff for review." },
+  { question: "What are the historic preservation requirements for downtown Fernandina Beach?", answer: "The Fernandina Beach Historic District is governed by the Historic District Council (HDC), and any roofing change visible from a public street on a contributing structure needs a Certificate of Appropriateness. The HDC strongly prefers in-kind replacement - if you have a 5V crimp metal roof now, they want a new 5V crimp metal roof, in the same color family, or as close as you can get in modern product. Material changes (going from metal to shingle, or vice versa) are sometimes approved but require a full HDC hearing. Color is also strictly reviewed; the HDC's approved palette is mostly dark, weathered tones (charcoal, weathered bronze, dark gray) and they reject bright or light colors that don't fit the Victorian period character. We prep your COA packet - product specs, color samples, installation drawings - and present it to staff for review." },
   { question: "How do I find out if my Fernandina home falls under the historic overlay district?", answer: "The Fernandina Beach Historic District roughly covers the original Victorian downtown grid from the waterfront west to roughly 8th Street, and from Broome Street north to Alachua Street. If your home sits within those boundaries and was built before 1940, it is almost certainly a contributing structure subject to Historic District Council review. You can confirm by checking the Fernandina Beach zoning map on the city website or calling the Planning Department directly. If your home is in the overlay, any roof work visible from the street needs a Certificate of Appropriateness before a permit will issue. We handle the COA process start to finish and know which materials the HDC approves on first pass versus which ones trigger a full board hearing." }
 ]
 
-const faqSchema = {
-  "@context": "https://schema.org",
-  "@id": "https://www.gimosroofing.com/roofing-fernandina-beach-fl#faq",
-  "@type": "FAQPage",
-  "mainEntityOfPage": "https://www.gimosroofing.com/roofing-fernandina-beach-fl",
-  "publisher": { "@id": "https://www.gimosroofing.com/#organization" },
-  "mainEntity": faqs.map(faq => ({ "@type": "Question", "name": faq.question, "acceptedAnswer": { "@type": "Answer", "text": faq.answer } }))
-}
-
-const breadcrumbSchema = {
-  "@context": "https://schema.org",
-  "@id": "https://www.gimosroofing.com/roofing-fernandina-beach-fl#breadcrumb",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.gimosroofing.com" },
-    { "@type": "ListItem", "position": 2, "name": "Service Areas", "item": "https://www.gimosroofing.com/service-areas" },
-    { "@type": "ListItem", "position": 3, "name": "Fernandina Beach", "item": "https://www.gimosroofing.com/roofing-fernandina-beach-fl" }
-  ]
-}
+const pageSchema = cityGraph('fernandina-beach', faqs)
 
 const services = [
   { title: "Island Roof Replacement", href: "/services/roof-replacement", text: "Complete tear-off with barrier island-grade materials rated for salt exposure and 130+ mph winds. Starting at $8,500.", image: "/images/residential-shingle-reroof-dumpster-jacksonville-fl.webp", alt: "New gray shingle roof with cleanup under way" },
   { title: "Emergency Roof Repair in Fernandina Beach, FL", href: "/services/emergency-roof-repair", text: "24/7 emergency response for hurricane and nor'easter damage. Tarping, repairs, and insurance claim assistance across Amelia Island.", image: "/images/emergency-roof-repair-jacksonville-fl.webp", alt: "Crew working on a large shingle roof" },
   { title: "Roof Repair in Fernandina Beach, FL", href: "/services/roof-repair", text: "Fix salt-corroded flashing, wind-lifted shingles, leaks, and UV damage with materials built for barrier island conditions.", image: "/images/roof-repair-in-progress-jacksonville.webp", alt: "Roof sections meeting at a valley" },
-  { title: "Victorian Home Roofing", text: "Period-appropriate materials and techniques for Fernandina's historic district. Steep-pitch expertise and preservation-compliant installation.", image: "/images/roofing-contractor-at-work.webp", alt: "Crew roofing an older home with a front porch and gable" },
+  { title: "Victorian Home Roofing", text: "Period-appropriate materials and techniques for Fernandina's historic district. Steep-pitch expertise and preservation-compliant installation.", image: "/images/roof-installation-ponte-vedra-beach-fl.webp", alt: "Crew roofing an older home with a front porch and gable" },
   { title: "Metal Roofing", href: "/services/metal-roofing", text: "Aluminum standing seam for maximum salt resistance. 40-60 year lifespan, ideal for oceanfront and historic properties.", image: "/images/metal-roof-installation-jacksonville-fl-3.webp", alt: "Brown metal roof panels and ridge cap" },
   { title: "Roof Inspections", href: "/services/roof-inspection", text: "Annual barrier island property inspections. We check for salt corrosion, wind damage, and UV deterioration before they become costly problems.", image: "/images/aerial-roof-inspection-jacksonville-fl-4.webp", alt: "Aerial inspection view of a shingle roof" },
   { title: "Gutters", href: "/services/roof-gutter", text: "Seamless aluminum gutter installation, repair, and replacement built to move the heavy island rainfall and resist Amelia Island salt air corrosion.", image: "/images/completed-roof-project-jacksonville.webp", alt: "Roof edges on a two-story home with new shingles" },
   { title: "Roof Waterproofing", href: "/services/roof-waterproofing", text: "Protective roof coatings, flashing sealing, and membrane systems for the flat and low-slope sections common on coastal Fernandina Beach properties.", image: "/images/flat-roof-replacement-residential-jacksonville-fl-2.webp", alt: "White low-slope roof on a single-story home" },
-  { title: "Chimney Repair", href: "/services/chimney-repair", text: "Chimney cap replacement, flashing, and repointing for Fernandina Beach's historic downtown homes and coastal properties, where salt air and nor'easters accelerate mortar and metal corrosion.", image: "/images/chimney-cap-flashing-jacksonville-fl.webp", alt: "Chimney with a new metal cap" },
+  { title: "Chimney Repair", href: "/services/chimney-repair", text: "Chimney cap replacement and flashing repair for Fernandina Beach's historic downtown homes and coastal properties, where salt air and nor'easters accelerate mortar and metal corrosion.", image: "/images/chimney-cap-flashing-jacksonville-fl.webp", alt: "Chimney with a new metal cap" },
 ]
 
 export default function FernandinaBeachPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(pageSchema) }} />
 
       <PageHero
-        image="/images/roof-replacement-service-project.webp"
+        image="/images/roof-replacement-fernandina-beach-fl.webp"
         alt="New dark shingle roof on a two-story Florida home"
         imageTitle="Roofing Fernandina Beach FL"
         imagePosition="object-[50%_45%]"
         eyebrow={<>Serving {location}{' '}& Amelia Island, {county}</>}
-        title="Roofing Fernandina Beach FL"
+        title={city.h1}
         formLocation="Fernandina Beach"
       >
-        <p className="text-lg md:text-xl text-gray-600">Trusted roofing for Amelia Island homes</p>
+        <p className="text-base md:text-lg text-gray-700">{city.lead}</p>
       </PageHero>
 
       <ReviewRibbon />
+
+      <CityAnswer slug="fernandina-beach" />
 
       {/* Local intro + map */}
       <section className="py-16 bg-white">
@@ -207,7 +193,7 @@ export default function FernandinaBeachPage() {
 
       <FinancingBand heading="Roof Financing in Fernandina Beach" covers="roof replacement, roof repair, and siding projects" applyId="cta-fernandina-beach-financing-apply" />
 
-      <AreaProjectPhotos area="fernandina-beach" exclude={["/images/roof-replacement-service-project.webp"]} />
+      <AreaProjectPhotos area="fernandina-beach" exclude={["/images/roof-replacement-fernandina-beach-fl.webp"]} />
 
       {/* Customer Review */}
       <section className="py-16">
@@ -235,7 +221,7 @@ export default function FernandinaBeachPage() {
         </div>
       </section>
 
-      {/* Nearby Areas & ZIP Coverage (merged — was two separate "where we serve" sections saying the same thing) */}
+      {/* Nearby Areas & ZIP Coverage (merged - was two separate "where we serve" sections saying the same thing) */}
       <section className="py-16 bg-gray-50">
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="section-title mb-6 text-center">Nearby Service Areas</h2>
@@ -252,23 +238,8 @@ export default function FernandinaBeachPage() {
         </div>
       </section>
 
-      {/* CTA — real Gimo's job-site footage as a desktop background; mobile keeps the poster frame as a static image, same pattern as the homepage hero */}
+      {/* CTA */}
       <section className="relative overflow-hidden bg-secondary py-16">
-        <div className="absolute inset-0">
-          <Image src="/images/in-progress-reroof-jacksonville-fl-bg-poster.webp" alt="Gimo's Roofing crew reroofing a Jacksonville FL home" fill className="object-cover" />
-          <video
-            autoPlay
-            muted
-            loop
-            playsInline
-            preload="none"
-            poster="/images/in-progress-reroof-jacksonville-fl-bg-poster.webp"
-            className="absolute inset-0 w-full h-full object-cover hidden lg:block"
-          >
-            <source src="/images/roofer-installing-shingles-jacksonville-fl-bg.mp4" type="video/mp4" />
-          </video>
-          <div className="absolute inset-0 bg-secondary/75" />
-        </div>
         <div className="relative max-w-4xl mx-auto px-4 text-center text-white">
           <h2 className="text-2xl md:text-3xl font-bold mb-3">Ready for a Free Estimate?</h2>
           <p className="text-gray-300 mb-6">Contact us today for expert coastal roofing services in {location}{' '}and Amelia Island.</p>

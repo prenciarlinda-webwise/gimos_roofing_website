@@ -1,19 +1,22 @@
 import { Metadata } from 'next'
 import Link from 'next/link'
-import Image from 'next/image'
 import FAQ from '@/components/FAQ'
 import AreaProjectPhotos from '@/components/AreaProjectPhotos'
 import PageHero from '@/components/PageHero'
 import ReviewRibbon from '@/components/ReviewRibbon'
 import ServiceCards from '@/components/ServiceCards'
 import FinancingBand from '@/components/FinancingBand'
+import CityAnswer from '@/components/CityAnswer'
+import { cities, cityGraph } from '@/lib/cities'
+
+const city = cities['orange-park']
 
 export const metadata: Metadata = {
-  title: { absolute: "Roofing Orange Park FL - Gimo's Roofing" },
-  description: "Roofing Orange Park FL. Clay County's trusted roofers for affordable roof repair and replacement in Orange Park and Fleming Island. Call (904) 606-5313.",
+  title: { absolute: city.title },
+  description: city.meta,
   openGraph: {
-    title: "Roofing Orange Park FL - Gimo's Roofing",
-    description: "Roofing Orange Park FL. Clay County roof repair and replacement. Call (904) 606-5313.",
+    title: city.title,
+    description: city.meta,
     url: "https://www.gimosroofing.com/roofing-orange-park-fl",
   },
   alternates: { canonical: "https://www.gimosroofing.com/roofing-orange-park-fl" },
@@ -25,7 +28,7 @@ const phone = "(904) 606-5313"
 const estimateUrl = 'https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing'
 
 const nearbyAreas = [
-  { name: "Jacksonville", href: "/roofing-jacksonville-fl" },
+  { name: "Jacksonville", href: "/" },
   { name: "Mandarin", href: "/roofing-mandarin-fl" },
   { name: "Riverside", href: "/roofing-riverside-fl" },
   { name: "San Marco", href: "/roofing-san-marco-fl" },
@@ -34,37 +37,19 @@ const nearbyAreas = [
 ]
 
 const faqs = [
-  { question: "How much does a roof replacement actually cost in Orange Park?", answer: "Most Orange Park roof replacements run $9,000 to $24,000, with the spread driven by home size and material. A standard 1,500-2,000 sq ft architectural shingle re-roof in the older Lakeside, Bellair, and Loch Rane neighborhoods runs $9,500-$14,000. The newer 2,200-3,000 sq ft homes in Eagle Harbor on Fleming Island, Oakleaf Plantation, and the Argyle Forest stretches off Blanding run $13,000-$19,000. Larger homes in OakLeaf Village, Plantation Oaks, and the upscale parts of Fleming Island run $17,000-$28,000. Standing seam metal roofing  --  increasingly popular in Clay County  --  adds roughly 60-80% to a comparable shingle quote. Clay County permit fees are typically $150-$280 and we include them in the quote. Free written estimates and financing on approved credit, including special pricing for military families stationed at NAS Jax." },
-  { question: "Will my Clay County homeowner's insurance cover my roof replacement?", answer: "It depends on what caused the damage. Storm damage, fallen tree limbs, hail, and other sudden covered perils are typically paid by your policy after your deductible. Normal wear and tear, age, and gradual deterioration are not  --  that's on you regardless of carrier. We've seen most of the major Clay County insurers tighten up significantly in the last few years; Citizens, Universal, and the few private carriers still writing here are non-renewing 15-20+ year old roofs even when they're not actively leaking. If you've gotten a non-renewal letter, you have a limited window to replace before the policy lapses. We provide a notarized wind mitigation inspection (form OIR-B1-1802) with every replacement, which qualifies for 15-45% premium credits on the new policy. Call (904) 606-5313 for a free claim-prep inspection." },
-  { question: "How do I tell if my Orange Park roof needs full replacement vs. repair?", answer: "Five things tell us a roof in 32065 or 32073 has reached the end of its life: shingles curling at the edges across multiple slopes (not just one corner), bare spots where the granules have washed off into the gutters, visible daylight or water staining on the decking from inside the attic, multiple leaks in different areas after the same rain event, and a roof age of 18+ years on the original 3-tab shingle stock that came on most 1980s-1990s homes along Kingsley Avenue, Blanding Blvd, and Wells Road. Any one of those is a yellow flag; two or more is a replacement, not a repair. A single leak in an isolated area on an otherwise-healthy roof is just a repair  --  and we'll tell you that honestly. We don't sell replacements that don't need to happen." },
-  { question: "Does Gimo's Roofing offer military discounts for NAS Jacksonville families?", answer: "Yes. We have a long history with the military community in Clay County  --  NAS Jacksonville is just across the river and a huge percentage of Orange Park, Argyle, and Lakeside families are active duty Navy, retired Navy, or DoD civilians. We offer a flat 8% discount for active duty, retired military, veterans with honorable discharge, and surviving military spouses on every roof replacement and major repair. We also work around deployment schedules  --  we've handled plenty of jobs for spouses while their service member was at sea, and we coordinate with deployed homeowners by email and video. Bring a military ID, DD-214, or VA card to the estimate (or just tell us  --  we'll trust you). Call (904) 606-5313." },
-  { question: "What should I do immediately after storm damage to my Orange Park roof?", answer: "Four steps, in order. First: don't go on the roof yourself -- wet shingles, hidden structural damage, and downed power lines kill people every year after storms in Clay County. Second: photograph everything you can see from the ground and from inside the attic, including any water staining, displaced shingles, or debris. Third: call us at (904) 606-5313 for a free emergency inspection -- we run 24/7 storm response throughout Clay County and we're typically on-site within a few hours of a call. We bring tarps and emergency plywood to lock the roof down so you stop water damage to the interior. Fourth: file your insurance claim, but don't sign anything from a door-knocking 'storm chaser' contractor. We handle the claim documentation for you as part of the job." },
+  ...(city.faqs ?? []),
+  { question: "Will my Clay County homeowner's insurance cover my roof replacement?", answer: "It depends on what caused the damage. Storm damage, fallen tree limbs, hail, and other sudden covered perils are typically paid by your policy after your deductible. Normal wear and tear, age, and gradual deterioration are not - that's on you regardless of carrier. We've seen most of the major Clay County insurers tighten up significantly in the last few years; Citizens, Universal, and the few private carriers still writing here are non-renewing 15-20+ year old roofs even when they're not actively leaking. If you've gotten a non-renewal letter, you have a limited window to replace before the policy lapses. We provide a notarized wind mitigation inspection (form OIR-B1-1802) with every replacement, which qualifies for 15-45% premium credits on the new policy. Call (904) 606-5313 for a free claim-prep inspection." },
+  { question: "How do I tell if my Orange Park roof needs full replacement vs. repair?", answer: "Five things tell us a roof in 32065 or 32073 has reached the end of its life: shingles curling at the edges across multiple slopes (not just one corner), bare spots where the granules have washed off into the gutters, visible daylight or water staining on the decking from inside the attic, multiple leaks in different areas after the same rain event, and a roof age of 18+ years on the original 3-tab shingle stock that came on most 1980s-1990s homes along Kingsley Avenue, Blanding Blvd, and Wells Road. Any one of those is a yellow flag; two or more is a replacement, not a repair. A single leak in an isolated area on an otherwise-healthy roof is just a repair - and we'll tell you that honestly. We don't sell replacements that don't need to happen." },
+  { question: "Does Gimo's Roofing offer military discounts for NAS Jacksonville families?", answer: "Yes. We have a long history with the military community in Clay County - NAS Jacksonville is just across the river and a huge percentage of Orange Park, Argyle, and Lakeside families are active duty Navy, retired Navy, or DoD civilians. We offer a flat 8% discount for active duty, retired military, veterans with honorable discharge, and surviving military spouses on every roof replacement and major repair. We also work around deployment schedules - we've handled plenty of jobs for spouses while their service member was at sea, and we coordinate with deployed homeowners by email and video. Bring a military ID, DD-214, or VA card to the estimate (or just tell us - we'll trust you). Call (904) 606-5313." },
+  { question: "What should I do immediately after storm damage to my Orange Park roof?", answer: "Four steps, in order. First: don't go on the roof yourself - wet shingles, hidden structural damage, and downed power lines kill people every year after storms in Clay County. Second: photograph everything you can see from the ground and from inside the attic, including any water staining, displaced shingles, or debris. Third: call us at (904) 606-5313 for a free emergency inspection - we run 24/7 storm response throughout Clay County and we're typically on-site within a few hours of a call. We bring tarps and emergency plywood to lock the roof down so you stop water damage to the interior. Fourth: file your insurance claim, but don't sign anything from a door-knocking 'storm chaser' contractor. We handle the claim documentation for you as part of the job." },
   { question: "Does Clay County require the same wind mitigation standards as Duval?", answer: "Yes and no. Both Clay and Duval counties fall under the Florida Building Code, which requires 130+ mph wind-rated roofing throughout Northeast Florida. However, Clay County's building department applies a slightly different inspection process than Duval, and some Clay inspectors are stricter about nail pattern documentation during the dry-in inspection. The practical difference for homeowners in Orange Park, Fleming Island, and Oakleaf is that your wind mitigation form (OIR-B1-1802) carries the same insurance credit value as a Duval home, but the Clay County permit and inspection timeline can run 1-2 days longer. We pull Clay County permits every week and know the inspection schedule." },
   { question: "How do clay soil shifts in Orange Park affect roof structures over time?", answer: "Orange Park and much of Clay County sit on expansive clay soils that swell when wet and shrink when dry. Over 20-30 years, this seasonal movement causes subtle foundation settling in older homes along Kingsley Avenue, Wells Road, and the Loch Rane and Bellair neighborhoods. When the foundation shifts, the roof framing follows, and that shows up as cracked ridge caps, gaps at fascia board connections, and interior ceiling cracks that track along truss lines. During every Orange Park re-roof, we check the framing alignment from inside the attic and flag any structural movement before we install new materials on top of it." }
 ]
 
-const faqSchema = {
-  "@context": "https://schema.org",
-  "@id": "https://www.gimosroofing.com/roofing-orange-park-fl#faq",
-  "@type": "FAQPage",
-  "mainEntityOfPage": "https://www.gimosroofing.com/roofing-orange-park-fl",
-  "publisher": { "@id": "https://www.gimosroofing.com/#organization" },
-  "mainEntity": faqs.map(faq => ({ "@type": "Question", "name": faq.question, "acceptedAnswer": { "@type": "Answer", "text": faq.answer } }))
-}
-
-const breadcrumbSchema = {
-  "@context": "https://schema.org",
-  "@id": "https://www.gimosroofing.com/roofing-orange-park-fl#breadcrumb",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.gimosroofing.com" },
-    { "@type": "ListItem", "position": 2, "name": "Service Areas", "item": "https://www.gimosroofing.com/service-areas" },
-    { "@type": "ListItem", "position": 3, "name": "Orange Park", "item": "https://www.gimosroofing.com/roofing-orange-park-fl" }
-  ]
-}
+const pageSchema = cityGraph('orange-park', faqs)
 
 const services = [
-  { title: "Roof Replacement", href: "/services/roof-replacement", text: "Complete tear-off and replacement with quality materials at competitive Clay County pricing. Starting at $7,000 with financing available.", image: "/images/residential-shingle-reroof-dumpster-jacksonville-fl.webp", alt: "New gray shingle roof with cleanup under way" },
+  { title: "Roof Replacement", href: "/services/roof-replacement", text: "Complete tear-off and replacement with quality materials at competitive Clay County pricing. Starting at $7,900 with financing available.", image: "/images/residential-shingle-reroof-dumpster-jacksonville-fl.webp", alt: "New gray shingle roof with cleanup under way" },
   { title: "Roof Repair in Orange Park, FL", href: "/services/roof-repair", text: "Fast, reliable repairs for leaks, missing shingles, damaged flashing, and storm damage. Same-week service for most Orange Park homes.", image: "/images/roof-repair-in-progress-jacksonville.webp", alt: "Roof sections meeting at a valley" },
   { title: "Emergency Roof Repair in Orange Park, FL", href: "/services/emergency-roof-repair", text: "24/7 emergency response for Clay County. Tarping, temporary repairs, and full insurance claim assistance after any storm.", image: "/images/emergency-roof-repair-jacksonville-fl.webp", alt: "Crew working on a large shingle roof" },
   { title: "Architectural Shingles", text: "The best value for Orange Park homes. 25-30 year lifespan, many colors available, and better wind resistance than 3-tab shingles.", image: "/images/roof-inspection-project-jacksonville-fl.webp", alt: "Close-up of brown architectural shingles and ridge caps" },
@@ -72,28 +57,29 @@ const services = [
   { title: "Free Roof Inspections", href: "/services/roof-inspection", text: "Honest assessments for Orange Park homeowners. We tell you what needs fixing now, what can wait, and provide a detailed written estimate.", image: "/images/aerial-roof-inspection-jacksonville-fl-4.webp", alt: "Aerial inspection view of a shingle roof" },
   { title: "Gutters", href: "/services/roof-gutter", text: "Seamless gutter installation, repair, and replacement at competitive Clay County pricing. We handle the heavy summer thunderstorm runoff and keep pine straw and oak debris from clogging your downspouts.", image: "/images/completed-roof-project-jacksonville.webp", alt: "Roof edges on a two-story home with new shingles" },
   { title: "Roof Waterproofing", href: "/services/roof-waterproofing", text: "Roof coatings, leak sealing, and flashing repair for flat and low-slope roofs on Orange Park and Fleming Island homes. We seal vulnerable penetrations and valleys before clay-soil settling opens new leak points.", image: "/images/flat-roofing-project-completed-jacksonville-fl.webp", alt: "Aerial view of a completed low-slope roof" },
-  { title: "Chimney Repair", href: "/services/chimney-repair", text: "Chimney repointing, cap replacement, and flashing repair for Orange Park and Fleming Island homes, where settling on Clay County's clay soil can open mortar joints and flashing seams over time.", image: "/images/chimney-cap-flashing-jacksonville-fl.webp", alt: "Chimney with a new metal cap" },
+  { title: "Chimney Repair", href: "/services/chimney-repair", text: "Chimney cap replacement and flashing repair for Orange Park and Fleming Island homes, where settling on Clay County's clay soil can open flashing seams over time.", image: "/images/chimney-cap-flashing-jacksonville-fl.webp", alt: "Chimney with a new metal cap" },
 ]
 
 export default function OrangeParkPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(pageSchema) }} />
 
       <PageHero
-        image="/images/roof-repairing-services-project.webp"
+        image="/images/roof-replacement-orange-park-fl.webp"
         alt="New dark gray shingle roof on a single-story home"
         imageTitle="Roofing Orange Park FL"
         imagePosition="object-[50%_40%]"
         eyebrow={<>Serving {location}{' '}& {county}</>}
-        title="Roofing Orange Park FL"
+        title={city.h1}
         formLocation="Orange Park"
       >
-        <p className="text-lg md:text-xl text-gray-600">Roof repair and replacement across Clay County</p>
+        <p className="text-base md:text-lg text-gray-700">{city.lead}</p>
       </PageHero>
 
       <ReviewRibbon />
+
+      <CityAnswer slug="orange-park" />
 
       {/* Local intro + map */}
       <section className="py-16 bg-white">
@@ -176,7 +162,7 @@ export default function OrangeParkPage() {
             </div>
           </div>
           <p className="text-gray-300 mt-10">
-            Read more about <Link href="/blog/how-to-choose-roofing-contractor-jacksonville" className="text-primary underline">how to choose a roofing contractor</Link>{' '}and <Link href="/blog/cleaning-up-after-roof-replacement" className="text-primary underline">what to expect during a roof replacement</Link>.
+            Read more about <Link href="/blog/best-roofing-companies-jacksonville-fl" className="text-primary underline">how to choose a roofing contractor</Link>{' '}and <Link href="/blog/cleaning-up-after-roof-replacement" className="text-primary underline">what to expect during a roof replacement</Link>.
           </p>
         </div>
       </section>
@@ -213,7 +199,7 @@ export default function OrangeParkPage() {
 
       <FinancingBand heading="Roof Financing in Orange Park" covers="roof replacement, roof repair, and siding projects" applyId="cta-orange-park-financing-apply" />
 
-      <AreaProjectPhotos area="orange-park" exclude={["/images/roof-repairing-services-project.webp"]} />
+      <AreaProjectPhotos area="orange-park" exclude={["/images/roof-replacement-orange-park-fl.webp"]} />
 
       {/* Customer Review */}
       <section className="py-16">
@@ -241,7 +227,7 @@ export default function OrangeParkPage() {
         </div>
       </section>
 
-      {/* Nearby Areas & ZIP Coverage (merged — was two separate "where we serve" sections saying the same thing) */}
+      {/* Nearby Areas & ZIP Coverage (merged - was two separate "where we serve" sections saying the same thing) */}
       <section className="py-16 bg-gray-50">
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="section-title mb-6 text-center">Nearby Service Areas</h2>
@@ -253,28 +239,13 @@ export default function OrangeParkPage() {
             ))}
           </div>
           <p className="text-gray-600 max-w-3xl mx-auto">
-            ZIP codes 32065 and 32073 cover Orange Park and the surrounding Clay County residential communities. 32073 is the heart of Orange Park including Lakeside, Bellair, and the Kingsley Avenue commercial corridor. 32065 covers the western Orange Park stretches and the Argyle Forest residential area off Blanding Boulevard. Adjacent ZIPs we serve include 32003 (Fleming Island and Eagle Harbor), 32068 (Middleburg), and 32043 (Green Cove Springs). The housing stock spans 1970s ranch homes through 2000s subdivision builds, and most replacements we do here are architectural shingle in the $9,500-$22,000 range.
+            ZIP codes 32065 and 32073 cover Orange Park and the surrounding Clay County residential communities. 32073 is the heart of Orange Park including Lakeside, Bellair, and the Kingsley Avenue commercial corridor. 32065 covers the western Orange Park stretches and the Argyle Forest residential area off Blanding Boulevard. Adjacent ZIPs we serve include 32003 (Fleming Island and Eagle Harbor), 32068 (Middleburg), and 32043 (Green Cove Springs). The housing stock spans 1970s ranch homes through 2000s subdivision builds, and most replacements we do here are architectural shingle in the $8,500 to $19,500 range.
           </p>
         </div>
       </section>
 
-      {/* CTA — real Gimo's job-site footage as a desktop background; mobile keeps the poster frame as a static image, same pattern as the homepage hero */}
+      {/* CTA */}
       <section className="relative overflow-hidden bg-secondary py-16">
-        <div className="absolute inset-0">
-          <Image src="/images/in-progress-reroof-jacksonville-fl-bg-poster.webp" alt="Gimo's Roofing crew reroofing a Jacksonville FL home" fill className="object-cover" />
-          <video
-            autoPlay
-            muted
-            loop
-            playsInline
-            preload="none"
-            poster="/images/in-progress-reroof-jacksonville-fl-bg-poster.webp"
-            className="absolute inset-0 w-full h-full object-cover hidden lg:block"
-          >
-            <source src="/images/roofer-installing-shingles-jacksonville-fl-bg.mp4" type="video/mp4" />
-          </video>
-          <div className="absolute inset-0 bg-secondary/75" />
-        </div>
         <div className="relative max-w-4xl mx-auto px-4 text-center text-white">
           <h2 className="text-2xl md:text-3xl font-bold mb-3">Ready for a Free Estimate?</h2>
           <p className="text-gray-300 mb-6">Contact us today for affordable, expert roofing services in {location}{' '}and Clay County.</p>

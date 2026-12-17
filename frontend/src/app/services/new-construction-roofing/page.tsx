@@ -2,17 +2,21 @@ import { Metadata } from 'next'
 import Link from 'next/link'
 import Image from 'next/image'
 import FAQ from '@/components/FAQ'
+import AnswerTable from '@/components/AnswerTable'
+import ServiceAreaLinks from '@/components/ServiceAreaLinks'
+import { serviceGraph } from '@/lib/serviceSchema'
+import VideoFeature from '@/components/VideoFeature'
 import PageHero from '@/components/PageHero'
 import ReviewRibbon from '@/components/ReviewRibbon'
 import FinancingBand from '@/components/FinancingBand'
 import ProcessSteps from '@/components/ProcessSteps'
 
 export const metadata: Metadata = {
-  title: { absolute: "New Construction Roofing - Gimo's Roofing" },
-  description: "New construction roofing from Gimo's Roofing. Shingle, metal, and tile roof installation for builders, custom homes, and production homes. Call (904) 606-5313.",
+  title: { absolute: "New Construction Roofing Jacksonville FL - Gimo's Roofing" },
+  description: "New construction roofing in Jacksonville FL for builders and custom homes. Shingle, metal, and tile roofs on your schedule. FL CCC1332453. (904) 606-5313.",
   openGraph: {
-    title: "New Construction Roofing - Gimo's Roofing",
-    description: "New construction roof installation for builders and custom homes. Shingle, metal, and tile. Call (904) 606-5313.",
+    title: "New Construction Roofing Jacksonville FL - Gimo's Roofing",
+    description: "New construction roofing in Jacksonville FL for builders and custom homes. Shingle, metal, and tile roofs on your schedule. FL CCC1332453. (904) 606-5313.",
     url: "https://www.gimosroofing.com/services/new-construction-roofing",
   },
   alternates: { canonical: "https://www.gimosroofing.com/services/new-construction-roofing" },
@@ -34,27 +38,6 @@ const roofTypes = [
   { name: "Tile Roof Installation", description: "Classic choice for Mediterranean and Spanish-style new construction. Concrete and clay tiles add timeless beauty.", lifespan: "50+ years", features: ["Fire resistant", "Timeless appeal", "Highly durable", "Increases home value"] }
 ]
 
-const serviceAreas = [
-  { name: "Jacksonville", slug: "roofing-jacksonville-fl", county: "Duval" },
-  { name: "Jacksonville Beach", slug: "roofing-jacksonville-beach-fl", county: "Duval" },
-  { name: "Atlantic Beach", slug: "roofing-atlantic-beach-fl", county: "Duval" },
-  { name: "Neptune Beach", slug: "roofing-neptune-beach-fl", county: "Duval" },
-  { name: "Riverside", slug: "roofing-riverside-fl", county: "Duval" },
-  { name: "San Marco", slug: "roofing-san-marco-fl", county: "Duval" },
-  { name: "Mandarin", slug: "roofing-mandarin-fl", county: "Duval" },
-  { name: "Southside", slug: "roofing-southside-jax-fl", county: "Duval" },
-  { name: "St. Augustine", slug: "roofing-st-augustine-fl", county: "St. Johns" },
-  { name: "Ponte Vedra Beach", slug: "roofing-ponte-vedra-beach-fl", county: "St. Johns" },
-  { name: "Nocatee", slug: "roofing-nocatee-fl", county: "St. Johns" },
-  { name: "Orange Park", slug: "roofing-orange-park-fl", county: "Clay" },
-  { name: "Fernandina Beach", slug: "roofing-fernandina-beach-fl", county: "Nassau" }
-]
-
-const serviceAreasByCounty = serviceAreas.reduce<Record<string, typeof serviceAreas>>((acc, area) => {
-  (acc[area.county] = acc[area.county] || []).push(area)
-  return acc
-}, {})
-
 const faqs = [
   { question: "How do I find a reliable new construction roofer in Jacksonville?", answer: "Builders need a roofer who shows up on schedule and passes inspection the first time. Gimo's Roofing is FL licensed (CCC1332453) and CertainTeed Certified, and we coordinate directly with builders and general contractors across Jacksonville rather than working through a subcontractor layer. Call (904) 606-5313 to talk timelines." },
   { question: "When should roofing be installed during new construction?", answer: "Roofing is typically installed after the framing is complete and the roof decking is in place, but before interior work begins. We coordinate with your builder to ensure proper timing and protect the structure from weather." },
@@ -69,31 +52,13 @@ const faqs = [
   { question: "Do you provide roofing for custom homes?", answer: "Absolutely. We specialize in custom home roofing with complex designs, multiple roof lines, and premium materials. We work closely with architects and builders to execute your vision." }
 ]
 
-const faqSchema = {
-  "@context": "https://schema.org",
-  "@id": "https://www.gimosroofing.com/services/new-construction-roofing#faq",
-  "@type": "FAQPage",
-  "mainEntityOfPage": "https://www.gimosroofing.com/services/new-construction-roofing",
-  "publisher": { "@id": "https://www.gimosroofing.com/#organization" },
-  "mainEntity": faqs.map(faq => ({ "@type": "Question", "name": faq.question, "acceptedAnswer": { "@type": "Answer", "text": faq.answer } }))
-}
 
-const breadcrumbSchema = {
-  "@context": "https://schema.org",
-  "@id": "https://www.gimosroofing.com/services/new-construction-roofing#breadcrumb",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.gimosroofing.com" },
-    { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://www.gimosroofing.com/services" },
-    { "@type": "ListItem", "position": 3, "name": "New Construction Roofing", "item": "https://www.gimosroofing.com/services/new-construction-roofing" }
-  ]
-}
+const pageSchema = serviceGraph({ path: '/services/new-construction-roofing', name: "New Construction Roofing", title: "New Construction Roofing Jacksonville FL - Gimo's Roofing", description: metadata.description as string, faqs })
 
 export default function NewConstructionRoofingPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(pageSchema) }} />
 
       <PageHero
         image="/images/new-construction-roofing-jacksonville-fl-3.webp"
@@ -109,15 +74,27 @@ export default function NewConstructionRoofingPage() {
             <span className="text-secondary">New Construction Roofing</span>
           </nav>
         }
-        title="New Construction Roofing - Builders & Custom Homes"
+        title="New Construction Roofing in Jacksonville FL"
         formLocation="Jacksonville"
         formHeading="Get a New Construction Quote"
         formService="Roofing - New Construction"
       >
-        <p className="text-lg md:text-xl text-gray-600">From bare decking to finished roof</p>
+        <p className="text-lg text-gray-600">Gimo&apos;s Roofing roofs new homes and additions for builders and owners in Jacksonville. We work from your plans, quote in writing, and schedule around framing so the house dries in on time. New shingle roofs run about $4 to $7 per square foot. Florida license CCC1332453.</p>
       </PageHero>
 
       <ReviewRibbon />
+
+      <AnswerTable
+        id="costs"
+        heading="New Construction Roofing Costs"
+        columns={["Roof", "Price per sq ft", "2,000 sq ft roof", "Good to know"]}
+        rows={[
+          ["Architectural shingles", "$4 to $7", "$8,000 to $14,000", "The quickest roof to install"],
+          ["Metal", "$8 to $15", "$16,000 to $30,000", "Order panels early, since lead times vary"],
+          ["Tile", "$10 to $20", "$20,000 to $40,000", "The framing must be designed for the weight"],
+        ]}
+        note={<>New homes have no old roof to remove, so these prices run lower than a replacement. <a href={estimateUrl} id="cta-newbuild-table-estimate" target="_blank" rel="noopener" className="text-secondary underline decoration-primary decoration-2 underline-offset-2">Get a free estimate</a> or call <a href="tel:+19046065313" id="cta-newbuild-table-call" className="text-secondary underline decoration-primary decoration-2 underline-offset-2">(904) 606-5313</a>.</>}
+      />
 
       {/* Intro */}
       <section className="py-16 bg-white">
@@ -410,31 +387,17 @@ export default function NewConstructionRoofingPage() {
         </div>
       </section>
 
-      {/* Service Areas */}
-      <section className="py-16 bg-white">
-        <div className="max-w-7xl mx-auto px-4">
-          <div className="text-center mb-12">
-            <h2 className="section-title mb-3">New Construction Roofing Service Areas in Northeast Florida</h2>
-            <p className="text-gray-600 max-w-2xl mx-auto">
-              We install new construction roofing across Duval, St. Johns, Clay, and Nassau counties. If you need reroofing (also called re-roofing or a re-roof) on an existing home instead, see our <Link href="/services/roof-replacement" className="text-primary hover:underline">roof replacement service</Link>, which covers full re-roofing services for shingle, metal, and tile roofs.
-            </p>
-          </div>
-          <div className="space-y-8">
-            {Object.entries(serviceAreasByCounty).map(([county, areas]) => (
-              <div key={county}>
-                <h3 className="text-lg md:text-xl font-bold text-primary mb-4 text-center md:text-left">{county} County</h3>
-                <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3">
-                  {areas.map((area) => (
-                    <Link key={area.slug} href={`/${area.slug}`} title={`New Construction Roofing in ${area.name}, FL`} className="group card hover:bg-primary p-4 text-center">
-                      <span className="block text-sm font-semibold text-secondary group-hover:text-secondary">{area.name}</span>
-                    </Link>
-                  ))}
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      <VideoFeature id="xu2wsK0ZkV0" page="/services/new-construction-roofing" heading="Watch a New Construction Roof Go On" className="bg-white">
+        <p>See our crew roof a newly built home in Jacksonville.</p>
+        <p>We schedule around your framer and inspector, so the next trade is not left waiting on the roof.</p>
+      </VideoFeature>
+
+      <ServiceAreaLinks
+        heading="Where We Roof New Homes"
+        intro="We work with production builders, custom builders, and owners adding on."
+        cities={[{"href": "/roofing-nocatee-fl", "label": "New home roofs in Nocatee", "text": "Newer homes with HOA design rules."}, {"href": "/roofing-st-augustine-fl", "label": "New home roofs in St. Augustine", "text": "Historic homes and St. Johns County suburbs."}, {"href": "/roofing-fernandina-beach-fl", "label": "New home roofs in Fernandina Beach", "text": "Amelia Island homes facing ocean wind."}]}
+        siblings={[{"href": "/services/metal-roofing", "label": "metal roofs"}, {"href": "/services/roof-gutter", "label": "seamless gutters"}, {"href": "/roof-financing-florida", "label": "financing on approved credit"}]}
+      />
 
       {/* Related Resources */}
       <section className="py-16 bg-gray-50">

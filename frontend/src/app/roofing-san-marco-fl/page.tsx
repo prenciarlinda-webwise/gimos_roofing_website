@@ -1,19 +1,22 @@
 import { Metadata } from 'next'
 import Link from 'next/link'
-import Image from 'next/image'
 import FAQ from '@/components/FAQ'
 import AreaProjectPhotos from '@/components/AreaProjectPhotos'
 import PageHero from '@/components/PageHero'
 import ReviewRibbon from '@/components/ReviewRibbon'
 import ServiceCards from '@/components/ServiceCards'
 import FinancingBand from '@/components/FinancingBand'
+import CityAnswer from '@/components/CityAnswer'
+import { cities, cityGraph } from '@/lib/cities'
+
+const city = cities['san-marco']
 
 export const metadata: Metadata = {
-  title: { absolute: "Roofing San Marco Jacksonville FL - Gimo's Roofing" },
-  description: "Roofing contractors San Marco Jacksonville FL. Mediterranean tile, barrel tile, and historic home roofing specialists. Repair and replacement. Call (904) 606-5313.",
+  title: { absolute: city.title },
+  description: city.meta,
   openGraph: {
-    title: "Roofing San Marco Jacksonville FL - Gimo's Roofing",
-    description: "Roofing contractors San Marco Jacksonville FL. Mediterranean and historic home specialists. Call (904) 606-5313.",
+    title: city.title,
+    description: city.meta,
     url: "https://www.gimosroofing.com/roofing-san-marco-fl",
   },
   alternates: { canonical: "https://www.gimosroofing.com/roofing-san-marco-fl" },
@@ -25,7 +28,7 @@ const phone = "(904) 606-5313"
 const estimateUrl = 'https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing'
 
 const nearbyAreas = [
-  { name: "Jacksonville", href: "/roofing-jacksonville-fl" },
+  { name: "Jacksonville", href: "/" },
   { name: "Riverside", href: "/roofing-riverside-fl" },
   { name: "Southside Jacksonville", href: "/roofing-southside-jax-fl" },
   { name: "Mandarin", href: "/roofing-mandarin-fl" },
@@ -34,37 +37,19 @@ const nearbyAreas = [
 ]
 
 const faqs = [
-  { question: "How much does a barrel tile roof replacement cost in San Marco?", answer: "A full barrel tile replacement in San Marco typically runs $24,000 to $65,000, with most of the 2,200-3,400 sq ft 1920s and 1930s homes around San Marco Square, Largo Park, and Hendricks Avenue landing between $32,000 and $48,000. Clay barrel tile (the original material on most homes east of Atlantic Boulevard) is the higher end of that range; concrete S-tile is roughly 25-35% less. The riverfront estates along River Road and Belote Place often run $55,000-$90,000 because of complex roof geometry, turrets, and multiple flat sections. A tile lift-and-relay  --  keeping your existing tiles and replacing only the underlayment  --  is usually $14,000-$22,000 and is the right call for most original tile roofs in 32207. Free estimates and financing on approved credit." },
+  { question: "How much does a barrel tile roof replacement cost in San Marco?", answer: "A full barrel tile replacement in San Marco typically runs $24,000 to $65,000, with most of the 2,200-3,400 sq ft 1920s and 1930s homes around San Marco Square, Largo Park, and Hendricks Avenue landing between $32,000 and $48,000. Clay barrel tile (the original material on most homes east of Atlantic Boulevard) is the higher end of that range; concrete S-tile is roughly 25-35% less. The riverfront estates along River Road and Belote Place often run $55,000-$90,000 because of complex roof geometry, turrets, and multiple flat sections. A tile lift-and-relay - keeping your existing tiles and replacing only the underlayment - is usually $14,000-$22,000 and is the right call for most original tile roofs in 32207. Free estimates and financing on approved credit." },
   { question: "Can you match the original 1920s barrel tiles on my San Marco home?", answer: "Yes. The original barrel tiles on most San Marco Mediterranean Revival homes were made by Ludowici, Imperial, or smaller Florida producers between roughly 1925 and 1942, and the profiles, color blends, and weathering patterns vary block to block. We source matching salvage tile through specialty yards in Tampa and Miami for exact replacements, and for full replacements we work with Ludowici and MCA to color-blend new clay tile against your existing roof. For homes in the historic core around San Marco Boulevard and Naldo Avenue, we typically save 60-80% of the original tile during a lift-and-relay and only need replacements for the cracked or missing pieces. We bring physical tile samples to the estimate so you can see the match against your existing roof before committing." },
-  { question: "How long do clay barrel tile roofs actually last in San Marco?", answer: "The clay tiles themselves on San Marco's older homes routinely hit 80-100 years  --  many of the original 1920s and 1930s tiles around Largo Road, Arcadia Place, and the streets off San Marco Boulevard are still serviceable today. What fails first is everything underneath: the felt or 30# underlayment lasts 20-30 years, the flashing around chimneys and skylights corrodes in 25-35 years, and the wood battens and decking can rot from trapped moisture under the tiles. That's why a lift-and-relay every 25-30 years is the standard maintenance cycle for a San Marco tile roof. Done correctly, the same set of clay tiles can protect a 32207 home for a century or more, while a poorly installed underlayment will leak within 10 years regardless of how good the tile above it is." },
-  { question: "Do you repair the flat roof sections on San Marco Mediterranean homes?", answer: "Yes  --  and these flat sections are the single most common source of leaks we find on San Marco homes. Most of the Mediterranean Revival houses around San Marco Square, Naldo Avenue, and the streets behind Bishop Kenny have flat roof areas hidden behind decorative parapets or sandwiched between sloped tile planes. From the street they're invisible, but they collect every leaf and twig from the live oaks overhead and pond water against the parapet walls. We replace these areas with TPO membrane or self-adhered modified bitumen (we don't use hot tar in residential  --  too risky on 90-year-old decks), and we re-flash every parapet wall and tile-to-flat transition. On the larger riverfront homes off River Road, we often find three or four separate flat sections that all need attention." },
-  { question: "Is it worth keeping barrel tile on my San Marco home or switching to architectural shingles?", answer: "Keep the tile. On a San Marco home, ripping off original barrel tile and replacing it with architectural shingles will cost you $40,000-$80,000 in resale value the day you list. The Mediterranean Revival aesthetic is the entire reason buyers pay a premium for the neighborhood, and an asphalt-shingled house on Largo Road or Arcadia Place will sit on the market while the tiled comps next door sell in two weeks. Beyond resale, shingles last 18-22 years here while a properly relayed tile roof lasts another 25-30  --  so you'd be spending less per year on tile even ignoring the home value impact. The only honest case for shingles is on rear additions that were built post-1970 and never had tile to begin with. We'll always tell you straight if a lift-and-relay is the smarter spend than a full tile replacement." },
-  { question: "How does the St. Johns River affect roofs in San Marco?", answer: "San Marco sits on a bend in the St. Johns directly across from downtown, and the water keeps ambient humidity 5-10% higher than inland Jacksonville year-round. For tile roofs that means three real problems: the cavity between the tiles and the underlayment stays damp longer after every rain, the wood battens and decking under the tile rot faster than they would in Mandarin or Nocatee, and the north-facing slopes grow algae and moss that hold moisture against the tile. Homes within two blocks of the river  --  River Road, Belote Place, the streets off Greenridge  --  see this most aggressively, and we find rotted decking on roofs as new as 15 years old when ventilation was done poorly. Proper ridge venting and synthetic underlayment (not felt) during the next lift-and-relay is the fix." },
+  { question: "How long do clay barrel tile roofs actually last in San Marco?", answer: "The clay tiles themselves on San Marco's older homes routinely hit 80-100 years - many of the original 1920s and 1930s tiles around Largo Road, Arcadia Place, and the streets off San Marco Boulevard are still serviceable today. What fails first is everything underneath: the felt or 30# underlayment lasts 20-30 years, the flashing around chimneys and skylights corrodes in 25-35 years, and the wood battens and decking can rot from trapped moisture under the tiles. That's why a lift-and-relay every 25-30 years is the standard maintenance cycle for a San Marco tile roof. Done correctly, the same set of clay tiles can protect a 32207 home for a century or more, while a poorly installed underlayment will leak within 10 years regardless of how good the tile above it is." },
+  { question: "Do you repair the flat roof sections on San Marco Mediterranean homes?", answer: "Yes - and these flat sections are the single most common source of leaks we find on San Marco homes. Most of the Mediterranean Revival houses around San Marco Square, Naldo Avenue, and the streets behind Bishop Kenny have flat roof areas hidden behind decorative parapets or sandwiched between sloped tile planes. From the street they're invisible, but they collect every leaf and twig from the live oaks overhead and pond water against the parapet walls. We replace these areas with TPO membrane or self-adhered modified bitumen (we don't use hot tar in residential - too risky on 90-year-old decks), and we re-flash every parapet wall and tile-to-flat transition. On the larger riverfront homes off River Road, we often find three or four separate flat sections that all need attention." },
+  { question: "Is it worth keeping barrel tile on my San Marco home or switching to architectural shingles?", answer: "Keep the tile. On a San Marco home, ripping off original barrel tile and replacing it with architectural shingles will cost you $40,000-$80,000 in resale value the day you list. The Mediterranean Revival aesthetic is the entire reason buyers pay a premium for the neighborhood, and an asphalt-shingled house on Largo Road or Arcadia Place will sit on the market while the tiled comps next door sell in two weeks. Beyond resale, shingles last 18-22 years here while a properly relayed tile roof lasts another 25-30 - so you'd be spending less per year on tile even ignoring the home value impact. The only honest case for shingles is on rear additions that were built post-1970 and never had tile to begin with. We'll always tell you straight if a lift-and-relay is the smarter spend than a full tile replacement." },
+  { question: "How does the St. Johns River affect roofs in San Marco?", answer: "San Marco sits on a bend in the St. Johns directly across from downtown, and the water keeps ambient humidity 5-10% higher than inland Jacksonville year-round. For tile roofs that means three real problems: the cavity between the tiles and the underlayment stays damp longer after every rain, the wood battens and decking under the tile rot faster than they would in Mandarin or Nocatee, and the north-facing slopes grow algae and moss that hold moisture against the tile. Homes within two blocks of the river - River Road, Belote Place, the streets off Greenridge - see this most aggressively, and we find rotted decking on roofs as new as 15 years old when ventilation was done poorly. Proper ridge venting and synthetic underlayment (not felt) during the next lift-and-relay is the fix." },
   { question: "Do you provide emergency roof repair in San Marco after a storm?", answer: "Yes. We run 24/7 emergency response throughout San Marco, San Jose, St. Nicholas, and the rest of 32207, and we're typically on-site within a few hours of a call after a named storm or severe thunderstorm. The most common after-storm calls in San Marco are slipped or shattered ridge cap tiles, broken tiles where live oak limbs have fallen (the canopy on Hendricks Avenue and Naldo Avenue is brutal in high winds), and water intrusion through the flat sections behind parapets. We carry salvage clay barrel tile on the truck for emergency replacements so we can lock the roof down properly instead of just throwing a tarp over it. Call (904) 606-5313 day or night." },
   { question: "How often should I inspect my tile roof in San Marco?", answer: "Once a year for tile roofs in 32207, plus a walkthrough after any tropical system or storm with winds above 50 mph. We check four things specifically on San Marco homes: cracked or slipped barrel tiles (especially on the windward south and east slopes), the condition of the underlayment visible from the attic, every flat roof section behind parapets, and the flashing around chimneys and any decorative turret elements. We also check for live oak debris jamming the valleys. Inspections are free for past customers and we keep your prior inspection records on file so we can compare year over year. Call (904) 606-5313 to schedule." },
   { question: "Is it possible to convert a San Marco barrel tile roof to standing seam metal?", answer: "Technically yes, but we advise against it on most San Marco homes. The Mediterranean Revival architecture that defines the neighborhood was designed around the barrel tile profile, and replacing it with standing seam metal changes the entire character of the home. If your home is in the San Marco Preservation Overlay, the city may require design review before approving a material change. The cases where metal makes sense are rear additions built after the original construction, flat roof sections behind parapets that are currently modified bitumen, and detached garages or carriage houses where the aesthetic impact is minimal. For the main tile roof, a lift-and-relay with new synthetic underlayment is almost always the smarter long-term investment." },
   { question: "What's the typical lead time for sourcing replacement barrel tiles in San Marco?", answer: "For the common concrete S-tile profiles used on newer San Marco homes and the post-1970 renovations, we can usually source matching tile within 1-2 weeks from Eagle Roofing or Boral distributors in Jacksonville. For original 1920s and 1930s clay barrel tile on homes around San Marco Square, Largo Road, and Arcadia Place, the lead time is longer because we source through specialty salvage yards in Tampa and Miami, and sometimes from Ludowici for new clay tile that needs to be color-blended to match. Expect 3-6 weeks for salvage clay and 6-10 weeks for custom-blended new Ludowici tile. We always recommend starting the sourcing process before the rainy season so you are not waiting on tile during hurricane season." }
 ]
 
-const faqSchema = {
-  "@context": "https://schema.org",
-  "@id": "https://www.gimosroofing.com/roofing-san-marco-fl#faq",
-  "@type": "FAQPage",
-  "mainEntityOfPage": "https://www.gimosroofing.com/roofing-san-marco-fl",
-  "publisher": { "@id": "https://www.gimosroofing.com/#organization" },
-  "mainEntity": faqs.map(faq => ({ "@type": "Question", "name": faq.question, "acceptedAnswer": { "@type": "Answer", "text": faq.answer } }))
-}
-
-const breadcrumbSchema = {
-  "@context": "https://schema.org",
-  "@id": "https://www.gimosroofing.com/roofing-san-marco-fl#breadcrumb",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.gimosroofing.com" },
-    { "@type": "ListItem", "position": 2, "name": "Service Areas", "item": "https://www.gimosroofing.com/service-areas" },
-    { "@type": "ListItem", "position": 3, "name": "San Marco", "item": "https://www.gimosroofing.com/roofing-san-marco-fl" }
-  ]
-}
+const pageSchema = cityGraph('san-marco', faqs)
 
 const services = [
   { title: "Barrel Tile Replacement", href: "/services/roof-replacement", text: "Complete barrel tile roof replacement with matching clay or concrete tiles. New underlayment, flashing, and waterproofing for lasting protection.", image: "/images/tile-roof-close-up-jacksonville-fl.webp", alt: "Close-up of roof tiles and a hip ridge" },
@@ -76,14 +61,13 @@ const services = [
   { title: "Metal Roofing", href: "/services/metal-roofing", text: "Standing seam metal rated to 140+ mph winds with a 40-70 year lifespan, ideal for rear additions, carriage houses, and detached structures on San Marco properties.", image: "/images/metal-roof-installation-jacksonville-fl-3.webp", alt: "Brown metal roof panels and ridge cap" },
   { title: "Gutters", href: "/services/roof-gutter", text: "Seamless gutter installation, repair, and replacement that handle San Marco's heavy rain and the relentless oak and pine debris from the mature canopy along Hendricks and Naldo.", image: "/images/completed-roof-project-jacksonville.webp", alt: "Roof edges on a two-story home with new shingles" },
   { title: "Roof Waterproofing", href: "/services/roof-waterproofing", text: "Roof coatings, flashing sealing, and membrane systems for the hidden flat and low-slope sections behind the parapets on San Marco's Mediterranean homes.", image: "/images/flat-roofing-project-completed-jacksonville-fl.webp", alt: "Aerial view of a completed low-slope roof" },
-  { title: "Chimney Repair", href: "/services/chimney-repair", text: "Chimney flashing, crown repair, and cap replacement for San Marco's Mediterranean-style homes, where masonry chimneys behind tile roofs and parapet walls are a common hidden leak source.", image: "/images/chimney-cap-flashing-jacksonville-fl.webp", alt: "Chimney with a new metal cap" },
+  { title: "Chimney Repair", href: "/services/chimney-repair", text: "Chimney flashing repair and cap replacement for San Marco's Mediterranean-style homes, where masonry chimneys behind tile roofs and parapet walls are a common hidden leak source.", image: "/images/chimney-cap-flashing-jacksonville-fl.webp", alt: "Chimney with a new metal cap" },
 ]
 
 export default function SanMarcoPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(pageSchema) }} />
 
       <PageHero
         image="/images/tile-roof-installation-jacksonville-fl.webp"
@@ -91,13 +75,15 @@ export default function SanMarcoPage() {
         imageTitle="Roofing San Marco Jacksonville FL"
         imagePosition="object-[50%_45%]"
         eyebrow={<>Serving {location}{' '}& {county}</>}
-        title="Roofing San Marco Jacksonville FL"
+        title={city.h1}
         formLocation="San Marco"
       >
-        <p className="text-lg md:text-xl text-gray-600">Tile roofing for San Marco&apos;s historic homes</p>
+        <p className="text-base md:text-lg text-gray-700">{city.lead}</p>
       </PageHero>
 
       <ReviewRibbon />
+
+      <CityAnswer slug="san-marco" />
 
       {/* Local intro + map */}
       <section className="py-16 bg-white">
@@ -239,7 +225,7 @@ export default function SanMarcoPage() {
         </div>
       </section>
 
-      {/* Nearby Areas & ZIP Coverage (merged — was two separate "where we serve" sections saying the same thing) */}
+      {/* Nearby Areas & ZIP Coverage (merged - was two separate "where we serve" sections saying the same thing) */}
       <section className="py-16 bg-gray-50">
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="section-title mb-6 text-center">Nearby Service Areas</h2>
@@ -256,23 +242,8 @@ export default function SanMarcoPage() {
         </div>
       </section>
 
-      {/* CTA — real Gimo's job-site footage as a desktop background; mobile keeps the poster frame as a static image, same pattern as the homepage hero */}
+      {/* CTA */}
       <section className="relative overflow-hidden bg-secondary py-16">
-        <div className="absolute inset-0">
-          <Image src="/images/in-progress-reroof-jacksonville-fl-bg-poster.webp" alt="Gimo's Roofing crew reroofing a Jacksonville FL home" fill className="object-cover" />
-          <video
-            autoPlay
-            muted
-            loop
-            playsInline
-            preload="none"
-            poster="/images/in-progress-reroof-jacksonville-fl-bg-poster.webp"
-            className="absolute inset-0 w-full h-full object-cover hidden lg:block"
-          >
-            <source src="/images/roofer-installing-shingles-jacksonville-fl-bg.mp4" type="video/mp4" />
-          </video>
-          <div className="absolute inset-0 bg-secondary/75" />
-        </div>
         <div className="relative max-w-4xl mx-auto px-4 text-center text-white">
           <h2 className="text-2xl md:text-3xl font-bold mb-3">Ready for a Free Estimate?</h2>
           <p className="text-gray-300 mb-6">Contact us today for expert Mediterranean and tile roofing services in {location}.</p>

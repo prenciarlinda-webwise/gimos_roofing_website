@@ -1,19 +1,22 @@
 import { Metadata } from 'next'
 import Link from 'next/link'
-import Image from 'next/image'
 import FAQ from '@/components/FAQ'
 import AreaProjectPhotos from '@/components/AreaProjectPhotos'
 import PageHero from '@/components/PageHero'
 import ReviewRibbon from '@/components/ReviewRibbon'
 import ServiceCards from '@/components/ServiceCards'
 import FinancingBand from '@/components/FinancingBand'
+import CityAnswer from '@/components/CityAnswer'
+import { cities, cityGraph } from '@/lib/cities'
+
+const city = cities['neptune-beach']
 
 export const metadata: Metadata = {
-  title: { absolute: "Roofing Neptune Beach FL - Gimo's Roofing" },
-  description: "Roofing contractor Neptune Beach FL. Roofing repairs Neptune Beach FL for coastal homes near Beaches Town Center, 1st Street, and Forest Avenue. Call (904) 606-5313.",
+  title: { absolute: city.title },
+  description: city.meta,
   openGraph: {
-    title: "Roofing Neptune Beach FL - Gimo's Roofing",
-    description: "Roofing contractor Neptune Beach FL. Coastal roof repair and replacement. Call (904) 606-5313.",
+    title: city.title,
+    description: city.meta,
     url: "https://www.gimosroofing.com/roofing-neptune-beach-fl",
   },
   alternates: { canonical: "https://www.gimosroofing.com/roofing-neptune-beach-fl" },
@@ -27,40 +30,22 @@ const estimateUrl = 'https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-
 const nearbyAreas = [
   { name: "Atlantic Beach", href: "/roofing-atlantic-beach-fl" },
   { name: "Jacksonville Beach", href: "/roofing-jacksonville-beach-fl" },
-  { name: "Jacksonville", href: "/roofing-jacksonville-fl" },
+  { name: "Jacksonville", href: "/" },
   { name: "Ponte Vedra Beach", href: "/roofing-ponte-vedra-beach-fl" },
   { name: "San Marco", href: "/roofing-san-marco-fl" },
   { name: "Southside Jacksonville", href: "/roofing-southside-jax-fl" }
 ]
 
 const faqs = [
-  { question: "How much does a roof replacement cost in Neptune Beach?", answer: "Most Neptune Beach roofs run $11,000 to $38,000, with the spread driven by location relative to the dunes. A standard 1,600-2,200 sq ft architectural shingle re-roof in the streets west of 3rd Street  --  Forest Avenue, Florida Boulevard, the Cherry Street stretches  --  runs $12,500-$18,000. Homes between 3rd Street and 1st Street with the salt-grade hardware upgrade run $15,000-$23,000. The oceanfront and near-ocean homes along 1st Street North and 1st Street South run $22,000-$42,000 for impact-rated shingle with stainless hardware, and aluminum standing seam metal on those same homes pushes the range to $30,000-$65,000. Free written estimates and financing on approved credit throughout 32266. Neptune Beach is a small community  --  just over a square mile  --  so we typically schedule and complete projects within 1-2 weeks of estimate." },
-  { question: "What roofing materials work best on Neptune Beach's oceanfront?", answer: "For oceanfront and near-ocean homes in Neptune Beach (1st Street North, 1st Street South, and the streets east of 3rd Street within roughly a half-mile of the dunes) the gold standard is aluminum standing seam metal. Aluminum doesn't rust like galvanized steel, holds up to direct salt spray for 40-60 years, and survives the wind. Second-best is impact-rated Class 4 architectural shingle with stainless steel ring-shank fasteners and a fully self-adhered peel-and-stick underlayment as a secondary water barrier. For homes farther west  --  Forest Avenue, Florida Boulevard, the Cherry Street stretches  --  standard architectural shingle with hot-dipped galvanized hardware works fine. The one to avoid: any galvanized steel product or any shingle fastened with electro-galvanized nails. Both will fail within 8 years anywhere in Neptune Beach." },
-  { question: "How long do shingle roofs actually last in Neptune Beach?", answer: "In 32266, salt air and UV exposure shave years off any shingle roof. Standard 3-tab shingles fail at 12-15 years here  --  we don't install them. Architectural shingles run 18-22 years on the eastern half of Neptune Beach (1st Street through about 3rd Street) and 22-25 years for the homes west of 3rd Street where the salt exposure drops off. Impact-rated Class 4 architectural shingles with stainless hardware extend that to 24-28 years even on the oceanfront. Aluminum standing seam metal lasts 40-60 years anywhere in Neptune Beach. The biggest factor in actual roof life isn't the shingle quality  --  it's the hardware grade. We've seen perfectly good GAF and CertainTeed shingles fail at 8 years in Neptune Beach because the original installer used cheap galvanized fasteners that corroded out. We use stainless or hot-dipped galvanized on every job in 32266." },
+  { question: "How much does a roof replacement cost in Neptune Beach?", answer: "Most Neptune Beach roofs run $11,000 to $38,000, with the spread driven by location relative to the dunes. A standard 1,600-2,200 sq ft architectural shingle re-roof in the streets west of 3rd Street - Forest Avenue, Florida Boulevard, the Cherry Street stretches - runs $12,500-$18,000. Homes between 3rd Street and 1st Street with the salt-grade hardware upgrade run $15,000-$23,000. The oceanfront and near-ocean homes along 1st Street North and 1st Street South run $22,000-$42,000 for impact-rated shingle with stainless hardware, and aluminum standing seam metal on those same homes pushes the range to $30,000-$65,000. Free written estimates and financing on approved credit throughout 32266. Neptune Beach is a small community - just over a square mile - so we typically schedule and complete projects within 1-2 weeks of estimate." },
+  { question: "What roofing materials work best on Neptune Beach's oceanfront?", answer: "For oceanfront and near-ocean homes in Neptune Beach (1st Street North, 1st Street South, and the streets east of 3rd Street within roughly a half-mile of the dunes) the gold standard is aluminum standing seam metal. Aluminum doesn't rust like galvanized steel, holds up to direct salt spray for 40-60 years, and survives the wind. Second-best is impact-rated Class 4 architectural shingle with stainless steel ring-shank fasteners and a fully self-adhered peel-and-stick underlayment as a secondary water barrier. For homes farther west - Forest Avenue, Florida Boulevard, the Cherry Street stretches - standard architectural shingle with hot-dipped galvanized hardware works fine. The one to avoid: any galvanized steel product or any shingle fastened with electro-galvanized nails. Both will fail within 8 years anywhere in Neptune Beach." },
+  { question: "How long do shingle roofs actually last in Neptune Beach?", answer: "In 32266, salt air and UV exposure shave years off any shingle roof. Standard 3-tab shingles fail at 12-15 years here - we don't install them. Architectural shingles run 18-22 years on the eastern half of Neptune Beach (1st Street through about 3rd Street) and 22-25 years for the homes west of 3rd Street where the salt exposure drops off. Impact-rated Class 4 architectural shingles with stainless hardware extend that to 24-28 years even on the oceanfront. Aluminum standing seam metal lasts 40-60 years anywhere in Neptune Beach. The biggest factor in actual roof life isn't the shingle quality - it's the hardware grade. We've seen perfectly good GAF and CertainTeed shingles fail at 8 years in Neptune Beach because the original installer used cheap galvanized fasteners that corroded out. We use stainless or hot-dipped galvanized on every job in 32266." },
   { question: "How does salt air specifically damage Neptune Beach roofs?", answer: "Salt air attacks Neptune Beach roofs in three ways: it corrodes metal flashing and fasteners (causing leaks at penetrations within 5-8 years on standard galvanized hardware), it accelerates shingle granule loss on the windward side facing the ocean (the 1st Street oceanfront slopes show this within 8-10 years on standard shingles), and it feeds aggressive algae and moss growth in the persistent humidity. Homes in 32266 east of 3rd Street see all three effects most aggressively, while the streets west of Florida Boulevard get a milder version. We recommend annual washdowns with a zinc sulfate solution, ridge vents instead of box vents, zinc strips along the ridge to inhibit algae, and a professional inspection every spring before hurricane season. Annual maintenance roughly doubles the practical life of a Neptune Beach roof compared to neglected properties." },
-  { question: "What's special about roofing in the Beaches Town Center area?", answer: "The Beaches Town Center area straddles the Atlantic Boulevard line between Neptune Beach and Jacksonville Beach, with mixed residential and commercial properties along 1st Street North and the cross-streets. The commercial buildings  --  restaurants, shops, the older bungalow-style storefronts  --  typically have flat or low-slope roof sections that need TPO or modified bitumen rather than shingle. The residential homes immediately adjacent often have to coordinate with neighboring commercial buildings for tear-off staging and parking. We've handled multiple Beaches Town Center projects and we know how to work the area: scheduling around restaurant operating hours, coordinating with the small property owners on either side, and managing material delivery on the narrow side streets. We service both residential and commercial in this part of 32266 and we can quote either type." },
+  { question: "What's special about roofing in the Beaches Town Center area?", answer: "The Beaches Town Center area straddles the Atlantic Boulevard line between Neptune Beach and Jacksonville Beach, with mixed residential and commercial properties along 1st Street North and the cross-streets. The commercial buildings - restaurants, shops, the older bungalow-style storefronts - typically have flat or low-slope roof sections that need TPO or modified bitumen rather than shingle. The residential homes immediately adjacent often have to coordinate with neighboring commercial buildings for tear-off staging and parking. We've handled multiple Beaches Town Center projects and we know how to work the area: scheduling around restaurant operating hours, coordinating with the small property owners on either side, and managing material delivery on the narrow side streets. We service both residential and commercial in this part of 32266 and we can quote either type." },
   { question: "My Neptune Beach home is a block from the ocean. Do I need impact-rated shingles?", answer: "If your home is east of 3rd Street in Neptune Beach, we strongly recommend impact-rated Class 4 shingles with stainless steel fasteners as the minimum. Homes along 1st Street North, 1st Street South, and the cross-streets within a few blocks of the dunes take direct salt spray and wind-driven debris during every storm. Standard architectural shingles on those blocks lose granules and lift at the edges years earlier than the same product installed west of Florida Boulevard. Impact-rated shingles like GAF Timberline UHDZ or CertainTeed Landmark IR cost roughly $1,500-$2,500 more on a typical Neptune Beach bungalow, but they qualify for wind mitigation insurance credits that usually offset the added cost within two years." }
 ]
 
-const faqSchema = {
-  "@context": "https://schema.org",
-  "@id": "https://www.gimosroofing.com/roofing-neptune-beach-fl#faq",
-  "@type": "FAQPage",
-  "mainEntityOfPage": "https://www.gimosroofing.com/roofing-neptune-beach-fl",
-  "publisher": { "@id": "https://www.gimosroofing.com/#organization" },
-  "mainEntity": faqs.map(faq => ({ "@type": "Question", "name": faq.question, "acceptedAnswer": { "@type": "Answer", "text": faq.answer } }))
-}
-
-const breadcrumbSchema = {
-  "@context": "https://schema.org",
-  "@id": "https://www.gimosroofing.com/roofing-neptune-beach-fl#breadcrumb",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.gimosroofing.com" },
-    { "@type": "ListItem", "position": 2, "name": "Service Areas", "item": "https://www.gimosroofing.com/service-areas" },
-    { "@type": "ListItem", "position": 3, "name": "Neptune Beach", "item": "https://www.gimosroofing.com/roofing-neptune-beach-fl" }
-  ]
-}
+const pageSchema = cityGraph('neptune-beach', faqs)
 
 const services = [
   { title: "Beach Roof Replacement", href: "/services/roof-replacement", text: "Complete tear-off with coastal-grade materials rated for salt exposure and 130+ mph winds. Starting at $11,000 for Neptune Beach homes.", image: "/images/residential-shingle-reroof-dumpster-jacksonville-fl.webp", alt: "New gray shingle roof with cleanup under way" },
@@ -72,14 +57,13 @@ const services = [
   { title: "Metal Roofing", href: "/services/metal-roofing", text: "Corrosion-resistant aluminum metal roofing rated for 140+ mph winds and a 40-70 year lifespan, the strongest defense against the salt air that shortens roof life east of 3rd Street.", image: "/images/metal-roof-installation-jacksonville-fl-3.webp", alt: "Brown metal roof panels and ridge cap" },
   { title: "Gutters", href: "/services/roof-gutter", text: "Seamless coastal-grade gutter installation, repair, and replacement that channel Neptune Beach's heavy storm rainfall safely away from your bungalow and its foundation.", image: "/images/completed-roof-project-jacksonville.webp", alt: "Roof edges on a two-story home with new shingles" },
   { title: "Roof Waterproofing", href: "/services/roof-waterproofing", text: "Protective roof coatings and flashing sealing that block wind-driven rain and salt-air moisture, including the low-slope flat sections on Beaches Town Center buildings.", image: "/images/flat-roof-replacement-residential-jacksonville-fl-2.webp", alt: "White low-slope roof on a single-story home" },
-  { title: "Chimney Repair", href: "/services/chimney-repair", text: "Chimney cap replacement, flashing, and crown repair for Neptune Beach and Beaches Town Center homes, where salt air corrodes galvanized caps and flashing years faster than inland Jacksonville.", image: "/images/chimney-cap-flashing-jacksonville-fl.webp", alt: "Chimney with a new metal cap" },
+  { title: "Chimney Repair", href: "/services/chimney-repair", text: "Chimney cap replacement and flashing repair for Neptune Beach and Beaches Town Center homes, where salt air corrodes galvanized caps and flashing years faster than inland Jacksonville.", image: "/images/chimney-cap-flashing-jacksonville-fl.webp", alt: "Chimney with a new metal cap" },
 ]
 
 export default function NeptuneBeachPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(pageSchema) }} />
 
       <PageHero
         image="/images/aerial-roof-inspection-jacksonville-fl-2.webp"
@@ -87,13 +71,15 @@ export default function NeptuneBeachPage() {
         imageTitle="Roofing Neptune Beach FL"
         imagePosition="object-[50%_55%]"
         eyebrow={<>Serving {location}{' '}& The Beaches</>}
-        title="Roofing Neptune Beach FL"
+        title={city.h1}
         formLocation="Neptune Beach"
       >
-        <p className="text-lg md:text-xl text-gray-600">Wind-rated roofing for Neptune Beach homes</p>
+        <p className="text-base md:text-lg text-gray-700">{city.lead}</p>
       </PageHero>
 
       <ReviewRibbon />
+
+      <CityAnswer slug="neptune-beach" />
 
       {/* Local intro + map */}
       <section className="py-16 bg-white">
@@ -136,7 +122,7 @@ export default function NeptuneBeachPage() {
           <h2 className="section-title mb-5">Your Neptune Beach Coastal Roofing Experts</h2>
           <div className="space-y-4 text-gray-600">
             <p>
-              Neptune Beach is the small middle community in the Beaches  --  just over a square mile in total area, with around 7,000 residents  --  sandwiched between Atlantic Beach to the north and Jacksonville Beach to the south. The Atlantic Boulevard line at the southern edge marks the Beaches Town Center, and the rest of Neptune Beach stretches north along the dune line through 1st Street to the Atlantic Beach border. Despite its small size, Neptune Beach has a strong residential identity built around the Forest Avenue and Florida Boulevard residential streets, the older bungalow stock along Cherry Street and Hopkins Street, and the oceanfront homes lining 1st Street North and 1st Street South.
+              Neptune Beach is the small middle community in the Beaches - just over a square mile in total area, with around 7,000 residents - sandwiched between Atlantic Beach to the north and Jacksonville Beach to the south. The Atlantic Boulevard line at the southern edge marks the Beaches Town Center, and the rest of Neptune Beach stretches north along the dune line through 1st Street to the Atlantic Beach border. Despite its small size, Neptune Beach has a strong residential identity built around the Forest Avenue and Florida Boulevard residential streets, the older bungalow stock along Cherry Street and Hopkins Street, and the oceanfront homes lining 1st Street North and 1st Street South.
             </p>
             <p>
               Living within a half-mile of the Atlantic in 32266 means every roof here faces accelerated deterioration compared to inland Jacksonville properties. Standard 3-tab shingles that last 25 years in Mandarin only last 12-15 years on a Neptune Beach home. The salt corrosion attacks metal flashing and fasteners, the wind drives rain into any gap in the seal, and the constant humidity feeds algae and underlayment breakdown.
@@ -233,7 +219,7 @@ export default function NeptuneBeachPage() {
         </div>
       </section>
 
-      {/* Nearby Areas & ZIP Coverage (merged — was two separate "where we serve" sections saying the same thing) */}
+      {/* Nearby Areas & ZIP Coverage (merged - was two separate "where we serve" sections saying the same thing) */}
       <section className="py-16 bg-gray-50">
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="section-title mb-6 text-center">Nearby Service Areas</h2>
@@ -250,23 +236,8 @@ export default function NeptuneBeachPage() {
         </div>
       </section>
 
-      {/* CTA — real Gimo's job-site footage as a desktop background; mobile keeps the poster frame as a static image, same pattern as the homepage hero */}
+      {/* CTA */}
       <section className="relative overflow-hidden bg-secondary py-16">
-        <div className="absolute inset-0">
-          <Image src="/images/in-progress-reroof-jacksonville-fl-bg-poster.webp" alt="Gimo's Roofing crew reroofing a Jacksonville FL home" fill className="object-cover" />
-          <video
-            autoPlay
-            muted
-            loop
-            playsInline
-            preload="none"
-            poster="/images/in-progress-reroof-jacksonville-fl-bg-poster.webp"
-            className="absolute inset-0 w-full h-full object-cover hidden lg:block"
-          >
-            <source src="/images/roofer-installing-shingles-jacksonville-fl-bg.mp4" type="video/mp4" />
-          </video>
-          <div className="absolute inset-0 bg-secondary/75" />
-        </div>
         <div className="relative max-w-4xl mx-auto px-4 text-center text-white">
           <h2 className="text-2xl md:text-3xl font-bold mb-3">Ready for a Free Estimate?</h2>
           <p className="text-gray-300 mb-6">Contact us today for expert coastal roofing services in {location}.</p>

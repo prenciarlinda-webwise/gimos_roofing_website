@@ -1,9 +1,11 @@
 import { Metadata } from 'next'
+import Link from 'next/link'
 import Image from 'next/image'
 
 export const metadata: Metadata = {
-  title: "About Gimo's Roofing - Jacksonville FL Roofing Contractor",
-  description: "Gimo's Roofing is Jacksonville's trusted roofing contractor. Quality craftsmanship, honest pricing & 5-star reviews. Call (904) 606-5313.",
+  title: { absolute: "About Gimo's Roofing - Jacksonville Roofers Since 2001" },
+  description: "Gimo's Roofing has worked on Jacksonville roofs since 2001. Meet Ivan, the owner, and see our Florida license, certification, and reviews. (904) 606-5313.",
+
   alternates: { canonical: "https://www.gimosroofing.com/about" },
 }
 
@@ -29,9 +31,9 @@ const values = [
 ]
 
 const stats = [
-  { number: "500+", label: "Projects Completed" },
-  { number: "5.0", label: "Star Rating" },
-  { number: "100%", label: "Satisfaction Rate" },
+  { number: "2001", label: "Year Founded" },
+  { number: "500+", label: "Roofs Completed" },
+  { number: "5.0", label: "Stars From 121 Google Reviews" },
   { number: "24/7", label: "Emergency Service" }
 ]
 
@@ -39,7 +41,7 @@ const schemaData = {
   "@context": "https://schema.org",
   "@type": "AboutPage",
   "url": "https://www.gimosroofing.com/about",
-  "mainEntity": { "@id": "https://www.gimosroofing.com/#organization" }
+  "mainEntity": { "@id": "https://www.gimosroofing.com/#business" }
 }
 
 const breadcrumbSchema = {
@@ -65,7 +67,7 @@ export default function AboutPage() {
               About Gimo&apos;s Roofing
             </h1>
             <p className="text-lg text-gray-200">
-              Jacksonville&apos;s trusted roofing contractor, committed to quality craftsmanship and exceptional customer service.
+              A family-run roofing company in Brentwood, Jacksonville, founded in 2001.
             </p>
           </div>
         </div>
@@ -78,16 +80,16 @@ export default function AboutPage() {
             <div>
               <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-4">Our Story</h2>
               <p className="text-gray-600 mb-4">
-                Gimo&apos;s Roofing was founded with a simple mission: to provide Jacksonville homeowners and businesses with roofing services they can trust at prices they can afford.
+                Gimo&apos;s Roofing started in 2001 as a family company. Since then our crews have completed more than 500 roofs across Duval, St. Johns, Clay, and Nassau counties.
               </p>
               <p className="text-gray-600 mb-4">
-                As a locally owned and operated company, we understand the unique challenges Florida&apos;s climate presents to roofing systems. From intense summer heat to hurricane season storms, we&apos;ve seen it all and know how to protect your property.
+                Ivan, the owner, still gives the estimates. He looks at your roof, explains what he finds, and tells you when a repair will do. Our own crews do the work.
               </p>
               <p className="text-gray-600 mb-4">
-                Our team brings together experienced professionals who share a passion for quality workmanship. We treat every project, whether it&apos;s a small repair or a complete roof replacement, with the same dedication and attention to detail.
+                Our office is at 33 24th St E, just north of downtown. Most of our work is <Link href="/services/roof-replacement" className="text-primary font-semibold hover:underline">roof replacement</Link> and <Link href="/services/roof-repair" className="text-primary font-semibold hover:underline">roof repair</Link>, and we also work on commercial buildings and new homes.
               </p>
               <p className="text-gray-600">
-                Today, we&apos;re proud to be one of Jacksonville&apos;s most trusted roofing contractors, with 5-star ratings across Google, Yelp, and Thumbtack.
+                Customers rate us 5.0 stars across 121 Google reviews. You can <Link href="/reviews" className="text-primary font-semibold hover:underline">read what they say</Link> or see our <Link href="/" className="text-primary font-semibold hover:underline">Jacksonville roofing services and prices</Link>.
               </p>
             </div>
             <div className="rounded-2xl aspect-video overflow-hidden shadow-xl relative">
@@ -108,6 +110,18 @@ export default function AboutPage() {
               </div>
             ))}
           </div>
+        </div>
+      </section>
+
+      {/* License and certification */}
+      <section className="py-16 bg-white">
+        <div className="max-w-5xl mx-auto px-4">
+          <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-8 text-center">License and Certification</h2>
+          <dl className="grid md:grid-cols-3 gap-6">
+            <div className="card p-6"><dt className="font-bold text-secondary mb-2">Florida License CCC1332453</dt><dd className="text-gray-600 text-sm">Gimo&apos;s Roofing is state licensed for roofing. Check it any time at <a href="https://www.myfloridalicense.com/" target="_blank" rel="noopener" className="text-primary hover:underline">myfloridalicense.com</a>.</dd></div>
+            <div className="card p-6"><dt className="font-bold text-secondary mb-2">CertainTeed Certified</dt><dd className="text-gray-600 text-sm">CertainTeed makes the shingles on many Florida homes. Certification means our crew is trained to install them.</dd></div>
+            <div className="card p-6"><dt className="font-bold text-secondary mb-2">Insured</dt><dd className="text-gray-600 text-sm">We are an insured contractor. Ask us for a copy of the insurance certificate with your estimate.</dd></div>
+          </dl>
         </div>
       </section>
 

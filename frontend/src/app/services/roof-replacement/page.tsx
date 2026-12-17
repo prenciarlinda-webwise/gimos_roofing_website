@@ -2,17 +2,21 @@ import { Metadata } from 'next'
 import Link from 'next/link'
 import Image from 'next/image'
 import FAQ from '@/components/FAQ'
+import AnswerTable from '@/components/AnswerTable'
+import ServiceAreaLinks from '@/components/ServiceAreaLinks'
+import { serviceGraph } from '@/lib/serviceSchema'
+import VideoFeature from '@/components/VideoFeature'
 import PageHero from '@/components/PageHero'
 import ReviewRibbon from '@/components/ReviewRibbon'
 import FinancingBand from '@/components/FinancingBand'
 import ProcessSteps from '@/components/ProcessSteps'
 
 export const metadata: Metadata = {
-  title: { absolute: "Roof Replacement - Gimo's Roofing" },
-  description: "Professional roof replacement from Gimo's Roofing. Shingle, tile, metal, and flat roof replacement with insurance help and financing available. Call (904) 606-5313.",
+  title: { absolute: "Roof Replacement in Jacksonville FL - Gimo's Roofing" },
+  description: "Roof replacement in Jacksonville FL from $7,900. Shingle, metal, tile, and flat roofs, with permits and inspections handled. FL CCC1332453. Call (904) 606-5313.",
   openGraph: {
-    title: "Roof Replacement - Gimo's Roofing",
-    description: "Complete roof replacement. Shingle, tile, and metal roofing with insurance help and financing. Call (904) 606-5313.",
+    title: "Roof Replacement in Jacksonville FL - Gimo's Roofing",
+    description: "Roof replacement in Jacksonville FL from $7,900. Shingle, metal, tile, and flat roofs, with permits and inspections handled. FL CCC1332453. Call (904) 606-5313.",
     url: "https://www.gimosroofing.com/services/roof-replacement",
   },
   alternates: { canonical: "https://www.gimosroofing.com/services/roof-replacement" },
@@ -38,27 +42,6 @@ const benefits = [
   { title: "Peace of Mind", description: "New manufacturer and workmanship warranties protect your investment." }
 ]
 
-const serviceAreas = [
-  { name: "Jacksonville", slug: "roofing-jacksonville-fl", county: "Duval" },
-  { name: "Jacksonville Beach", slug: "roofing-jacksonville-beach-fl", county: "Duval" },
-  { name: "Atlantic Beach", slug: "roofing-atlantic-beach-fl", county: "Duval" },
-  { name: "Neptune Beach", slug: "roofing-neptune-beach-fl", county: "Duval" },
-  { name: "Riverside", slug: "roofing-riverside-fl", county: "Duval" },
-  { name: "San Marco", slug: "roofing-san-marco-fl", county: "Duval" },
-  { name: "Mandarin", slug: "roofing-mandarin-fl", county: "Duval" },
-  { name: "Southside", slug: "roofing-southside-jax-fl", county: "Duval" },
-  { name: "St. Augustine", slug: "roofing-st-augustine-fl", county: "St. Johns" },
-  { name: "Ponte Vedra Beach", slug: "roofing-ponte-vedra-beach-fl", county: "St. Johns" },
-  { name: "Nocatee", slug: "roofing-nocatee-fl", county: "St. Johns" },
-  { name: "Orange Park", slug: "roofing-orange-park-fl", county: "Clay" },
-  { name: "Fernandina Beach", slug: "roofing-fernandina-beach-fl", county: "Nassau" }
-]
-
-const serviceAreasByCounty = serviceAreas.reduce<Record<string, typeof serviceAreas>>((acc, area) => {
-  (acc[area.county] = acc[area.county] || []).push(area)
-  return acc
-}, {})
-
 const faqs = [
   { question: "How do I choose a reliable roof replacement contractor in Jacksonville?", answer: "A full reroof is the biggest roofing decision most homeowners make, so verify licensing before anything else. Gimo's Roofing is FL licensed (CCC1332453) and CertainTeed Certified, has replaced roofs across Jacksonville since 2001, and backs every install with manufacturer and workmanship warranties instead of a handshake promise. Call (904) 606-5313 for a free inspection." },
   { question: "How do I know if I need a roof replacement vs. repair?", answer: "Generally, if your roofing repairs cost exceeds 30% of a new roof's cost, or if your roof is over 20 years old with multiple issues, replacement is more cost-effective. We provide honest assessments during our free inspections." },
@@ -68,41 +51,23 @@ const faqs = [
   { question: "Can you replace my roof while I'm living in the house?", answer: "Absolutely! Most homeowners stay in their homes during roof replacement. We work efficiently to minimize disruption and clean up thoroughly each day." },
   { question: "What happens to my old roofing materials?", answer: "We handle complete tear-off and disposal of your old roof. All debris is removed and we leave your property clean when the job is done." },
   { question: "Will my homeowner's insurance cover roof replacement?", answer: "If your roof was damaged by a covered event like a storm, insurance may cover replacement. We can help document damage and work with your insurance company." },
-  { question: "How much does roof replacement cost in Jacksonville?", answer: "Shingle roofs typically cost $8,000-$20,000 for average homes. Metal roofs run $15,000-$35,000. Tile roofs cost $18,000-$45,000+. Factors include roof size, material choice, and complexity. We provide detailed written estimates." },
+  { question: "How much does roof replacement cost in Jacksonville?", answer: "Shingle roofs in Jacksonville typically cost $7,900 to $20,000. Metal roofs run $15,000 to $35,000, and tile roofs run $18,000 to $50,000 or more. Factors include roof size, material choice, and complexity. We provide detailed written estimates." },
   { question: "Do you offer financing for roof replacement?", answer: "Yes, we offer financing on approved credit. The lender sets your rate, term, and payment. Apply online or during your consultation." },
   { question: "What roof material is best for Florida hurricanes?", answer: "Metal roofing offers the best hurricane performance with wind ratings up to 180 mph. Architectural shingles with proper installation can handle 130+ mph winds. Tile roofs are heavy and wind-resistant but individual tiles can break." },
   { question: "Will a new roof lower my insurance premiums?", answer: "Often, yes. A new roof, especially one meeting current Florida Building Code requirements, can significantly reduce insurance premiums. Impact-resistant materials may qualify for additional discounts. Check with your insurer for specifics." },
-  { question: "Do I need a permit for roof replacement in Jacksonville?", answer: "Yes, Jacksonville requires permits for roof replacement. We pull all necessary permits and schedule required inspections. Permit costs are included in our estimates." },
-  { question: "What is the 25% rule for roof replacement in Florida?", answer: "Under the Florida Building Code, if more than 25 percent of your roof is replaced or repaired within a 12-month period, the whole roof section must be brought up to current code. For many Jacksonville homes with older roofs, that means a full replacement rather than a partial one. We pull your permit history and tell you up front whether the rule applies to your project." },
+  { question: "Do I need a permit for roof replacement in Jacksonville?", answer: "Yes. Jacksonville requires a permit for a roof replacement. Duval County permit fees usually run about $125 to $300, depending on the job. We apply for the permit, schedule the inspections, and include the fee in our estimate." },
+  { question: "What is the 25% rule for roof replacement in Florida?", answer: "If more than 25 percent of a roof is repaired or replaced within 12 months, Florida code can require the whole roof or roof section to meet current code. There is an exception. If your roof was built or replaced to the 2007 Florida Building Code or later, only the part being repaired has to meet current code. We check your permit history and tell you which rule applies." },
   { question: "What time of year is the cheapest to replace a roof in Florida?", answer: "Late fall through winter, roughly November to February, is usually the easiest and most affordable time to schedule a roof replacement in Northeast Florida because it falls outside peak hurricane season and summer demand. That said, a failing roof should not wait for a season. We offer financing so timing is driven by your roof's condition, not the calendar." },
   { question: "Is $25,000 a lot for a new roof?", answer: "For a large or two-story Jacksonville home, $25,000 is within the normal range. Most asphalt shingle replacements here run about $4.50 to $8.00 per square foot, so a 3,000 square foot roof can reach $20,000 to $25,000, and tile or metal roofing costs more. We provide a written, itemized quote so you can see exactly what drives the price." }
 ]
 
-const faqSchema = {
-  "@context": "https://schema.org",
-  "@id": "https://www.gimosroofing.com/services/roof-replacement#faq",
-  "@type": "FAQPage",
-  "mainEntityOfPage": "https://www.gimosroofing.com/services/roof-replacement",
-  "publisher": { "@id": "https://www.gimosroofing.com/#organization" },
-  "mainEntity": faqs.map(faq => ({ "@type": "Question", "name": faq.question, "acceptedAnswer": { "@type": "Answer", "text": faq.answer } }))
-}
 
-const breadcrumbSchema = {
-  "@context": "https://schema.org",
-  "@id": "https://www.gimosroofing.com/services/roof-replacement#breadcrumb",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.gimosroofing.com" },
-    { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://www.gimosroofing.com/services" },
-    { "@type": "ListItem", "position": 3, "name": "Roof Replacement", "item": "https://www.gimosroofing.com/services/roof-replacement" }
-  ]
-}
+const pageSchema = serviceGraph({ path: '/services/roof-replacement', name: "Roof Replacement", title: "Roof Replacement in Jacksonville FL - Gimo's Roofing", description: metadata.description as string, faqs })
 
 export default function RoofReplacementPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(pageSchema) }} />
 
       <PageHero
         image="/images/residential-shingle-reroof-in-progress-jacksonville-fl.webp"
@@ -118,21 +83,34 @@ export default function RoofReplacementPage() {
             <span className="text-secondary">Roof Replacement</span>
           </nav>
         }
-        title="Roof Replacement - Shingle, Tile & Metal Options"
+        title="Roof Replacement in Jacksonville FL"
         formLocation="Jacksonville"
         formHeading="Get a Free Roof Replacement Quote"
         formService="Roofing - Replacement"
       >
-        <p className="text-lg md:text-xl text-gray-600">New roofs for Northeast Florida homes</p>
+        <p className="text-lg text-gray-600">Gimo&apos;s Roofing replaces shingle, metal, tile, and flat roofs in Jacksonville, starting at $7,900. We tear off the old roof, repair bad decking, pull the permit, and haul everything away. Most homes take 1 to 3 days. We&apos;re licensed in Florida (CCC1332453) and rated 5.0 across 121 Google reviews.</p>
       </PageHero>
 
       <ReviewRibbon />
+
+      <AnswerTable
+        id="costs"
+        heading="2026 Roof Replacement Costs in Jacksonville"
+        columns={["Material", "Price per sq ft installed", "Typical home total", "Expected life"]}
+        rows={[
+          ["Architectural shingles", "$4.50 to $8.00", "$7,900 to $20,000", "20 to 30 years"],
+          ["Metal", "$8.50 to $15.00", "$15,000 to $35,000", "40 to 70 years"],
+          ["Clay or concrete tile", "$11.00 to $22.00", "$18,000 to $50,000+", "50 years or more"],
+          ["TPO flat roof", "$7.00 to $13.00", "Priced by roof area", "15 to 30 years"],
+        ]}
+        note={<>Size, pitch, tear-off layers, and decking repairs set the final price. <Link href="/blog/roof-replacement-cost-jacksonville-fl" className="text-secondary underline decoration-primary decoration-2 underline-offset-2">See what a new roof costs by home size</Link>. <a href={estimateUrl} id="cta-snippet-replacement-estimate" target="_blank" rel="noopener" className="text-secondary underline decoration-primary decoration-2 underline-offset-2">Get a free estimate</a> or call <a href="tel:+19046065313" id="cta-snippet-replacement-call" className="text-secondary underline decoration-primary decoration-2 underline-offset-2">(904) 606-5313</a>.</>}
+      />
 
       {/* Intro */}
       <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4">
             <div className="grid lg:grid-cols-2 gap-8 lg:gap-14 items-center">
-              <p className="text-lg text-gray-700">Planning a new roof Jacksonville FL homeowners can afford? Gimo&apos;s Roofing handles complete roof replacement for shingle, tile, and metal roofs across Duval, St. Johns, Clay, and Nassau counties. We offer storm damage roofing replacement with insurance assistance, residential roofing installation expertise, and financing on approved credit.</p>
+              <p className="text-lg text-gray-700">Gimo&apos;s Roofing handles complete roof replacement for shingle, tile, and metal roofs across Duval, St. Johns, Clay, and Nassau counties. We offer storm damage roofing replacement with insurance assistance, residential roofing installation expertise, and financing on approved credit.</p>
               <div className="relative aspect-video overflow-hidden border-b-8 border-primary">
                 <Image src="/images/roof-replacement.webp" alt="Shingle roof replacement Jacksonville FL" title="Shingle roof replacement Jacksonville FL" fill sizes="(min-width: 1024px) 50vw, 100vw" className="object-cover" loading="lazy" />
               </div>
@@ -258,52 +236,24 @@ export default function RoofReplacementPage() {
         </div>
       </section>
 
-      {/* Pricing Section */}
-      <section className="py-16 bg-gray-50">
+      {/* Permits, the 25% rule, and insurance credits */}
+      <section className="py-16 bg-white" id="permits">
         <div className="max-w-7xl mx-auto px-4">
-          <div className="text-center mb-12">
-            <h2 className="section-title mb-3">Roof Replacement Costs in Jacksonville</h2>
-            <p className="text-gray-600 max-w-3xl mx-auto mb-4"><strong>A new roof in Jacksonville, FL typically costs $8,000-$20,000 for asphalt shingles, $15,000-$35,000 for metal, and $18,000-$50,000+ for tile,</strong>{' '}depending on roof size, pitch, and material. Every one of our roof estimates is a detailed written quote with no hidden fees, and financing is available. <a href={estimateUrl} id="cta-snippet-replacement-estimate" target="_blank" rel="noopener" className="text-primary font-semibold hover:underline">Get a free estimate</a>{' '}or call <a href="tel:+19046065313" id="cta-snippet-replacement-call" className="text-primary font-semibold hover:underline">(904) 606-5313</a>.</p>
-            <p className="text-gray-600 max-w-3xl mx-auto">Transparent roof replacement cost Jacksonville FL pricing with detailed written roof estimates. No hidden fees. Financing available. For a deeper breakdown, read our <Link href="/blog/roof-replacement-cost-jacksonville-fl" className="text-primary hover:underline">Jacksonville roof replacement cost guide</Link>.</p>
-          </div>
-
-          <div className="grid md:grid-cols-3 gap-6 mb-8">
-            <div className="card p-6 text-center">
-              <h3 className="font-bold text-secondary mb-2">Asphalt Shingles</h3>
-              <p className="text-3xl font-bold text-primary mb-2">$8K - $20K</p>
-              <p className="text-gray-500 text-sm mb-4">most homes</p>
-              <ul className="text-gray-600 text-sm text-left space-y-1">
-                <li>&#8226; Most affordable option</li>
-                <li>&#8226; 25-30 year warranty</li>
-                <li>&#8226; 1-2 day installation</li>
-                <li>&#8226; Many color options</li>
-              </ul>
+          <h2 className="section-title mb-8">Permits, the 25% Rule, and Insurance Credits</h2>
+          <div className="grid md:grid-cols-3 gap-8 mb-10">
+            <div>
+              <h3 className="text-xl font-bold text-secondary mb-2">Duval County Permit Fees</h3>
+              <p className="text-gray-600">A roof replacement needs a permit. Fees usually run about $125 to $300, depending on the job, and the beach cities set their own. We apply for it, meet the inspector, and include the fee in your estimate.</p>
             </div>
-            <div className="card p-6 text-center border-2 border-primary">
-              <div className="bg-primary text-secondary text-xs font-bold px-3 py-1 rounded-full inline-block mb-2">BEST VALUE</div>
-              <h3 className="font-bold text-secondary mb-2">Metal Roofing</h3>
-              <p className="text-3xl font-bold text-primary mb-2">$15K - $35K</p>
-              <p className="text-gray-500 text-sm mb-4">most homes</p>
-              <ul className="text-gray-600 text-sm text-left space-y-1">
-                <li>&#8226; 40-70 year lifespan</li>
-                <li>&#8226; Hurricane rated</li>
-                <li>&#8226; Energy efficient</li>
-                <li>&#8226; Insurance discounts</li>
-              </ul>
+            <div>
+              <h3 className="text-xl font-bold text-secondary mb-2">The Florida 25% Rule</h3>
+              <p className="text-gray-600">Repairing more than 25% of a roof within 12 months can mean the whole roof must meet current code. Roofs built or replaced to the 2007 Florida Building Code or later are exempt. Read <Link href="/blog/25-percent-roof-rule-florida" className="text-primary hover:underline">how the 25% rule works</Link>.</p>
             </div>
-            <div className="card p-6 text-center">
-              <h3 className="font-bold text-secondary mb-2">Tile Roofing</h3>
-              <p className="text-3xl font-bold text-primary mb-2">$18K - $50K+</p>
-              <p className="text-gray-500 text-sm mb-4">most homes</p>
-              <ul className="text-gray-600 text-sm text-left space-y-1">
-                <li>&#8226; 50-100 year lifespan</li>
-                <li>&#8226; Premium appearance</li>
-                <li>&#8226; Best resale value</li>
-                <li>&#8226; May need structural work</li>
-              </ul>
+            <div>
+              <h3 className="text-xl font-bold text-secondary mb-2">Wind Mitigation Discounts</h3>
+              <p className="text-gray-600">Florida insurers offer credits for roofs built to resist wind. A new roof with stronger decking nails and a sealed deck may lower your premium. We give you photos for the <Link href="/services/roof-inspection" className="text-primary hover:underline">wind mitigation inspection</Link>.</p>
             </div>
           </div>
-
           <div className="bg-gray-50 rounded-xl p-6">
             <h3 className="font-bold text-secondary mb-3">What Affects Your Price</h3>
             <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-4">
@@ -435,31 +385,17 @@ export default function RoofReplacementPage() {
         </div>
       </section>
 
-      {/* Service Areas */}
-      <section className="py-16 bg-white">
-        <div className="max-w-7xl mx-auto px-4">
-          <div className="text-center mb-12">
-            <h2 className="section-title mb-3">Roof Replacement Service Areas in Northeast Florida</h2>
-            <p className="text-gray-600 max-w-2xl mx-auto">
-              Searching for free roof estimates near me? We provide roof replacement across Duval, St. Johns, Clay, and Nassau counties.
-            </p>
-          </div>
-          <div className="space-y-8">
-            {Object.entries(serviceAreasByCounty).map(([county, areas]) => (
-              <div key={county}>
-                <h3 className="text-lg md:text-xl font-bold text-primary mb-4 text-center md:text-left">{county} County</h3>
-                <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3">
-                  {areas.map((area) => (
-                    <Link key={area.slug} href={`/${area.slug}`} title={`Roof Replacement in ${area.name}, FL`} className="group card hover:bg-primary p-4 text-center">
-                      <span className="block text-sm font-semibold text-secondary group-hover:text-secondary">{area.name}</span>
-                    </Link>
-                  ))}
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      <VideoFeature id="UZGv05NUV9k" page="/services/roof-replacement" heading="Watch a Jacksonville Roof Replacement" className="bg-white">
+        <p>See one of our crews replace a roof in Jacksonville, from tear-off to new shingles.</p>
+        <p>A crew leader checks the decking once the old roof is off. If boards are rotten, we show you photos before replacing them.</p>
+      </VideoFeature>
+
+      <ServiceAreaLinks
+        heading="Where We Replace Roofs"
+        intro="We replace roofs on houses, townhomes, and small commercial buildings."
+        cities={[{"href": "/roofing-ponte-vedra-beach-fl", "label": "Roof replacement in Ponte Vedra Beach", "text": "Tile, metal, and HOA approvals in 32082."}, {"href": "/roofing-orange-park-fl", "label": "Roof replacement in Orange Park", "text": "Oak limbs, clogged valleys, and Clay County permits."}, {"href": "/roofing-st-augustine-fl", "label": "Roof replacement in St. Augustine", "text": "Historic homes and St. Johns County suburbs."}]}
+        siblings={[{"href": "/services/roof-repair", "label": "roof repair"}, {"href": "/services/metal-roofing", "label": "metal roofing"}, {"href": "/services/roof-inspection", "label": "roof inspection"}]}
+      />
 
       {/* Related Resources */}
       <section className="py-16 bg-gray-50">

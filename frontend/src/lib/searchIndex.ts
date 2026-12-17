@@ -14,8 +14,9 @@ export interface SearchEntry {
 export const mainPages: SearchEntry[] = [
   { title: "Home", href: "/", description: "Gimo's Roofing, Jacksonville FL's licensed roofing contractor since 2001.", category: 'Page' },
   { title: "About Us", href: "/about", description: "Meet Gimo's Roofing, our story, and our credentials.", category: 'Page' },
-  { title: "Services", href: "/services", description: "Every roofing and siding service Gimo's Roofing offers.", category: 'Page' },
-  { title: "Gallery", href: "/gallery", description: "Video of real Gimo's Roofing jobs across Jacksonville.", category: 'Page' },
+  { title: "Services", href: "/services", description: "Every roofing service Gimo's Roofing offers.", category: 'Page' },
+  { title: "Reviews", href: "/reviews", description: "Google reviews from Gimo's Roofing customers in Jacksonville FL.", category: 'Page' },
+  { title: "Gallery", href: "/gallery", description: "Photos and video of real Gimo's Roofing jobs across Jacksonville.", category: 'Page' },
   { title: "Service Areas", href: "/service-areas", description: "Every city and neighborhood Gimo's Roofing serves.", category: 'Page' },
   { title: "Contact", href: "/contact", description: "Get in touch with Gimo's Roofing for a free estimate.", category: 'Page' },
   { title: "Blog", href: "/blog", description: "Roofing guides, cost breakdowns, and Florida-specific advice.", category: 'Page' },
@@ -33,14 +34,13 @@ export const servicePages: SearchEntry[] = [
   { title: "Metal Roofing", href: "/services/metal-roofing", description: "Standing seam, 5V crimp, and corrugated metal roof installation.", category: 'Service' },
   { title: "Gutter Installation, Repair & Replacement", href: "/services/roof-gutter", description: "Seamless aluminum gutters, guards, and repair for Florida rainfall.", category: 'Service' },
   { title: "Roof Waterproofing", href: "/services/roof-waterproofing", description: "Roof coatings, membranes, and sealant for flat and low-slope roofs.", category: 'Service' },
-  { title: "Chimney Repair", href: "/services/chimney-repair", description: "Chimney cap replacement, flashing repair, and repointing.", category: 'Service' },
+  { title: "Chimney Repair", href: "/services/chimney-repair", description: "Chimney flashing repair and cap replacement.", category: 'Service' },
   { title: "Roof Inspection", href: "/services/roof-inspection", description: "Free roof inspections with photo documentation.", category: 'Service' },
   { title: "Skylight Installation", href: "/services/skylight-installation", description: "Skylight installation flashed and sealed to hurricane-code standard.", category: 'Service' },
   { title: "Roof Financing", href: "/roof-financing-florida", description: "Roof financing, available on approved credit.", category: 'Service' },
 ]
 
 export const locationPages: SearchEntry[] = [
-  { title: "Jacksonville", href: "/roofing-jacksonville-fl", description: "Roofing company serving Jacksonville, FL.", category: 'Location' },
   { title: "Jacksonville Beach", href: "/roofing-jacksonville-beach-fl", description: "Roofing serving Jacksonville Beach, FL.", category: 'Location' },
   { title: "Atlantic Beach", href: "/roofing-atlantic-beach-fl", description: "Roofing serving Atlantic Beach, FL.", category: 'Location' },
   { title: "Neptune Beach", href: "/roofing-neptune-beach-fl", description: "Roofing serving Neptune Beach, FL.", category: 'Location' },

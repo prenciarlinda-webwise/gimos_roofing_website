@@ -11,8 +11,8 @@ export default function ReviewRibbon() {
       <div className="max-w-7xl mx-auto px-4">
         <div className="flex flex-col md:flex-row items-center justify-center gap-4 md:gap-8">
           <div className="flex items-center gap-3">
-            <span className="text-sm font-semibold text-secondary">FL License #CCC1332453</span>
-            <span className="text-gray-300">|</span>
+            <span className="text-sm font-semibold text-secondary">FL License CCC1332453</span>
+            <span className="text-gray-300">-</span>
             <div className="flex text-primary">
               <StarIcon /><StarIcon /><StarIcon /><StarIcon /><StarIcon />
             </div>

@@ -58,6 +58,14 @@ export default function HeroQuoteForm({ location, heading, tone = 'light', servi
     setStarted(true)
     if (typeof window !== 'undefined' && window.dataLayer) {
       window.dataLayer.push({ event: 'whatsapp_form_start', form_type: 'hero_quote_form', location })
+      window.dataLayer.push({ event: 'form_start', form_type: 'hero_quote_form', location })
+    }
+  }
+
+  const trackInvalid = (e: FormEvent) => {
+    if (typeof window !== 'undefined' && window.dataLayer) {
+      const el = e.target as HTMLInputElement
+      window.dataLayer.push({ event: 'form_error', form_type: 'hero_quote_form', field: el.getAttribute('aria-label') || el.placeholder || el.type })
     }
   }
 
@@ -81,6 +89,7 @@ Please let me know about availability and pricing. Thank you!`
         service_type: formData.service,
         location: formData.city,
       })
+      window.dataLayer.push({ event: 'form_submit_success', form_type: 'hero_quote_form', service_type: formData.service, location: formData.city })
     }
 
     window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`, '_blank')
@@ -91,7 +100,7 @@ Please let me know about availability and pricing. Thank you!`
       <h2 className={`font-bold mb-1 ${dark ? 'text-2xl text-white' : 'text-lg text-secondary'}`}>{heading || `Get a Free Quote in ${location}`}</h2>
       <p className={`text-sm mb-5 ${dark ? 'text-gray-300' : 'text-gray-500'}`}>We&apos;ll reach out on WhatsApp, usually within minutes.</p>
       {dark ? (
-        <form onSubmit={handleSubmit} onFocus={trackStart} className="grid grid-cols-2 gap-3">
+        <form onSubmit={handleSubmit} onFocus={trackStart} onInvalidCapture={trackInvalid} className="grid grid-cols-2 gap-3">
           <input type="text" aria-label="Name" placeholder="Name *" autoComplete="name" value={formData.name} onChange={(e) => setFormData({ ...formData, name: e.target.value })} className={compactField} required />
           <input type="tel" aria-label="Phone" placeholder="Phone *" autoComplete="tel" value={formData.phone} onChange={(e) => setFormData({ ...formData, phone: e.target.value })} className={compactField} required />
           <input type="text" aria-label="City" placeholder="City *" value={formData.city} onChange={(e) => setFormData({ ...formData, city: e.target.value })} className={compactField} required />
@@ -103,7 +112,7 @@ Please let me know about availability and pricing. Thank you!`
           <button type="submit" className="btn-notch col-span-2 bg-primary text-secondary hover:bg-primary-light">Request My Free Quote</button>
         </form>
       ) : (
-      <form onSubmit={handleSubmit} onFocus={trackStart} className="space-y-3">
+      <form onSubmit={handleSubmit} onFocus={trackStart} onInvalidCapture={trackInvalid} className="space-y-3">
         <div className="grid grid-cols-2 gap-3">
           <div>
             <label className={labelClass}>Name</label>

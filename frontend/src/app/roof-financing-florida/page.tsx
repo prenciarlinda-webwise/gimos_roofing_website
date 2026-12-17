@@ -5,10 +5,10 @@ import FAQ from '@/components/FAQ'
 import { getFinancingDisclosure } from '@/lib/financing'
 
 export const metadata: Metadata = {
-  title: { absolute: "Roof Financing in Florida for Homeowners - Gimo's Roofing" },
-  description: "Roof financing Florida homeowners can use for roof replacement, repair, and siding, available on approved credit. Apply online or call (904) 606-5313.",
+  title: { absolute: "Roof Financing in Jacksonville FL - Gimo's Roofing" },
+  description: "Roof financing in Jacksonville FL for replacements and repairs, available on approved credit. Apply online in minutes or call (904) 606-5313.",
   openGraph: {
-    title: "Roof Financing in Florida from Gimo's Roofing",
+    title: "Roof Financing in Jacksonville FL - Gimo's Roofing",
     description: "Finance a roof replacement, repair, or siding project in Jacksonville FL, on approved credit.",
     url: "https://www.gimosroofing.com/roof-financing-florida",
   },
@@ -25,7 +25,6 @@ const StarIcon = () => (
 )
 
 const serviceAreas = [
-  { name: "Jacksonville", slug: "roofing-jacksonville-fl", county: "Duval" },
   { name: "Jacksonville Beach", slug: "roofing-jacksonville-beach-fl", county: "Duval" },
   { name: "Atlantic Beach", slug: "roofing-atlantic-beach-fl", county: "Duval" },
   { name: "Neptune Beach", slug: "roofing-neptune-beach-fl", county: "Duval" },
@@ -61,7 +60,7 @@ const faqSchema = {
   "@id": "https://www.gimosroofing.com/roof-financing-florida#faq",
   "@type": "FAQPage",
   "mainEntityOfPage": "https://www.gimosroofing.com/roof-financing-florida",
-  "publisher": { "@id": "https://www.gimosroofing.com/#organization" },
+  "publisher": { "@id": "https://www.gimosroofing.com/#business" },
   "mainEntity": faqs.map(faq => ({ "@type": "Question", "name": faq.question, "acceptedAnswer": { "@type": "Answer", "text": faq.answer } }))
 }
 
@@ -91,9 +90,9 @@ export default function RoofFinancingFloridaPage() {
                 <span className="mx-2 text-gray-400">/</span>
                 <span className="text-primary">Roof Financing</span>
               </nav>
-              <h1 className="text-3xl md:text-4xl font-bold mb-4">Roof Financing in Florida from Gimo&apos;s Roofing</h1>
+              <h1 className="text-3xl md:text-4xl font-bold mb-4">Roof Financing in Jacksonville FL</h1>
               <p className="text-lg text-gray-200 mb-6">
-                Need roof financing in Florida? Gimo&apos;s Roofing offers financing through a lending partner, on approved credit, for roof replacement, roof repair, and siding projects across Duval, St. Johns, Clay, and Nassau counties.
+                Gimo&apos;s Roofing offers financing through a lending partner, on approved credit, for roof replacement, roof repair, and siding projects across Duval, St. Johns, Clay, and Nassau counties.
               </p>
               <div className="flex flex-col sm:flex-row gap-3 sm:gap-4">
                 <a href={financingUrl} target="_blank" rel="noopener noreferrer" className="btn btn-primary w-full sm:w-auto text-center font-bold">
@@ -116,8 +115,8 @@ export default function RoofFinancingFloridaPage() {
         <div className="max-w-7xl mx-auto px-4">
           <div className="flex flex-col md:flex-row items-center justify-center gap-4 md:gap-8">
             <div className="flex items-center gap-3">
-              <span className="text-sm font-semibold text-secondary">FL License #CCC1332453</span>
-              <span className="text-gray-300">|</span>
+              <span className="text-sm font-semibold text-secondary">FL License CCC1332453</span>
+              <span className="text-gray-300" aria-hidden="true">-</span>
               <div className="flex text-primary">
                 <StarIcon /><StarIcon /><StarIcon /><StarIcon /><StarIcon />
               </div>
@@ -292,7 +291,7 @@ export default function RoofFinancingFloridaPage() {
           <div className="text-center mb-12">
             <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-3">Roof Financing Service Areas in Northeast Florida</h2>
             <p className="text-gray-600 max-w-2xl mx-auto">
-              We offer roof financing across Duval, St. Johns, Clay, and Nassau counties, serving <Link href="/roofing-jacksonville-fl" className="text-primary hover:underline">Jacksonville</Link> and every surrounding community.
+              We offer roof financing across Duval, St. Johns, Clay, and Nassau counties, serving <Link href="/" className="text-primary hover:underline">Jacksonville</Link> and every surrounding community.
             </p>
           </div>
           <div className="space-y-8">

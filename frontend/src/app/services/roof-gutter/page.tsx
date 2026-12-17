@@ -2,17 +2,20 @@ import { Metadata } from 'next'
 import Link from 'next/link'
 import Image from 'next/image'
 import FAQ from '@/components/FAQ'
+import AnswerTable from '@/components/AnswerTable'
+import ServiceAreaLinks from '@/components/ServiceAreaLinks'
+import { serviceGraph } from '@/lib/serviceSchema'
 import PageHero from '@/components/PageHero'
 import ReviewRibbon from '@/components/ReviewRibbon'
 import FinancingBand from '@/components/FinancingBand'
 import ProcessSteps from '@/components/ProcessSteps'
 
 export const metadata: Metadata = {
-  title: { absolute: "Gutter Repair & Installation Jacksonville FL - Gimo's Roofing" },
-  description: "Seamless gutter installation, repair, and replacement in Jacksonville FL. Aluminum K-style gutters, gutter guards, free estimates, and financing. Call (904) 606-5313.",
+  title: { absolute: "Seamless Gutters in Jacksonville FL - Gimo's Roofing" },
+  description: "Seamless gutters in Jacksonville FL from $6 per foot. Aluminum gutters cut on site, plus guards, repair, and replacement. Free estimates. Call (904) 606-5313.",
   openGraph: {
-    title: "Gutter Installation, Repair & Replacement in Jacksonville FL - Gimo's Roofing",
-    description: "Seamless gutter installation, repair, and replacement in Jacksonville FL. Aluminum gutters, gutter guards, and free estimates. Call (904) 606-5313.",
+    title: "Seamless Gutters in Jacksonville FL - Gimo's Roofing",
+    description: "Seamless gutters in Jacksonville FL from $6 per foot. Aluminum gutters cut on site, plus guards, repair, and replacement. Free estimates. Call (904) 606-5313.",
     url: "https://www.gimosroofing.com/services/roof-gutter",
     images: ["https://www.gimosroofing.com/images/completed-roof-project-jacksonville.webp"],
   },
@@ -22,27 +25,6 @@ export const metadata: Metadata = {
 const estimateUrl = 'https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing'
 const financingUrl = 'https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt='
 const phone = "(904) 606-5313"
-
-const serviceAreas = [
-  { name: "Jacksonville", slug: "roofing-jacksonville-fl", county: "Duval" },
-  { name: "Jacksonville Beach", slug: "roofing-jacksonville-beach-fl", county: "Duval" },
-  { name: "Atlantic Beach", slug: "roofing-atlantic-beach-fl", county: "Duval" },
-  { name: "Neptune Beach", slug: "roofing-neptune-beach-fl", county: "Duval" },
-  { name: "Riverside", slug: "roofing-riverside-fl", county: "Duval" },
-  { name: "San Marco", slug: "roofing-san-marco-fl", county: "Duval" },
-  { name: "Mandarin", slug: "roofing-mandarin-fl", county: "Duval" },
-  { name: "Southside", slug: "roofing-southside-jax-fl", county: "Duval" },
-  { name: "St. Augustine", slug: "roofing-st-augustine-fl", county: "St. Johns" },
-  { name: "Ponte Vedra Beach", slug: "roofing-ponte-vedra-beach-fl", county: "St. Johns" },
-  { name: "Nocatee", slug: "roofing-nocatee-fl", county: "St. Johns" },
-  { name: "Orange Park", slug: "roofing-orange-park-fl", county: "Clay" },
-  { name: "Fernandina Beach", slug: "roofing-fernandina-beach-fl", county: "Nassau" }
-]
-
-const serviceAreasByCounty = serviceAreas.reduce<Record<string, typeof serviceAreas>>((acc, area) => {
-  (acc[area.county] = acc[area.county] || []).push(area)
-  return acc
-}, {})
 
 const faqs = [
   { question: "How do I find a reliable gutter company in Jacksonville?", answer: "Look past the lowest bid, seamless gutters hung with the wrong pitch or too few hangers overflow in Jacksonville's heavy summer rain. Gimo's Roofing is FL licensed (CCC1332453), measures every home before quoting, and installs and repairs gutters as part of the same crew that handles your roof, so the two systems actually work together. Call (904) 606-5313." },
@@ -61,31 +43,13 @@ const faqs = [
   { question: "How much does gutter guard installation cost?", answer: "Gutter guards in Jacksonville typically cost $4 to $10 per linear foot installed, depending on the guard type (mesh, micro-mesh, or reverse-curve). On a typical home that is roughly $800 to $2,500. Guards cut down on cleaning and clogs, which matters under the heavy oak and pine canopy in neighborhoods like Mandarin, Riverside, and Ortega." }
 ]
 
-const breadcrumbSchema = {
-  "@context": "https://schema.org",
-  "@id": "https://www.gimosroofing.com/services/roof-gutter#breadcrumb",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.gimosroofing.com" },
-    { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://www.gimosroofing.com/services" },
-    { "@type": "ListItem", "position": 3, "name": "Gutter Installation, Repair and Replacement", "item": "https://www.gimosroofing.com/services/roof-gutter" }
-  ]
-}
+const pageSchema = serviceGraph({ path: '/services/roof-gutter', name: "Seamless Gutters", title: "Seamless Gutters in Jacksonville FL - Gimo's Roofing", description: metadata.description as string, faqs })
 
-const faqSchema = {
-  "@context": "https://schema.org",
-  "@id": "https://www.gimosroofing.com/services/roof-gutter#faq",
-  "@type": "FAQPage",
-  "mainEntityOfPage": "https://www.gimosroofing.com/services/roof-gutter",
-  "publisher": { "@id": "https://www.gimosroofing.com/#organization" },
-  "mainEntity": faqs.map(faq => ({ "@type": "Question", "name": faq.question, "acceptedAnswer": { "@type": "Answer", "text": faq.answer } }))
-}
 
 export default function RoofGutterPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(pageSchema) }} />
 
       <PageHero
         image="/images/completed-roof-project-jacksonville.webp"
@@ -101,21 +65,34 @@ export default function RoofGutterPage() {
             <span className="text-secondary">Roof Gutters</span>
           </nav>
         }
-        title="Gutter Installation, Repair & Replacement - Roof Gutter Jacksonville, FL"
+        title="Seamless Gutters in Jacksonville FL"
         formLocation="Jacksonville"
         formHeading="Get a Free Gutter Quote"
         formService="Gutters"
       >
-        <p className="text-lg md:text-xl text-gray-600">Seamless aluminum gutters cut on-site</p>
+        <p className="text-lg text-gray-600">Gimo&apos;s Roofing installs seamless aluminum gutters in Jacksonville for about $6 to $12 per foot. We cut each run on site to fit your house, so there are fewer joints to leak. We also repair sagging gutters, replace old ones, and add guards under oaks and pines. Florida license CCC1332453.</p>
       </PageHero>
 
       <ReviewRibbon />
+
+      <AnswerTable
+        id="costs"
+        heading="Seamless Gutter Costs in Jacksonville"
+        columns={["Gutter work", "Typical price", "Best for", "What it covers"]}
+        rows={[
+          ["New seamless gutters", "$6 to $12 per foot", "Homes with no gutters or old sections", "Aluminum runs cut on site, hangers, and downspouts"],
+          ["Gutter replacement", "$1,200 to $3,500 per home", "Rusted, bent, or leaking gutters", "Removal, disposal, and new gutters"],
+          ["Gutter repair", "$150 to $500", "Sagging runs and leaking corners", "New hangers, sealed corners, and reattached joints"],
+          ["Gutter guards", "$4 to $10 per foot", "Yards with oaks or pines", "Guards fitted over the gutter"],
+        ]}
+        note={<>Height, corners, and fascia repairs change the price. <a href={estimateUrl} id="cta-gutter-table-estimate" target="_blank" rel="noopener" className="text-secondary underline decoration-primary decoration-2 underline-offset-2">Get a free estimate</a> or call <a href="tel:+19046065313" id="cta-gutter-table-call" className="text-secondary underline decoration-primary decoration-2 underline-offset-2">(904) 606-5313</a>.</>}
+      />
 
       {/* Intro */}
       <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4">
             <div className="grid lg:grid-cols-3 gap-10">
-              <p className="lg:col-span-2 text-lg text-gray-700">Gimo&apos;s Roofing is a <Link href="/roofing-jacksonville-fl" className="font-semibold text-secondary underline decoration-primary decoration-2 underline-offset-2">Jacksonville roofing company</Link>{' '}that installs, repairs, and replaces gutters across Jacksonville and Northeast Florida. Jacksonville gets more than 50 inches of rain a year, with daily summer thunderstorms and a hurricane season that runs June through November, so gutters that move water away from your roof, fascia, and foundation are not optional. We fabricate seamless aluminum gutters on-site to fit your home and serve Duval, St. Johns, Clay, and Nassau counties.</p>
+              <p className="lg:col-span-2 text-lg text-gray-700">Gimo&apos;s Roofing is a <Link href="/" className="font-semibold text-secondary underline decoration-primary decoration-2 underline-offset-2">Jacksonville roofing company</Link>{' '}that installs, repairs, and replaces gutters across Jacksonville and Northeast Florida. Jacksonville gets more than 50 inches of rain a year, with daily summer thunderstorms and a hurricane season that runs June through November, so gutters that move water away from your roof, fascia, and foundation are not optional. We fabricate seamless aluminum gutters on-site to fit your home and serve Duval, St. Johns, Clay, and Nassau counties.</p>
               <div className="self-start bg-gray-50 border-l-4 border-primary p-6 text-secondary">
                 <ul className="space-y-3 font-medium">
                   <li className="flex items-start gap-3"><span className="text-primary font-bold" aria-hidden="true">&#10003;</span> Licensed FL CCC1332453 and insured</li>
@@ -326,51 +303,6 @@ export default function RoofGutterPage() {
         </div>
       </section>
 
-      {/* Pricing Section */}
-      <section className="py-16 bg-white">
-        <div className="max-w-7xl mx-auto px-4">
-          <div className="text-center mb-12">
-            <h2 className="section-title mb-3">Gutter Costs in Jacksonville</h2>
-            <p className="text-gray-600 max-w-3xl mx-auto">Clear ranges so you know what to expect. Every job gets a written estimate after we measure your roofline.</p>
-          </div>
-
-          <div className="grid md:grid-cols-3 gap-6 mb-8">
-            <div className="card p-6 text-center">
-              <h3 className="font-bold text-secondary mb-2">Gutter Repair</h3>
-              <p className="text-3xl font-bold text-primary mb-2">$150 - $500</p>
-              <ul className="text-gray-600 text-sm text-left space-y-1">
-                <li>&#8226; Reseal leaking seams and end caps</li>
-                <li>&#8226; Refasten sagging sections</li>
-                <li>&#8226; Clear clogs and flush downspouts</li>
-                <li>&#8226; Reattach separated joints</li>
-              </ul>
-            </div>
-            <div className="card p-6 text-center border-2 border-primary">
-              <h3 className="font-bold text-secondary mb-2">New Installation</h3>
-              <p className="text-3xl font-bold text-primary mb-2">$6 - $12 / ft</p>
-              <ul className="text-gray-600 text-sm text-left space-y-1">
-                <li>&#8226; Seamless aluminum, cut on-site</li>
-                <li>&#8226; 5-inch or 6-inch K-style</li>
-                <li>&#8226; Downspouts sized and placed</li>
-                <li>&#8226; Color matched to your home</li>
-              </ul>
-            </div>
-            <div className="card p-6 text-center">
-              <h3 className="font-bold text-secondary mb-2">Full Replacement</h3>
-              <p className="text-3xl font-bold text-primary mb-2">$1,200 - $3,500</p>
-              <ul className="text-gray-600 text-sm text-left space-y-1">
-                <li>&#8226; Remove and dispose old gutters</li>
-                <li>&#8226; New seamless aluminum system</li>
-                <li>&#8226; Fascia repair if needed</li>
-                <li>&#8226; Optional gutter guards</li>
-              </ul>
-            </div>
-          </div>
-
-          <p className="text-gray-600 text-center text-sm">Ranges are estimates for typical Jacksonville homes. Actual cost depends on home height, total footage, downspout count, gutter size, guards, and any fascia work. Gutter guards add roughly $4 to $10 per linear foot. We provide free estimates and detailed written quotes.</p>
-        </div>
-      </section>
-
       <FinancingBand heading="Gutter and Roof Financing" covers="gutter and roofing projects" applyId="cta-roof-gutter-financing-apply" />
 
       {/* Process */}
@@ -391,31 +323,11 @@ export default function RoofGutterPage() {
         </div>
       </section>
 
-      {/* Service Areas */}
-      <section className="py-16 bg-gray-50">
-        <div className="max-w-7xl mx-auto px-4">
-          <div className="text-center mb-12">
-            <h2 className="section-title mb-3">Gutter Service Areas in Northeast Florida</h2>
-            <p className="text-gray-600 max-w-2xl mx-auto">
-              We install, repair, and replace gutters across Duval, St. Johns, Clay, and Nassau counties. Explore our roofing pages in <Link href="/roofing-jacksonville-fl" className="text-primary hover:underline">Jacksonville</Link>, <Link href="/roofing-mandarin-fl" className="text-primary hover:underline">Mandarin</Link>, <Link href="/roofing-san-marco-fl" className="text-primary hover:underline">San Marco</Link>, <Link href="/roofing-riverside-fl" className="text-primary hover:underline">Riverside</Link>, <Link href="/roofing-jacksonville-beach-fl" className="text-primary hover:underline">Jacksonville Beach</Link>, and <Link href="/roofing-ponte-vedra-beach-fl" className="text-primary hover:underline">Ponte Vedra Beach</Link>.
-            </p>
-          </div>
-          <div className="space-y-8">
-            {Object.entries(serviceAreasByCounty).map(([county, areas]) => (
-              <div key={county}>
-                <h3 className="text-lg md:text-xl font-bold text-primary mb-4 text-center md:text-left">{county} County</h3>
-                <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3">
-                  {areas.map((area) => (
-                    <Link key={area.slug} href={`/${area.slug}`} title={`Gutter Services in ${area.name}, FL`} className="group card hover:bg-primary p-4 text-center">
-                      <span className="block text-sm font-semibold text-secondary group-hover:text-secondary">{area.name}</span>
-                    </Link>
-                  ))}
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      <ServiceAreaLinks
+        heading="Where We Install Gutters"
+        intro="Homes under oak trees need wider downspouts and guards most often."
+        cities={[{"href": "/roofing-mandarin-fl", "label": "Gutters in Mandarin", "text": "Homes under heavy oak canopy."}, {"href": "/roofing-orange-park-fl", "label": "Gutters in Orange Park", "text": "Oak limbs, clogged valleys, and Clay County permits."}, {"href": "/roofing-riverside-fl", "label": "Gutters in Riverside", "text": "Steep historic roofs and brick chimneys."}]}
+      />
 
       {/* FAQ Section */}
       <section className="py-16 bg-white">

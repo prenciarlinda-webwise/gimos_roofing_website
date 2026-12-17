@@ -1,19 +1,22 @@
 import { Metadata } from 'next'
 import Link from 'next/link'
-import Image from 'next/image'
 import FAQ from '@/components/FAQ'
 import AreaProjectPhotos from '@/components/AreaProjectPhotos'
 import PageHero from '@/components/PageHero'
 import ReviewRibbon from '@/components/ReviewRibbon'
 import ServiceCards from '@/components/ServiceCards'
 import FinancingBand from '@/components/FinancingBand'
+import CityAnswer from '@/components/CityAnswer'
+import { cities, cityGraph } from '@/lib/cities'
+
+const city = cities['nocatee']
 
 export const metadata: Metadata = {
-  title: { absolute: "Roofing Nocatee FL - Gimo's Roofing" },
-  description: "Roofing Nocatee FL. Twenty Mile, Crosswater, and Del Webb roofing specialists. Builder warranty inspections, repair, and replacement. Call (904) 606-5313.",
+  title: { absolute: city.title },
+  description: city.meta,
   openGraph: {
-    title: "Roofing Nocatee FL - Gimo's Roofing",
-    description: "Roofing Nocatee FL. Master-planned community specialists. Call (904) 606-5313.",
+    title: city.title,
+    description: city.meta,
     url: "https://www.gimosroofing.com/roofing-nocatee-fl",
   },
   alternates: { canonical: "https://www.gimosroofing.com/roofing-nocatee-fl" },
@@ -25,7 +28,7 @@ const phone = "(904) 606-5313"
 const estimateUrl = 'https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing'
 
 const nearbyAreas = [
-  { name: "Jacksonville", href: "/roofing-jacksonville-fl" },
+  { name: "Jacksonville", href: "/" },
   { name: "Ponte Vedra Beach", href: "/roofing-ponte-vedra-beach-fl" },
   { name: "St. Augustine", href: "/roofing-st-augustine-fl" },
   { name: "Jacksonville Beach", href: "/roofing-jacksonville-beach-fl" },
@@ -34,37 +37,19 @@ const nearbyAreas = [
 ]
 
 const faqs = [
-  { question: "When does the builder roof warranty expire on my Nocatee home?", answer: "Most Nocatee builders  --  including the production builders that built out Twenty Mile, Greenleaf, Coastal Oaks, and the early Crosswater phases  --  offered a 1-year workmanship warranty and a 2-year systems warranty on the roof. The shingle manufacturer warranty (typically GAF or Owens Corning) runs 25-30 years separately, but it has strict maintenance and ventilation requirements that void the warranty if not met. If your Nocatee home was built between 2006 and 2018, your builder coverage has expired and you're now relying on the manufacturer warranty alone  --  which we can help you preserve with documented inspections." },
+  { question: "When does the builder roof warranty expire on my Nocatee home?", answer: "Most Nocatee builders - including the production builders that built out Twenty Mile, Greenleaf, Coastal Oaks, and the early Crosswater phases - offered a 1-year workmanship warranty and a 2-year systems warranty on the roof. The shingle manufacturer warranty (typically GAF or Owens Corning) runs 25-30 years separately, but it has strict maintenance and ventilation requirements that void the warranty if not met. If your Nocatee home was built between 2006 and 2018, your builder coverage has expired and you're now relying on the manufacturer warranty alone - which we can help you preserve with documented inspections." },
   { question: "Do Twenty Mile, Crosswater, and Del Webb have different HOA roof rules?", answer: "Yes, every Nocatee village has its own architectural review board with specific approved materials lists. Twenty Mile typically requires architectural shingles in earth-tone colors with no metal except on accents. Crosswater allows broader color palettes but requires submittal samples before any work begins. Del Webb Ponte Vedra (the 55+ community) has the strictest review process, often requiring matching the original builder shingle line. We carry samples for all three communities and handle the ARB submittal as part of every Nocatee project." },
-  { question: "My Nocatee home is 12 years old  --  does it need a new roof yet?", answer: "Probably not yet, but it's the right age to start thinking about it. Most Nocatee homes were built with builder-grade architectural shingles rated for 25-30 years, but Florida's UV and heat typically deliver 18-22 years of real-world life. At 12 years, what you need is a thorough inspection focused on ridge cap integrity, sealant strip adhesion, and attic ventilation  --  the three places where Nocatee builder-grade roofs fail first. We offer free inspections throughout 32081 and 32259." },
+  { question: "My Nocatee home is 12 years old - does it need a new roof yet?", answer: "Probably not yet, but it's the right age to start thinking about it. Most Nocatee homes were built with builder-grade architectural shingles rated for 25-30 years, but Florida's UV and heat typically deliver 18-22 years of real-world life. At 12 years, what you need is a thorough inspection focused on ridge cap integrity, sealant strip adhesion, and attic ventilation - the three places where Nocatee builder-grade roofs fail first. We offer free inspections throughout 32081 and 32259." },
   { question: "How much does roof replacement cost in Nocatee?", answer: "Most Nocatee single-family homes fall between $13,000 and $22,000 for an architectural shingle replacement. The 2,200-3,200 sq ft homes that dominate Twenty Mile, Liberty Cove, and Coastal Oaks usually land in the $15,000-$19,000 range. Larger homes in Greenleaf or Del Webb with steeper pitches and tile-to-shingle conversions run higher. HOA-approved upgraded shingles (CertainTeed Landmark Pro or GAF Timberline UHDZ) add about $1,500-$2,500 over baseline. Financing is available on approved credit." },
-  { question: "Should I worry about hurricane damage in Nocatee even though we're inland?", answer: "Yes  --  Nocatee is only about 7 miles from the Atlantic, and the open terrain along Nocatee Parkway and County Road 210 offers very little wind break. Storms hitting Ponte Vedra Beach lose almost no energy by the time they reach Crosswater and Twenty Mile. Florida Building Code requires Nocatee roofs to meet the same 130+ mph wind rating as the beach communities. We recommend a pre-season inspection every May, especially for homes built in the early Twenty Mile phases (2008-2012) where the original builder fasteners were marginal." },
+  { question: "Should I worry about hurricane damage in Nocatee even though we're inland?", answer: "Yes - Nocatee is only about 7 miles from the Atlantic, and the open terrain along Nocatee Parkway and County Road 210 offers very little wind break. Storms hitting Ponte Vedra Beach lose almost no energy by the time they reach Crosswater and Twenty Mile. Florida Building Code requires Nocatee roofs to meet the same 130+ mph wind rating as the beach communities. We recommend a pre-season inspection every May, especially for homes built in the early Twenty Mile phases (2008-2012) where the original builder fasteners were marginal." },
   { question: "What energy-efficient upgrades work best on Nocatee homes?", answer: "Nocatee's newer homes already have decent insulation, so the biggest gains come from cool roof shingles, ridge ventilation upgrades, and radiant barrier decking. CertainTeed Landmark Solaris and GAF Timberline CS are both reflective architectural shingles approved by most Nocatee HOAs, and they typically drop attic temperatures 15-25 degrees in the summer. We've installed solar-attic fans on dozens of Twenty Mile and Greenleaf homes that cut cooling bills 10-18% the first year." },
-  { question: "What builder-grade roofing problems do you see most often in Nocatee?", answer: "The three most common issues we find on 10-15 year old Nocatee roofs are: (1) minimum-spec 3-tab shingles on the original Twenty Mile and Coastal Oaks homes that are now cracking and losing granules, (2) inadequate attic ventilation across most of the early phases  --  almost every home is at least one ridge vent short, and (3) poorly-sealed pipe boots and flashing around HVAC penetrations causing slow leaks that don't show up until interior staining appears. None of these are catastrophic, but they all shorten roof life if ignored." },
-  { question: "Do you offer free roof inspections in 32081 and 32259?", answer: "Yes -- free inspections throughout all of Nocatee, including Twenty Mile, Crosswater, Greenleaf, Coastal Oaks, Addison Park, Liberty Cove, and Del Webb Ponte Vedra. We typically arrive within 2-3 business days, walk the roof, photograph any issues, and email a detailed report the same day. There's no obligation and no high-pressure pitch -- we'd rather build a long-term relationship than push an unnecessary replacement. Call (904) 606-5313 to schedule." },
+  { question: "What builder-grade roofing problems do you see most often in Nocatee?", answer: "The three most common issues we find on 10-15 year old Nocatee roofs are: (1) minimum-spec 3-tab shingles on the original Twenty Mile and Coastal Oaks homes that are now cracking and losing granules, (2) inadequate attic ventilation across most of the early phases - almost every home is at least one ridge vent short, and (3) poorly-sealed pipe boots and flashing around HVAC penetrations causing slow leaks that don't show up until interior staining appears. None of these are catastrophic, but they all shorten roof life if ignored." },
+  { question: "Do you offer free roof inspections in 32081 and 32259?", answer: "Yes - free inspections throughout all of Nocatee, including Twenty Mile, Crosswater, Greenleaf, Coastal Oaks, Addison Park, Liberty Cove, and Del Webb Ponte Vedra. We typically arrive within 2-3 business days, walk the roof, photograph any issues, and email a detailed report the same day. There's no obligation and no high-pressure pitch - we'd rather build a long-term relationship than push an unnecessary replacement. Call (904) 606-5313 to schedule." },
   { question: "Can I change my Nocatee roof color or style, or does the CDD restrict it?", answer: "The Nocatee Community Development District (CDD) itself does not regulate roof aesthetics, but every village HOA within Nocatee does, and most are strict. Twenty Mile requires earth-tone architectural shingles and will reject bright or non-standard colors outright. Del Webb Ponte Vedra requires matching the original builder shingle line and color in most cases. Crosswater and Greenleaf each maintain their own approved color matrix. Before you pick a new shingle color or consider switching from shingle to metal, check with your village ARB first. We keep current approved-product lists for every major Nocatee community and can tell you during the estimate what will pass review and what will not." },
   { question: "Is it true that Nocatee homes built 2010-2015 already need roof work?", answer: "Not full replacements yet, but many of those early-phase homes in Twenty Mile, Coastal Oaks, and the first Crosswater sections are now 10-15 years old and showing the first signs of builder-grade wear. The most common issues we find at that age are cracking ridge cap sealant, degraded pipe boot flashings around plumbing vents, and one or two missing shingles from minor storm damage that was never addressed. Left alone for another 3-5 years, these small problems turn into leaks. A professional inspection at the 10-12 year mark catches everything early and extends the life of the original roof by years. We inspect Nocatee homes of this vintage every week and the repair bill is almost always under $800." }
 ]
 
-const faqSchema = {
-  "@context": "https://schema.org",
-  "@id": "https://www.gimosroofing.com/roofing-nocatee-fl#faq",
-  "@type": "FAQPage",
-  "mainEntityOfPage": "https://www.gimosroofing.com/roofing-nocatee-fl",
-  "publisher": { "@id": "https://www.gimosroofing.com/#organization" },
-  "mainEntity": faqs.map(faq => ({ "@type": "Question", "name": faq.question, "acceptedAnswer": { "@type": "Answer", "text": faq.answer } }))
-}
-
-const breadcrumbSchema = {
-  "@context": "https://schema.org",
-  "@id": "https://www.gimosroofing.com/roofing-nocatee-fl#breadcrumb",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.gimosroofing.com" },
-    { "@type": "ListItem", "position": 2, "name": "Service Areas", "item": "https://www.gimosroofing.com/service-areas" },
-    { "@type": "ListItem", "position": 3, "name": "Nocatee", "item": "https://www.gimosroofing.com/roofing-nocatee-fl" }
-  ]
-}
+const pageSchema = cityGraph('nocatee', faqs)
 
 const services = [
   { title: "Roof Replacement", href: "/services/roof-replacement", text: "Full tear-off and replacement with premium materials that outlast builder-grade shingles. HOA-approved colors and profiles for every Nocatee community.", image: "/images/residential-shingle-reroof-dumpster-jacksonville-fl.webp", alt: "New gray shingle roof with cleanup under way" },
@@ -82,22 +67,23 @@ const services = [
 export default function NocateePage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(pageSchema) }} />
 
       <PageHero
-        image="/images/new-construction-roofing-florida.webp"
+        image="/images/new-construction-roofing-nocatee-fl.webp"
         alt="Light gray shingle roof on a home surrounded by trees"
         imageTitle="Roofing Nocatee FL"
         imagePosition="object-[50%_35%]"
         eyebrow={<>Serving {location}, {county}</>}
-        title="Roofing Nocatee FL"
+        title={city.h1}
         formLocation="Nocatee"
       >
-        <p className="text-lg md:text-xl text-gray-600">Roof care for Nocatee&apos;s master-planned communities</p>
+        <p className="text-base md:text-lg text-gray-700">{city.lead}</p>
       </PageHero>
 
       <ReviewRibbon />
+
+      <CityAnswer slug="nocatee" />
 
       {/* Local intro + map */}
       <section className="py-16 bg-white">
@@ -211,7 +197,7 @@ export default function NocateePage() {
 
       <FinancingBand heading="Roof Financing in Nocatee" covers="roof replacement, roof repair, and siding projects" applyId="cta-nocatee-financing-apply" />
 
-      <AreaProjectPhotos area="nocatee" exclude={["/images/new-construction-roofing-florida.webp"]} />
+      <AreaProjectPhotos area="nocatee" exclude={["/images/new-construction-roofing-nocatee-fl.webp"]} />
 
       {/* Reviews CTA */}
       <section className="py-16">
@@ -237,7 +223,7 @@ export default function NocateePage() {
         </div>
       </section>
 
-      {/* Nearby Areas & ZIP Coverage (merged — was two separate "where we serve" sections saying the same thing) */}
+      {/* Nearby Areas & ZIP Coverage (merged - was two separate "where we serve" sections saying the same thing) */}
       <section className="py-16 bg-gray-50">
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="section-title mb-6 text-center">Nearby Service Areas</h2>
@@ -254,23 +240,8 @@ export default function NocateePage() {
         </div>
       </section>
 
-      {/* CTA — real Gimo's job-site footage as a desktop background; mobile keeps the poster frame as a static image, same pattern as the homepage hero */}
+      {/* CTA */}
       <section className="relative overflow-hidden bg-secondary py-16">
-        <div className="absolute inset-0">
-          <Image src="/images/in-progress-reroof-jacksonville-fl-bg-poster.webp" alt="Gimo's Roofing crew reroofing a Jacksonville FL home" fill className="object-cover" />
-          <video
-            autoPlay
-            muted
-            loop
-            playsInline
-            preload="none"
-            poster="/images/in-progress-reroof-jacksonville-fl-bg-poster.webp"
-            className="absolute inset-0 w-full h-full object-cover hidden lg:block"
-          >
-            <source src="/images/roofer-installing-shingles-jacksonville-fl-bg.mp4" type="video/mp4" />
-          </video>
-          <div className="absolute inset-0 bg-secondary/75" />
-        </div>
         <div className="relative max-w-4xl mx-auto px-4 text-center text-white">
           <h2 className="text-2xl md:text-3xl font-bold mb-3">Ready for a Free Estimate?</h2>
           <p className="text-gray-300 mb-6">Contact us today for expert roofing services in {location}{' '}and all of {county}.</p>

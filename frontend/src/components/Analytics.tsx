@@ -24,6 +24,24 @@ function AnalyticsInner() {
     }
   }, [pathname, searchParams])
 
+  // Link clicks, reported once per click from anywhere on the page
+  useEffect(() => {
+    const onClick = (e: MouseEvent) => {
+      const a = (e.target as Element | null)?.closest?.('a')
+      if (!a) return
+      const href = a.getAttribute('href') || ''
+      const event = href.startsWith('tel:') ? 'phone_click'
+        : href.startsWith('mailto:') ? 'email_click'
+        : a.id === 'footer-klikoom' ? 'klikoom_footer_click'
+        : null
+      if (!event) return
+      window.dataLayer = window.dataLayer || []
+      window.dataLayer.push({ event, link_url: href, cta_location: a.id || 'page', page_path: window.location.pathname })
+    }
+    document.addEventListener('click', onClick)
+    return () => document.removeEventListener('click', onClick)
+  }, [])
+
   return null
 }
 

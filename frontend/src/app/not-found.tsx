@@ -16,7 +16,7 @@ const topServices = [
 ]
 
 const topLocations = [
-  { href: '/roofing-jacksonville-fl', label: 'Jacksonville' },
+  { href: '/', label: 'Jacksonville' },
   { href: '/roofing-jacksonville-beach-fl', label: 'Jacksonville Beach' },
   { href: '/roofing-st-augustine-fl', label: 'St. Augustine' },
   { href: '/roofing-ponte-vedra-beach-fl', label: 'Ponte Vedra Beach' },

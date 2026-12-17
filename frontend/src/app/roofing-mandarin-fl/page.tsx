@@ -1,19 +1,22 @@
 import { Metadata } from 'next'
 import Link from 'next/link'
-import Image from 'next/image'
 import FAQ from '@/components/FAQ'
 import AreaProjectPhotos from '@/components/AreaProjectPhotos'
 import PageHero from '@/components/PageHero'
 import ServiceCards from '@/components/ServiceCards'
 import ReviewRibbon from '@/components/ReviewRibbon'
 import FinancingBand from '@/components/FinancingBand'
+import CityAnswer from '@/components/CityAnswer'
+import { cities, cityGraph } from '@/lib/cities'
+
+const city = cities['mandarin']
 
 export const metadata: Metadata = {
-  title: { absolute: "Roofing Mandarin FL - Gimo's Roofing" },
-  description: "Roofing company Mandarin FL. Trusted roofing contractor Mandarin FL for tree damage repair, full replacements, and storm response. Call (904) 606-5313.",
+  title: { absolute: city.title },
+  description: city.meta,
   openGraph: {
-    title: "Roofing Mandarin FL - Gimo's Roofing",
-    description: "Roofing company Mandarin FL. Tree damage repair and roof replacements. Call (904) 606-5313.",
+    title: city.title,
+    description: city.meta,
     url: "https://www.gimosroofing.com/roofing-mandarin-fl",
   },
   alternates: { canonical: "https://www.gimosroofing.com/roofing-mandarin-fl" },
@@ -25,7 +28,7 @@ const phone = "(904) 606-5313"
 const estimateUrl = 'https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing'
 
 const nearbyAreas = [
-  { name: "Jacksonville", href: "/roofing-jacksonville-fl" },
+  { name: "Jacksonville", href: "/" },
   { name: "Orange Park", href: "/roofing-orange-park-fl" },
   { name: "San Marco", href: "/roofing-san-marco-fl" },
   { name: "Southside Jacksonville", href: "/roofing-southside-jax-fl" },
@@ -46,28 +49,10 @@ const faqs = [
   { question: `Does Mandarin's proximity to the St. Johns River increase roof humidity damage?`, answer: `Yes. Mandarin runs along the west bank of the St. Johns for miles, and homes in Beauclerc, Epping Forest, Mandarin Point, and the riverfront streets off Mandarin Road sit in a microclimate that is measurably more humid than neighborhoods a few miles inland. The river moisture feeds algae and moss growth on north-facing slopes, accelerates sealant breakdown on ridge caps, and keeps attic humidity elevated even in winter. We see more underlayment failures on riverfront Mandarin homes at 15 years than we see on comparable homes in Orange Park at 20 years. Proper soffit-to-ridge ventilation and algae-resistant shingles are the two best defenses.` }
 ]
 
-const faqSchema = {
-  "@context": "https://schema.org",
-  "@id": "https://www.gimosroofing.com/roofing-mandarin-fl#faq",
-  "@type": "FAQPage",
-  "mainEntityOfPage": "https://www.gimosroofing.com/roofing-mandarin-fl",
-  "publisher": { "@id": "https://www.gimosroofing.com/#organization" },
-  "mainEntity": faqs.map(faq => ({ "@type": "Question", "name": faq.question, "acceptedAnswer": { "@type": "Answer", "text": faq.answer } }))
-}
-
-const breadcrumbSchema = {
-  "@context": "https://schema.org",
-  "@id": "https://www.gimosroofing.com/roofing-mandarin-fl#breadcrumb",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.gimosroofing.com" },
-    { "@type": "ListItem", "position": 2, "name": "Service Areas", "item": "https://www.gimosroofing.com/service-areas" },
-    { "@type": "ListItem", "position": 3, "name": "Mandarin", "item": "https://www.gimosroofing.com/roofing-mandarin-fl" }
-  ]
-}
+const pageSchema = cityGraph('mandarin', faqs)
 
 const services = [
-  { title: "Roof Replacement", href: "/services/roof-replacement", text: "Complete tear-off and replacement with modern architectural shingles or metal. Ideal for Mandarin's aging 1980s-2000s roofs. Starting at $7,500.", image: "/images/residential-shingle-reroof-dumpster-jacksonville-fl.webp", alt: "Finished shingle roof replacement on a Jacksonville area home" },
+  { title: "Roof Replacement", href: "/services/roof-replacement", text: "Complete tear-off and replacement with modern architectural shingles or metal. Ideal for Mandarin's aging 1980s-2000s roofs. Starting at $7,900.", image: "/images/residential-shingle-reroof-dumpster-jacksonville-fl.webp", alt: "Finished shingle roof replacement on a Jacksonville area home" },
   { title: "Emergency Roof Repair in Mandarin, FL", href: "/services/emergency-roof-repair", text: "24/7 emergency response for fallen branches, storm damage, and tarping. Insurance claim assistance included.", image: "/images/emergency-roof-repair-jacksonville-fl.webp", alt: "Crew working on a large shingle roof in the Jacksonville area" },
   { title: "Roof Repair in Mandarin, FL", href: "/services/roof-repair", text: "Fix leaks, replace damaged shingles, repair flashing, and address moss or algae damage on Mandarin's shaded roofs.", image: "/images/roof-repair-in-progress-jacksonville.webp", alt: "Roof sections meeting at a valley on a Jacksonville area home" },
   { title: "Architectural Shingles", text: "Premium algae-resistant shingles designed to perform under heavy canopy. 25-30 year lifespan with manufacturer warranty.", image: "/images/roof-inspection-project-jacksonville-fl.webp", alt: "Close-up of brown architectural shingles and ridge caps" },
@@ -81,22 +66,23 @@ const services = [
 export default function MandarinPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(pageSchema) }} />
 
       <PageHero
-        image="/images/roof-work-in-progress.webp"
+        image="/images/roof-installation-mandarin-jacksonville-fl.webp"
         alt="New gray shingle roof on a home in Mandarin, Jacksonville FL"
         imageTitle="Roofing in Mandarin FL"
         imagePosition="object-[50%_35%]"
         eyebrow={<>Serving {location}{' '}&amp; {county}</>}
-        title="Roofing Mandarin FL"
+        title={city.h1}
         formLocation={location}
       >
-        <p className="text-lg md:text-xl text-gray-600">Trusted roofers for Mandarin&apos;s tree-lined neighborhoods</p>
+        <p className="text-base md:text-lg text-gray-700">{city.lead}</p>
       </PageHero>
 
       <ReviewRibbon />
+
+      <CityAnswer slug="mandarin" />
 
       {/* Local intro + map */}
       <section className="py-16 bg-white">
@@ -210,7 +196,7 @@ export default function MandarinPage() {
 
       <FinancingBand heading="Roof Financing in Mandarin" covers="roof replacement, roof repair, and siding projects" applyId="cta-mandarin-financing-apply" />
 
-      <AreaProjectPhotos area="mandarin" exclude={["/images/roof-work-in-progress.webp"]} />
+      <AreaProjectPhotos area="mandarin" exclude={["/images/roof-installation-mandarin-jacksonville-fl.webp"]} />
 
       {/* Customer Review */}
       <section className="py-14">
@@ -238,7 +224,7 @@ export default function MandarinPage() {
         </div>
       </section>
 
-      {/* Nearby Areas & ZIP Coverage (merged — was two separate "where we serve" sections saying the same thing) */}
+      {/* Nearby Areas & ZIP Coverage (merged - was two separate "where we serve" sections saying the same thing) */}
       <section className="py-14 bg-gray-50">
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="section-title mb-6 text-center">Nearby Service Areas</h2>
@@ -255,23 +241,8 @@ export default function MandarinPage() {
         </div>
       </section>
 
-      {/* CTA — real Gimo's job-site footage as a desktop background; mobile keeps the poster frame as a static image, same pattern as the homepage hero */}
+      {/* CTA */}
       <section className="relative overflow-hidden bg-secondary py-16">
-        <div className="absolute inset-0">
-          <Image src="/images/in-progress-reroof-jacksonville-fl-bg-poster.webp" alt="Gimo's Roofing crew reroofing a Jacksonville FL home" fill className="object-cover" />
-          <video
-            autoPlay
-            muted
-            loop
-            playsInline
-            preload="none"
-            poster="/images/in-progress-reroof-jacksonville-fl-bg-poster.webp"
-            className="absolute inset-0 w-full h-full object-cover hidden lg:block"
-          >
-            <source src="/images/roofer-installing-shingles-jacksonville-fl-bg.mp4" type="video/mp4" />
-          </video>
-          <div className="absolute inset-0 bg-secondary/75" />
-        </div>
         <div className="relative max-w-4xl mx-auto px-4 text-center text-white">
           <h2 className="text-2xl md:text-3xl font-bold mb-3">Ready for a Free Estimate?</h2>
           <p className="text-gray-300 mb-6">Contact us today for expert roofing services in {location}.</p>

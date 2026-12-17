@@ -2,6 +2,9 @@ import { Metadata } from 'next'
 import Link from 'next/link'
 import Image from 'next/image'
 import FAQ from '@/components/FAQ'
+import AnswerTable from '@/components/AnswerTable'
+import ServiceAreaLinks from '@/components/ServiceAreaLinks'
+import { serviceGraph } from '@/lib/serviceSchema'
 import PageHero from '@/components/PageHero'
 import ReviewRibbon from '@/components/ReviewRibbon'
 import FinancingBand from '@/components/FinancingBand'
@@ -9,10 +12,10 @@ import ProcessSteps from '@/components/ProcessSteps'
 
 export const metadata: Metadata = {
   title: { absolute: "24/7 Emergency Roof Repair Jacksonville FL - Gimo's Roofing" },
-  description: "24 hour roofer near me in Jacksonville, FL? Emergency roof repair 24/7 with roof financing available for leaks and storm damage. Call (904) 606-5313.",
+  description: "Roof leaking now? Gimo's Roofing offers 24/7 emergency roof repair and same-day tarping in Jacksonville FL. Licensed FL CCC1332453. Call (904) 606-5313.",
   openGraph: {
-    title: "Emergency Roof Repair Jacksonville FL - Gimo's Roofing",
-    description: "24/7 emergency roof repair in Jacksonville FL. Same-day tarping, roof financing available, free estimates. Licensed FL CCC1332453. Call (904) 606-5313.",
+    title: "24/7 Emergency Roof Repair Jacksonville FL - Gimo's Roofing",
+    description: "Roof leaking now? Gimo's Roofing offers 24/7 emergency roof repair and same-day tarping in Jacksonville FL. Licensed FL CCC1332453. Call (904) 606-5313.",
     url: "https://www.gimosroofing.com/services/emergency-roof-repair",
   },
   alternates: { canonical: "https://www.gimosroofing.com/services/emergency-roof-repair" },
@@ -28,27 +31,6 @@ const emergencyTypes = [
   { title: "Hurricane and Wind Damage", description: "Living in Jacksonville means preparing for hurricane season. When storms hit, we're ready to respond with emergency tarping, damage assessment, and repairs. We help protect your home from further damage while working with your insurance company." }
 ]
 
-const serviceAreas = [
-  { name: "Jacksonville", slug: "roofing-jacksonville-fl", county: "Duval" },
-  { name: "Jacksonville Beach", slug: "roofing-jacksonville-beach-fl", county: "Duval" },
-  { name: "Atlantic Beach", slug: "roofing-atlantic-beach-fl", county: "Duval" },
-  { name: "Neptune Beach", slug: "roofing-neptune-beach-fl", county: "Duval" },
-  { name: "Riverside", slug: "roofing-riverside-fl", county: "Duval" },
-  { name: "San Marco", slug: "roofing-san-marco-fl", county: "Duval" },
-  { name: "Mandarin", slug: "roofing-mandarin-fl", county: "Duval" },
-  { name: "Southside", slug: "roofing-southside-jax-fl", county: "Duval" },
-  { name: "St. Augustine", slug: "roofing-st-augustine-fl", county: "St. Johns" },
-  { name: "Ponte Vedra Beach", slug: "roofing-ponte-vedra-beach-fl", county: "St. Johns" },
-  { name: "Nocatee", slug: "roofing-nocatee-fl", county: "St. Johns" },
-  { name: "Orange Park", slug: "roofing-orange-park-fl", county: "Clay" },
-  { name: "Fernandina Beach", slug: "roofing-fernandina-beach-fl", county: "Nassau" }
-]
-
-const serviceAreasByCounty = serviceAreas.reduce<Record<string, typeof serviceAreas>>((acc, area) => {
-  (acc[area.county] = acc[area.county] || []).push(area)
-  return acc
-}, {})
-
 const faqs = [
   { question: "Where can I find emergency roof repair near me in Jacksonville?", answer: "Gimo's Roofing is a local, FL-licensed emergency roofing company based in Jacksonville, serving Duval, St. Johns, Clay, and Nassau counties including Arlington, Riverside, San Marco, the Beaches, and Orange Park. Search \"emergency roof repair near me\" and you'll find us because we're actually local, not an out-of-town crew. Call (904) 606-5313 any time." },
   { question: "Is there emergency roofing near me that responds the same day?", answer: "Yes. Gimo's Roofing responds same-day to active leaks and storm damage anywhere in our Jacksonville service area. We're licensed (FL CCC1332453), local, and answer the phone, which is what separates real emergency roofing near you from a call center that books you for next week." },
@@ -60,7 +42,7 @@ const faqs = [
   { question: "Will my insurance cover emergency roof repairs?", answer: "Most homeowner insurance policies cover roof damage caused by storms, wind, hail, and fallen trees. We document all damage thoroughly and can work with your insurance company on claims. You're typically responsible for your deductible." },
   { question: "How quickly can you respond to a roof emergency in Jacksonville?", answer: "We prioritize emergency calls and typically respond same-day for urgent situations in Jacksonville and surrounding areas. For active leaks, we can often provide temporary protection within hours." },
   { question: "What temporary roof repair steps should I take while waiting for a crew?", answer: "Move valuables away from the leak area. Place buckets to catch water. If safe, access your attic to place tarps over insulation. Turn off electricity in affected areas if water is near wiring. Document damage with photos for insurance." },
-  { question: "How much does emergency roof repair cost?", answer: "Emergency tarping typically costs $300-800 depending on roof access and damage extent. Permanent repairs vary based on damage - minor repairs run $150-600, while major repairs cost $1,500-3,500+. Storm damage is often covered by insurance." },
+  { question: "How much does emergency roof repair cost?", answer: "Emergency tarping typically costs $300-800 depending on roof access and damage extent. Permanent repairs vary based on damage - minor repairs start at $500, while major repairs cost $1,500 to $3,500 or more. Insurance often pays for storm damage after your deductible." },
   { question: "Do you provide emergency tarping services?", answer: "Yes, we provide emergency tarping to prevent further water damage while permanent repairs are planned. Tarps are secured properly to withstand additional weather and typically remain effective for 30-90 days." },
   { question: "Can I get emergency roof tarping near me the same day?", answer: "In most cases, yes. Gimo's Roofing responds same-day to active leaks and storm openings anywhere in our Jacksonville service area with heavy-duty tarps secured by wood battens and fasteners, not just weights. Search emergency roof tarping near me and call (904) 606-5313 instead of waiting on a call center to route your request." },
   { question: "Can you help with insurance claims for storm damage?", answer: "Absolutely. We document all damage with detailed photos and reports, provide itemized estimates for adjusters, and can meet with your insurance company's adjuster on-site. We've helped hundreds of homeowners navigate claims successfully." },
@@ -71,31 +53,13 @@ const faqs = [
   { question: "How long do emergency repairs last?", answer: "Temporary repairs like tarping last 30-90 days. Permanent repairs are designed to last the remaining life of your roof (10-20+ years). We'll advise if damage is severe enough that full replacement is the better option." }
 ]
 
-const faqSchema = {
-  "@context": "https://schema.org",
-  "@id": "https://www.gimosroofing.com/services/emergency-roof-repair#faq",
-  "@type": "FAQPage",
-  "mainEntityOfPage": "https://www.gimosroofing.com/services/emergency-roof-repair",
-  "publisher": { "@id": "https://www.gimosroofing.com/#organization" },
-  "mainEntity": faqs.map(faq => ({ "@type": "Question", "name": faq.question, "acceptedAnswer": { "@type": "Answer", "text": faq.answer } }))
-}
 
-const breadcrumbSchema = {
-  "@context": "https://schema.org",
-  "@id": "https://www.gimosroofing.com/services/emergency-roof-repair#breadcrumb",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.gimosroofing.com" },
-    { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://www.gimosroofing.com/services" },
-    { "@type": "ListItem", "position": 3, "name": "Emergency Roof Repair", "item": "https://www.gimosroofing.com/services/emergency-roof-repair" }
-  ]
-}
+const pageSchema = serviceGraph({ path: '/services/emergency-roof-repair', name: "Emergency Roof Repair", title: "24/7 Emergency Roof Repair Jacksonville FL - Gimo's Roofing", description: metadata.description as string, faqs })
 
 export default function EmergencyRoofRepairPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(pageSchema) }} />
 
       <PageHero
         image="/images/emergency-roof-repair-jacksonville-fl.webp"
@@ -111,16 +75,31 @@ export default function EmergencyRoofRepairPage() {
             <span className="text-secondary">Emergency Roof Repair</span>
           </nav>
         }
-        title="Emergency Roof Repair Jacksonville FL"
+        title="24/7 Emergency Roof Repair in Jacksonville FL"
         formLocation="Jacksonville"
         formHeading="Request Emergency Help"
         formService="Roofing - Emergency"
         callFirst
       >
         <h2 className="text-lg md:text-xl font-normal text-gray-600">24-Hour Emergency Roofer Response</h2>
+        <p className="text-lg text-gray-600 mt-3">Call (904) 606-5313 any time, day or night. Gimo&apos;s Roofing tarps storm openings and stops active leaks across Jacksonville, usually the same day. Tarping runs $300 to $800, and permanent repairs start at $500. We&apos;re a licensed Florida roofing contractor (CCC1332453), and we take photos for your insurance claim.</p>
       </PageHero>
 
       <ReviewRibbon />
+
+      <AnswerTable
+        id="costs"
+        heading="Emergency Roof Repair and Tarping Costs"
+        columns={["Service", "Typical price", "Response", "What it covers"]}
+        rows={[
+          ["Emergency tarping", "$300 to $800", "Same day in most cases", "Tarp held with wood battens, good for 30 to 90 days"],
+          ["Active leak repair", "Starting at $500", "Same day when weather allows", "Stop the leak and replace the failed part"],
+          ["Major storm repair", "$1,500 to $3,500+", "Tarp first, then scheduled", "Torn shingles, flashing, and damaged decking"],
+          ["Tree or debris damage", "Quoted on site", "Priority dispatch", "Cover the opening, then plan the permanent repair"],
+          ["Damage photos", "Included", "During the first visit", "Pictures and notes for your insurance claim"],
+        ]}
+        note={<>Your policy may pay for storm damage after the deductible. We can give you photos and an itemized estimate, but your insurer decides coverage. <a href={estimateUrl} id="cta-emergency-table-estimate" target="_blank" rel="noopener" className="text-secondary underline decoration-primary decoration-2 underline-offset-2">Get a free estimate</a> or call <a href="tel:+19046065313" id="cta-emergency-table-call" className="text-secondary underline decoration-primary decoration-2 underline-offset-2">(904) 606-5313</a>.</>}
+      />
 
       {/* 24/7 Emergency Response */}
       <section className="py-16 bg-gray-50">
@@ -129,7 +108,7 @@ export default function EmergencyRoofRepairPage() {
             <h2 className="section-title mb-3">24/7 Emergency Roofing Response</h2>
             <p className="text-lg text-gray-700 max-w-2xl mx-auto mb-4">Active leak or storm damage? Gimo&apos;s Roofing is your 24/7 emergency roofer near you in Jacksonville. Call now and we&apos;ll protect your home fast.</p>
             <p className="text-gray-600 max-w-2xl mx-auto">
-              <strong>Gimo&apos;s Roofing provides emergency roof repair Jacksonville FL homeowners can call day or night, 24 hours a day, including weekends and holidays.</strong>{' '}If you searched for 24 hour roofers near me, 24 hour roofing near me, emergency roofers near me, or urgent roof repair, this is the local, licensed and insured crew that actually answers. As a 24-hour roofing contractor, our 24 hour emergency roof services cover active leaks, storm damage, and any urgent roofing situation, and our emergency roof repair services in Jacksonville extend across North Florida: Duval, St. Johns, Clay, and Nassau counties, with rapid tarping and same day roof repair whenever the storm hits. Need a 24 hour roofer tonight? We answer the phone. <a href={estimateUrl} id="cta-snippet-emergency-estimate" target="_blank" rel="noopener" className="text-primary font-semibold hover:underline">Get a free estimate</a>{' '}or call <a href="tel:+19046065313" id="cta-snippet-emergency-call" className="text-primary font-semibold hover:underline">(904) 606-5313</a>{' '}now.
+              <strong>Gimo&apos;s Roofing answers emergency calls in Jacksonville 24 hours a day, including weekends and holidays.</strong>{' '}We&apos;re a local, licensed crew, not a call center. We work in Duval, St. Johns, Clay, and Nassau counties, and we handle storm openings, active leaks, fallen limbs, and same-day tarping. <a href={estimateUrl} id="cta-snippet-emergency-estimate" target="_blank" rel="noopener" className="text-primary font-semibold hover:underline">Get a free estimate</a>{' '}or call <a href="tel:+19046065313" id="cta-snippet-emergency-call" className="text-primary font-semibold hover:underline">(904) 606-5313</a>{' '}now.
             </p>
           </div>
           <div className="grid md:grid-cols-2 lg:grid-cols-5 gap-6">
@@ -215,7 +194,7 @@ export default function EmergencyRoofRepairPage() {
               <div className="space-y-4">
                 <div className="card p-6">
                   <h3 className="font-bold text-secondary mb-2">Licensed, Local, and On the Job Fast</h3>
-                  <p className="text-gray-600 text-sm">We&apos;re FL License #CCC1332453 and CertainTeed Certified, based right here in Jacksonville, not an out-of-town crew passing through after a storm. Same-day response is standard for active emergencies.</p>
+                  <p className="text-gray-600 text-sm">We&apos;re FL License CCC1332453 and CertainTeed Certified, based right here in Jacksonville, not an out-of-town crew passing through after a storm. Same-day response is standard for active emergencies.</p>
                 </div>
                 <div className="card p-6">
                   <h3 className="font-bold text-secondary mb-2">Insurance Documentation Handled for You</h3>
@@ -244,7 +223,7 @@ export default function EmergencyRoofRepairPage() {
       <section className="py-16 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4">
           <div className="text-center mb-12">
-            <h2 className="section-title mb-3">Emergency Tarping, Included in Every Response</h2>
+            <h2 className="section-title mb-3">How We Tarp a Damaged Roof</h2>
             <p className="text-gray-600 max-w-3xl mx-auto">Heavy-duty tarps, properly secured with wood battens and fasteners rather than just weights, buy time for a permanent repair to be planned right instead of rushed.</p>
           </div>
 
@@ -262,14 +241,14 @@ export default function EmergencyRoofRepairPage() {
               <p className="text-gray-600 text-sm">Typical tarp lifespan</p>
             </div>
             <div className="card p-4 text-center">
-              <p className="text-2xl font-bold text-primary">Usually Covered</p>
+              <p className="text-2xl font-bold text-primary">Often Covered</p>
               <p className="text-gray-600 text-sm">By homeowners insurance</p>
             </div>
           </div>
 
           <div className="grid md:grid-cols-2 gap-6">
             <div className="relative aspect-video overflow-hidden border-b-8 border-primary">
-              <Image src="/images/roof-work-in-progress.webp" alt="Roofing crew mid-repair on a Jacksonville FL roof" title="Emergency roof repair crew at work" fill sizes="(max-width: 768px) 100vw, 50vw" className="object-cover" />
+              <Image src="/images/roof-installation-mandarin-jacksonville-fl.webp" alt="Roofing crew mid-repair on a Jacksonville FL roof" title="Emergency roof repair crew at work" fill sizes="(max-width: 768px) 100vw, 50vw" className="object-cover" />
             </div>
             <div className="relative aspect-video overflow-hidden border-b-8 border-primary">
               <Image src="/images/residential-shingle-reroof-in-progress-jacksonville-fl.webp" alt="Residential roof repair in progress in Jacksonville FL" title="Roof repair in progress" fill sizes="(max-width: 768px) 100vw, 50vw" className="object-cover" />
@@ -286,7 +265,7 @@ export default function EmergencyRoofRepairPage() {
       <section className="py-16">
         <div className="max-w-7xl mx-auto px-4">
           <div className="max-w-3xl mx-auto text-center mb-10">
-            <h2 className="section-title mb-3">Temporary Roof Repair Options While You Wait</h2>
+            <h2 className="section-title mb-3">Storm Safety Checklist While You Wait</h2>
             <p className="text-gray-600">
               <strong>Temporary roof repair means covering an active leak or storm opening well enough to stop water intrusion until a crew arrives, not fixing the roof for good.</strong>{' '}A tarp, a sheet of plywood, or roofing cement over a small puncture can buy hours, not weeks. Anything more than a short-term patch should wait for a licensed crew so the fix doesn&apos;t void a manufacturer warranty or complicate an insurance claim.
             </p>
@@ -295,6 +274,8 @@ export default function EmergencyRoofRepairPage() {
             <div>
               <h3 className="font-bold text-secondary mb-3">Safe Steps Before We Arrive</h3>
               <ul className="space-y-2 text-gray-600 text-sm">
+                <li>• Stay out of rooms with a sagging ceiling, and keep clear of downed power lines</li>
+                <li>• Turn off power to wet rooms at the breaker, if you can reach it safely</li>
                 <li>• Move furniture, electronics, and valuables away from the leak</li>
                 <li>• Place a bucket or container to catch dripping water</li>
                 <li>• Relieve a sagging, water-filled ceiling bulge in a controlled spot rather than letting it collapse on its own</li>
@@ -367,7 +348,7 @@ export default function EmergencyRoofRepairPage() {
               <ul className="space-y-2 text-gray-600 text-sm">
                 <li>• Single point of contact from the emergency call through the final repair</li>
                 <li>• Photo and video damage reports formatted for facility and insurance records</li>
-                <li>• FL License #CCC1332453, CertainTeed Certified</li>
+                <li>• FL License CCC1332453, CertainTeed Certified</li>
                 <li>• Serving offices, retail centers, warehouses, and multi-family properties across Duval, St. Johns, Clay, and Nassau counties</li>
               </ul>
             </div>
@@ -375,31 +356,11 @@ export default function EmergencyRoofRepairPage() {
         </div>
       </section>
 
-      {/* Service Areas */}
-      <section className="py-16">
-        <div className="max-w-7xl mx-auto px-4">
-          <div className="text-center mb-12">
-            <h2 className="section-title mb-3">Jacksonville Emergency Roof Repair Service Areas</h2>
-            <p className="text-gray-600 max-w-2xl mx-auto">
-              We provide emergency roofing services across Duval, St. Johns, Clay, and Nassau counties, including <Link href="/roofing-southside-jax-fl" className="text-primary hover:underline">Arlington</Link>{' '}and every neighborhood listed below.
-            </p>
-          </div>
-          <div className="space-y-8">
-            {Object.entries(serviceAreasByCounty).map(([county, areas]) => (
-              <div key={county}>
-                <h3 className="text-lg md:text-xl font-bold text-primary mb-4 text-center md:text-left">{county} County</h3>
-                <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3">
-                  {areas.map((area) => (
-                    <Link key={area.slug} href={`/${area.slug}`} title={`Emergency Roof Repair in ${area.name}, FL`} className="group card hover:bg-primary p-4 text-center">
-                      <span className="block text-sm font-semibold text-secondary group-hover:text-secondary">{area.name}</span>
-                    </Link>
-                  ))}
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      <ServiceAreaLinks
+        heading="Where We Send Emergency Crews"
+        intro="We answer storm and leak calls day and night."
+        cities={[{"href": "/roofing-jacksonville-beach-fl", "label": "Emergency roofer in Jacksonville Beach", "text": "Salt air and open wind in 32250."}, {"href": "/roofing-neptune-beach-fl", "label": "Emergency roofer in Neptune Beach", "text": "Older beach homes a short walk from the ocean."}, {"href": "/roofing-southside-jax-fl", "label": "Emergency roofer in Southside", "text": "Homes, condos, and offices near Town Center."}]}
+      />
 
       {/* Insurance Claims Assistance */}
       <section className="py-16 bg-gray-50">
@@ -444,6 +405,28 @@ export default function EmergencyRoofRepairPage() {
                 <li>• Tornado damage</li>
               </ul>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* AOB and insurance protection */}
+      <section className="py-16 bg-white" id="aob-protection">
+        <div className="max-w-7xl mx-auto px-4 grid lg:grid-cols-2 gap-12">
+          <div>
+            <h2 className="section-title mb-4">Florida AOB Rules and Your Claim</h2>
+            <p className="text-gray-600 mb-4">An assignment of benefits (AOB) hands your insurance claim to a contractor. Florida no longer allows it for home or commercial property policies issued on or after January 1, 2023. If someone asks you to sign one after a storm, don&apos;t.</p>
+            <p className="text-gray-600 mb-4">Our job is the roof. You stay in charge of your claim, and we give you photos and an itemized estimate to send to your insurer.</p>
+            <p className="text-gray-600">You can read <a href="https://www.flsenate.gov/Laws/Statutes/2023/627.7152" target="_blank" rel="noopener" className="text-primary hover:underline">Florida Statute 627.7152</a> yourself, or see our guide to <Link href="/blog/roofing-scams-red-flags-florida" className="text-primary hover:underline">roofing scams in Florida</Link>.</p>
+          </div>
+          <div className="bg-gray-50 border-t-4 border-primary p-8 self-start">
+            <h3 className="text-xl font-bold text-secondary mb-4">Before You Sign Anything After a Storm</h3>
+            <ul className="space-y-3 text-gray-600 list-disc pl-5">
+              <li>Check the roofer&apos;s license at myfloridalicense.com. Ours is CCC1332453.</li>
+              <li>Ask for a written price for the tarp and the repair.</li>
+              <li>Call your insurer soon and write down the claim number.</li>
+              <li>Keep receipts for tarps, hotels, and temporary repairs.</li>
+              <li>Walk away from anyone who offers to cover your deductible. That is illegal in Florida.</li>
+            </ul>
           </div>
         </div>
       </section>

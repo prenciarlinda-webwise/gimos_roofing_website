@@ -84,7 +84,7 @@ export const galleryVideos = [
   },
   {
     id: "3QM0FXKMaBM",
-    title: "New Roof Installation: Aerial Drone Footage",
+    title: "New Roof Installation, Aerial Drone Footage",
     description: "Aerial drone footage of a new roof installation completed by Gimo's Roofing in Jacksonville, FL.",
     uploadDate: "2026-08-12T00:00:00-04:00"
   },
@@ -114,13 +114,13 @@ export const galleryVideos = [
   },
   {
     id: "LKTCCn2yUB0",
-    title: "New Roof in Jacksonville, FL: Shingles Staged for Installation",
+    title: "New Roof in Jacksonville, FL, Shingles Staged for Installation",
     description: "Shingles staged and ready for installation on a new roof project in Jacksonville, FL.",
     uploadDate: "2026-08-21T00:00:00-04:00"
   },
   {
     id: "SRtzugnJfOY",
-    title: "Roof Installation in Jacksonville, FL: Drone Footage",
+    title: "Roof Installation in Jacksonville, FL, Drone Footage",
     description: "Aerial drone footage of a roof installation completed by Gimo's Roofing in Jacksonville, FL.",
     uploadDate: "2026-08-24T00:00:00-04:00"
   },
