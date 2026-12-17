@@ -117,7 +117,7 @@ export default function TermsOfServicePage() {
 
             <h2>Third-Party Links</h2>
             <p>
-              Our website may contain links to third-party websites (such as Roofr for estimates or EnerBank for financing). We are not responsible for the content or privacy practices of these external sites.
+              Our website may contain links to third-party websites (such as Roofr for estimates or Regions Bank for financing). We are not responsible for the content or privacy practices of these external sites.
             </p>
 
             <h2>Limitation of Liability</h2>

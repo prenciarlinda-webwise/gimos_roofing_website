@@ -3,7 +3,10 @@ import Link from 'next/link'
 import Image from 'next/image'
 import FAQ from '@/components/FAQ'
 import AreaProjectPhotos from '@/components/AreaProjectPhotos'
-import HeroQuoteForm from '@/components/HeroQuoteForm'
+import PageHero from '@/components/PageHero'
+import ReviewRibbon from '@/components/ReviewRibbon'
+import ServiceCards from '@/components/ServiceCards'
+import FinancingBand from '@/components/FinancingBand'
 
 export const metadata: Metadata = {
   title: { absolute: "Roofing Ponte Vedra Beach FL - Gimo's Roofing" },
@@ -64,198 +67,157 @@ const breadcrumbSchema = {
   ]
 }
 
+const services = [
+  { title: "Luxury Roof Replacement", href: "/services/roof-replacement", text: "Complete tear-off and replacement with HOA-approved premium materials. Engineered for large-scale homes with complex roof designs. Starting at $15,000.", image: "/images/residential-shingle-roof-installation-jacksonville.webp", alt: "Light gray shingle roof on a home surrounded by trees" },
+  { title: "Emergency Roof Repair in Ponte Vedra Beach, FL", href: "/services/emergency-roof-repair", text: "24/7 emergency response for hurricane and tropical storm damage. Rapid tarping, structural assessment, and full insurance claim documentation for high-value properties.", image: "/images/emergency-roof-repair-jacksonville-fl.webp", alt: "Crew working on a large shingle roof" },
+  { title: "Roof Repair in Ponte Vedra Beach, FL", href: "/services/roof-repair", text: "Targeted repairs for tile, slate, metal, and architectural shingle roofs. We match existing materials to maintain your home's appearance and HOA compliance.", image: "/images/roof-repair-in-progress-jacksonville.webp", alt: "Roof sections meeting at a valley" },
+  { title: "Tile & Slate Roofing", text: "Concrete tile, clay tile, and natural slate installation and restoration for Ponte Vedra's Mediterranean and estate-style homes. 30-75 year lifespan.", image: "/images/tile-roof-installation-jacksonville-fl.webp", alt: "Tile roof on a large Florida home" },
+  { title: "Standing Seam Metal", href: "/services/metal-roofing", text: "Aluminum and zinc standing seam systems with superior salt resistance. Clean, modern aesthetic popular in Sawgrass Players Club and newer Ponte Vedra developments.", image: "/images/metal-roof-installation-jacksonville-fl-2.webp", alt: "Aerial view of a dark red metal roof" },
+  { title: "HOA Roof Inspections", href: "/services/roof-inspection", text: "Comprehensive inspections with detailed reports for HOA compliance, insurance renewals, and real estate transactions. We document every component for your records.", image: "/images/aerial-roof-inspection-jacksonville-fl-4.webp", alt: "Aerial inspection view of a shingle roof" },
+  { title: "Gutters", href: "/services/roof-gutter", text: "Seamless copper and aluminum gutter installation, repair, and replacement sized for the large rooflines in Marsh Landing and TPC Sawgrass. We clear live oak leaf debris and protect estate-home foundations.", image: "/images/completed-roof-project-jacksonville.webp", alt: "Roof edges on a two-story home with new shingles" },
+  { title: "Roof Waterproofing", href: "/services/roof-waterproofing", text: "Roof coatings, leak sealing, and flashing repair for the flat sections, balconies, and tile valleys common on Ponte Vedra estates. We seal chimney and skylight penetrations against coastal salt air and wind-driven rain.", image: "/images/flat-roof-replacement-residential-jacksonville-fl-2.webp", alt: "White low-slope roof on a single-story home" },
+  { title: "Chimney Repair", href: "/services/chimney-repair", text: "Chimney cap replacement, flashing repair, and crown repair for Ponte Vedra estates, where coastal salt air and wind-driven rain corrode caps and open flashing seams faster than inland homes.", image: "/images/chimney-cap-flashing-jacksonville-fl.webp", alt: "Chimney with a new metal cap" },
+]
+
 export default function PonteVedraBeachPage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
 
-      {/* Hero — full-bleed photo background, text over a gradient scrim on the left, quote form on the right */}
-      <section className="relative overflow-hidden bg-secondary">
-        <div className="absolute inset-0">
-          <Image src="/images/best-roofing-contractor-near-me.webp" alt="Expert roofing contractor in Ponte Vedra Beach FL" title="Expert roofing contractor in Ponte Vedra Beach FL" fill className="object-cover" priority />
-          <div className="absolute inset-0 bg-secondary/70 lg:bg-gradient-to-r lg:from-secondary lg:via-secondary/85 lg:to-secondary/40" />
-        </div>
-        <div className="relative max-w-6xl mx-auto px-4 py-16 lg:py-24">
-          <div className="grid lg:grid-cols-2 gap-10 items-center">
-            <div className="text-white">
-              <p className="text-primary font-semibold mb-3">Serving {location} &amp; {county}</p>
-              <h1 className="text-4xl md:text-5xl font-bold mb-5">Roofing Ponte Vedra Beach FL</h1>
-              <p className="text-lg text-gray-300 mb-8">
+      <PageHero
+        image="/images/roofing-contractor-at-work.webp"
+        alt="Roofing crew working on a home with a front porch and gable"
+        imageTitle="Roofing Ponte Vedra Beach FL"
+        imagePosition="object-[50%_35%]"
+        eyebrow={<>Serving {location}{' '}&amp; {county}</>}
+        title="Roofing Ponte Vedra Beach FL"
+        formLocation="Ponte Vedra Beach"
+      >
+        <p className="text-lg md:text-xl text-gray-600">Premium roofing for Ponte Vedra Beach communities</p>
+      </PageHero>
+
+      <ReviewRibbon />
+
+      {/* Local intro + map */}
+      <section className="py-16 bg-white">
+        <div className="max-w-7xl mx-auto px-4">
+          <div className="grid lg:grid-cols-2 gap-10 lg:gap-14 items-center">
+            <div>
+              <h2 className="section-title mb-4">Top-Rated Roofing in Ponte Vedra Beach, FL</h2>
+              <p className="text-gray-700 text-lg mb-4">
                 Luxury home roofing specialists for TPC Sawgrass, Marsh Landing, and Ponte Vedra Beach&apos;s premier communities. HOA-compliant materials, meticulous craftsmanship, and protection for properties valued at $500K to $5M+.
               </p>
-              <div className="flex flex-wrap gap-4 mb-6">
-                <a href={estimateUrl} target="_blank" rel="noopener noreferrer" className="btn btn-primary px-6 py-3 font-semibold">Get Free Estimate</a>
-                <a href={`tel:+1${phone.replace(/\D/g, '')}`} className="btn bg-white text-secondary hover:bg-gray-100 px-6 py-3 font-semibold">{phone}</a>
-              </div>
-              <div className="flex flex-wrap gap-4 text-sm text-gray-300">
-                <span>&#10003; Licensed &amp; Insured</span>
-                <span>&#10003; 5-Star Rated</span>
-                <span>&#10003; Luxury Home Specialists</span>
-              </div>
-            </div>
-            <HeroQuoteForm location={location} />
-          </div>
-        </div>
-      </section>
-
-      {/* Stats */}
-      <section className="bg-primary py-5">
-        <div className="max-w-4xl mx-auto px-4">
-          <div className="flex flex-wrap justify-center gap-10 text-secondary">
-            <div className="text-center"><span className="text-3xl font-bold">500+</span><span className="text-sm ml-2">Roofs</span></div>
-            <div className="text-center"><span className="text-3xl font-bold">25</span><span className="text-sm ml-2">Years</span></div>
-            <div className="text-center"><span className="text-3xl font-bold">5.0</span><span className="text-sm ml-2">Star Rating</span></div>
-          </div>
-        </div>
-      </section>
-
-      {/* Local Elements: Map + Service Area (moved right after hero/stats, matching the Jacksonville reference pattern) */}
-      <section className="py-14">
-        <div className="max-w-6xl mx-auto px-4">
-          <div className="grid lg:grid-cols-2 gap-10 items-center">
-            <div>
-              <h3 className="text-2xl font-bold text-secondary mb-4">Top-Rated Roofing in Ponte Vedra Beach, FL</h3>
               <p className="text-gray-600 mb-4">
-                Gimo&apos;s Roofing serves homeowners across Ponte Vedra Beach, from TPC Sawgrass and Marsh Landing to Sawgrass Players Club and The Plantation. From <Link href="/services/roof-replacement" className="text-primary hover:underline">luxury roof replacement</Link> and <Link href="/services/roof-repair" className="text-primary hover:underline">roof repair in Ponte Vedra Beach, FL</Link> to <Link href="/services/emergency-roof-repair" className="text-primary hover:underline">emergency roof repair</Link>, <Link href="/services/metal-roofing" className="text-primary hover:underline">standing seam metal roofing</Link>, and <Link href="/services/roof-gutter" className="text-primary hover:underline">gutter installation</Link>, our crews are the same local team on every job, not subcontractors.
+                Gimo&apos;s Roofing serves homeowners across Ponte Vedra Beach, from TPC Sawgrass and Marsh Landing to Sawgrass Players Club and The Plantation. From <Link href="/services/roof-replacement" className="text-primary hover:underline">luxury roof replacement</Link>{' '}and <Link href="/services/roof-repair" className="text-primary hover:underline">roof repair in Ponte Vedra Beach, FL</Link>{' '}to <Link href="/services/emergency-roof-repair" className="text-primary hover:underline">emergency roof repair</Link>, <Link href="/services/metal-roofing" className="text-primary hover:underline">standing seam metal roofing</Link>, and <Link href="/services/roof-gutter" className="text-primary hover:underline">gutter installation</Link>, our crews are the same local team on every job, not subcontractors.
               </p>
               <p className="text-gray-600 mb-6">
-                Proudly serving Ponte Vedra Beach, TPC Sawgrass, Marsh Landing, and all of {county}. Call Gimo&apos;s Roofing at <a href={`tel:+1${phone.replace(/\D/g, '')}`} className="text-primary font-semibold hover:underline">{phone}</a> for a free estimate!
+                Proudly serving Ponte Vedra Beach, TPC Sawgrass, Marsh Landing, and all of {county}. Call Gimo&apos;s Roofing at <a href={`tel:+1${phone.replace(/\D/g, '')}`} className="text-primary font-semibold hover:underline">{phone}</a>{' '}for a free estimate!
               </p>
-              <a href={estimateUrl} target="_blank" rel="noopener noreferrer" className="btn btn-primary px-6 py-3 font-semibold inline-block">Get Your Free Estimate</a>
+              <dl className="flex flex-wrap gap-x-10 gap-y-4 border-l-4 border-primary pl-6">
+                <div className="flex flex-col-reverse"><dt className="text-sm text-gray-600">Roofs</dt><dd className="text-3xl font-bold text-secondary">500+</dd></div>
+                <div className="flex flex-col-reverse"><dt className="text-sm text-gray-600">Years</dt><dd className="text-3xl font-bold text-secondary">25</dd></div>
+                <div className="flex flex-col-reverse"><dt className="text-sm text-gray-600">Star Rating</dt><dd className="text-3xl font-bold text-secondary">5.0</dd></div>
+              </dl>
             </div>
-            <div className="rounded-xl overflow-hidden shadow-lg">
+            <div className="overflow-hidden border-b-8 border-primary">
               <iframe src="https://maps.google.com/maps?q=Ponte+Vedra+Beach,+FL+32082&t=&z=12&ie=UTF8&iwloc=&output=embed" width="100%" height="400" style={{ border: 0 }} allowFullScreen loading="lazy" referrerPolicy="no-referrer-when-downgrade" title="Gimo's Roofing Service Area - Ponte Vedra Beach FL"></iframe>
             </div>
           </div>
         </div>
       </section>
 
-      {/* Intro */}
-      <section className="py-14">
-        <div className="max-w-3xl mx-auto px-4">
-          <h2 className="text-2xl font-bold text-secondary mb-4">Your {location} Premium Roofing Experts</h2>
-          <p className="text-gray-600 mb-4">
-            Ponte Vedra Beach is one of Northeast Florida&apos;s most prestigious addresses, home to world-renowned TPC Sawgrass and THE PLAYERS Championship. Spanning ZIP codes 32082 and 32081 across {county}, the community features some of the highest property values in the Jacksonville metropolitan area, with homes ranging from $500,000 to well over $5 million. {location} falls within the St. Johns County School District, routinely ranked the top public school district in Florida, one more reason property values here stay high. From the gated estates of Marsh Landing to the golf villas surrounding Sawgrass Country Club, every property here demands roofing that matches its caliber.
-          </p>
-          <p className="text-gray-600 mb-4">
-            Unlike standard subdivisions, {location} homes present unique roofing challenges: larger roof areas averaging 3,000-6,000+ square feet, complex multi-level designs with dormers, hips, and valleys, strict HOA and architectural review board requirements, and premium material expectations from discerning homeowners. Homeowners searching for roofing near Ponte Vedra Beach FL know that a roof on a Marsh Landing estate isn&apos;t just weather protection, it&apos;s a visible investment that directly impacts curb appeal and resale value. That&apos;s why choosing from established roofing companies in Ponte Vedra Beach FL matters.
-          </p>
-          <p className="text-gray-600">
-            As a leading roofing contractor in Ponte Vedra Beach FL, Gimo&apos;s Roofing specializes in the premium craftsmanship that {location} properties require. Whether you need a <Link href="/services/roof-replacement" className="text-primary hover:underline">full roof replacement</Link> on a 5,000 sq ft estate, a <Link href="/services/roof-repair" className="text-primary hover:underline">roof repair in Ponte Vedra Beach, FL</Link> for storm-damaged tile, or <Link href="/services/emergency-roof-repair" className="text-primary hover:underline">emergency roof repair in Ponte Vedra Beach, FL</Link> after a hurricane, our experienced crews deliver results that satisfy both homeowners and HOA boards. We understand the standards expected in Ponte Vedra&apos;s finest neighborhoods.
-          </p>
+      {/* Services */}
+      <section className="py-16 bg-gray-50">
+        <div className="max-w-7xl mx-auto px-4">
+          <h2 className="section-title text-center">Our Premium Roofing Services</h2>
+          <ServiceCards services={services} />
         </div>
       </section>
 
-      {/* Why Premium Roofing */}
-      <section className="py-14 bg-gray-50">
-        <div className="max-w-3xl mx-auto px-4">
-          <h2 className="text-2xl font-bold text-secondary mb-4">Why Ponte Vedra Beach Homes Need Premium Roofing</h2>
-          <p className="text-gray-600 mb-4">
+      <section className="py-16 bg-white">
+        <div className="max-w-4xl mx-auto px-4">
+          <h2 className="section-title mb-5">Your {location}{' '}Premium Roofing Experts</h2>
+          <div className="space-y-4 text-gray-600">
+            <p>
+              Ponte Vedra Beach is one of Northeast Florida&apos;s most prestigious addresses, home to world-renowned TPC Sawgrass and THE PLAYERS Championship. Spanning ZIP codes 32082 and 32081 across {county}, the community features some of the highest property values in the Jacksonville metropolitan area, with homes ranging from $500,000 to well over $5 million. {location}{' '}falls within the St. Johns County School District, routinely ranked the top public school district in Florida, one more reason property values here stay high. From the gated estates of Marsh Landing to the golf villas surrounding Sawgrass Country Club, every property here demands roofing that matches its caliber.
+            </p>
+            <p>
+              Unlike standard subdivisions, {location}{' '}homes present unique roofing challenges: larger roof areas averaging 3,000-6,000+ square feet, complex multi-level designs with dormers, hips, and valleys, strict HOA and architectural review board requirements, and premium material expectations from discerning homeowners. Homeowners searching for roofing near Ponte Vedra Beach FL know that a roof on a Marsh Landing estate isn&apos;t just weather protection, it&apos;s a visible investment that directly impacts curb appeal and resale value. That&apos;s why choosing from established roofing companies in Ponte Vedra Beach FL matters.
+            </p>
+            <p>
+              As a leading roofing contractor in Ponte Vedra Beach FL, Gimo&apos;s Roofing specializes in the premium craftsmanship that {location}{' '}properties require. Whether you need a <Link href="/services/roof-replacement" className="text-primary hover:underline">full roof replacement</Link>{' '}on a 5,000 sq ft estate, a <Link href="/services/roof-repair" className="text-primary hover:underline">roof repair in Ponte Vedra Beach, FL</Link>{' '}for storm-damaged tile, or <Link href="/services/emergency-roof-repair" className="text-primary hover:underline">emergency roof repair in Ponte Vedra Beach, FL</Link>{' '}after a hurricane, our experienced crews deliver results that satisfy both homeowners and HOA boards. We understand the standards expected in Ponte Vedra&apos;s finest neighborhoods.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section className="py-16 bg-secondary text-white">
+        <div className="max-w-7xl mx-auto px-4">
+          <h2 className="section-title !text-white mb-4">Why Ponte Vedra Beach Homes Need Premium Roofing</h2>
+          <p className="text-gray-300 max-w-4xl mb-10">
             {location}&apos;s combination of high property values, stringent community standards, coastal weather exposure, and large-scale home designs creates roofing requirements that go far beyond a standard residential job. Here&apos;s why cutting corners on your Ponte Vedra roof is never worth the risk:
           </p>
-          <ul className="space-y-3 mb-6">
-            <li className="flex items-start gap-3">
-              <span className="text-primary font-bold mt-1">&#9679;</span>
-              <div><strong className="text-secondary">Protecting property value:</strong> <span className="text-gray-600">Your roof is one of the first things buyers and appraisers notice. In a market where homes sell for $500K to $5M+, a deteriorating roof can reduce your property value by $20,000-$80,000 or more. Premium materials like designer shingles, concrete tile, or standing seam metal preserve and enhance your investment.</span></div>
-            </li>
-            <li className="flex items-start gap-3">
-              <span className="text-primary font-bold mt-1">&#9679;</span>
-              <div><strong className="text-secondary">HOA and architectural standards:</strong> <span className="text-gray-600">Communities like TPC Sawgrass, Marsh Landing, Sawgrass Players Club, and The Plantation at Ponte Vedra enforce strict roofing guidelines covering material type, color, profile, and even contractor qualifications. We carry approved samples and manage the entire approval process for you.</span></div>
-            </li>
-            <li className="flex items-start gap-3">
-              <span className="text-primary font-bold mt-1">&#9679;</span>
-              <div><strong className="text-secondary">Coastal exposure and salt air:</strong> <span className="text-gray-600">Although {location} sits slightly inland from the direct Atlantic beachfront, salt-laden air still reaches every neighborhood. Metal fasteners, flashing, and roof vents corrode without coastal-rated hardware. We use stainless steel and marine-grade components on every Ponte Vedra installation.</span></div>
-            </li>
-            <li className="flex items-start gap-3">
-              <span className="text-primary font-bold mt-1">&#9679;</span>
-              <div><strong className="text-secondary">Larger roof areas and complexity:</strong> <span className="text-gray-600">Ponte Vedra homes typically have roof areas 2-3 times larger than average Jacksonville homes. More square footage means more potential failure points, more material needed, and greater labor requirements. Our crews are experienced with complex, large-scale residential projects that require precision at every ridge, valley, and transition.</span></div>
-            </li>
-          </ul>
-          <p className="text-gray-600">
-            Learn more about <Link href="/blog/best-roofing-materials-florida" className="text-primary hover:underline">the best roofing materials for Florida homes</Link> and how to spot <Link href="/blog/hurricane-roof-damage-signs-florida" className="text-primary hover:underline">hurricane damage on your roof</Link>.
+          <div className="grid md:grid-cols-2 gap-x-12 gap-y-8">
+            <div className="border-l-4 border-primary pl-6">
+              <h3 className="text-xl font-bold text-primary mb-2">Protecting property value</h3>
+              <p className="text-gray-200">Your roof is one of the first things buyers and appraisers notice. In a market where homes sell for $500K to $5M+, a deteriorating roof can reduce your property value by $20,000-$80,000 or more. Premium materials like designer shingles, concrete tile, or standing seam metal preserve and enhance your investment.</p>
+            </div>
+            <div className="border-l-4 border-primary pl-6">
+              <h3 className="text-xl font-bold text-primary mb-2">HOA and architectural standards</h3>
+              <p className="text-gray-200">Communities like TPC Sawgrass, Marsh Landing, Sawgrass Players Club, and The Plantation at Ponte Vedra enforce strict roofing guidelines covering material type, color, profile, and even contractor qualifications. We carry approved samples and manage the entire approval process for you.</p>
+            </div>
+            <div className="border-l-4 border-primary pl-6">
+              <h3 className="text-xl font-bold text-primary mb-2">Coastal exposure and salt air</h3>
+              <p className="text-gray-200">Although {location}{' '}sits slightly inland from the direct Atlantic beachfront, salt-laden air still reaches every neighborhood. Metal fasteners, flashing, and roof vents corrode without coastal-rated hardware. We use stainless steel and marine-grade components on every Ponte Vedra installation.</p>
+            </div>
+            <div className="border-l-4 border-primary pl-6">
+              <h3 className="text-xl font-bold text-primary mb-2">Larger roof areas and complexity</h3>
+              <p className="text-gray-200">Ponte Vedra homes typically have roof areas 2-3 times larger than average Jacksonville homes. More square footage means more potential failure points, more material needed, and greater labor requirements. Our crews are experienced with complex, large-scale residential projects that require precision at every ridge, valley, and transition.</p>
+            </div>
+          </div>
+          <p className="text-gray-300 mt-10">
+            Learn more about <Link href="/blog/best-roofing-materials-florida" className="text-primary underline">the best roofing materials for Florida homes</Link>{' '}and how to spot <Link href="/blog/hurricane-roof-damage-signs-florida" className="text-primary underline">hurricane damage on your roof</Link>.
           </p>
         </div>
       </section>
 
-      {/* Common Concerns */}
-      <section className="py-14">
-        <div className="max-w-3xl mx-auto px-4">
-          <h2 className="text-2xl font-bold text-secondary mb-4">Common Roofing Concerns in Ponte Vedra Beach</h2>
-          <p className="text-gray-600 mb-6">
-            Working with {location} homeowners for over 25 years, we consistently address these four roofing challenges unique to the area&apos;s luxury communities:
+      <section className="py-16 bg-white">
+        <div className="max-w-7xl mx-auto px-4">
+          <h2 className="section-title mb-4">Common Roofing Concerns in Ponte Vedra Beach</h2>
+          <p className="text-gray-600 max-w-4xl mb-8">
+            Working with {location}{' '}homeowners for over 25 years, we consistently address these four roofing challenges unique to the area&apos;s luxury communities:
           </p>
-          <div className="grid sm:grid-cols-2 gap-4 mb-6">
-            <div className="bg-gray-50 p-5 rounded-lg">
-              <h3 className="font-bold text-secondary mb-2">HOA Compliance Issues</h3>
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            <div className="bg-gray-50 border-t-4 border-primary p-6">
+              <h3 className="text-lg font-bold text-secondary mb-2">HOA Compliance Issues</h3>
               <p className="text-gray-600 text-sm">Many Ponte Vedra homeowners discover their previous roofer used non-approved materials or colors. We verify every material selection against your community&apos;s architectural guidelines before ordering, preventing costly redo work and HOA violations.</p>
             </div>
-            <div className="bg-gray-50 p-5 rounded-lg">
-              <h3 className="font-bold text-secondary mb-2">Storm Damage on Large Roofs</h3>
+            <div className="bg-gray-50 border-t-4 border-primary p-6">
+              <h3 className="text-lg font-bold text-secondary mb-2">Storm Damage on Large Roofs</h3>
               <p className="text-gray-600 text-sm">Larger roof areas catch more wind. A 5,000 sq ft roof in Marsh Landing faces exponentially more uplift force during hurricanes than a 2,000 sq ft home. We install enhanced nail patterns and adhesion systems sized for your roof&apos;s specific wind exposure.</p>
             </div>
-            <div className="bg-gray-50 p-5 rounded-lg">
-              <h3 className="font-bold text-secondary mb-2">Salt Air on Premium Materials</h3>
+            <div className="bg-gray-50 border-t-4 border-primary p-6">
+              <h3 className="text-lg font-bold text-secondary mb-2">Salt Air on Premium Materials</h3>
               <p className="text-gray-600 text-sm">Salt corrosion doesn&apos;t discriminate by price tag. Copper flashings develop verdigris, metal ridge vents pit and corrode, and even high-end shingle sealants degrade faster in the coastal environment. We select materials specifically rated for salt exposure within 10 miles of the Atlantic.</p>
             </div>
-            <div className="bg-gray-50 p-5 rounded-lg">
-              <h3 className="font-bold text-secondary mb-2">Tile &amp; Slate Maintenance</h3>
+            <div className="bg-gray-50 border-t-4 border-primary p-6">
+              <h3 className="text-lg font-bold text-secondary mb-2">Tile &amp; Slate Maintenance</h3>
               <p className="text-gray-600 text-sm">Many Ponte Vedra estates feature concrete tile, clay tile, or natural slate. These premium materials last 30-75 years but require specialized maintenance &mdash; cracked tiles, failed underlayment beneath tiles, and shifted ridge caps all need experienced hands to repair correctly.</p>
             </div>
           </div>
         </div>
       </section>
 
-      {/* Services */}
-      <section className="py-14 bg-gray-50">
-        <div className="max-w-4xl mx-auto px-4">
-          <h2 className="text-2xl font-bold text-secondary mb-8 text-center">Our Premium Roofing Services</h2>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
-            <Link href="/services/roof-replacement" className="bg-white p-5 rounded-lg shadow-sm hover:shadow-md transition-shadow">
-              <h4 className="font-bold text-secondary mb-2">Luxury Roof Replacement</h4>
-              <p className="text-gray-600 text-sm">Complete tear-off and replacement with HOA-approved premium materials. Engineered for large-scale homes with complex roof designs. Starting at $15,000.</p>
-            </Link>
-            <Link href="/services/emergency-roof-repair" className="bg-white p-5 rounded-lg shadow-sm hover:shadow-md transition-shadow">
-              <h4 className="font-bold text-secondary mb-2">Emergency Roof Repair in Ponte Vedra Beach, FL</h4>
-              <p className="text-gray-600 text-sm">24/7 emergency response for hurricane and tropical storm damage. Rapid tarping, structural assessment, and full insurance claim documentation for high-value properties.</p>
-            </Link>
-            <Link href="/services/roof-repair" className="bg-white p-5 rounded-lg shadow-sm hover:shadow-md transition-shadow">
-              <h4 className="font-bold text-secondary mb-2">Roof Repair in Ponte Vedra Beach, FL</h4>
-              <p className="text-gray-600 text-sm">Targeted repairs for tile, slate, metal, and architectural shingle roofs. We match existing materials to maintain your home&apos;s appearance and HOA compliance.</p>
-            </Link>
-            <div className="bg-white p-5 rounded-lg shadow-sm">
-              <h4 className="font-bold text-secondary mb-2">Tile &amp; Slate Roofing</h4>
-              <p className="text-gray-600 text-sm">Concrete tile, clay tile, and natural slate installation and restoration for Ponte Vedra&apos;s Mediterranean and estate-style homes. 30-75 year lifespan.</p>
-            </div>
-            <Link href="/services/metal-roofing" className="bg-white p-5 rounded-lg shadow-sm hover:shadow-md transition-shadow">
-              <h4 className="font-bold text-secondary mb-2">Standing Seam Metal</h4>
-              <p className="text-gray-600 text-sm">Aluminum and zinc standing seam systems with superior salt resistance. Clean, modern aesthetic popular in Sawgrass Players Club and newer Ponte Vedra developments.</p>
-            </Link>
-            <div className="bg-white p-5 rounded-lg shadow-sm">
-              <h4 className="font-bold text-secondary mb-2">HOA Roof Inspections</h4>
-              <p className="text-gray-600 text-sm">Comprehensive inspections with detailed reports for HOA compliance, insurance renewals, and real estate transactions. We document every component for your records.</p>
-            </div>
-            <Link href="/services/roof-gutter" className="bg-white p-5 rounded-lg shadow-sm hover:shadow-md transition-shadow">
-              <h4 className="font-bold text-secondary mb-2">Gutters</h4>
-              <p className="text-gray-600 text-sm">Seamless copper and aluminum gutter installation, repair, and replacement sized for the large rooflines in Marsh Landing and TPC Sawgrass. We clear live oak leaf debris and protect estate-home foundations.</p>
-            </Link>
-            <Link href="/services/roof-waterproofing" className="bg-white p-5 rounded-lg shadow-sm hover:shadow-md transition-shadow">
-              <h4 className="font-bold text-secondary mb-2">Roof Waterproofing</h4>
-              <p className="text-gray-600 text-sm">Roof coatings, leak sealing, and flashing repair for the flat sections, balconies, and tile valleys common on Ponte Vedra estates. We seal chimney and skylight penetrations against coastal salt air and wind-driven rain.</p>
-            </Link>
-            <Link href="/services/chimney-repair" className="bg-white p-5 rounded-lg shadow-sm hover:shadow-md transition-shadow">
-              <h4 className="font-bold text-secondary mb-2">Chimney Repair</h4>
-              <p className="text-gray-600 text-sm">Chimney cap replacement, flashing repair, and crown repair for Ponte Vedra estates, where coastal salt air and wind-driven rain corrode caps and open flashing seams faster than inland homes.</p>
-            </Link>
-          </div>
-        </div>
-      </section>
+      <FinancingBand heading="Roof Financing in Ponte Vedra Beach" covers="roof replacement, roof repair, and siding projects" applyId="cta-ponte-vedra-beach-financing-apply" />
+
+      <AreaProjectPhotos area="ponte-vedra-beach" exclude={["/images/roofing-contractor-at-work.webp"]} />
 
       {/* Customer Review */}
-      <section className="py-14">
+      <section className="py-16">
         <div className="max-w-3xl mx-auto px-4">
-          <h2 className="text-2xl font-bold text-secondary mb-6 text-center">What Our Customers Say</h2>
-          <div className="bg-gray-50 rounded-xl p-8">
+          <h2 className="section-title mb-6 text-center">What Our Customers Say</h2>
+          <div className="bg-gray-50 border-l-4 border-primary p-8">
             <div className="flex items-center gap-2 mb-4">
               {[...Array(5)].map((_, i) => (
                 <svg key={i} className="w-5 h-5 text-yellow-400 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
@@ -270,19 +232,17 @@ export default function PonteVedraBeachPage() {
       </section>
 
       {/* FAQ Section */}
-      <section className="py-14">
+      <section className="py-16">
         <div className="max-w-3xl mx-auto px-4">
-          <h2 className="text-2xl font-bold text-secondary mb-8 text-center">Frequently Asked Questions</h2>
+          <h2 className="section-title mb-8 text-center">Frequently Asked Questions</h2>
           <FAQ faqs={faqs} />
         </div>
       </section>
 
-      <AreaProjectPhotos area="ponte-vedra-beach" exclude={["/images/best-roofing-contractor-near-me.webp", "/images/in-progress-reroof-jacksonville-fl-bg-poster.webp", "/images/in-progress-reroof-jacksonville-fl-bg.mp4"]} />
-
       {/* Nearby Areas & ZIP Coverage (merged — was two separate "where we serve" sections saying the same thing) */}
-      <section className="py-14 bg-gray-50">
+      <section className="py-16 bg-gray-50">
         <div className="max-w-4xl mx-auto px-4">
-          <h2 className="text-2xl font-bold text-secondary mb-6 text-center">Nearby Service Areas</h2>
+          <h2 className="section-title mb-6 text-center">Nearby Service Areas</h2>
           <div className="flex flex-wrap justify-center gap-3 mb-8">
             {nearbyAreas.map((area) => (
               <Link key={area.href} href={area.href} className="px-4 py-2 bg-white rounded-full shadow-sm text-gray-600 hover:text-primary hover:shadow-md transition-all">
@@ -309,16 +269,16 @@ export default function PonteVedraBeachPage() {
             poster="/images/in-progress-reroof-jacksonville-fl-bg-poster.webp"
             className="absolute inset-0 w-full h-full object-cover hidden lg:block"
           >
-            <source src="/images/in-progress-reroof-jacksonville-fl-bg.mp4" type="video/mp4" />
+            <source src="/images/roofer-installing-shingles-jacksonville-fl-bg.mp4" type="video/mp4" />
           </video>
           <div className="absolute inset-0 bg-secondary/75" />
         </div>
         <div className="relative max-w-4xl mx-auto px-4 text-center text-white">
           <h2 className="text-2xl md:text-3xl font-bold mb-3">Ready for a Free Estimate?</h2>
-          <p className="text-gray-300 mb-6">Contact us today for premium roofing services in {location} and {county}.</p>
+          <p className="text-gray-300 mb-6">Contact us today for premium roofing services in {location}{' '}and {county}.</p>
           <div className="flex flex-wrap justify-center gap-4">
-            <a href={estimateUrl} target="_blank" rel="noopener noreferrer" className="btn btn-primary font-semibold">Get Your Free Estimate</a>
-            <a href={`tel:+1${phone.replace(/\D/g, '')}`} className="btn bg-white text-secondary hover:bg-gray-100">Call {phone}</a>
+            <a href={estimateUrl} target="_blank" rel="noopener noreferrer" className="btn-notch bg-primary text-secondary hover:bg-primary-light">Get Your Free Estimate</a>
+            <a href={`tel:+1${phone.replace(/\D/g, '')}`} className="btn-notch bg-white text-secondary hover:bg-gray-100">Call {phone}</a>
           </div>
         </div>
       </section>

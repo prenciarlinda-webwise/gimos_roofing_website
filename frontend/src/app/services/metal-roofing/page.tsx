@@ -2,6 +2,10 @@ import { Metadata } from 'next'
 import Link from 'next/link'
 import Image from 'next/image'
 import FAQ from '@/components/FAQ'
+import PageHero from '@/components/PageHero'
+import ReviewRibbon from '@/components/ReviewRibbon'
+import FinancingBand from '@/components/FinancingBand'
+import ProcessSteps from '@/components/ProcessSteps'
 
 export const metadata: Metadata = {
   title: { absolute: "Metal Roofing in Jacksonville FL - Gimo's Roofing" },
@@ -18,10 +22,6 @@ export const metadata: Metadata = {
 const estimateUrl = 'https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing'
 const financingUrl = 'https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt='
 const phone = "(904) 606-5313"
-
-const StarIcon = () => (
-  <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-)
 
 const serviceAreas = [
   { name: "Jacksonville", slug: "roofing-jacksonville-fl", county: "Duval" },
@@ -55,7 +55,7 @@ const faqs = [
   { question: "What is the difference between standing seam and exposed-fastener metal roofing?", answer: "Standing seam panels lock together with raised seams and hidden clips, so no fasteners penetrate the surface where water flows. That makes it the most weathertight and the longest-lasting option, with a clean modern look. Exposed-fastener panels, such as 5V crimp and corrugated, screw directly through the metal into the deck. They cost less and install faster, but the rubber-gasket screws need periodic checking as they age. Both perform well in Florida when installed correctly." },
   { question: "Does metal roofing hold up to hurricanes and salt air on the coast?", answer: "Yes, when the right metal is specified. Properly engineered metal roofs carry wind ratings of 140 mph and higher, which suits Jacksonville's hurricane exposure. Near salt water at the Beaches, Ponte Vedra Beach, and Fernandina Beach, we recommend aluminum or premium coated systems because aluminum does not rust and resists salt corrosion far better than bare steel. We match the metal and finish to how close your home sits to the coast." },
   { question: "Can I get a metal roof on a flat or low-slope roof?", answer: "Yes. Low-slope and flat sections need a different approach than steep slopes. We use mechanically seamed standing seam or a flat metal system designed for low-pitch drainage rather than exposed-fastener panels, which require more slope to shed water. Many Jacksonville homes mix a steep main roof with low-slope additions, and we detail the transitions so they stay watertight." },
-  { question: "Do you offer financing for a metal roof?", answer: "Yes. Because metal is a larger up-front investment than shingles, we offer financing with fixed monthly payments through our lending partner so you can spread the cost over time. Many homeowners use financing to upgrade to metal for the longer lifespan and energy savings rather than replacing shingles again in 15 to 20 years. Ask about current terms when you request your free estimate." },
+  { question: "Do you offer financing for a metal roof?", answer: "Yes. Because metal is a larger up-front investment than shingles, we offer financing on approved credit so you can spread the cost over time. Many homeowners use financing to upgrade to metal for the longer lifespan and energy savings rather than replacing shingles again in 15 to 20 years. Ask about current terms when you request your free estimate." },
   { question: "What are the drawbacks of a metal roof?", answer: "The main drawbacks are higher up-front cost (roughly $9 to $16 per square foot versus $4.50 to $8 for shingles), the need for installers experienced in metal so panels seal and expand correctly, and some added noise in heavy rain that proper underlayment and decking largely solve. Minor denting is possible from large hail. For most Jacksonville homeowners the 40 to 70 year lifespan, wind resistance, and energy savings outweigh these trade-offs." },
   { question: "How much does a metal roof cost on a 1,200 square foot house?", answer: "A 1,200 square foot home usually has a bit more roof area than floor area, so figure roughly 1,300 to 1,600 square feet of roof. At about $9 to $16 per installed square foot, a metal roof on that size home typically runs about $14,000 to $25,000 depending on the profile (exposed-fastener is lower, standing seam is higher), pitch, and tear-off. We provide a written, itemized quote after measuring your roof." },
   { question: "Can you install a metal roof over existing shingles?", answer: "In some cases metal can go over one existing layer of shingles using a furring or batten system, which saves on tear-off cost. However, in Florida we usually recommend a full tear-off so we can inspect and replace any damaged decking, install a proper sealed underlayment, and meet Florida Building Code wind requirements. We will tell you which approach your roof qualifies for during the inspection." }
@@ -87,105 +87,70 @@ export default function MetalRoofingPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
 
-      {/* Hero Section */}
-      <section className="bg-gradient-to-br from-secondary to-secondary/90 text-white py-16">
+      <PageHero
+        image="/images/metal-roof-installation-jacksonville-fl-3.webp"
+        alt="Brown standing seam metal roof with ridge cap in Jacksonville FL"
+        imageTitle="Metal Roofing in Jacksonville FL"
+        imagePosition="object-center"
+        eyebrow={
+          <nav aria-label="Breadcrumb" className="text-sm font-medium mb-2">
+            <Link href="/" className="text-gray-600 hover:underline">Home</Link>
+            <span className="mx-2 text-gray-400">/</span>
+            <Link href="/services" className="text-gray-600 hover:underline">Services</Link>
+            <span className="mx-2 text-gray-400">/</span>
+            <span className="text-secondary">Metal Roofing</span>
+          </nav>
+        }
+        title="Metal Roofing in Jacksonville FL"
+        formLocation="Jacksonville"
+        formHeading="Get a Free Metal Roof Quote"
+        formService="Roofing - Metal"
+      >
+        <p className="text-lg md:text-xl text-gray-600">Standing seam, 5V crimp and metal shingles</p>
+      </PageHero>
+
+      <ReviewRibbon />
+
+      {/* Intro */}
+      <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4">
-          <div className="grid lg:grid-cols-2 gap-12 items-center">
-            <div>
-              <nav className="text-sm mb-4">
-                <Link href="/" className="text-gray-300 hover:text-primary">Home</Link>
-                <span className="mx-2 text-gray-400">/</span>
-                <Link href="/services" className="text-gray-300 hover:text-primary">Services</Link>
-                <span className="mx-2 text-gray-400">/</span>
-                <span className="text-primary">Metal Roofing</span>
-              </nav>
-              <h1 className="text-3xl md:text-4xl font-bold mb-4">Metal Roofing in Jacksonville FL</h1>
-              <p className="text-lg text-gray-200 mb-6">
-                Searching for metal roofing Jacksonville FL homeowners can trust? Gimo&apos;s Roofing installs and replaces standing seam, 5V crimp, corrugated, and stone-coated metal shingle roofs across Duval, St. Johns, Clay, and Nassau counties. A metal roof built for Northeast Florida resists 140-plus mph wind, lasts 40 to 70 years, and reflects heat to cut cooling costs. We are FL licensed, CertainTeed Certified, and every estimate is free.
-              </p>
-              <ul className="text-gray-200 mb-6 space-y-2">
-                <li className="flex items-center gap-2"><span className="text-primary">&#10003;</span> Wind ratings of 140-plus mph for hurricane country</li>
-                <li className="flex items-center gap-2"><span className="text-primary">&#10003;</span> 40 to 70 year lifespan, often a lifetime roof</li>
-                <li className="flex items-center gap-2"><span className="text-primary">&#10003;</span> Energy-reflective finishes that lower cooling bills</li>
-                <li className="flex items-center gap-2"><span className="text-primary">&#10003;</span> May qualify for Florida wind-mitigation insurance credits</li>
-              </ul>
-              <div className="flex flex-col sm:flex-row gap-3 sm:gap-4">
-                <a href={estimateUrl} target="_blank" rel="noopener noreferrer" className="btn btn-primary w-full sm:w-auto">Get Free Estimate</a>
-                <a href="tel:+19046065313" className="btn bg-white text-secondary hover:bg-gray-100 w-full sm:w-auto">(904) 606-5313</a>
+            <div className="grid lg:grid-cols-3 gap-10">
+              <p className="lg:col-span-2 text-lg text-gray-700">Searching for metal roofing Jacksonville FL homeowners can trust? Gimo&apos;s Roofing installs and replaces standing seam, 5V crimp, corrugated, and stone-coated metal shingle roofs across Duval, St. Johns, Clay, and Nassau counties. A metal roof built for Northeast Florida resists 140-plus mph wind, lasts 40 to 70 years, and reflects heat to cut cooling costs. We are FL licensed, CertainTeed Certified, and every estimate is free.</p>
+              <div className="self-start bg-gray-50 border-l-4 border-primary p-6 text-secondary">
+                <ul className="space-y-3 font-medium">
+                  <li className="flex items-start gap-3"><span className="text-primary font-bold" aria-hidden="true">&#10003;</span> Wind ratings of 140-plus mph for hurricane country</li>
+                  <li className="flex items-start gap-3"><span className="text-primary font-bold" aria-hidden="true">&#10003;</span> 40 to 70 year lifespan, often a lifetime roof</li>
+                  <li className="flex items-start gap-3"><span className="text-primary font-bold" aria-hidden="true">&#10003;</span> Energy-reflective finishes that lower cooling bills</li>
+                  <li className="flex items-start gap-3"><span className="text-primary font-bold" aria-hidden="true">&#10003;</span> May qualify for Florida wind-mitigation insurance credits</li>
+                </ul>
+                <p className="mt-5 pt-4 border-t border-gray-200 text-sm text-gray-600">Upgrade to a roof that can outlast the home. Ask about <Link href="/roof-financing-florida" className="underline hover:no-underline">metal roof financing</Link>, available on approved credit.</p>
               </div>
             </div>
-            <div className="rounded-2xl aspect-video overflow-hidden shadow-xl relative">
-              <Image src="/images/green-metal-roof-residential.webp" alt="Green standing seam metal roof on a residential home in Jacksonville FL" title="Residential metal roof in Jacksonville FL" fill sizes="100vw" className="object-cover" priority />
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Banner */}
-      <section className="bg-primary py-4">
-        <div className="max-w-7xl mx-auto px-4">
-          <div className="flex flex-col md:flex-row items-center justify-center gap-4 text-secondary text-center">
-            <div className="flex items-center gap-2">
-              <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
-              </svg>
-              <span className="font-bold">Upgrade to a roof that can outlast the home. Ask about <Link href="/roof-financing-florida" className="underline hover:no-underline">metal roof financing</Link> with fixed monthly payments.</span>
-            </div>
-            <span className="hidden md:block">/</span>
-            <a href="tel:+19046065313" className="font-bold hover:underline">Call Now: {phone}</a>
-          </div>
-        </div>
-      </section>
-
-      {/* Review Ribbon */}
-      <section className="bg-white border-b border-gray-200 py-4">
-        <div className="max-w-7xl mx-auto px-4">
-          <div className="flex flex-col md:flex-row items-center justify-center gap-4 md:gap-8">
-            <div className="flex items-center gap-3">
-              <span className="text-sm font-semibold text-secondary">FL License #CCC1332453</span>
-              <span className="text-gray-300">/</span>
-              <div className="flex text-primary">
-                <StarIcon /><StarIcon /><StarIcon /><StarIcon /><StarIcon />
-              </div>
-              <span className="text-sm font-semibold text-secondary">5-Star Rated by Jacksonville Homeowners</span>
-            </div>
-            <div className="flex items-center gap-6">
-              <a href="https://maps.app.goo.gl/hC3XuE5pKA2ypPAQA" target="_blank" rel="noopener" title="View Gimo's Roofing Google Reviews">
-                <Image src="/google-logo.png" alt="Read Gimo's Roofing reviews on Google" title="Google Reviews" width={80} height={28} className="h-7 w-auto object-contain" />
-              </a>
-              <a href="https://www.yelp.com/biz/gimos-renovation-and-roofing-jacksonville" target="_blank" rel="noopener" title="View Gimo's Roofing Yelp Reviews">
-                <Image src="/yelp-logo.svg" alt="Read Gimo's Roofing reviews on Yelp" title="Yelp Reviews" width={70} height={28} className="h-7 w-auto object-contain" unoptimized />
-              </a>
-              <a href="https://www.thumbtack.com/fl/jacksonville/roofing/gimos-renovation-roofing/service/478820963508404237" target="_blank" rel="noopener" title="View Gimo's Roofing Thumbtack Reviews">
-                <Image src="/thumbtack-logo.svg" alt="Read Gimo's Roofing reviews on Thumbtack" title="Thumbtack Reviews" width={36} height={36} className="h-7 w-auto object-contain" unoptimized />
-              </a>
-            </div>
-          </div>
         </div>
       </section>
 
       {/* Metal Roof Types */}
-      <section className="py-16">
+      <section className="py-16 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4">
           <div className="text-center mb-12">
-            <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-3">Types of Metal Roofing We Install</h2>
-            <p className="text-gray-600 max-w-3xl mx-auto">As a locally owned <Link href="/" className="text-primary hover:underline">Jacksonville roofing company</Link>, Gimo&apos;s Roofing installs every major metal roof system used in Northeast Florida, whether you&apos;re replacing an existing roof or building new. Builders and custom home owners often choose metal for <Link href="/services/new-construction-roofing" className="text-primary hover:underline">new construction roofing</Link> projects because of its durability and hurricane performance. The right choice depends on your roof pitch, budget, how close you live to salt water, and the look you want. Here are the metal roofing options we install and replace most often. Metal is one part of what our team does as expert <Link href="/" className="text-primary hover:underline">roofing contractors in Jacksonville, FL</Link> specializing in every major roof type.</p>
+            <h2 className="section-title mb-3">Types of Metal Roofing We Install</h2>
+            <p className="text-gray-600 max-w-3xl mx-auto">As a locally owned <Link href="/" className="text-primary hover:underline">Jacksonville roofing company</Link>, Gimo&apos;s Roofing installs every major metal roof system used in Northeast Florida, whether you&apos;re replacing an existing roof or building new. Builders and custom home owners often choose metal for <Link href="/services/new-construction-roofing" className="text-primary hover:underline">new construction roofing</Link>{' '}projects because of its durability and hurricane performance. The right choice depends on your roof pitch, budget, how close you live to salt water, and the look you want. Here are the metal roofing options we install and replace most often. Metal is one part of what our team does as expert <Link href="/" className="text-primary hover:underline">roofing contractors in Jacksonville, FL</Link>{' '}specializing in every major roof type.</p>
           </div>
 
           <div className="space-y-8">
             {/* Standing Seam */}
-            <div className="card p-8">
-              <div className="grid md:grid-cols-3 gap-6">
-                <div className="md:col-span-2">
-                  <h3 className="text-xl font-bold text-secondary mb-3">Standing Seam Metal Roof</h3>
+            <div className="grid lg:grid-cols-2 gap-8 lg:gap-14 items-center py-4">
+              <div className="relative aspect-[4/3] overflow-hidden border-b-8 border-primary">
+                <Image src="/images/green-standing-seam-metal-roof-jacksonville-fl.webp" alt="Green metal roof on a residential home in Jacksonville FL" title="Green metal roof on a residential home in Jacksonville FL" fill sizes="(min-width: 1024px) 50vw, 100vw" className="object-cover" loading="lazy" />
+              </div>
+              <div>
+                <h3 className="text-2xl md:text-3xl font-bold text-secondary mb-4">Standing Seam Metal Roof</h3>
                   <p className="text-gray-600 mb-4">Standing seam is the premium metal roof system. Vertical panels lock together with raised seams and concealed clips, so no fasteners penetrate the surface where water runs. That makes it the most weathertight metal roof you can buy and the longest lasting, with a clean modern look that suits both contemporary and coastal Jacksonville homes.</p>
                   <p className="text-gray-600 mb-4">We install standing seam in steel and aluminum with factory-applied finishes. For homes near salt water at the Beaches, Ponte Vedra Beach, and Fernandina Beach, we typically specify aluminum because it does not rust. Standing seam also handles low-slope sections that exposed-fastener panels cannot.</p>
-                  <p className="text-gray-600 mb-4"><strong>Best for:</strong> Long-term homeowners, coastal properties, and anyone wanting the most durable roof with the fewest future maintenance points.</p>
-                  <p className="text-gray-600">For real installed pricing and an honest breakdown of when it is and isn&apos;t worth the extra cost, see our <Link href="/blog/standing-seam-metal-roof-pros-cons" className="text-primary hover:underline">standing seam metal roof pros and cons</Link> guide.</p>
-                </div>
-                <div className="bg-gray-50 rounded-lg p-6">
-                  <h4 className="font-bold text-secondary mb-3">Standing Seam Strengths</h4>
-                  <ul className="text-gray-600 text-sm space-y-2">
+                  <p className="text-gray-600 mb-4"><strong>Best for:</strong>{' '}Long-term homeowners, coastal properties, and anyone wanting the most durable roof with the fewest future maintenance points.</p>
+                  <p className="text-gray-600">For real installed pricing and an honest breakdown of when it is and isn&apos;t worth the extra cost, see our <Link href="/blog/standing-seam-metal-roof-pros-cons" className="text-primary hover:underline">standing seam metal roof pros and cons</Link>{' '}guide.</p>
+                <h4 className="font-bold text-secondary mt-6 mb-2">Standing Seam Strengths</h4>
+                  <ul className="grid sm:grid-cols-2 gap-x-6 gap-y-1 text-sm text-gray-600">
                     <li>&#8226; No exposed fasteners to fail</li>
                     <li>&#8226; 50 to 70 year lifespan</li>
                     <li>&#8226; Handles low-slope roofs</li>
@@ -193,18 +158,17 @@ export default function MetalRoofingPage() {
                     <li>&#8226; Highest resale appeal</li>
                     <li>&#8226; Excellent salt-air option in aluminum</li>
                   </ul>
-                </div>
               </div>
             </div>
 
             {/* Metal Shingles / Stone-Coated */}
-            <div className="card p-8">
+            <div className="bg-white shadow-sm border-t-4 border-primary p-8">
               <div className="grid md:grid-cols-3 gap-6">
                 <div className="md:col-span-2">
                   <h3 className="text-xl font-bold text-secondary mb-3">Metal Shingles and Stone-Coated Metal</h3>
                   <p className="text-gray-600 mb-4">Metal shingles, including stone-coated steel, give you the strength and lifespan of metal with the appearance of asphalt shingles, wood shake, or clay tile. They are a strong choice in neighborhoods with HOA appearance rules or for homeowners who want a traditional look without giving up metal performance.</p>
                   <p className="text-gray-600 mb-4">Stone-coated panels carry a textured granule surface bonded to a steel core, which softens the metallic look and adds sound dampening. They install in interlocking sections that resist high wind and shed Florida&apos;s heavy summer rain.</p>
-                  <p className="text-gray-600"><strong>Best for:</strong> Homeowners who want metal durability with the curb appeal of shingle or tile, including HOA-governed subdivisions in Mandarin, San Marco, and Nocatee.</p>
+                  <p className="text-gray-600"><strong>Best for:</strong>{' '}Homeowners who want metal durability with the curb appeal of shingle or tile, including HOA-governed subdivisions in Mandarin, San Marco, and Nocatee.</p>
                 </div>
                 <div className="bg-gray-50 rounded-lg p-6">
                   <h4 className="font-bold text-secondary mb-3">Profiles Available</h4>
@@ -221,13 +185,13 @@ export default function MetalRoofingPage() {
             </div>
 
             {/* 5V Crimp */}
-            <div className="card p-8">
+            <div className="bg-white shadow-sm border-t-4 border-primary p-8">
               <div className="grid md:grid-cols-3 gap-6">
                 <div className="md:col-span-2">
                   <h3 className="text-xl font-bold text-secondary mb-3">5V Crimp Metal Panels</h3>
                   <p className="text-gray-600 mb-4">5V crimp is a classic Florida exposed-fastener metal panel, named for the five-rib crimp pattern along each sheet. It is a familiar look on older Jacksonville homes, St. Augustine cottages, and rural Clay and Nassau county properties. Panels screw directly into the deck with gasketed fasteners.</p>
                   <p className="text-gray-600 mb-4">5V crimp costs less than standing seam and installs faster, which makes it a practical, durable choice on steeper roofs. The trade-off is the exposed fasteners, whose rubber gaskets should be checked periodically as the roof ages so the seal stays tight.</p>
-                  <p className="text-gray-600"><strong>Best for:</strong> Budget-conscious metal upgrades, traditional Florida and historic St. Augustine looks, and steeper roof pitches.</p>
+                  <p className="text-gray-600"><strong>Best for:</strong>{' '}Budget-conscious metal upgrades, traditional Florida and historic St. Augustine looks, and steeper roof pitches.</p>
                 </div>
                 <div className="bg-gray-50 rounded-lg p-6">
                   <h4 className="font-bold text-secondary mb-3">5V Crimp at a Glance</h4>
@@ -244,13 +208,13 @@ export default function MetalRoofingPage() {
             </div>
 
             {/* Corrugated */}
-            <div className="card p-8">
+            <div className="bg-white shadow-sm border-t-4 border-primary p-8">
               <div className="grid md:grid-cols-3 gap-6">
                 <div className="md:col-span-2">
                   <h3 className="text-xl font-bold text-secondary mb-3">Corrugated Metal Panels</h3>
                   <p className="text-gray-600 mb-4">Corrugated metal uses a repeating wavy profile that adds rigidity and sheds water well. It is the most economical metal panel and a popular pick for garages, workshops, barns, patios, and budget-minded home roofs across the Jacksonville metro and surrounding Clay and Nassau county properties.</p>
                   <p className="text-gray-600 mb-4">Like 5V crimp, corrugated is an exposed-fastener system, so we install it with quality gasketed screws and recommend periodic inspections. Choose galvanized or coated steel inland and aluminum near the coast for the best corrosion resistance.</p>
-                  <p className="text-gray-600"><strong>Best for:</strong> Outbuildings, additions, and cost-driven metal roofs where budget matters more than premium finish.</p>
+                  <p className="text-gray-600"><strong>Best for:</strong>{' '}Outbuildings, additions, and cost-driven metal roofs where budget matters more than premium finish.</p>
                 </div>
                 <div className="bg-gray-50 rounded-lg p-6">
                   <h4 className="font-bold text-secondary mb-3">Corrugated at a Glance</h4>
@@ -270,10 +234,10 @@ export default function MetalRoofingPage() {
       </section>
 
       {/* Benefits in Florida */}
-      <section className="py-16 bg-gray-50">
+      <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4">
           <div className="text-center mb-12">
-            <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-3">Why Metal Roofing Makes Sense in Jacksonville</h2>
+            <h2 className="section-title mb-3">Why Metal Roofing Makes Sense in Jacksonville</h2>
             <p className="text-gray-600 max-w-3xl mx-auto">Northeast Florida is one of the toughest climates in the country for a roof. Hurricane-season wind, intense UV, roughly 50 inches of rain a year, high humidity, and coastal salt air all attack roofing materials. Metal is built to handle every one of those forces, which is why so many Jacksonville homeowners upgrade to it.</p>
           </div>
 
@@ -306,10 +270,10 @@ export default function MetalRoofingPage() {
       </section>
 
       {/* Metal vs Shingles */}
-      <section className="py-16">
+      <section className="py-16 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4">
           <div className="text-center mb-12">
-            <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-3">Metal Roof vs Asphalt Shingles in Florida</h2>
+            <h2 className="section-title mb-3">Metal Roof vs Asphalt Shingles in Florida</h2>
             <p className="text-gray-600 max-w-3xl mx-auto">The choice between metal and shingles comes down to up-front budget versus lifetime value. Here is how the two stack up in the Jacksonville climate so you can decide what fits your home and how long you plan to own it.</p>
           </div>
 
@@ -337,7 +301,7 @@ export default function MetalRoofingPage() {
             <div>
               <p className="text-gray-600 mb-4">Asphalt shingles cost less to install and remain the most common roof on Jacksonville homes. If you plan to sell within a few years or your budget is tight today, a quality shingle roof is a sound choice, and we install those too.</p>
               <p className="text-gray-600 mb-4">Metal costs more up front but pays back over time through a longer lifespan, lower cooling bills, stronger wind performance, and potential insurance credits. For homeowners staying long term or living near salt water at the Beaches, Ponte Vedra, or Fernandina Beach, metal usually wins on lifetime value.</p>
-              <p className="text-gray-600 mb-4">Either way, we give you honest numbers for both. If you want a full breakdown of replacing your current roof, see our <Link href="/services/roof-replacement" className="text-primary hover:underline">roof replacement</Link> service, and if you only need to fix what you have, our <Link href="/services/roof-repair" className="text-primary hover:underline">Jacksonville FL roof repair</Link> team can help.</p>
+              <p className="text-gray-600 mb-4">Either way, we give you honest numbers for both. If you want a full breakdown of replacing your current roof, see our <Link href="/services/roof-replacement" className="text-primary hover:underline">roof replacement</Link>{' '}service, and if you only need to fix what you have, our <Link href="/services/roof-repair" className="text-primary hover:underline">Jacksonville FL roof repair</Link>{' '}team can help.</p>
               <Link href="/services/roof-replacement" className="text-primary font-semibold hover:underline">Compare full roof replacement options &rarr;</Link>
             </div>
           </div>
@@ -345,43 +309,29 @@ export default function MetalRoofingPage() {
       </section>
 
       {/* Installation Process */}
-      <section className="py-16 bg-gray-50">
+      <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4">
-          <div className="text-center mb-12">
-            <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-3">Our Metal Roof Installation Process</h2>
+          <div className="text-center">
+            <h2 className="section-title mb-3">Our Metal Roof Installation Process</h2>
             <p className="text-gray-600 max-w-3xl mx-auto">A metal roof is only as good as its installation. Florida wind and rain expose every shortcut, so we follow a careful, code-driven process on every project from the first inspection to final cleanup.</p>
           </div>
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
-            <div className="text-center">
-              <div className="w-16 h-16 bg-primary text-secondary rounded-full flex items-center justify-center mx-auto mb-4 font-bold text-2xl">1</div>
-              <p className="font-bold text-secondary mb-2">Inspection and design</p>
-              <p className="text-gray-600 text-sm">We inspect your roof, measure it, check pitch and decking, and recommend the metal system and color that fits your home, location, and budget. You get a detailed written estimate.</p>
-            </div>
-            <div className="text-center">
-              <div className="w-16 h-16 bg-primary text-secondary rounded-full flex items-center justify-center mx-auto mb-4 font-bold text-2xl">2</div>
-              <p className="font-bold text-secondary mb-2">Tear-off and deck prep</p>
-              <p className="text-gray-600 text-sm">We remove the old roof, inspect the decking, and replace any rotted or soft wood. A sound deck is critical for the fastener and clip attachment a metal roof depends on.</p>
-            </div>
-            <div className="text-center">
-              <div className="w-16 h-16 bg-primary text-secondary rounded-full flex items-center justify-center mx-auto mb-4 font-bold text-2xl">3</div>
-              <p className="font-bold text-secondary mb-2">Underlayment and panels</p>
-              <p className="text-gray-600 text-sm">We install a high-temperature underlayment as a secondary water barrier, then set panels or shingles with the correct clips, fasteners, and flashing for a watertight, code-compliant roof.</p>
-            </div>
-            <div className="text-center">
-              <div className="w-16 h-16 bg-primary text-secondary rounded-full flex items-center justify-center mx-auto mb-4 font-bold text-2xl">4</div>
-              <p className="font-bold text-secondary mb-2">Inspection and cleanup</p>
-              <p className="text-gray-600 text-sm">We detail ridges, valleys, and penetrations, clean the site with magnetic sweeps for stray fasteners, and provide documentation for your warranty and wind-mitigation inspection.</p>
-            </div>
-          </div>
+          <ProcessSteps
+            steps={[
+              { title: "Inspection and design", text: <>We inspect your roof, measure it, check pitch and decking, and recommend the metal system and color that fits your home, location, and budget. You get a detailed written estimate.</> },
+              { title: "Tear-off and deck prep", text: <>We remove the old roof, inspect the decking, and replace any rotted or soft wood. A sound deck is critical for the fastener and clip attachment a metal roof depends on.</> },
+              { title: "Underlayment and panels", text: <>We install a high-temperature underlayment as a secondary water barrier, then set panels or shingles with the correct clips, fasteners, and flashing for a watertight, code-compliant roof.</> },
+              { title: "Inspection and cleanup", text: <>We detail ridges, valleys, and penetrations, clean the site with magnetic sweeps for stray fasteners, and provide documentation for your warranty and wind-mitigation inspection.</> },
+            ]}
+          />
         </div>
       </section>
 
       {/* Cost Section */}
-      <section className="py-16">
+      <section className="py-16 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
-              <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-4">Metal Roof Cost in Florida</h2>
+              <h2 className="section-title mb-4">Metal Roof Cost in Florida</h2>
               <p className="text-gray-600 mb-4">Installed metal roofing in the Jacksonville area generally runs about $9 to $16 per square foot, or roughly $900 to $1,600 per roofing square (100 square feet). Where your project lands in that range depends mostly on the metal system you choose and the complexity of your roof.</p>
               <p className="text-gray-600 mb-4">Exposed-fastener systems like 5V crimp and corrugated sit at the lower end. Standing seam, with its concealed clips and factory finishes, sits at the higher end and costs more to fabricate and install. Stone-coated metal shingles fall in between.</p>
               <p className="text-gray-600 mb-4">Other factors that move the price include roof size and pitch, the number of valleys and penetrations, whether the old roof needs a full tear-off, decking repairs, and the metal and coating you select. Aluminum, recommended near salt water, costs more than steel.</p>
@@ -416,14 +366,14 @@ export default function MetalRoofingPage() {
       </section>
 
       {/* Maintenance */}
-      <section className="py-16 bg-gray-50">
+      <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
-            <div className="rounded-2xl aspect-video overflow-hidden shadow-xl relative order-2 lg:order-1">
+            <div className="relative aspect-video overflow-hidden border-b-8 border-primary order-2 lg:order-1">
               <Image src="/images/flat-metal-roof-installation.webp" alt="Flat metal roof installation on a Jacksonville FL property" title="Metal roof installation in Jacksonville FL" fill sizes="(max-width: 1024px) 100vw, 50vw" className="object-cover" />
             </div>
             <div className="order-1 lg:order-2">
-              <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-4">Metal Roof Maintenance</h2>
+              <h2 className="section-title mb-4">Metal Roof Maintenance</h2>
               <p className="text-gray-600 mb-4">One of the biggest advantages of metal is how little it asks of you. There are no granules to lose and no shingles to curl. Still, a few simple steps keep a Florida metal roof performing for decades.</p>
               <div className="space-y-4">
                 <div className="bg-white rounded-lg p-4">
@@ -436,7 +386,7 @@ export default function MetalRoofingPage() {
                 </div>
                 <div className="bg-white rounded-lg p-4">
                   <h3 className="font-bold text-secondary">Clear Debris and Check After Storms</h3>
-                  <p className="text-gray-600 text-sm">Remove leaves and branches from valleys and gutters, and schedule a post-storm inspection after any named system so small issues get caught early. If a storm does damage a panel, our team offers <Link href="/services/emergency-roof-repair" className="text-primary hover:underline">emergency roof repair in Jacksonville</Link> around the clock.</p>
+                  <p className="text-gray-600 text-sm">Remove leaves and branches from valleys and gutters, and schedule a post-storm inspection after any named system so small issues get caught early. If a storm does damage a panel, our team offers <Link href="/services/emergency-roof-repair" className="text-primary hover:underline">emergency roof repair in Jacksonville</Link>{' '}around the clock.</p>
                 </div>
               </div>
             </div>
@@ -445,21 +395,21 @@ export default function MetalRoofingPage() {
       </section>
 
       {/* Financing */}
-      <section className="py-16">
+      <section className="py-16 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
-              <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-4">Financing Your Metal Roof</h2>
+              <h2 className="section-title mb-4">Financing Your Metal Roof</h2>
               <p className="text-gray-600 mb-4">A metal roof is a larger up-front investment than shingles, but it can be the last roof your home ever needs. Financing lets you capture that long-term value now instead of replacing a shingle roof again in 15 to 20 years.</p>
-              <p className="text-gray-600 mb-4">We offer financing with fixed monthly payments through our lending partner, so you can spread the cost of a standing seam or metal shingle roof over a comfortable term. Many Jacksonville homeowners use financing to upgrade to metal and start saving on cooling costs right away.</p>
+              <p className="text-gray-600 mb-4">We offer financing on approved credit so you can spread the cost of a standing seam or metal shingle roof over a comfortable term. Many Jacksonville homeowners use financing to upgrade to metal and start saving on cooling costs right away.</p>
               <p className="text-gray-600 mb-4">When you request a free estimate, ask about current terms. Storm-related roof replacement may also be covered by your homeowners insurance, and we help document and file those claims.</p>
               <Link href="/roof-financing-florida" className="text-primary font-semibold hover:underline">Explore roof financing options &rarr;</Link>
             </div>
-            <div className="bg-primary/10 rounded-xl p-8">
+            <div className="bg-primary/10 border-l-4 border-primary p-8">
               <h3 className="text-xl font-bold text-secondary mb-4">Why Finance a Metal Roof</h3>
               <ul className="space-y-2 text-gray-600">
                 <li className="flex items-center gap-2"><span className="text-primary">&#10003;</span> Upgrade to metal without a large up-front outlay</li>
-                <li className="flex items-center gap-2"><span className="text-primary">&#10003;</span> Fixed, predictable monthly payments</li>
+                <li className="flex items-center gap-2"><span className="text-primary">&#10003;</span> Financing available on approved credit</li>
                 <li className="flex items-center gap-2"><span className="text-primary">&#10003;</span> Start saving on cooling costs immediately</li>
                 <li className="flex items-center gap-2"><span className="text-primary">&#10003;</span> Avoid paying for another shingle roof in 15 years</li>
                 <li className="flex items-center gap-2"><span className="text-primary">&#10003;</span> Insurance may cover storm-related replacement</li>
@@ -472,12 +422,14 @@ export default function MetalRoofingPage() {
         </div>
       </section>
 
+      <FinancingBand heading="Metal Roof Financing" covers="metal roofing projects" applyId="cta-metal-roofing-financing-apply" />
+
       {/* Coastal / Salt Air callout with construction-site image */}
-      <section className="py-16 bg-gray-50">
+      <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
-              <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-4">Built for the Northeast Florida Coast</h2>
+              <h2 className="section-title mb-4">Built for the Northeast Florida Coast</h2>
               <p className="text-gray-600 mb-4">Salt air is hard on roofs. Homes within a few miles of the Atlantic and the Intracoastal at Jacksonville Beach, Atlantic Beach, Neptune Beach, Ponte Vedra Beach, and Fernandina Beach face constant salt exposure that corrodes bare steel and metal fasteners faster than inland properties.</p>
               <p className="text-gray-600 mb-4">For coastal homes we specify aluminum standing seam or premium coated systems that resist salt corrosion, paired with stainless or coated fasteners. The result is a metal roof engineered for the exact conditions at your address, not a generic spec.</p>
               <p className="text-gray-600 mb-4">Inland in Mandarin, Riverside, San Marco, Orange Park, and Nocatee, galvanized and coated steel deliver excellent value while still standing up to UV, roughly 50 inches of annual rain, and hurricane-season wind.</p>
@@ -486,7 +438,7 @@ export default function MetalRoofingPage() {
                 <Link href="/roofing-ponte-vedra-beach-fl" className="text-primary font-semibold hover:underline">Ponte Vedra Beach roofing &rarr;</Link>
               </div>
             </div>
-            <div className="rounded-2xl aspect-video overflow-hidden shadow-xl relative">
+            <div className="relative aspect-video overflow-hidden border-b-8 border-primary">
               <Image src="/images/metal-roof-construction-site.webp" alt="Metal roof panels being installed at a Jacksonville FL construction site" title="Metal roof construction in Jacksonville FL" fill sizes="(max-width: 1024px) 100vw, 50vw" className="object-cover" />
             </div>
           </div>
@@ -494,10 +446,10 @@ export default function MetalRoofingPage() {
       </section>
 
       {/* Service Areas */}
-      <section className="py-16">
+      <section className="py-16 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4">
           <div className="text-center mb-12">
-            <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-3">Metal Roofing Service Areas in Northeast Florida</h2>
+            <h2 className="section-title mb-3">Metal Roofing Service Areas in Northeast Florida</h2>
             <p className="text-gray-600 max-w-2xl mx-auto">
               We install and replace metal roofs across Duval, St. Johns, Clay, and Nassau counties.
             </p>
@@ -520,11 +472,11 @@ export default function MetalRoofingPage() {
       </section>
 
       {/* FAQ Section */}
-      <section className="py-16">
+      <section className="py-16 bg-white">
         <div className="max-w-4xl mx-auto px-4">
           <div className="text-center mb-12">
             <span className="inline-block text-primary font-semibold text-xs uppercase tracking-wider mb-3">Gimo&apos;s Roofing Answers</span>
-            <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-3">Metal Roofing FAQ</h2>
+            <h2 className="section-title mb-3">Metal Roofing FAQ</h2>
           </div>
           <FAQ faqs={faqs} />
         </div>
@@ -534,7 +486,7 @@ export default function MetalRoofingPage() {
       <section className="py-16 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4">
           <div className="text-center mb-12">
-            <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-3">Related Roofing Services</h2>
+            <h2 className="section-title mb-3">Related Roofing Services</h2>
             <p className="text-gray-600 max-w-2xl mx-auto">Comparing options or not sure metal is right for your home? Explore our other services.</p>
           </div>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -548,7 +500,7 @@ export default function MetalRoofingPage() {
             </Link>
             <Link href="/roof-financing-florida" className="card p-6 group">
               <h3 className="font-bold text-secondary mb-2 group-hover:text-primary transition-colors">Roof Financing</h3>
-              <p className="text-gray-600 text-sm">Fixed monthly payments that make upgrading to a metal roof fit your budget.</p>
+              <p className="text-gray-600 text-sm">Financing for metal roof upgrades, available on approved credit.</p>
             </Link>
             <Link href="/roofing-jacksonville-fl" className="card p-6 group">
               <h3 className="font-bold text-secondary mb-2 group-hover:text-primary transition-colors">Roofing in Jacksonville</h3>
@@ -567,10 +519,10 @@ export default function MetalRoofingPage() {
       </section>
 
       {/* Related Resources */}
-      <section className="py-16 bg-gray-50">
+      <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4">
           <div className="text-center mb-12">
-            <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-3">Metal Roofing Resources</h2>
+            <h2 className="section-title mb-3">Metal Roofing Resources</h2>
             <p className="text-gray-600 max-w-2xl mx-auto">Learn more about metal roofing costs, lifespan, and how it compares to asphalt shingles in Florida.</p>
           </div>
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -597,11 +549,11 @@ export default function MetalRoofingPage() {
       {/* CTA Section */}
       <section className="py-16 bg-primary">
         <div className="max-w-4xl mx-auto px-4 text-center">
-          <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-3">Ready for a Metal Roof That Lasts Decades?</h2>
+          <h2 className="section-title mb-3">Ready for a Metal Roof That Lasts Decades?</h2>
           <p className="text-secondary/80 mb-6">Get a free inspection and a firm written estimate for standing seam, metal shingle, or panel roofing. FL Licensed and CertainTeed Certified.</p>
           <div className="flex flex-wrap justify-center gap-4">
-            <a href={estimateUrl} target="_blank" rel="noopener noreferrer" className="btn bg-secondary text-white hover:bg-secondary/90">Get Your Free Estimate</a>
-            <a href={financingUrl} target="_blank" rel="noopener noreferrer" className="btn bg-white text-secondary hover:bg-gray-100">Apply for Financing</a>
+            <a href={estimateUrl} target="_blank" rel="noopener noreferrer" className="btn-notch bg-secondary text-white hover:bg-secondary-light">Get Your Free Estimate</a>
+            <a href={financingUrl} target="_blank" rel="noopener noreferrer" className="btn-notch bg-white text-secondary hover:bg-gray-100">Apply for Financing</a>
           </div>
         </div>
       </section>

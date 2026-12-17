@@ -36,7 +36,7 @@ export const servicePages: SearchEntry[] = [
   { title: "Chimney Repair", href: "/services/chimney-repair", description: "Chimney cap replacement, flashing repair, and repointing.", category: 'Service' },
   { title: "Roof Inspection", href: "/services/roof-inspection", description: "Free roof inspections with photo documentation.", category: 'Service' },
   { title: "Skylight Installation", href: "/services/skylight-installation", description: "Skylight installation flashed and sealed to hurricane-code standard.", category: 'Service' },
-  { title: "Roof Financing", href: "/roof-financing-florida", description: "Roof financing with $0 down and low monthly payments.", category: 'Service' },
+  { title: "Roof Financing", href: "/roof-financing-florida", description: "Roof financing, available on approved credit.", category: 'Service' },
 ]
 
 export const locationPages: SearchEntry[] = [

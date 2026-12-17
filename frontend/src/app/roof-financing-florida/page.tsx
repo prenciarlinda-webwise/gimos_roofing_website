@@ -2,13 +2,14 @@ import { Metadata } from 'next'
 import Link from 'next/link'
 import Image from 'next/image'
 import FAQ from '@/components/FAQ'
+import { getFinancingDisclosure } from '@/lib/financing'
 
 export const metadata: Metadata = {
-  title: { absolute: "Roof Financing in Florida - Flexible Plans - Gimo's Roofing" },
-  description: "Roof financing Florida homeowners trust. Flexible roof replacement financing, $0 down, low monthly payments, and fast approvals from Gimo's Roofing. Apply today, (904) 606-5313.",
+  title: { absolute: "Roof Financing in Florida for Homeowners - Gimo's Roofing" },
+  description: "Roof financing Florida homeowners can use for roof replacement, repair, and siding, available on approved credit. Apply online or call (904) 606-5313.",
   openGraph: {
-    title: "Roof Financing in Florida - Flexible Plans from Gimo's Roofing",
-    description: "Roof financing Florida plans with $0 down, low monthly payments, and fast approvals. Finance a roof replacement, repair, or siding project in Jacksonville FL.",
+    title: "Roof Financing in Florida from Gimo's Roofing",
+    description: "Finance a roof replacement, repair, or siding project in Jacksonville FL, on approved credit.",
     url: "https://www.gimosroofing.com/roof-financing-florida",
   },
   alternates: { canonical: "https://www.gimosroofing.com/roof-financing-florida" },
@@ -17,6 +18,7 @@ export const metadata: Metadata = {
 const estimateUrl = 'https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing'
 const financingUrl = 'https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt='
 const phone = "(904) 606-5313"
+const disclosure = getFinancingDisclosure()
 
 const StarIcon = () => (
   <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
@@ -44,16 +46,14 @@ const serviceAreasByCounty = serviceAreas.reduce<Record<string, typeof serviceAr
 }, {})
 
 const faqs = [
-  { question: "What credit score do I need for roof financing in Florida?", answer: "Most roof financing companies look for a credit score of 650 or higher for the best rates, but approvals are often available with scores starting around 600. Our lending partner reviews your full financial picture, so borderline scores can still qualify for roofing contractors financing available plans." },
-  { question: "Can I finance a roof repair, or only a full replacement?", answer: "Yes, roof repair financing is available. While most homeowners use financing for full roof replacements, our plans also cover major repair projects, emergency roof repairs, and siding work. If the project exceeds a few thousand dollars, financing usually makes sense." },
-  { question: "How fast is roof financing approval?", answer: "Most homeowners get an approval decision within minutes of submitting the online application. Funds are typically available the same day or the next business day, which is why storm-damaged homeowners across Florida can move quickly on repairs." },
-  { question: "Do I need a down payment to finance a roof?", answer: "No. Many of our roof financing options require $0 down at signing. You can start your project without pulling money from savings, then make affordable monthly payments over the life of the loan." },
-  { question: "Can I finance an emergency roof repair after storm damage?", answer: "Yes. Roof replacement financing and repair financing work well after hurricanes and severe storms, especially while waiting on insurance payouts. We can tarp the roof, begin work, and let financing cover the portion insurance won&apos;t." },
-  { question: "What are the repayment terms for roof financing?", answer: "Terms typically range from 60 months (5 years) up to 144 months (12 years), depending on loan size and plan selected. Longer terms mean lower monthly payments, while shorter terms save on total interest paid." },
-  { question: "Are there prepayment penalties?", answer: "No. Our financing partner does not charge prepayment penalties. You can pay off your roof financing early at any time to save on interest, which many homeowners do when insurance proceeds or tax refunds come in." },
-  { question: "Can I get roof financing with bad credit?", answer: "Options exist even for homeowners with lower credit scores. While interest rates are typically higher for bad-credit financing, approvals are available. We recommend applying to see your actual offer, since a soft credit pull does not impact your score." },
+  { question: "What credit score do I need for roof financing in Florida?", answer: "The lender decides, and no score guarantees approval. Lenders usually look at your income and existing debt as well as your score. Applying is the way to find out what you qualify for." },
+  { question: "Can I finance a roof repair, or only a full replacement?", answer: "You can apply to finance either one. Financing is available on approved credit for full roof replacements, roof repairs, emergency repairs, and siding work. Minimum loan amounts apply." },
+  { question: "How do I apply for roof financing?", answer: "Apply online using the link on this page. The lender reviews your application and makes the credit decision. If you would rather talk first, call (904) 606-5313 and we will walk you through the steps." },
+  { question: "Do I need a down payment to finance a roof?", answer: "That depends on the lender and your application. Ask whether a down payment is required before you sign." },
+  { question: "Can I finance an emergency roof repair after storm damage?", answer: "Yes, on approved credit. We can tarp the roof first to stop the water, then help you look at insurance and financing for the permanent repair." },
+  { question: "What should I ask before I sign a roof loan?", answer: "Ask for the APR, the length of the loan, the monthly payment, the total of all payments, and how early payoff works. If the loan has a promotional period, ask when interest starts and what happens if you still owe money when the period ends." },
   { question: "Is roof replacement tax deductible in Florida?", answer: "A standard roof replacement on a personal residence is generally not directly tax deductible. However, Energy Star-rated roofing products may qualify for the federal Energy Efficient Home Improvement Credit. Roof replacements on rental or business properties are typically depreciated as capital improvements. Always confirm with a tax professional." },
-  { question: "What projects can I finance besides a new roof?", answer: "You can finance new construction roofing, major roof repairs, full roof replacements, siding installation, and siding repair projects through the same application. Combining roof and siding projects into one loan is common." }
+  { question: "What projects can I finance besides a new roof?", answer: "You can finance new construction roofing, major roof repairs, full roof replacements, siding installation, and siding repair projects, on approved credit." }
 ]
 
 const faqSchema = {
@@ -91,9 +91,9 @@ export default function RoofFinancingFloridaPage() {
                 <span className="mx-2 text-gray-400">/</span>
                 <span className="text-primary">Roof Financing</span>
               </nav>
-              <h1 className="text-3xl md:text-4xl font-bold mb-4">Roof Financing in Florida - Flexible Plans from Gimo&apos;s Roofing</h1>
+              <h1 className="text-3xl md:text-4xl font-bold mb-4">Roof Financing in Florida from Gimo&apos;s Roofing</h1>
               <p className="text-lg text-gray-200 mb-6">
-                Need roof financing Florida homeowners can actually afford? Gimo&apos;s Roofing partners with trusted lenders to offer $0 down, fast approvals, and low monthly payments on new roof financing, roof repair financing, and siding projects across Duval, St. Johns, Clay, and Nassau counties.
+                Need roof financing in Florida? Gimo&apos;s Roofing offers financing through a lending partner, on approved credit, for roof replacement, roof repair, and siding projects across Duval, St. Johns, Clay, and Nassau counties.
               </p>
               <div className="flex flex-col sm:flex-row gap-3 sm:gap-4">
                 <a href={financingUrl} target="_blank" rel="noopener noreferrer" className="btn btn-primary w-full sm:w-auto text-center font-bold">
@@ -142,29 +142,29 @@ export default function RoofFinancingFloridaPage() {
       <section className="py-16">
         <div className="max-w-7xl mx-auto px-4">
           <div className="text-center mb-12">
-            <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-3">Affordable Roof Financing Options Across Florida</h2>
+            <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-3">Roof Financing Options in Northeast Florida</h2>
             <p className="text-gray-600 max-w-3xl mx-auto mb-4">
-              <strong>Gimo&apos;s Roofing offers roof financing across Florida with monthly payments starting around $99, $0-down options, and fast approval decisions</strong> through our lending partner. Financing covers roof replacement, storm damage repair, and new construction roofing, with plans available across a range of budgets and credit profiles. <a href={estimateUrl} id="cta-snippet-financing-estimate" target="_blank" rel="noopener" className="text-primary font-semibold hover:underline">Get a free estimate</a> or call <a href="tel:+19046065313" id="cta-snippet-financing-call" className="text-primary font-semibold hover:underline">(904) 606-5313</a> to check your options.
+              <strong>Gimo&apos;s Roofing offers roof financing through a lending partner, available on approved credit.</strong> Financing covers roof replacement, storm damage repair, and new construction roofing. <a href={estimateUrl} id="cta-snippet-financing-estimate" target="_blank" rel="noopener" className="text-primary font-semibold hover:underline">Get a free estimate</a> or call <a href="tel:+19046065313" id="cta-snippet-financing-call" className="text-primary font-semibold hover:underline">(904) 606-5313</a> to check your options.
             </p>
             <p className="text-gray-600 max-w-3xl mx-auto">
-              A roof is a major investment, but it shouldn&apos;t drain your savings. Our roof financing Florida plans let you protect your home today and pay over time with predictable monthly payments. With roofing financing available for every project type, whether you need roof replacement financing, a repair after storm damage, or a full new construction project, we have programs to fit every budget and credit profile.
+              A roof is a major investment, and not everyone wants to pay for it all at once. Financing lets you protect your home now and pay over time, whether you need a full roof replacement, a repair after storm damage, or roofing for a new build.
             </p>
             <p className="text-gray-600 max-w-3xl mx-auto mt-4">
-              Searching for roofing companies with financing or roofing companies near me that finance the actual work, not just the pitch? Gimo&apos;s Roofing is a licensed contractor first, financing partner second: we do the roof, and EnerBank handles the loan, so there&apos;s one crew accountable for the work whether you pay cash or finance it.
+              Searching for roofing companies with financing or roofing companies near me that finance the actual work, not just the pitch? Gimo&apos;s Roofing is a licensed contractor first, financing partner second: we do the roof, and the lender handles the loan, so there&apos;s one crew accountable for the work whether you pay cash or finance it.
             </p>
           </div>
           <div className="grid md:grid-cols-3 gap-6">
             <div className="card p-6 text-center">
-              <p className="font-bold text-secondary mb-2">Low Monthly Payments</p>
-              <p className="text-gray-600 text-sm">Many homeowners qualify for payments as low as $99/month on new roof financing.</p>
+              <p className="font-bold text-secondary mb-2">On Approved Credit</p>
+              <p className="text-gray-600 text-sm">The lender reviews your application and sets your rate, term, and payment.</p>
             </div>
             <div className="card p-6 text-center">
-              <p className="font-bold text-secondary mb-2">$0 Down Available</p>
-              <p className="text-gray-600 text-sm">Start your project without pulling money from savings or your emergency fund.</p>
+              <p className="font-bold text-secondary mb-2">Roofing and Siding</p>
+              <p className="text-gray-600 text-sm">Use financing for a replacement, a repair, siding, or a combined project.</p>
             </div>
             <div className="card p-6 text-center">
-              <p className="font-bold text-secondary mb-2">Fast Approvals</p>
-              <p className="text-gray-600 text-sm">Most applicants get a decision in minutes, not days, with our lending partner.</p>
+              <p className="font-bold text-secondary mb-2">One Crew Accountable</p>
+              <p className="text-gray-600 text-sm">A licensed contractor does the work, whether you pay directly or finance it.</p>
             </div>
           </div>
         </div>
@@ -179,10 +179,10 @@ export default function RoofFinancingFloridaPage() {
           </div>
           <div className="grid md:grid-cols-4 gap-4">
             {[
-              { step: "1", title: "Apply Online", description: "Complete a short application with our lending partner. Soft credit pull, no impact to your score." },
-              { step: "2", title: "Fast Approval", description: "Get a decision within minutes. Approvals are often issued before you even schedule your estimate." },
+              { step: "1", title: "Apply Online", description: "Complete the lender's online application. Have your project estimate handy." },
+              { step: "2", title: "Get a Decision", description: "The lender reviews your application and shows you the rate, term, and payment you qualify for." },
               { step: "3", title: "Schedule Install", description: "Our crews begin work on your roof replacement, repair, or siding project in Jacksonville FL." },
-              { step: "4", title: "Pay Monthly", description: "Make affordable monthly payments over a plan that fits your budget. No prepayment penalty." }
+              { step: "4", title: "Repay the Loan", description: "Make payments to the lender under the loan agreement you signed." }
             ].map((item, index) => (
               <div key={index} className="text-center">
                 <div className="w-12 h-12 bg-primary text-secondary font-bold rounded-full flex items-center justify-center mx-auto mb-3 text-xl">
@@ -196,50 +196,31 @@ export default function RoofFinancingFloridaPage() {
         </div>
       </section>
 
-      {/* Plans */}
+      {/* What to compare */}
       <section className="py-16">
         <div className="max-w-7xl mx-auto px-4">
           <div className="text-center mb-12">
-            <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-3">Roof Financing Plans We Offer</h2>
+            <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-3">What to Check Before You Finance a Roof</h2>
             <p className="text-gray-600 max-w-3xl mx-auto">
-              We partner with EnerBank, one of the most reputable roof financing companies in the country, to bring Florida homeowners flexible plans. Actual rates, promotions, and term lengths depend on credit and loan amount, but here&apos;s a snapshot of what&apos;s typically available. If you searched for new roof financing near me or roofing companies that finance near me, the plans below are the same ones our own crews use when a customer wants to finance a roof near me instead of paying up front.
+              The lender sets your rate, term, and payment based on your credit and the loan amount. Whichever roofing companies that finance you are comparing, get these three answers in writing.
             </p>
           </div>
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-            <div className="card p-6">
-              <p className="font-bold text-secondary mb-2">$0 Down Payment Plans</p>
-              <p className="text-gray-600 text-sm mb-3">Start your roof replacement with nothing out of pocket. Great for storm-damaged homeowners waiting on insurance.</p>
-              <p className="text-primary font-semibold text-sm">No down payment required</p>
-            </div>
-            <div className="card p-6">
-              <p className="font-bold text-secondary mb-2">Low Monthly Payment Plans</p>
-              <p className="text-gray-600 text-sm mb-3">Spread your investment over longer terms for payments that fit your budget.</p>
-              <p className="text-primary font-semibold text-sm">From $99/month for qualified buyers</p>
-            </div>
-            <div className="card p-6">
-              <p className="font-bold text-secondary mb-2">Promotional 0% APR Plans</p>
-              <p className="text-gray-600 text-sm mb-3">When available, promotional plans let you pay no interest if paid in full within the promo period.</p>
-              <p className="text-primary font-semibold text-sm">Subject to credit approval and promo availability</p>
-            </div>
-            <div className="card p-6">
-              <p className="font-bold text-secondary mb-2">Short-Term Plans (60-84 Months)</p>
-              <p className="text-gray-600 text-sm mb-3">Pay off faster and save on total interest with a 5 to 7 year plan.</p>
-              <p className="text-primary font-semibold text-sm">Lower total cost over loan life</p>
-            </div>
-            <div className="card p-6">
-              <p className="font-bold text-secondary mb-2">Extended Plans (120-144 Months)</p>
-              <p className="text-gray-600 text-sm mb-3">Stretch payments over 10 to 12 years for the lowest possible monthly cost.</p>
-              <p className="text-primary font-semibold text-sm">Best for larger projects</p>
-            </div>
-            <div className="card p-6">
-              <p className="font-bold text-secondary mb-2">Bad Credit Options</p>
-              <p className="text-gray-600 text-sm mb-3">Lower credit scores can still qualify for financing a roof replacement, typically at higher rates.</p>
-              <p className="text-primary font-semibold text-sm">Apply to see your actual offer</p>
-            </div>
+          <div className="grid md:grid-cols-3 gap-6">
+            {[
+              { title: 'The Total Cost', text: 'Look at the APR and the total of all payments, not only the monthly amount. A longer loan can have a smaller payment and still cost more overall.' },
+              { title: 'When Interest Starts', text: 'Some loans have a promotional period. Ask whether interest builds up during it, and what you owe if the balance is not paid off in time.' },
+              { title: 'Early Payoff', text: 'If you expect insurance money or a tax refund, ask how paying the loan down early works before you sign.' },
+            ].map((item) => (
+              <div key={item.title} className="bg-secondary text-white p-6 border-t-8 border-primary">
+                <h3 className="font-bold text-lg mb-2">{item.title}</h3>
+                <p className="text-gray-300 text-sm">{item.text}</p>
+              </div>
+            ))}
           </div>
           <div className="mt-8 text-center">
-            <a href={financingUrl} target="_blank" rel="noopener noreferrer" className="btn btn-primary">Check Your Rate Now</a>
+            <a href={financingUrl} target="_blank" rel="noopener noreferrer" className="btn-notch bg-primary text-secondary hover:bg-primary-light">Apply for Financing</a>
           </div>
+          {disclosure && <p id="financing-disclosure" className="mt-10 max-w-4xl mx-auto text-sm leading-relaxed text-gray-700 border border-gray-300 p-5">{disclosure}</p>}
         </div>
       </section>
 
@@ -248,7 +229,7 @@ export default function RoofFinancingFloridaPage() {
         <div className="max-w-7xl mx-auto px-4">
           <div className="text-center mb-12">
             <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-3">What You Can Finance</h2>
-            <p className="text-gray-600 max-w-3xl mx-auto">Our roofing contractors financing available program covers every major exterior project we offer. Roll multiple projects into one payment.</p>
+            <p className="text-gray-600 max-w-3xl mx-auto">Financing is available on approved credit for the major exterior projects we offer.</p>
           </div>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             <Link href="/services/roof-replacement" className="card p-6 block">
@@ -257,7 +238,7 @@ export default function RoofFinancingFloridaPage() {
             </Link>
             <Link href="/services/roof-repair" className="card p-6 block">
               <h3 className="font-bold text-secondary mb-2 hover:text-primary">Roof Repair Financing</h3>
-              <p className="text-gray-600 text-sm">Spread major roof repair costs across flexible monthly payments, especially useful after storm damage in Jacksonville FL.</p>
+              <p className="text-gray-600 text-sm">Spread the cost of a major roof repair over time, especially useful after storm damage in Jacksonville FL.</p>
             </Link>
             <Link href="/services/emergency-roof-repair" className="card p-6 block">
               <h3 className="font-bold text-secondary mb-2 hover:text-primary">Emergency Roof Repair</h3>
@@ -287,7 +268,7 @@ export default function RoofFinancingFloridaPage() {
           </div>
           <div className="card p-8">
             <p className="text-gray-600 mb-4">
-              This is one of the most common questions we hear from Florida homeowners considering a new roof. The short answer: a standard roof replacement on your primary residence is generally <strong>not directly tax deductible</strong> the year you install it. The IRS considers a new roof a capital improvement that adds to your home&apos;s cost basis (useful when you later sell the home).
+              This is one of the most common questions we hear from Florida homeowners considering a new roof. The short answer: a standard roof replacement on your primary residence is generally <strong>not directly tax deductible</strong>{' '}the year you install it. The IRS considers a new roof a capital improvement that adds to your home&apos;s cost basis (useful when you later sell the home).
             </p>
             <p className="text-gray-600 mb-4">
               That said, there are cases where tax benefits may apply:
@@ -347,7 +328,7 @@ export default function RoofFinancingFloridaPage() {
         <div className="max-w-4xl mx-auto px-4 text-center">
           <h2 className="text-2xl md:text-3xl font-bold mb-4">Ready to Apply for Roof Financing?</h2>
           <p className="text-gray-300 mb-8 text-lg">
-            Fast approvals, flexible terms, and $0 down options. Apply now or call {phone} to talk with our team.
+            Financing is available on approved credit. Apply online or call {phone} to talk with our team.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a href={financingUrl} target="_blank" rel="noopener noreferrer" className="btn btn-primary text-lg px-8 py-4">

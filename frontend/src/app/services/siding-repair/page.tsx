@@ -2,6 +2,10 @@ import { Metadata } from 'next'
 import Link from 'next/link'
 import Image from 'next/image'
 import FAQ from '@/components/FAQ'
+import PageHero from '@/components/PageHero'
+import ReviewRibbon from '@/components/ReviewRibbon'
+import FinancingBand from '@/components/FinancingBand'
+import ProcessSteps from '@/components/ProcessSteps'
 
 export const metadata: Metadata = {
   title: { absolute: "Siding Repair - Gimo's Roofing" },
@@ -16,10 +20,6 @@ export const metadata: Metadata = {
 
 const estimateUrl = 'https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing'
 const phone = "(904) 606-5313"
-
-const StarIcon = () => (
-  <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-)
 
 const repairTypes = [
   { title: "Storm Damage Repair", description: "Fast repairs for siding damaged by hurricanes, hail, wind, and severe weather events." },
@@ -102,66 +102,47 @@ export default function SidingRepairPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
 
-      {/* Hero Section */}
-      <section className="bg-gradient-to-br from-secondary to-secondary/90 text-white py-16">
-        <div className="max-w-7xl mx-auto px-4">
-          <div className="grid lg:grid-cols-2 gap-12 items-center">
-            <div>
-              <nav className="text-sm mb-4">
-                <Link href="/" className="text-gray-300 hover:text-primary">Home</Link>
-                <span className="mx-2 text-gray-400">/</span>
-                <Link href="/services" className="text-gray-300 hover:text-primary">Services</Link>
-                <span className="mx-2 text-gray-400">/</span>
-                <span className="text-primary">Siding Repair</span>
-              </nav>
-              <h1 className="text-3xl md:text-4xl font-bold mb-4">Siding Repair - Fast, Color-Matched Fixes</h1>
-              <p className="text-lg text-gray-200 mb-6">
-                Searching for siding repair Jacksonville homeowners can count on? Gimo&apos;s Roofing delivers Jacksonville siding repair for vinyl, Hardie board, wood, and storm-damaged panels across Duval, St. Johns, Clay, and Nassau counties. Licensed siding contractors Jacksonville FL homeowners trust for quick turnarounds and clean color matches.
-              </p>
-              <div className="flex flex-col sm:flex-row gap-3 sm:gap-4">
-                <a href={estimateUrl} target="_blank" rel="noopener noreferrer" className="btn btn-primary w-full sm:w-auto">Get Free Estimate</a>
-                <a href="tel:+19046065313" className="btn bg-white text-secondary hover:bg-gray-100 w-full sm:w-auto">{phone}</a>
-              </div>
-            </div>
-            <div className="rounded-2xl aspect-video overflow-hidden shadow-xl relative">
-              <Image src="/images/siding-project-closeup.webp" alt="Siding repair project in Jacksonville FL" title="Siding repair project in Jacksonville FL" fill className="object-cover" priority />
-            </div>
-          </div>
-        </div>
-      </section>
+      <PageHero
+        image="/images/board-and-batten-siding-jacksonville-fl.webp"
+        alt="Yellow board and batten siding on a Jacksonville FL home"
+        imageTitle="Siding Repair in Jacksonville FL"
+        imagePosition="object-center"
+        eyebrow={
+          <nav aria-label="Breadcrumb" className="text-sm font-medium mb-2">
+            <Link href="/" className="text-gray-600 hover:underline">Home</Link>
+            <span className="mx-2 text-gray-400">/</span>
+            <Link href="/services" className="text-gray-600 hover:underline">Services</Link>
+            <span className="mx-2 text-gray-400">/</span>
+            <span className="text-secondary">Siding Repair</span>
+          </nav>
+        }
+        title="Siding Repair - Fast, Color-Matched Fixes"
+        formLocation="Jacksonville"
+        formHeading="Get a Free Siding Repair Quote"
+        formService="Siding - Repair"
+      >
+        <p className="text-lg md:text-xl text-gray-600">Vinyl, Hardie board, wood and storm damage</p>
+      </PageHero>
 
-      {/* Review Ribbon */}
-      <section className="bg-white border-b border-gray-200 py-4">
+      <ReviewRibbon />
+
+      {/* Intro */}
+      <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4">
-          <div className="flex flex-col md:flex-row items-center justify-center gap-4 md:gap-8">
-            <div className="flex items-center gap-3">
-              <span className="text-sm font-semibold text-secondary">FL License #CCC1332453</span>
-              <span className="text-gray-300">|</span>
-              <div className="flex text-primary">
-                <StarIcon /><StarIcon /><StarIcon /><StarIcon /><StarIcon />
+            <div className="grid lg:grid-cols-2 gap-8 lg:gap-14 items-center">
+              <p className="text-lg text-gray-700">Searching for siding repair Jacksonville homeowners can count on? Gimo&apos;s Roofing delivers Jacksonville siding repair for vinyl, Hardie board, wood, and storm-damaged panels across Duval, St. Johns, Clay, and Nassau counties. Licensed siding contractors Jacksonville FL homeowners trust for quick turnarounds and clean color matches.</p>
+              <div className="relative aspect-video overflow-hidden border-b-8 border-primary">
+                <Image src="/images/siding-project-closeup.webp" alt="Siding repair project in Jacksonville FL" title="Siding repair project in Jacksonville FL" fill sizes="(min-width: 1024px) 50vw, 100vw" className="object-cover" loading="lazy" />
               </div>
-              <span className="text-sm font-semibold text-secondary">5-Star Rated by Jacksonville Homeowners</span>
             </div>
-            <div className="flex items-center gap-6">
-              <a href="https://maps.app.goo.gl/hC3XuE5pKA2ypPAQA" target="_blank" rel="noopener" title="View Gimo's Roofing Google Reviews">
-                <Image src="/google-logo.png" alt="Read Gimo's Roofing reviews on Google" title="Google Reviews" width={80} height={28} className="h-7 w-auto object-contain" />
-              </a>
-              <a href="https://www.yelp.com/biz/gimos-renovation-and-roofing-jacksonville" target="_blank" rel="noopener" title="View Gimo's Roofing Yelp Reviews">
-                <Image src="/yelp-logo.svg" alt="Read Gimo's Roofing reviews on Yelp" title="Yelp Reviews" width={70} height={28} className="h-7 w-auto object-contain" unoptimized />
-              </a>
-              <a href="https://www.thumbtack.com/fl/jacksonville/roofing/gimos-renovation-roofing/service/478820963508404237" target="_blank" rel="noopener" title="View Gimo's Roofing Thumbtack Reviews">
-                <Image src="/thumbtack-logo.svg" alt="Read Gimo's Roofing reviews on Thumbtack" title="Thumbtack Reviews" width={36} height={36} className="h-7 w-auto object-contain" unoptimized />
-              </a>
-            </div>
-          </div>
         </div>
       </section>
 
       {/* Repair Types Overview */}
-      <section className="py-16">
+      <section className="py-16 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4">
           <div className="text-center mb-12">
-            <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-3">Siding Repair Services</h2>
+            <h2 className="section-title mb-3">Siding Repair Services</h2>
             <p className="text-gray-600 max-w-2xl mx-auto">Whether you need a quick vinyl patch or full section replacement, our Jacksonville siding repair crews handle every siding material and every type of damage. As a trusted <Link href="/" className="text-primary hover:underline">Jacksonville roofing company</Link>, we back every repair with honest assessments and clean workmanship.</p>
           </div>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -176,21 +157,21 @@ export default function SidingRepairPage() {
       </section>
 
       {/* Detailed Repair Types */}
-      <section className="py-16 bg-gray-50">
+      <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4">
           <div className="text-center mb-12">
-            <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-3">Siding Repair Types In-Depth</h2>
+            <h2 className="section-title mb-3">Siding Repair Types In-Depth</h2>
             <p className="text-gray-600 max-w-3xl mx-auto">Understanding your siding damage helps you make informed decisions about repairs.</p>
           </div>
 
           <div className="space-y-8">
-            <div className="card p-8">
+            <div className="bg-white shadow-sm border-t-4 border-primary p-8">
               <div className="grid md:grid-cols-3 gap-6">
                 <div className="md:col-span-2">
                   <h3 className="text-xl font-bold text-secondary mb-3">Storm Damage Repair</h3>
                   <p className="text-gray-600 mb-4">Jacksonville&apos;s severe weather (hurricanes, thunderstorms, and high winds) takes a toll on siding. Storm damage can range from minor dents and scratches to complete panel blow-offs. Flying debris during storms often punctures siding, creating entry points for water and pests.</p>
-                  <p className="text-gray-600 mb-4">We respond quickly to storm damage, providing temporary protection if needed and permanent repairs once conditions allow. We document all damage thoroughly for insurance claims and work directly with adjusters. If storm damage also affected your roof, our <Link href="/services/emergency-roof-repair" className="text-primary hover:underline">Jacksonville FL emergency roof repair</Link> crews can address both at once.</p>
-                  <p className="text-gray-600"><strong>Typical cost:</strong> Varies widely based on damage extent. Insurance typically covers storm damage minus your deductible.</p>
+                  <p className="text-gray-600 mb-4">We respond quickly to storm damage, providing temporary protection if needed and permanent repairs once conditions allow. We document all damage thoroughly for insurance claims and work directly with adjusters. If storm damage also affected your roof, our <Link href="/services/emergency-roof-repair" className="text-primary hover:underline">Jacksonville FL emergency roof repair</Link>{' '}crews can address both at once.</p>
+                  <p className="text-gray-600"><strong>Typical cost:</strong>{' '}Varies widely based on damage extent. Insurance typically covers storm damage minus your deductible.</p>
                 </div>
                 <div className="card p-6">
                   <h4 className="font-bold text-secondary mb-3">Storm Damage Signs</h4>
@@ -206,7 +187,7 @@ export default function SidingRepairPage() {
               </div>
             </div>
 
-            <div className="card p-8">
+            <div className="bg-white shadow-sm border-t-4 border-primary p-8">
               <div className="grid md:grid-cols-3 gap-6">
                 <div className="md:col-span-2">
                   <h3 className="text-xl font-bold text-secondary mb-3">Warped &amp; Buckled Siding Repair</h3>
@@ -227,7 +208,7 @@ export default function SidingRepairPage() {
               </div>
             </div>
 
-            <div className="card p-8">
+            <div className="bg-white shadow-sm border-t-4 border-primary p-8">
               <div className="grid md:grid-cols-3 gap-6">
                 <div className="md:col-span-2">
                   <h3 className="text-xl font-bold text-secondary mb-3">Water Damage &amp; Rot Repair</h3>
@@ -248,7 +229,7 @@ export default function SidingRepairPage() {
               </div>
             </div>
 
-            <div className="card p-8">
+            <div className="bg-white shadow-sm border-t-4 border-primary p-8">
               <div className="grid md:grid-cols-3 gap-6">
                 <div className="md:col-span-2">
                   <h3 className="text-xl font-bold text-secondary mb-3">Impact Damage &amp; Holes</h3>
@@ -273,10 +254,10 @@ export default function SidingRepairPage() {
       </section>
 
       {/* Pricing Section */}
-      <section className="py-16">
+      <section className="py-16 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4">
           <div className="text-center mb-12">
-            <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-3">Siding Repair Costs in Jacksonville</h2>
+            <h2 className="section-title mb-3">Siding Repair Costs in Jacksonville</h2>
             <p className="text-gray-600 max-w-3xl mx-auto">Transparent pricing with detailed estimates before work begins.</p>
           </div>
 
@@ -317,12 +298,14 @@ export default function SidingRepairPage() {
         </div>
       </section>
 
+      <FinancingBand heading="Siding Repair Financing" covers="siding repairs" applyId="cta-siding-repair-financing-apply" />
+
       {/* Signs You Need Repair */}
-      <section className="py-16 bg-gray-50">
+      <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
-              <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-4">Signs Your Siding Needs Repair</h2>
+              <h2 className="section-title mb-4">Signs Your Siding Needs Repair</h2>
               <p className="text-gray-600 mb-6">Look for these warning signs that indicate your siding needs professional attention:</p>
               <ul className="space-y-3">
                 {signs.map((sign) => (
@@ -335,7 +318,7 @@ export default function SidingRepairPage() {
                 ))}
               </ul>
             </div>
-            <div className="rounded-2xl aspect-video overflow-hidden shadow-xl relative">
+            <div className="relative aspect-video overflow-hidden border-b-8 border-primary">
               <Image src="/images/siding-installation-worker-ladder.webp" alt="Siding repair in progress in Jacksonville FL" title="Siding repair in progress in Jacksonville FL" fill className="object-cover" />
             </div>
           </div>
@@ -343,15 +326,15 @@ export default function SidingRepairPage() {
       </section>
 
       {/* Repair vs Replace */}
-      <section className="py-16">
+      <section className="py-16 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4">
           <div className="text-center mb-12">
-            <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-3">When to Repair vs When to Replace</h2>
-            <p className="text-gray-600 max-w-3xl mx-auto">Making the right decision between repair and replacement saves money and protects your home. Explore our <Link href="/services/siding-installation" className="text-primary hover:underline">siding installation in Jacksonville FL</Link> page if you&apos;re weighing full replacement.</p>
+            <h2 className="section-title mb-3">When to Repair vs When to Replace</h2>
+            <p className="text-gray-600 max-w-3xl mx-auto">Making the right decision between repair and replacement saves money and protects your home. Explore our <Link href="/services/siding-installation" className="text-primary hover:underline">siding installation in Jacksonville FL</Link>{' '}page if you&apos;re weighing full replacement.</p>
           </div>
 
           <div className="grid lg:grid-cols-2 gap-8">
-            <div className="card p-8">
+            <div className="bg-white shadow-sm border-t-4 border-primary p-8">
               <h3 className="text-xl font-bold text-green-600 mb-4">Repair Makes Sense When:</h3>
               <ul className="space-y-3 text-gray-600">
                 <li className="flex items-start gap-3">
@@ -377,7 +360,7 @@ export default function SidingRepairPage() {
               </ul>
             </div>
 
-            <div className="card p-8">
+            <div className="bg-white shadow-sm border-t-4 border-primary p-8">
               <h3 className="text-xl font-bold text-red-600 mb-4">Replace Is Better When:</h3>
               <ul className="space-y-3 text-gray-600">
                 <li className="flex items-start gap-3">
@@ -412,43 +395,29 @@ export default function SidingRepairPage() {
       </section>
 
       {/* Our Process */}
-      <section className="py-16 bg-gray-50">
+      <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4">
-          <div className="text-center mb-12">
-            <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-3">Our Siding Repair Process</h2>
+          <div className="text-center">
+            <h2 className="section-title mb-3">Our Siding Repair Process</h2>
             <p className="text-gray-600 max-w-3xl mx-auto">We make siding repairs straightforward with a proven process.</p>
           </div>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
-            <div className="text-center">
-              <div className="w-14 h-14 bg-primary text-secondary rounded-full flex items-center justify-center mx-auto mb-4 font-bold text-xl">1</div>
-              <p className="font-bold text-secondary mb-2">Inspection</p>
-              <p className="text-gray-600 text-sm">We inspect your siding thoroughly, identify all damage (visible and underlying), and discuss repair options with you.</p>
-            </div>
-            <div className="text-center">
-              <div className="w-14 h-14 bg-primary text-secondary rounded-full flex items-center justify-center mx-auto mb-4 font-bold text-xl">2</div>
-              <p className="font-bold text-secondary mb-2">Material Matching</p>
-              <p className="text-gray-600 text-sm">We source matching or compatible siding materials. For older siding, we check multiple suppliers to find the best match.</p>
-            </div>
-            <div className="text-center">
-              <div className="w-14 h-14 bg-primary text-secondary rounded-full flex items-center justify-center mx-auto mb-4 font-bold text-xl">3</div>
-              <p className="font-bold text-secondary mb-2">Repair</p>
-              <p className="text-gray-600 text-sm">We remove damaged sections, inspect and repair underlying issues, and install new siding with proper technique.</p>
-            </div>
-            <div className="text-center">
-              <div className="w-14 h-14 bg-primary text-secondary rounded-full flex items-center justify-center mx-auto mb-4 font-bold text-xl">4</div>
-              <p className="font-bold text-secondary mb-2">Cleanup</p>
-              <p className="text-gray-600 text-sm">We clean up all debris, inspect the completed work, and ensure you&apos;re satisfied with the repair.</p>
-            </div>
-          </div>
+          <ProcessSteps
+            steps={[
+              { title: "Inspection", text: <>We inspect your siding thoroughly, identify all damage (visible and underlying), and discuss repair options with you.</> },
+              { title: "Material Matching", text: <>We source matching or compatible siding materials. For older siding, we check multiple suppliers to find the best match.</> },
+              { title: "Repair", text: <>We remove damaged sections, inspect and repair underlying issues, and install new siding with proper technique.</> },
+              { title: "Cleanup", text: <>We clean up all debris, inspect the completed work, and ensure you&apos;re satisfied with the repair.</> },
+            ]}
+          />
         </div>
       </section>
 
       {/* Siding Types We Repair */}
-      <section className="py-16">
+      <section className="py-16 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4">
           <div className="text-center mb-12">
-            <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-3">Siding Types We Repair</h2>
+            <h2 className="section-title mb-3">Siding Types We Repair</h2>
             <p className="text-gray-600 max-w-3xl mx-auto">Our crews are experienced with all siding materials used on Jacksonville homes, from vinyl siding repair to fiber cement patching.</p>
           </div>
 
@@ -482,12 +451,12 @@ export default function SidingRepairPage() {
       </section>
 
       {/* Service Areas */}
-      <section className="py-16 bg-gray-50">
+      <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4">
           <div className="text-center mb-12">
-            <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-3">Siding Repair Service Areas in Northeast Florida</h2>
+            <h2 className="section-title mb-3">Siding Repair Service Areas in Northeast Florida</h2>
             <p className="text-gray-600 max-w-2xl mx-auto">
-              We provide siding repair across Duval, St. Johns, Clay, and Nassau counties, including <Link href="/roofing-jacksonville-fl" className="text-primary hover:underline">Jacksonville</Link> and the surrounding beaches.
+              We provide siding repair across Duval, St. Johns, Clay, and Nassau counties, including <Link href="/roofing-jacksonville-fl" className="text-primary hover:underline">Jacksonville</Link>{' '}and the surrounding beaches.
             </p>
           </div>
           <div className="space-y-8">
@@ -508,21 +477,21 @@ export default function SidingRepairPage() {
       </section>
 
       {/* FAQ Section */}
-      <section className="py-16">
+      <section className="py-16 bg-gray-50">
         <div className="max-w-4xl mx-auto px-4">
           <div className="text-center mb-12">
             <span className="inline-block text-primary font-semibold text-xs uppercase tracking-wider mb-3">Gimo&apos;s Roofing Answers</span>
-            <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-3">Siding Repair FAQ</h2>
+            <h2 className="section-title mb-3">Siding Repair FAQ</h2>
           </div>
           <FAQ faqs={faqs} />
         </div>
       </section>
 
       {/* Related Resources */}
-      <section className="py-16 bg-gray-50">
+      <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4">
           <div className="text-center mb-12">
-            <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-3">Siding Resources</h2>
+            <h2 className="section-title mb-3">Siding Resources</h2>
             <p className="text-gray-600 max-w-2xl mx-auto">Learn more about siding materials and how our warranty works.</p>
           </div>
           <div className="grid md:grid-cols-2 gap-6 max-w-3xl mx-auto">
@@ -541,11 +510,11 @@ export default function SidingRepairPage() {
       {/* CTA Section */}
       <section className="py-16 bg-primary">
         <div className="max-w-4xl mx-auto px-4 text-center">
-          <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-3">Need Siding Repair?</h2>
+          <h2 className="section-title mb-3">Need Siding Repair?</h2>
           <p className="text-secondary/80 mb-6">Get a free estimate for your siding repair project today.</p>
           <div className="flex flex-wrap justify-center gap-4">
-            <a href={estimateUrl} target="_blank" rel="noopener noreferrer" className="btn bg-secondary text-white hover:bg-secondary/90">Get Your Free Estimate</a>
-            <a href="tel:+19046065313" className="btn bg-white text-secondary hover:bg-gray-100">Call {phone}</a>
+            <a href={estimateUrl} target="_blank" rel="noopener noreferrer" className="btn-notch bg-secondary text-white hover:bg-secondary-light">Get Your Free Estimate</a>
+            <a href="tel:+19046065313" className="btn-notch bg-white text-secondary hover:bg-gray-100">Call {phone}</a>
           </div>
         </div>
       </section>

@@ -734,9 +734,9 @@ export const blogPosts: BlogPost[] = [
 
 <p class="text-gray-600 mb-4">Most pre-sale roof replacements aren't paid in cash, the seller finances the work and rolls the cost into closing proceeds. The math is usually favorable as long as you understand it.</p>
 
-<p class="text-gray-600 mb-4">Worked example: $20,000 roof, financed at 8% APR over 60 months, comes to roughly $405/month. If your home sells in 3-4 months instead of the 6-8 months an older-roof home would take, you only pay 3-4 payments ($1,200-$1,600) before closing, and the new roof recoups $12,000-$13,600 at sale plus avoids potential price cuts of $15,000-$20,000. Net effect: usually $8,000-$15,000 ahead.</p>
+<p class="text-gray-600 mb-4">Worked example: on a $20,000 financed roof, if your home sells in 3-4 months instead of the 6-8 months an older-roof home would take, you only make a few payments before closing, and the new roof recoups $12,000-$13,600 at sale plus avoids potential price cuts of $15,000-$20,000. Your own result depends on your loan terms and your sale.</p>
 
-<p class="text-gray-600 mb-6">For specific lender options, monthly-payment math, and 0% promotional financing available in Jacksonville, see our <a href="/blog/roofing-financing-options-jacksonville" class="text-primary hover:underline">roofing financing options</a> guide. Most reputable Jacksonville roofers (Gimo's included) offer same-day soft-pull pre-qualification that doesn't affect your credit score.</p>
+<p class="text-gray-600 mb-6">For more on how paying over time works, see our <a href="/blog/roofing-financing-options-jacksonville" class="text-primary hover:underline">roofing financing options</a> guide.</p>
 
 <h2 id="when-not-to" class="text-2xl font-bold text-secondary mt-10 mb-4">When You Should NOT Replace the Roof Before Selling</h2>
 
@@ -787,7 +787,7 @@ export const blogPosts: BlogPost[] = [
       { question: "What is the 25% rule in roofing in Florida?", answer: "The old Florida 25% rule required full roof replacement if more than 25% of a roof needed repair. Senate Bill 4-D in May 2022 modified this, roofs installed under the 2007 Florida Building Code or later can be repaired beyond 25% without triggering a full re-roof, as long as the repair meets current code. Older roofs still effectively follow the old rule." },
       { question: "Does roof material affect home resale value?", answer: "Yes, but matching the neighborhood matters more than choosing the most expensive material. Shingles are the safe default in most of Jacksonville. Standing seam metal adds appeal to coastal and energy-conscious buyers. Tile is expected in Mediterranean-style neighborhoods. Installing metal in a shingle neighborhood (or vice versa) makes your home harder to comp and can hurt resale." },
       { question: "Will insurance cover an old roof in Florida?", answer: "Florida insurers, including Citizens, routinely drop or refuse to write coverage on roofs older than 15-20 years. Some require a four-point inspection that can fail the roof. If your roof is in that age range and you're planning to sell, the buyer's mortgage lender may not approve financing until the roof is replaced or a credit is negotiated at closing." },
-      { question: "Can I finance a new roof before selling my home?", answer: "Yes. Most Jacksonville roofers offer 0% promotional financing for 12-18 months or longer-term loans at 7-12% APR. On a $20K roof financed at 8% over 60 months, your payment is about $405/month. If the home sells in 3-4 months, you pay $1,200-$1,600 before closing, and the new roof typically adds $8,000-$15,000 of net value at sale." }
+      { question: "Can I finance a new roof before selling my home?", answer: "Yes. Many Jacksonville roofers, including Gimo's Roofing, offer financing on approved credit. If the home sells within a few months, you would usually pay the remaining loan balance from the sale proceeds. Ask the lender for the rate, the term, and the payoff rules before you sign." }
     ]
   },
   {
@@ -946,7 +946,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -1002,19 +1002,19 @@ export const blogPosts: BlogPost[] = [
 
 <h2 class="text-2xl font-bold text-secondary mt-10 mb-4">How Our Financing Process Works</h2>
 
-<p class="text-gray-600 mb-6">We partner with EnerBank USA, a national home improvement lender, to offer financing options. The process is straightforward:</p>
+<p class="text-gray-600 mb-6">We offer financing through a lending partner, on approved credit. The process is straightforward:</p>
 
 <ol class="list-decimal pl-6 mb-6 text-gray-600 space-y-4">
 <li><strong>Get Your Free Estimate:</strong> We inspect your roof and provide a detailed written estimate. No commitment required.</li>
-<li><strong>Apply for Financing:</strong> If you want to explore financing, we help you apply. The application takes about 5 minutes and can be done online or over the phone.</li>
-<li><strong>Get Approved:</strong> Most applicants receive a decision within 24 hours. Many are approved same-day.</li>
+<li><strong>Apply for Financing:</strong> If you want to explore financing, we help you apply online.</li>
+<li><strong>Get a Decision:</strong> The lender reviews your application and tells you whether you are approved.</li>
 <li><strong>Choose Your Terms:</strong> Review your options and select the payment plan that fits your budget.</li>
-<li><strong>We Start Work:</strong> Once approved, we schedule your project. You don't pay anything until the work is complete.</li>
+<li><strong>We Start Work:</strong> Once financing is in place, we schedule your project.</li>
 </ol>
 
 <div class="bg-primary/10 border-l-4 border-primary p-6 my-8">
-<p class="text-secondary font-semibold mb-2">No Prepayment Penalties</p>
-<p class="text-gray-600">Our financing options have no prepayment penalties. If you come into money and want to pay off the balance early, you can do so without extra fees.</p>
+<p class="text-secondary font-semibold mb-2">Ask About Early Payoff</p>
+<p class="text-gray-600">If you expect to pay the balance down early, ask the lender how early payoff works and get the answer in writing before you sign.</p>
 </div>
 
 
@@ -1028,44 +1028,29 @@ export const blogPosts: BlogPost[] = [
 </div>
 <h2 class="text-2xl font-bold text-secondary mt-10 mb-4">What Does a New Roof Cost per Month?</h2>
 
-<p class="text-gray-600 mb-6">The monthly payment depends on your loan amount, term length, and interest rate. Here are real examples based on common Jacksonville roof replacement costs:</p>
+<p class="text-gray-600 mb-6">The monthly payment depends on your loan amount, term length, and interest rate. Here is how each one moves the number:</p>
 
-<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Example: $12,000 Roof Replacement</h3>
 <ul class="list-disc pl-6 mb-6 text-gray-600 space-y-2">
-<li>12-month same-as-cash: $1,000/month (0% if paid in full within 12 months)</li>
-<li>60-month term at 7.99%: ~$237/month</li>
-<li>120-month term at 9.99%: ~$158/month</li>
+<li><strong>Loan amount:</strong> A larger project means a larger payment.</li>
+<li><strong>Term length:</strong> A longer term lowers the payment but usually raises the total interest you pay.</li>
+<li><strong>Interest rate:</strong> The lender sets your rate based on your credit and the loan.</li>
 </ul>
 
-<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Example: $15,000 Roof Replacement</h3>
-<ul class="list-disc pl-6 mb-6 text-gray-600 space-y-2">
-<li>12-month same-as-cash: $1,250/month</li>
-<li>60-month term at 7.99%: ~$304/month</li>
-<li>120-month term at 9.99%: ~$198/month</li>
-</ul>
-
-<h3 class="text-lg font-bold text-secondary mt-6 mb-3">Example: $20,000 Roof Replacement</h3>
-<ul class="list-disc pl-6 mb-6 text-gray-600 space-y-2">
-<li>12-month same-as-cash: $1,667/month</li>
-<li>60-month term at 7.99%: ~$405/month</li>
-<li>120-month term at 9.99%: ~$264/month</li>
-</ul>
-
-<p class="text-gray-600 mb-6">These are estimates,your actual rate depends on credit score and approval. But they give you a realistic idea of what to expect.</p>
+<p class="text-gray-600 mb-6">Ask the lender for the rate, the term, the monthly payment, and the total of all payments in writing before you sign.</p>
 
 <h2 class="text-2xl font-bold text-secondary mt-10 mb-4">Financing Options Explained</h2>
 
 <h3 class="text-lg font-bold text-secondary mt-6 mb-3">Same-As-Cash (Promotional Rate)</h3>
-<p class="text-gray-600 mb-4">This option gives you 12-18 months to pay off the balance with no interest if paid in full before the promotional period ends. It's ideal if you:</p>
+<p class="text-gray-600 mb-4">With this type of loan, interest usually starts adding up when the funds are paid out, and the lender waives it only if you repay the full balance by the deadline. It can suit you if you:</p>
 <ul class="list-disc pl-6 mb-6 text-gray-600 space-y-2">
 <li>Expect a bonus, tax refund, or other windfall</li>
 <li>Can afford higher monthly payments</li>
-<li>Want to avoid interest entirely</li>
+<li>Are confident you can clear the balance before the deadline</li>
 </ul>
 <p class="text-gray-600 mb-6"><strong>Important:</strong> If you don't pay the full balance before the promotional period ends, interest is typically charged retroactively from the purchase date.</p>
 
 <h3 class="text-lg font-bold text-secondary mt-6 mb-3">Fixed-Rate Installment Loans</h3>
-<p class="text-gray-600 mb-4">Traditional financing with fixed monthly payments over 5-12 years. Best if you:</p>
+<p class="text-gray-600 mb-4">Traditional financing with fixed monthly payments over several years. Best if you:</p>
 <ul class="list-disc pl-6 mb-6 text-gray-600 space-y-2">
 <li>Need the lowest possible monthly payment</li>
 <li>Prefer predictable budgeting</li>
@@ -1074,7 +1059,7 @@ export const blogPosts: BlogPost[] = [
 
 <h2 class="text-2xl font-bold text-secondary mt-10 mb-4">What Credit Score Do You Need?</h2>
 
-<p class="text-gray-600 mb-6">While specific requirements vary, most home improvement lenders work with credit scores of 600 and above. Higher scores typically qualify for better rates.</p>
+<p class="text-gray-600 mb-6">Each lender sets its own requirements, and no score guarantees approval. Higher scores typically qualify for better rates.</p>
 
 <p class="text-gray-600 mb-4">Factors that affect approval and rates:</p>
 <ul class="list-disc pl-6 mb-6 text-gray-600 space-y-2">
@@ -1098,7 +1083,7 @@ export const blogPosts: BlogPost[] = [
 <p class="text-gray-600 mb-4">Similar to home improvement financing but may have higher rates and shorter terms. Worth comparing if you have excellent credit.</p>
 
 <h3 class="text-lg font-bold text-secondary mt-6 mb-3">Contractor Financing (What We Offer)</h3>
-<p class="text-gray-600 mb-6">Designed specifically for home improvement projects. Competitive rates, streamlined approval, and terms designed for larger purchases. Often the best balance of convenience and cost.</p>
+<p class="text-gray-600 mb-6">Designed specifically for home improvement projects and arranged alongside your estimate, on approved credit. Compare the total cost with your other options before you choose.</p>
 
 <h2 class="text-2xl font-bold text-secondary mt-10 mb-4">Red Flags to Avoid</h2>
 
@@ -1115,13 +1100,13 @@ export const blogPosts: BlogPost[] = [
 
 <p class="text-gray-600 mb-6">At Gimo's Roofing, we believe everyone deserves a safe, reliable roof, regardless of whether they have cash on hand. Our <a href="/roof-financing-florida" class="text-primary hover:underline">roofing financing available</a> makes <a href="/services/roof-replacement" class="text-primary hover:underline">roof replacement</a> accessible without compromising on quality.</p>
 
-<p class="text-gray-600 mb-6">Call (904) 606-5313 for a free estimate. We'll inspect your roof, provide a detailed quote, and explain your financing options with no obligation. You'll know exactly what a new roof costs, both total and monthly, before you decide.</p>
+<p class="text-gray-600 mb-6">Call (904) 606-5313 for a free estimate. We'll inspect your roof, provide a detailed quote, and explain your financing options with no obligation. You'll know what the project costs before you decide.</p>
 
 
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -1164,9 +1149,9 @@ export const blogPosts: BlogPost[] = [
     readTime: "5 min read",
     author: "Gimo's Roofing Team",
     faqs: [
-      { question: "Can I finance a new roof in Jacksonville?", answer: "Yes! Many Jacksonville roofing contractors, including Gimo's Roofing, offer financing options with monthly payments. Typical terms range from 12-84 months depending on the lender and your credit." },
-      { question: "How much does roof financing cost per month?", answer: "Monthly payments depend on the total cost and term length. A $15,000 roof with 5-year financing at 9% APR is approximately $311/month. Shorter terms mean higher payments but less total interest." },
-      { question: "What credit score do I need to finance a roof?", answer: "Most roofing financing programs accept credit scores of 600+, though terms vary. Some programs work with lower scores at higher interest rates. Gimo's Roofing works with multiple lenders to find options for various credit situations." },
+      { question: "Can I finance a new roof in Jacksonville?", answer: "Yes! Many Jacksonville roofing contractors, including Gimo's Roofing, offer financing options with monthly payments. Rates and terms depend on the lender and your credit." },
+      { question: "How much does roof financing cost per month?", answer: "Monthly payments depend on the loan amount, the term, and the rate the lender offers you. Shorter terms mean higher payments but less total interest." },
+      { question: "What credit score do I need to finance a roof?", answer: "Each lender sets its own requirements, and no score guarantees approval. Lenders also look at income and existing debt, so applying is the way to find out where you stand." },
       { question: "Is it better to pay cash or finance a roof?", answer: "If you have cash and no better use for it, paying outright saves on interest. However, financing makes sense if you need to preserve cash reserves or if the roof repair is urgent and waiting would cause more damage." }
     ]
   },
@@ -1346,7 +1331,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -1541,7 +1526,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -1694,7 +1679,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -1866,7 +1851,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -1993,7 +1978,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -2129,7 +2114,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -2276,7 +2261,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -2832,7 +2817,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -3188,7 +3173,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -3334,7 +3319,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -3757,7 +3742,7 @@ export const blogPosts: BlogPost[] = [
 <li><strong>Repair costs exceeding 30-50% of replacement:</strong> When cumulative or needed repairs approach half the cost of a new roof, replacement delivers dramatically better value</li>
 </ul>
 
-<p class="text-gray-600 mb-6">Gimo's Roofing provides honest assessments. If your roof has years of life left, we will tell you. If replacement is the smarter move, we will explain exactly why and provide detailed pricing. <a href="/blog/roof-replacement-cost-jacksonville-fl" class="text-primary hover:underline">Roof replacement in Jacksonville</a> starts at $7,900 for average-sized homes, with <a href="/blog/roofing-financing-options-jacksonville" class="text-primary hover:underline">financing available from $99/month</a>. The <a href="/blog/best-time-replace-roof-florida" class="text-primary hover:underline">best time to replace</a> is before an emergency forces your hand.</p>
+<p class="text-gray-600 mb-6">Gimo's Roofing provides honest assessments. If your roof has years of life left, we will tell you. If replacement is the smarter move, we will explain exactly why and provide detailed pricing. <a href="/blog/roof-replacement-cost-jacksonville-fl" class="text-primary hover:underline">Roof replacement in Jacksonville</a> starts at $7,900 for average-sized homes, with <a href="/blog/roofing-financing-options-jacksonville" class="text-primary hover:underline">financing available on approved credit</a>. The <a href="/blog/best-time-replace-roof-florida" class="text-primary hover:underline">best time to replace</a> is before an emergency forces your hand.</p>
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Ready to Plan Your Roof Replacement?</p>
@@ -3844,7 +3829,7 @@ export const blogPosts: BlogPost[] = [
 
 <p class="text-gray-600 mb-6">The realistic expectation for asphalt shingles in Northeast Florida is 15-20 years for quality <a href="/blog/architectural-shingles-vs-3-tab-jacksonville" class="text-primary hover:underline">architectural shingles</a> properly installed with adequate <a href="/blog/roof-ventilation-importance-florida" class="text-primary hover:underline">ventilation</a>. Budget 3-tab shingles may fail in as little as 10-12 years, while premium products with SBS-modified asphalt might stretch to 22-25 years under ideal conditions. The difference between reaching the top or bottom of these ranges comes down to installation quality, ventilation, maintenance, and a bit of luck with hurricane seasons.</p>
 
-<p class="text-gray-600 mb-6">Understanding your shingle's realistic lifespan in Florida is critical for financial planning. If you know your architectural shingle roof was installed 14 years ago, you should be actively budgeting for replacement within the next 3-6 years rather than being caught off guard by a sudden failure. For current <a href="/blog/roof-replacement-cost-jacksonville-fl" class="text-primary hover:underline">replacement pricing in Jacksonville</a>, shingle roofs start at $7,900 with <a href="/blog/roofing-financing-options-jacksonville" class="text-primary hover:underline">financing from $99/month</a>.</p>
+<p class="text-gray-600 mb-6">Understanding your shingle's realistic lifespan in Florida is critical for financial planning. If you know your architectural shingle roof was installed 14 years ago, you should be actively budgeting for replacement within the next 3-6 years rather than being caught off guard by a sudden failure. For current <a href="/blog/roof-replacement-cost-jacksonville-fl" class="text-primary hover:underline">replacement pricing in Jacksonville</a>, shingle roofs start at $7,900 with <a href="/blog/roofing-financing-options-jacksonville" class="text-primary hover:underline">financing available on approved credit</a>.</p>
 
 <h2 id="shingle-types" class="text-2xl font-bold text-secondary mt-10 mb-4">Lifespan by Shingle Type in Florida</h2>
 
@@ -4231,7 +4216,7 @@ export const blogPosts: BlogPost[] = [
 <li><a href="/blog/roof-replacement-cost-jacksonville-fl" class="text-primary hover:underline font-medium">Roof Replacement Cost in Jacksonville FL</a> - <span class="text-gray-500 text-sm">2026 pricing by material and home size</span></li>
 <li><a href="/blog/how-long-does-roof-last-florida" class="text-primary hover:underline font-medium">How Long Does a Roof Last in Florida?</a> - <span class="text-gray-500 text-sm">Complete lifespan guide by material</span></li>
 <li><a href="/blog/how-to-choose-roofing-contractor-jacksonville" class="text-primary hover:underline font-medium">How to Choose a Roofing Contractor</a> - <span class="text-gray-500 text-sm">Find quality contractors in Jacksonville</span></li>
-<li><a href="/blog/roofing-financing-options-jacksonville" class="text-primary hover:underline font-medium">Roofing Financing Options</a> - <span class="text-gray-500 text-sm">Payment plans from $99/month</span></li>
+<li><a href="/blog/roofing-financing-options-jacksonville" class="text-primary hover:underline font-medium">Roofing Financing Options</a> - <span class="text-gray-500 text-sm">How paying over time works</span></li>
 </ul>
 </div>
 
@@ -4408,7 +4393,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -4647,7 +4632,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -5184,7 +5169,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -5413,7 +5398,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -5702,7 +5687,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -5923,7 +5908,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -6148,7 +6133,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -6380,7 +6365,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -6587,13 +6572,13 @@ export const blogPosts: BlogPost[] = [
 <li>You're planning major home renovations</li>
 </ul>
 
-<p class="text-gray-600 mb-6">At Gimo's Roofing, we provide honest assessments. If repairs make sense, we'll tell you. Our <a href="/services/roof-replacement" class="text-primary hover:underline">roof replacement</a> services start at $7,900, with <a href="/roof-financing-florida" class="text-primary hover:underline">roofing financing available</a> from $99/month.</p>
+<p class="text-gray-600 mb-6">At Gimo's Roofing, we provide honest assessments. If repairs make sense, we'll tell you. Our <a href="/services/roof-replacement" class="text-primary hover:underline">roof replacement</a> services start at $7,900, with <a href="/roof-financing-florida" class="text-primary hover:underline">roofing financing available</a> on approved credit.</p>
 
 
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -6626,7 +6611,7 @@ export const blogPosts: BlogPost[] = [
       { question: "What is the most obvious sign you need a new roof?", answer: "The most obvious sign is your roof's age combined with visible deterioration. In Florida, shingle roofs over 15 years old showing curling, cracking, or granule loss are at end of life. Active leaks and water stains are also clear indicators." },
       { question: "How long can you go without replacing a roof?", answer: "You shouldn't delay once your roof shows failure signs. A leaking roof causes progressive damage, water damage, mold, structural rot, that increases repair costs. Address roofing issues promptly; delaying typically costs more in the long run." },
       { question: "Will my insurance drop me if I don't replace my roof?", answer: "Possibly. Florida insurers increasingly require roof replacement based on age and condition. Many won't insure shingle roofs over 15-20 years old, regardless of condition. Insurance non-renewal threats should prompt immediate replacement planning." },
-      { question: "How much does a new roof cost in Jacksonville?", answer: "In Jacksonville, shingle roof replacement starts at $7,900 for average homes. Metal roofs range from $15,000-$35,000, and tile roofs from $25,000-$50,000+. Financing options are available starting at $99/month." }
+      { question: "How much does a new roof cost in Jacksonville?", answer: "In Jacksonville, shingle roof replacement starts at $7,900 for average homes. Metal roofs range from $15,000-$35,000, and tile roofs from $25,000-$50,000+. Financing is available on approved credit." }
     ]
   },
   {
@@ -6795,7 +6780,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -7002,7 +6987,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -7099,7 +7084,7 @@ export const blogPosts: BlogPost[] = [
 <tr><td class="py-1"><strong>Metal Roofing:</strong></td><td>$15,000 - $35,000</td></tr>
 <tr><td class="py-1"><strong>Tile Roofing:</strong></td><td>$25,000 - $50,000+</td></tr>
 <tr><td class="py-1"><strong>Flat/TPO:</strong></td><td>$6-$10 per square foot</td></tr>
-<tr><td class="py-1"><strong>Financing:</strong></td><td><a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">Available from $99/month</a></td></tr>
+<tr><td class="py-1"><strong>Financing:</strong></td><td><a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">Available on approved credit</a></td></tr>
 </table>
 </div>
 
@@ -7375,7 +7360,7 @@ export const blogPosts: BlogPost[] = [
 
 <h3 class="text-xl font-semibold text-secondary mt-8 mb-4">Contractor Financing</h3>
 
-<p class="text-gray-600 mb-6">Gimo's Roofing offers <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">financing starting at $99/month</a>, allowing you to replace your roof immediately and pay over time. This is often the simplest option because it is arranged through your contractor during the estimate process with no separate bank application required. Approval is typically fast, and terms range from 12 to 120 months depending on the amount financed.</p>
+<p class="text-gray-600 mb-6">Gimo's Roofing offers <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">financing on approved credit</a>, so you can replace your roof and pay over time. This is often the simplest option because it is arranged through your contractor during the estimate process. The lender sets the rate, term, and payment based on your credit and the amount financed.</p>
 
 <h3 class="text-xl font-semibold text-secondary mt-8 mb-4">Home Equity Loan or HELOC</h3>
 
@@ -7434,7 +7419,7 @@ export const blogPosts: BlogPost[] = [
 <li>- <strong>Multiple repairs exceeding 50% of replacement cost</strong> mean it is time for a new roof</li>
 <li>- <strong>Decking replacement is the most common hidden cost</strong> at $75-$150 per sheet</li>
 <li>- <strong>Size, pitch, and complexity</strong> all affect final price significantly</li>
-<li>- <strong><a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">Financing available from $99/month</a></strong> through Gimo's Roofing</li>
+<li>- <strong><a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">Financing available on approved credit</a></strong> through Gimo's Roofing</li>
 <li>- <strong>Insurance may cover storm-damaged roofs</strong> with proper documentation</li>
 <li>- <strong>New roofs earn insurance discounts</strong> through wind mitigation credits</li>
 </ul>
@@ -7484,7 +7469,7 @@ export const blogPosts: BlogPost[] = [
       { question: "How much is a roof per square foot in Florida?", answer: "In Florida, roofing costs $4.50-$7.50 per square foot for asphalt shingles, $8.00-$18.00 per square foot for metal, $12.00-$25.00 per square foot for tile, and $5.00-$10.00 per square foot for flat roof membranes like TPO and EPDM. These ranges include labor and materials. Actual prices vary by specific product, roof complexity, pitch, and regional labor costs. Jacksonville pricing is generally in line with the Florida average." },
       { question: "What is the cheapest roof replacement option?", answer: "3-tab asphalt shingles are the cheapest roof replacement option at $4.50-$6.00 per square foot installed. However, they only last 12-18 years in Florida, have lower wind ratings (60-70 mph), and offer a flat appearance. Architectural shingles at $5.50-$7.50 per square foot offer significantly better value with 18-25 year lifespan, 110-130 mph wind ratings, and dimensional texture. Most Jacksonville contractors, including Gimo's Roofing, recommend architectural shingles as the minimum quality choice." },
       { question: "Does insurance cover roof replacement in Florida?", answer: "Homeowners insurance covers roof replacement when damage is caused by a covered peril such as a hurricane, windstorm, hail, or fallen tree. Normal wear and tear and age-related deterioration are not covered. If your roof was damaged in a storm, document the damage with photos, file a claim promptly, and have a licensed roofer provide a damage assessment for your insurance company. Gimo's Roofing assists Jacksonville homeowners with the insurance claims process." },
-      { question: "Can I finance a new roof in Jacksonville?", answer: "Yes. Gimo's Roofing offers financing starting at $99/month with terms from 12 to 120 months. Other options include home equity loans and HELOCs (often the lowest interest rates), personal loans from banks or credit unions, and insurance claims for storm-damaged roofs. Financing lets you replace your roof now and pay over time, which is financially smarter than delaying a needed replacement while water damage, mold, and energy waste compound the problem." },
+      { question: "Can I finance a new roof in Jacksonville?", answer: "Yes. Gimo's Roofing offers financing on approved credit. Other options include home equity loans and HELOCs (often the lowest interest rates), personal loans from banks or credit unions, and insurance claims for storm-damaged roofs. Financing lets you replace your roof now and pay over time, which is financially smarter than delaying a needed replacement while water damage, mold, and energy waste compound the problem." },
       { question: "How long does a roof replacement take in Jacksonville?", answer: "Most asphalt shingle roof replacements in Jacksonville are completed in 1-2 days for an average-sized home. This includes tear-off of the old roof, decking inspection and repair, installation of new underlayment, shingles, flashing, and ridge cap, plus cleanup and magnetic nail sweep. Metal roofs take 3-5 days due to more precise installation requirements, and tile roofs can take 5-7 days due to the weight and complexity of tile installation." },
       { question: "What are the hidden costs of roof replacement?", answer: "The most common hidden cost is decking replacement at $75-$150 per sheet of plywood, which is not visible until the old roof is removed. Other potential additions include permit fees ($200-$500), drip edge ($200-$600), ventilation upgrades ($300-$1,200), gutter repair or replacement ($800-$2,400), and chimney or skylight flashing ($200-$800 per penetration). A reputable contractor includes predictable items in the estimate and provides per-unit pricing for variable items like decking." },
       { question: "How do I know if I need a new roof or just repairs?", answer: "You likely need a full replacement if your roof is over 20 years old, has widespread granule loss, has multiple leaks in different areas, shows visible sagging, or your insurance company is requiring a new roof. Repairs make more sense when damage is localized (a few missing shingles, one leak point), your roof is under 15 years old and otherwise healthy, or when storm damage affects less than 15-20% of the surface. If repair costs exceed 50% of replacement cost, replacement is the better investment." }
@@ -7628,7 +7613,7 @@ export const blogPosts: BlogPost[] = [
 
 <p class="text-gray-600 mb-4">Day one typically involves tear-off of the old roofing material, inspection and repair of the decking, and installation of underlayment. The following days focus on installing the new roofing material, flashing, ridge vents, and other components. The final day includes cleanup, debris hauling, and a walkthrough inspection. Your contractor should never leave your roof exposed overnight without proper tarping and protection.</p>
 
-<p class="text-gray-600 mb-6">For a more detailed breakdown of what the project involves and what it costs, see our guide on <a href="/blog/roof-replacement-cost-jacksonville-fl" class="text-primary hover:underline">roof replacement costs in Jacksonville, FL</a>. We also offer <a href="/roof-financing-florida" class="text-primary hover:underline">flexible roofing financing</a> starting at $99/month so you can move forward without waiting.</p>
+<p class="text-gray-600 mb-6">For a more detailed breakdown of what the project involves and what it costs, see our guide on <a href="/blog/roof-replacement-cost-jacksonville-fl" class="text-primary hover:underline">roof replacement costs in Jacksonville, FL</a>. We also offer <a href="/roof-financing-florida" class="text-primary hover:underline">roofing financing</a> on approved credit so you can move forward without waiting.</p>
 
 <h2 id="scheduling-tips" class="text-2xl font-bold text-secondary mt-10 mb-4">Scheduling Tips for Your Roof Replacement</h2>
 
@@ -7672,7 +7657,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -7874,7 +7859,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -8148,7 +8133,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -8372,7 +8357,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -8577,7 +8562,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -8795,7 +8780,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -8971,7 +8956,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -9126,7 +9111,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -9284,7 +9269,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -9464,7 +9449,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -9632,7 +9617,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -9812,7 +9797,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -9968,7 +9953,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -10124,7 +10109,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -10294,7 +10279,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -10461,7 +10446,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -10613,7 +10598,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -10777,7 +10762,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -10927,7 +10912,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -11136,7 +11121,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -11351,7 +11336,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -11525,7 +11510,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -11730,7 +11715,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -11911,7 +11896,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -12100,7 +12085,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -12118,7 +12103,7 @@ export const blogPosts: BlogPost[] = [
 <li><strong>Payback:</strong> typically 2 to 7 years on the premium for cool products</li>
 </ul>
 
-<p class="text-gray-600 mb-6">Here is a simple example. If a cool shingle adds $400 to the project and saves $150 a year on cooling, the premium pays for itself in under three years and saves money every year after that, on top of a roof that stays cooler and may last longer because it endures less thermal stress. The savings also tend to grow over time, because Florida electricity rates have trended upward, so the same percentage cut in cooling use translates into more dollars saved each year. There is a comfort dividend too: cooler attics mean fewer hot upstairs rooms and less strain on an aging air conditioner, which can postpone an expensive HVAC replacement. For larger projects, spreading the cost over time keeps the monthly impact small; ask about our <a href="/roof-financing-florida" class="text-primary hover:underline">roof financing</a> options starting around $99 per month.</p>
+<p class="text-gray-600 mb-6">Here is a simple example. If a cool shingle adds $400 to the project and saves $150 a year on cooling, the premium pays for itself in under three years and saves money every year after that, on top of a roof that stays cooler and may last longer because it endures less thermal stress. The savings also tend to grow over time, because Florida electricity rates have trended upward, so the same percentage cut in cooling use translates into more dollars saved each year. There is a comfort dividend too: cooler attics mean fewer hot upstairs rooms and less strain on an aging air conditioner, which can postpone an expensive HVAC replacement. For larger projects, spreading the cost over time keeps the monthly impact small; ask about our <a href="/roof-financing-florida" class="text-primary hover:underline">roof financing</a> options.</p>
 
 <div class="bg-gray-50 border border-gray-200 rounded-xl p-6 my-8">
 <p class="font-bold text-secondary mb-3">You Might Also Read</p>
@@ -12255,7 +12240,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -12420,7 +12405,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -12633,7 +12618,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -12829,7 +12814,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -13115,7 +13100,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -13341,7 +13326,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -13554,7 +13539,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -13815,7 +13800,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -14076,7 +14061,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -14322,7 +14307,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -14594,7 +14579,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -14849,7 +14834,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -15090,7 +15075,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -15578,7 +15563,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -15816,7 +15801,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -16093,7 +16078,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -16324,7 +16309,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -16541,7 +16526,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -16758,7 +16743,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -17007,7 +16992,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -17251,7 +17236,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -17486,7 +17471,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -17678,7 +17663,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate Online</p>
-<p class="text-gray-300 text-sm mb-4">See instant pricing for your Jacksonville home. No salesperson, no pressure. Financing available from $99/month through EnerBank.</p>
+<p class="text-gray-300 text-sm mb-4">See instant pricing for your Jacksonville home. No salesperson, no pressure. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -17869,7 +17854,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get Your Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">See instant pricing for your Jacksonville home or schedule a detailed in-person assessment. Financing options available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">See instant pricing for your Jacksonville home or schedule a detailed in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -17884,7 +17869,7 @@ export const blogPosts: BlogPost[] = [
 
 <p class="text-gray-600 mb-6">For a typical Jacksonville home with a 2,000 square foot footprint and a standard architectural shingle installation, homeowners should budget between $9,000 and $14,000 in 2026. This includes complete tear-off of existing materials, new synthetic underlayment, new flashing at all penetrations, installation of GAF or equivalent architectural shingles with proper nail patterns, ridge vent installation, cleanup, and the building permit. Additional costs may apply for decking replacement (typically $75 to $125 per sheet of plywood), additional layers of old roofing that need removal, or upgrades to premium product lines.</p>
 
-<p class="text-gray-600 mb-6">Financing is available for homeowners who prefer to spread the cost over time rather than paying in full upfront. Gimo's Roofing partners with EnerBank to offer competitive financing with monthly payments starting at approximately $99 for a standard roof replacement. You can <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">apply for financing here</a> to see what terms you qualify for with no impact on your credit score for the initial inquiry.</p>
+<p class="text-gray-600 mb-6">Financing is available for homeowners who prefer to spread the cost over time rather than paying in full upfront. Gimo's Roofing offers financing through a lending partner, on approved credit. You can <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">apply for financing here</a> to see what terms you qualify for.</p>
 
 <p class="text-gray-600 mb-6">For <a href="/services/roof-repair" class="text-primary hover:underline">roof repair</a> rather than full replacement, costs in Jacksonville typically range from $300 to $1,500 for minor repairs like patching a leak or replacing a few damaged shingles, $1,500 to $5,000 for moderate repairs involving larger sections or flashing work, and $5,000 or more for major repairs that address structural issues or widespread damage. Your Jacksonville roofing contractor should always explain whether repair or replacement is the more cost-effective option for your specific situation.</p>
 
@@ -17962,7 +17947,7 @@ export const blogPosts: BlogPost[] = [
       { question: "How do I file a roof insurance claim in Jacksonville?", answer: "Document all visible damage with photos, contact a professional roofing contractor for a thorough inspection and written damage report, then file your claim with your insurance company promptly. The insurer will send an adjuster to inspect your roof. Having your contractor's report ensures all damage is documented. Never accept an offer to waive your deductible as this is insurance fraud under Florida law." },
       { question: "When is the best time to replace a roof in Jacksonville?", answer: "The best months for roof replacement in Jacksonville are October through May when rainfall is lower and temperatures are more moderate. Fall (October-November) and spring (March-May) are the most popular seasons. Summer roofing is possible but may face delays from afternoon thunderstorms and extreme heat. Winter roofing is generally feasible in Jacksonville since freezing temperatures are rare." },
       { question: "How often should I have my Jacksonville roof inspected?", answer: "Jacksonville homeowners should have their roof professionally inspected at least once per year and after any significant storm event. Annual spring inspections are ideal for catching winter damage and preparing for summer storm season. Regular inspections identify small issues like cracked shingles, deteriorating flashing, and clogged ventilation before they become expensive problems." },
-      { question: "Does Gimo's Roofing offer financing for roof replacement?", answer: "Yes, Gimo's Roofing partners with EnerBank to offer competitive financing options for roof replacement in Jacksonville. Monthly payments start at approximately $99 for a standard roof replacement. You can apply online with no impact to your credit score for the initial inquiry. Financing allows you to address roofing issues immediately without waiting to save the full amount." }
+      { question: "Does Gimo's Roofing offer financing for roof replacement?", answer: "Yes, Gimo's Roofing offers financing for roof replacement in Jacksonville through a lending partner, on approved credit. You can apply online. Financing allows you to address roofing issues immediately without waiting to save the full amount." }
     ]
   },
   {
@@ -18205,7 +18190,7 @@ export const blogPosts: BlogPost[] = [
 
 <p class="text-gray-600 mb-6">A new roof is a significant investment, and not every homeowner has the cash on hand to pay in full upfront. That is why financing has become one of the most popular ways to fund a roof replacement in Jacksonville. Multiple financing options exist, each with different terms, requirements, and costs.</p>
 
-<p class="text-gray-600 mb-6"><strong>Contractor-Offered Financing</strong> through partnerships with lending institutions is the most convenient option. Gimo's Roofing partners with <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">EnerBank</a> to offer competitive financing specifically designed for home improvement projects. Monthly payments for a typical Jacksonville roof replacement start at approximately $99, and you can check your rate with a soft credit pull that does not affect your credit score. The application process takes minutes and approval decisions are typically same-day.</p>
+<p class="text-gray-600 mb-6"><strong>Contractor-Offered Financing</strong> through partnerships with lending institutions is the most convenient option. Gimo's Roofing offers <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">financing through a lending partner</a>, on approved credit. The lender sets the rate, term, and payment based on your application.</p>
 
 <p class="text-gray-600 mb-6"><strong>Home Equity Loans and HELOCs</strong> allow you to borrow against the equity in your home at typically lower interest rates than unsecured loans. These work well for larger projects but involve a longer application process and use your home as collateral. They may also have closing costs and fees that add to the total borrowing cost.</p>
 
@@ -18248,7 +18233,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get Instant Roof Pricing</p>
-<p class="text-gray-300 text-sm mb-4">See what your new roof will cost in under 60 seconds. No salesperson, no commitment. Financing from $99/month available.</p>
+<p class="text-gray-300 text-sm mb-4">See what your new roof will cost in under 60 seconds. No salesperson, no commitment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -18258,7 +18243,7 @@ export const blogPosts: BlogPost[] = [
       { question: "How much does a roof replacement cost in Jacksonville FL?", answer: "The average roof replacement cost in Jacksonville FL in 2026 ranges from $9,000 to $15,000 for architectural asphalt shingles on a standard 2,000 sq ft home. Metal roofing costs $16,000 to $28,000, and tile roofing ranges from $20,000 to $40,000. The final price depends on home size, material choice, roof complexity, the number of existing layers, decking condition, and code-required upgrades." },
       { question: "How much does a new roof cost for a 2000 sq ft house in Jacksonville?", answer: "For a 2,000 sq ft home in Jacksonville, a new architectural shingle roof typically costs $9,000 to $14,000 installed. Standard metal roofing runs $16,000 to $28,000. These prices include complete tear-off, new underlayment, materials, labor, flashing, ridge vents, cleanup, and building permits. Premium materials and complex roof designs will push costs toward the higher end." },
       { question: "What is the cheapest type of roof to replace in Jacksonville?", answer: "Three-tab asphalt shingles are the cheapest roofing material at $3.50 to $5.25 per sq ft installed, but most Jacksonville contractors recommend architectural shingles at $4.50 to $6.50 per sq ft for their superior durability, wind resistance, and longer 25-30 year lifespan. The modest additional cost of architectural shingles is well worth the improved performance in Jacksonville's demanding climate." },
-      { question: "Can I finance a new roof in Jacksonville FL?", answer: "Yes, most reputable Jacksonville roofing companies offer financing. Gimo's Roofing partners with EnerBank to provide competitive financing with monthly payments starting around $99 for a standard roof replacement. You can apply online with a soft credit pull that does not affect your score. Other options include home equity loans, HELOCs, and personal loans from banks and credit unions." },
+      { question: "Can I finance a new roof in Jacksonville FL?", answer: "Yes, most reputable Jacksonville roofing companies offer financing. Gimo's Roofing offers financing through a lending partner, on approved credit, and you can apply online. Other options include home equity loans, HELOCs, and personal loans from banks and credit unions." },
       { question: "Does a new roof increase home value in Jacksonville?", answer: "Yes, a new roof typically recovers 61-68% of its cost at resale nationally, and often more in Jacksonville due to the importance buyers place on storm protection. Beyond direct ROI, a new roof can reduce insurance premiums by 15-30%, lower energy costs by 10-25%, prevent thousands in water damage, and help your home sell faster when listed." },
       { question: "How do I know if I need a roof replacement or just repair?", answer: "Repair is usually sufficient when damage is localized, your roof is under 15 years old, and the cost is less than 30% of replacement. Replacement is better when the roof is 20+ years old, damage is widespread, you have recurring leaks, decking is deteriorating, or you plan to sell soon. A free inspection from a reputable Jacksonville roofing contractor can help you decide." },
       { question: "What factors increase the cost of roof replacement in Jacksonville?", answer: "Major cost factors include roof pitch (steeper costs more), roof complexity (more valleys and dormers), number of existing layers requiring removal, rotted decking requiring replacement, code-required ventilation upgrades, accessibility challenges, and choice of premium materials. Complex roofs with multiple layers and extensive decking damage can add $3,000 to $8,000 or more to the base price." },
@@ -20298,7 +20283,7 @@ export const blogPosts: BlogPost[] = [
 
 <p class="text-gray-600 mb-6">Get the roof inspected before you finalize a remodel budget, even if nothing seems wrong. A roof with 3 to 5 years of remaining life left off the budget entirely can force an unplanned expense right in the middle of a kitchen or addition project, competing for the same funds. Three outcomes are possible once you know the roof's real condition: it needs full replacement and gets budgeted as line one, it needs a repair that buys several years and gets scheduled before the cosmetic work, or it's sound and gets crossed off the list entirely, freeing up both budget and peace of mind for the rest of the project.</p>
 
-<p class="text-gray-600 mb-6">A financing structure that works well for a multi-project remodel is to separate the roof into its own line with its own timeline, rather than folding it into a single lump-sum renovation loan where a roof cost overrun eats into the kitchen or bathroom budget. Roof replacement financing is often available on its own terms, sometimes with promotional no-interest periods, which keeps it from competing dollar for dollar against the interior work you're actually excited about. Our <a href="/roof-financing-florida" class="text-primary hover:underline">roof financing</a> page covers what those payment plans look like in practice.</p>
+<p class="text-gray-600 mb-6">A financing structure that works well for a multi-project remodel is to separate the roof into its own line with its own timeline, rather than folding it into a single lump-sum renovation loan where a roof cost overrun eats into the kitchen or bathroom budget. Roof replacement financing is often available on its own terms, which keeps it from competing dollar for dollar against the interior work you're actually excited about. Our <a href="/roof-financing-florida" class="text-primary hover:underline">roof financing</a> page covers what those payment plans look like in practice.</p>
 
 <h2 id="common-mistakes" class="text-2xl font-bold text-secondary mt-10 mb-4">Common sequencing mistakes homeowners make</h2>
 
@@ -21218,7 +21203,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -21923,7 +21908,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -22087,7 +22072,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -22146,7 +22131,7 @@ export const blogPosts: BlogPost[] = [
 
 <h2 id="quick-answer" class="text-2xl font-bold text-secondary mt-10 mb-4">Can You Get Emergency Roof Repair Without Paying Everything Upfront?</h2>
 
-<p class="text-lg font-semibold text-secondary mb-6"><strong>Yes. You can stop the damage first with emergency tarping, then pay for the permanent repair through homeowners insurance if the damage is storm-related, through roof financing, or both.</strong> Gimo's Roofing offers <a href="/roof-financing-florida" class="text-primary hover:underline">roof financing</a> with $0 down, payments starting around $99 a month for qualified buyers, and approval decisions in minutes, so cost does not have to delay the fix. Rates and terms depend on credit and loan amount, and there is no prepayment penalty.</p>
+<p class="text-lg font-semibold text-secondary mb-6"><strong>Yes. You can stop the damage first with emergency tarping, then pay for the permanent repair through homeowners insurance if the damage is storm-related, through roof financing, or both.</strong> Gimo's Roofing offers <a href="/roof-financing-florida" class="text-primary hover:underline">roof financing</a> on approved credit, so cost does not have to delay the fix. Rates and terms depend on credit and loan amount.</p>
 
 <p class="text-gray-600 mb-6">Got a leak and not sure how to cover it? Call Gimo's Roofing at <a href="tel:+19046065313" id="cta-snippet-emergencyfinancing-call" class="text-primary font-semibold hover:underline">(904) 606-5313</a> for a <a href="/roofing-southside-jax-fl" class="text-primary font-semibold hover:underline">roof estimate in Southside Jacksonville</a> and a payment plan that fits.</p>
 
@@ -22208,12 +22193,12 @@ export const blogPosts: BlogPost[] = [
 <ol class="list-decimal pl-6 mb-6 text-gray-600 space-y-2">
 <li><strong>We stop the leak first.</strong> Emergency tarping does not wait on paperwork.</li>
 <li><strong>You get a written estimate.</strong> The permanent repair or replacement is priced clearly before anything is signed.</li>
-<li><strong>You apply online.</strong> The application is short, and approval decisions typically come back in minutes.</li>
-<li><strong>You choose a payment plan.</strong> Options include $0 down, payments starting around $99 a month for qualified buyers, and terms that typically range from 60 to 144 months. Longer terms mean lower monthly payments, shorter terms mean less interest paid overall.</li>
-<li><strong>You can pay it off early.</strong> There is no prepayment penalty, so many homeowners pay the balance down when insurance money or a tax refund arrives.</li>
+<li><strong>You apply online.</strong> You apply online and the lender makes the decision.</li>
+<li><strong>You choose a payment plan.</strong> The lender shows you the terms available for your application. Longer terms mean lower monthly payments, shorter terms mean less interest paid overall.</li>
+<li><strong>Ask about early payoff.</strong> Many homeowners pay the balance down when insurance money or a tax refund arrives.</li>
 </ol>
 
-<p class="text-gray-600 mb-6">On credit, most roof financing lenders look for a score around 650 or higher for the best rates, but approvals are often available starting around 600. Every approval depends on your full financial picture, so the only way to know your options is to apply. You can see all the details on our <a href="/roof-financing-florida" class="text-primary hover:underline">roof financing page</a>.</p>
+<p class="text-gray-600 mb-6">On credit, each lender sets its own minimum, and stronger scores usually get better rates. Every approval depends on your full financial picture, so the only way to know your options is to apply. You can see all the details on our <a href="/roof-financing-florida" class="text-primary hover:underline">roof financing page</a>.</p>
 
 <h2 id="timeline-example" class="text-2xl font-bold text-secondary mt-10 mb-4">What a Typical Emergency Timeline Looks Like</h2>
 
@@ -22221,7 +22206,7 @@ export const blogPosts: BlogPost[] = [
 
 <h2 id="credit-concerns" class="text-2xl font-bold text-secondary mt-10 mb-4">What If Your Credit Is Not Great?</h2>
 
-<p class="text-gray-600 mb-6">A lower score does not automatically close the door. Our lending partner reviews your whole financial picture rather than a single number, which is why borderline scores can still qualify for a plan. A few practical points help. Applying does not commit you to anything, so you can see what you qualify for before you decide. A longer term lowers the monthly payment if budget is the main concern. And if you are working with insurance, a payout that arrives later can be used to pay the balance down early, since there is no prepayment penalty. If financing is not the right fit, we will still stop the leak and talk through the other options in the comparison above.</p>
+<p class="text-gray-600 mb-6">A lower score does not automatically close the door. The lender makes the credit decision, and rates and terms depend on your credit and loan amount. A few practical points help. Applying does not commit you to anything, so you can see what you qualify for before you decide. A longer term lowers the monthly payment if budget is the main concern. And if you are working with insurance, a payout that arrives later can be put toward the balance. Ask the lender how early payoff works. If financing is not the right fit, we will still stop the leak and talk through the other options in the comparison above.</p>
 
 <h2 id="hurricane-season" class="text-2xl font-bold text-secondary mt-10 mb-4">Why Hurricane Season Makes This Planning Worth Doing Early</h2>
 
@@ -22254,7 +22239,7 @@ export const blogPosts: BlogPost[] = [
 <li>Minor permanent repairs run about $150 to $600, and major repairs about $1,500 to $3,500 and up</li>
 <li>Storm damage may be covered by insurance, but your deductible, often 2% to 10% of insured value for hurricane losses, is still yours to pay</li>
 <li>A contractor cannot legally waive your insurance deductible in Florida</li>
-<li>Roof financing with Gimo's Roofing offers $0 down and payments starting around $99 a month for qualified buyers, with no prepayment penalty</li>
+<li>Roof financing with Gimo's Roofing is available on approved credit</li>
 <li>Grants and assistance programs generally do not cover urgent repairs, so plan on insurance, financing, or both</li>
 <li>Get scope, price, and financing terms in writing before any work starts</li>
 </ul>
@@ -22264,7 +22249,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Stop the Leak Now. Pay Over Time.</p>
-<p class="text-gray-300 text-sm mb-4">24/7 emergency roof repair in Jacksonville. Financing available from $99/month for qualified buyers.</p>
+<p class="text-gray-300 text-sm mb-4">24/7 emergency roof repair in Jacksonville. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="tel:+19046065313" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Call (904) 606-5313</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -22281,11 +22266,11 @@ export const blogPosts: BlogPost[] = [
 </div>`,
     faqs: [
       { question: "Can I get emergency roof repair if I cannot pay right now?", answer: "Yes. The first step is stopping the water with emergency tarping, which typically costs $300 to $800. The permanent repair can then be paid through homeowners insurance if the damage is storm-related, through roof financing, or a combination of both." },
-      { question: "Does Gimo's Roofing offer financing for emergency roof repairs?", answer: "Yes. Gimo's Roofing offers roof financing with $0-down options, payments starting around $99 a month for qualified buyers, and approval decisions in minutes. Rates and terms depend on credit and loan amount, and there is no prepayment penalty." },
+      { question: "Does Gimo's Roofing offer financing for emergency roof repairs?", answer: "Yes. Gimo's Roofing offers roof financing on approved credit. Rates and terms depend on credit and loan amount." },
       { question: "How much does emergency roof tarping cost in Jacksonville?", answer: "Emergency tarping typically costs $300 to $800 depending on roof access and the extent of the damage. Permanent repairs are priced separately, with minor repairs around $150 to $600 and major repairs around $1,500 to $3,500 and up." },
       { question: "Will insurance pay for my emergency roof repair?", answer: "It may if the damage came from a sudden covered event like a storm, wind, or a fallen tree. Damage from age, wear, or long-term neglect generally is not covered, and you are still responsible for your deductible." },
       { question: "Can a roofer waive my insurance deductible in Florida?", answer: "No. In Florida, a contractor offering to pay, absorb, or rebate your insurance deductible is illegal. A roofer who promises this is a red flag, and you should get the terms of any repair in writing." },
-      { question: "What credit score do I need to finance a roof repair?", answer: "Most roof financing lenders look for a score around 650 or higher for the best rates, but approvals are often available starting around 600. The lender reviews your full financial picture, so a borderline score can still qualify for a plan." },
+      { question: "What credit score do I need to finance a roof repair?", answer: "Each lender sets its own minimum, and no score guarantees approval. Stronger scores usually get better rates. The lender reviews your full financial picture, so a borderline score can still qualify for a plan." },
       { question: "Are there grants that pay for emergency roof repairs in Florida?", answer: "Generally not. Programs like My Safe Florida Home help with storm-hardening upgrades and require an inspection and application before work starts, so they are not a fix for a repair you need right away. Insurance and financing are the usual routes for urgent work." },
       { question: "Is it okay to wait on a roof leak until I have the money?", answer: "Waiting usually costs more. Water that keeps entering the home can soak insulation, weaken decking, damage ceilings, and start mold growth within 24 to 48 hours. A temporary tarp is a far cheaper way to buy time than letting the damage grow." }
     ]
@@ -22421,7 +22406,7 @@ export const blogPosts: BlogPost[] = [
 
 <h3 class="text-lg font-bold text-secondary mt-6 mb-3">Spread the Payment With Roof Financing</h3>
 
-<p class="text-gray-600 mb-6">If a larger repair is more than you can pay at once, <a href="/roof-financing-florida" class="text-primary hover:underline">roof financing in Florida</a> can break it into monthly payments. Gimo's Roofing offers $0-down financing with payments from around $99 a month for qualified buyers, and approval decisions typically come back in minutes. Terms generally run from 60 to 144 months, there is no prepayment penalty, and rates and terms depend on your credit and the loan amount. A credit score around 650 or higher tends to get the best rates, and approvals are often possible from about 600.</p>
+<p class="text-gray-600 mb-6">If a larger repair is more than you can pay at once, <a href="/roof-financing-florida" class="text-primary hover:underline">roof financing in Florida</a> can break it into monthly payments. Gimo's Roofing offers financing on approved credit, and rates and terms depend on your credit and the loan amount. Stronger scores usually get better rates, and each lender sets its own minimum.</p>
 
 <h2 id="what-to-do-first" class="text-2xl font-bold text-secondary mt-10 mb-4">What to Do in the First Hour of a Roof Emergency</h2>
 
@@ -22450,7 +22435,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -22473,7 +22458,7 @@ export const blogPosts: BlogPost[] = [
       { question: "Do emergency roofers charge extra for nights and weekends?", answer: "Some contractors add an after-hours or weekend charge, and some do not. Ask about it on the first call so there are no surprises on the invoice." },
       { question: "Should I just tarp the roof and wait to fix it?", answer: "A tarp is a temporary measure meant to stop active leaking, not a long-term fix. It is usually smart to tarp right away, then schedule the permanent repair as soon as materials and crew availability allow." },
       { question: "Will homeowners insurance pay for emergency roof repair?", answer: "Sudden damage from a covered event such as a storm may be covered, while wear and tear from age generally is not. Check your policy for coverage and deductible details, and keep photos and receipts for the tarp and repair." },
-      { question: "Can I finance an emergency roof repair?", answer: "Yes, financing can spread a larger repair into monthly payments. Gimo's Roofing offers $0-down financing with payments from around $99 a month for qualified buyers, with rates and terms that depend on credit and loan amount." },
+      { question: "Can I finance an emergency roof repair?", answer: "Yes, financing can spread a larger repair into monthly payments. Gimo's Roofing offers financing on approved credit, with rates and terms that depend on your credit and loan amount." },
       { question: "How can I tell if an emergency roof repair estimate is fair?", answer: "A fair estimate lists tarping and permanent repair separately, spells out the scope of work, explains how decking damage will be handled, and includes the contractor's license number and warranty. Comparing it against one or two other written bids is the quickest check." }
     ]
   },
@@ -22510,7 +22495,7 @@ export const blogPosts: BlogPost[] = [
 
 <h2 id="quick-answer" class="text-2xl font-bold text-secondary mt-10 mb-4">Which Way of Paying for a Roof Is Best?</h2>
 
-<p class="text-lg font-semibold text-secondary mb-6"><strong>If you have comfortable savings you can spare, cash is usually cheapest because you pay no interest. If you do not, roof financing is usually the fastest and simplest borrowing option, a home equity loan can make sense when you have equity and time, and a credit card is best kept for small amounts you can clear quickly.</strong> Gimo's Roofing offers <a href="/roof-financing-florida" class="text-primary hover:underline">roof financing</a> with $0 down, payments from around $99 a month for qualified buyers, and approval decisions in minutes.</p>
+<p class="text-lg font-semibold text-secondary mb-6"><strong>If you have comfortable savings you can spare, cash is usually cheapest because you pay no interest. If you do not, roof financing is usually the fastest and simplest borrowing option, a home equity loan can make sense when you have equity and time, and a credit card is best kept for small amounts you can clear quickly.</strong> Gimo's Roofing offers <a href="/roof-financing-florida" class="text-primary hover:underline">roof financing</a> on approved credit.</p>
 
 <p class="text-gray-600 mb-6">Comparing numbers before you commit? Call Gimo's Roofing at <a href="tel:+19046065313" id="cta-snippet-payoptions-call" class="text-primary font-semibold hover:underline">(904) 606-5313</a> and we will put together a <a href="/roofing-atlantic-beach-fl" class="text-primary font-semibold hover:underline">roof quote in Atlantic Beach</a> or anywhere nearby, with a payment plan laid out next to it.</p>
 
@@ -22520,7 +22505,7 @@ export const blogPosts: BlogPost[] = [
 
 <table class="w-full text-sm mb-6 border border-gray-200">
 <tr class="bg-gray-100"><td class="py-2 px-3 font-semibold">Option</td><td class="py-2 px-3 font-semibold">Speed</td><td class="py-2 px-3 font-semibold">Cost of borrowing</td><td class="py-2 px-3 font-semibold">Main risk</td></tr>
-<tr><td class="py-2 px-3">Roof financing</td><td class="py-2 px-3">Fast, often decisions in minutes</td><td class="py-2 px-3">Interest on an installment loan, varies with credit</td><td class="py-2 px-3">Fixed monthly payment for years</td></tr>
+<tr><td class="py-2 px-3">Roof financing</td><td class="py-2 px-3">Often faster than a home equity product</td><td class="py-2 px-3">Interest on an installment loan, varies with credit</td><td class="py-2 px-3">Fixed monthly payment for years</td></tr>
 <tr class="bg-gray-50"><td class="py-2 px-3">Home equity loan or HELOC</td><td class="py-2 px-3">Slower, involves an application and closing steps</td><td class="py-2 px-3">Often lower interest, but fees and terms vary</td><td class="py-2 px-3">Your home is the collateral</td></tr>
 <tr><td class="py-2 px-3">Credit card</td><td class="py-2 px-3">Immediate if the limit allows</td><td class="py-2 px-3">Typically higher interest than an installment loan</td><td class="py-2 px-3">Balances grow fast if not paid down</td></tr>
 <tr class="bg-gray-50"><td class="py-2 px-3">Cash or savings</td><td class="py-2 px-3">Immediate</td><td class="py-2 px-3">No interest</td><td class="py-2 px-3">Draining your emergency fund</td></tr>
@@ -22528,9 +22513,9 @@ export const blogPosts: BlogPost[] = [
 
 <h2 id="roof-financing" class="text-2xl font-bold text-secondary mt-10 mb-4">Roof Financing: Fast and Built for the Job</h2>
 
-<p class="text-gray-600 mb-6">Roof financing is an installment loan set up specifically for roofing work, usually arranged through your contractor. With Gimo's Roofing, you can choose $0 down, payments starting around $99 a month for qualified buyers, and terms that typically run from 60 to 144 months. Approval decisions typically come back in minutes, and there is no prepayment penalty, so you can pay the balance down early whenever you want.</p>
+<p class="text-gray-600 mb-6">Roof financing is an installment loan set up specifically for roofing work, usually arranged through your contractor. With Gimo's Roofing, financing is available on approved credit, and the lender sets your rate, term, and payment.</p>
 
-<p class="text-gray-600 mb-6">On credit, most roof financing lenders look for a score around 650 or higher for the best rates, and approvals are often available starting around 600. Rates and terms depend on your credit and the loan amount, so the only way to know what you would actually be offered is to apply.</p>
+<p class="text-gray-600 mb-6">On credit, each lender sets its own minimum, and stronger scores usually get better rates. Rates and terms depend on your credit and the loan amount, so the only way to know what you would actually be offered is to apply.</p>
 
 <h3 class="text-xl font-bold text-secondary mt-8 mb-3">When Roof Financing Wins</h3>
 
@@ -22601,7 +22586,7 @@ export const blogPosts: BlogPost[] = [
 <tr class="bg-gray-50"><td class="py-2 px-3">Small repair you can pay off in a month or two</td><td class="py-2 px-3">Credit card or cash</td></tr>
 <tr><td class="py-2 px-3">Want to protect savings and avoid putting your home up as collateral</td><td class="py-2 px-3">Roof financing</td></tr>
 <tr class="bg-gray-50"><td class="py-2 px-3">Some savings, not enough for the whole job</td><td class="py-2 px-3">Cash down payment plus financing for the balance</td></tr>
-<tr><td class="py-2 px-3">Credit around 600 to 650</td><td class="py-2 px-3">Ask for a roof financing decision first, since approvals are often available from about 600</td></tr>
+<tr><td class="py-2 px-3">Credit around 600 to 650</td><td class="py-2 px-3">Apply and compare offers, since each lender sets its own minimum</td></tr>
 </table>
 
 <h2 id="questions-to-ask" class="text-2xl font-bold text-secondary mt-10 mb-4">Questions to Ask Before You Borrow Anything</h2>
@@ -22610,7 +22595,7 @@ export const blogPosts: BlogPost[] = [
 
 <ul class="list-disc pl-6 mb-6 text-gray-600 space-y-2">
 <li><strong>What is the total cost over the whole term,</strong> not just the monthly payment?</li>
-<li><strong>Is there a prepayment penalty?</strong> With Gimo's Roofing financing there is none, but other products may differ.</li>
+<li><strong>Is there a prepayment penalty?</strong> Get the answer in writing for any product you consider.</li>
 <li><strong>Are there origination, closing, or processing fees?</strong></li>
 <li><strong>Is the rate fixed or variable?</strong></li>
 <li><strong>Does the roofer require a large deposit before work starts?</strong> Get the payment schedule in writing.</li>
@@ -22621,7 +22606,7 @@ export const blogPosts: BlogPost[] = [
 
 <h2 id="mix-and-match" class="text-2xl font-bold text-secondary mt-10 mb-4">You Can Combine Options</h2>
 
-<p class="text-gray-600 mb-6">Few people have to pick exactly one. A typical blend is a cash down payment with financing for the rest, or insurance money applied against a financed balance once the claim pays out. Because there is no prepayment penalty on Gimo's Roofing financing, you can also use a tax refund, bonus, or claim payment to shorten the loan later.</p>
+<p class="text-gray-600 mb-6">Few people have to pick exactly one. A typical blend is a cash down payment with financing for the rest, or insurance money applied against a financed balance once the claim pays out. You may also be able to use a tax refund, bonus, or claim payment to shorten the loan later, so ask how early payoff works.</p>
 
 <h2 id="why-gimos" class="text-2xl font-bold text-secondary mt-10 mb-4">Why Homeowners Talk to Gimo's Roofing First</h2>
 
@@ -22632,7 +22617,7 @@ export const blogPosts: BlogPost[] = [
 <ul class="text-gray-700 space-y-2">
 <li>Cash is usually the cheapest route because there is no interest, as long as it does not drain your emergency fund</li>
 <li>Roof financing is the fastest borrowing option and keeps your home from being used as collateral</li>
-<li>Gimo's Roofing financing offers $0 down, payments from around $99 a month for qualified buyers, 60 to 144 month terms, and no prepayment penalty</li>
+<li>Gimo's Roofing financing is available on approved credit</li>
 <li>Home equity loans and HELOCs can cost less in interest but take longer and put your house on the line</li>
 <li>Credit cards are typically higher-interest than installment loans, so they suit small balances you can pay off quickly</li>
 <li>Insurance only applies to covered sudden damage, and you still owe your deductible</li>
@@ -22645,7 +22630,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get Your Roof Estimate and Payment Options</p>
-<p class="text-gray-300 text-sm mb-4">$0-down roof financing from $99/month for qualified buyers. Licensed FL CCC1332453.</p>
+<p class="text-gray-300 text-sm mb-4">Roof financing available on approved credit. Licensed FL CCC1332453.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="tel:+19046065313" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Call (904) 606-5313</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -22665,9 +22650,9 @@ export const blogPosts: BlogPost[] = [
       { question: "Is roof financing better than a home equity loan?", answer: "It depends on your situation. Roof financing is usually faster and does not use your home as collateral, while a home equity loan can have a lower interest cost if you have strong equity and weeks to spare. Compare the total cost and fees on both before deciding." },
       { question: "Is it smarter to pay cash for a new roof?", answer: "If you can pay in cash and still keep a healthy emergency fund, it is often the cheapest option because there is no interest. If paying cash would drain your savings before hurricane season, a cash down payment with financing for the rest is a common middle path." },
       { question: "Should I put a new roof on a credit card?", answer: "Only if you can pay the balance off quickly. Credit card interest is typically higher than on an installment loan, so a large balance that lingers can cost much more than the same amount financed. Cards also may not have a limit high enough for a full replacement." },
-      { question: "How fast can I get approved for roof financing with Gimo's Roofing?", answer: "Approval decisions typically come back in minutes after a short online application. Terms typically run from 60 to 144 months, with $0 down and payments from around $99 a month for qualified buyers. Rates and terms depend on credit and loan amount." },
-      { question: "What credit score do I need to finance a roof?", answer: "Most roof financing lenders look for a score around 650 or higher for the best rates, and approvals are often available starting around 600. The lender reviews your full financial picture, so applying is the only way to know what you qualify for." },
-      { question: "Is there a penalty for paying off roof financing early?", answer: "Not with Gimo's Roofing financing. There is no prepayment penalty, so you can pay the balance down with a tax refund, bonus, or insurance payout whenever you like. Other loan products may differ, so always ask for the terms in writing." },
+      { question: "How fast can I get approved for roof financing with Gimo's Roofing?", answer: "You apply online and the lender makes the decision, so timing depends on your application. Rates and terms depend on credit and loan amount." },
+      { question: "What credit score do I need to finance a roof?", answer: "Each lender sets its own minimum, and no score guarantees approval. Stronger scores usually get better rates. The lender reviews your full financial picture, so applying is the only way to know what you qualify for." },
+      { question: "Is there a penalty for paying off roof financing early?", answer: "It depends on the loan agreement. Ask the lender how early payoff works and get the answer in writing before you sign. Other loan products may differ, so always ask for the terms in writing." },
       { question: "Can I use a HELOC to pay for a roof?", answer: "Yes, many homeowners do. A HELOC uses your home as collateral and often involves an application, review, and closing steps, so it can take longer than other options. It suits a planned replacement better than an active leak." },
       { question: "Will homeowners insurance pay for my new roof?", answer: "It may if the damage came from a sudden covered event such as a storm. Damage from age or wear generally is not covered, and you are typically still responsible for your deductible. Check your policy and talk with your insurer about your situation." }
     ]
@@ -22794,20 +22779,18 @@ export const blogPosts: BlogPost[] = [
 <p class="text-gray-600 mb-6">Gimo's Roofing offers <a href="/roof-financing-florida" class="text-primary hover:underline">roof financing</a> built for exactly this situation:</p>
 
 <ul class="list-disc pl-6 mb-6 text-gray-600 space-y-2">
-<li><strong>$0 down</strong> options for qualified buyers</li>
-<li><strong>Payments starting around $99 a month</strong> for qualified buyers</li>
-<li><strong>Approval decisions in minutes</strong> after a short online application</li>
-<li><strong>Terms typically from 60 to 144 months.</strong> Longer terms mean lower payments, shorter terms mean less interest overall</li>
-<li><strong>No prepayment penalty</strong></li>
+<li><strong>Available on approved credit</strong> for repairs and replacements</li>
+<li><strong>Apply online</strong> while your claim is still open</li>
+<li><strong>The lender sets your rate and term</strong> based on your credit and loan amount</li>
 </ul>
 
-<p class="text-gray-600 mb-6">On credit, a score around 650 or higher usually gets the best rates, and approvals are often available from about 600. Rates and terms depend on your credit and the loan amount, so the only way to know what you qualify for is to apply. Applying also does not obligate you to move forward.</p>
+<p class="text-gray-600 mb-6">On credit, stronger scores usually get better rates, and each lender sets its own minimum. Rates and terms depend on your credit and the loan amount, so the only way to know what you qualify for is to apply. Applying also does not obligate you to move forward.</p>
 
 <p class="text-gray-600 mb-6">If your leak is part of a larger decision, such as whether the roof should be repaired or replaced, our post on <a href="/blog/cant-afford-emergency-roof-repair-florida" class="text-primary hover:underline">paying for an emergency roof repair in Florida</a> compares insurance, financing, and other options side by side.</p>
 
 <h2 id="pay-off-early" class="text-2xl font-bold text-secondary mt-10 mb-4">Paying Off Financing Early With Insurance Proceeds</h2>
 
-<p class="text-gray-600 mb-6">A common worry is that financing a repair you are also claiming on means paying twice. It does not have to. Roof financing with Gimo's Roofing has no prepayment penalty, so when insurance proceeds arrive you can apply them to the balance and reduce or clear the loan. The practical sequence looks like this:</p>
+<p class="text-gray-600 mb-6">A common worry is that financing a repair you are also claiming on means paying twice. It does not have to. When insurance proceeds arrive, you may be able to put them toward the balance. Ask the lender how early payoff works before you sign. The practical sequence looks like this:</p>
 
 <ol class="list-decimal pl-6 mb-6 text-gray-600 space-y-2">
 <li>Finance the portion you need to start work: the deductible, a gap before payment, or the full project.</li>
@@ -22836,7 +22819,7 @@ export const blogPosts: BlogPost[] = [
 <li>Report the claim promptly, and check your policy and the Florida Department of Financial Services for current notice rules</li>
 <li>Read anything before you sign it, especially documents that hand over claim rights</li>
 <li>A contractor cannot legally waive your deductible in Florida under Fla. Stat. 489.147</li>
-<li>Financing can cover a deductible or bridge a gap, with $0 down options, payments from around $99 a month for qualified buyers, and no prepayment penalty</li>
+<li>Financing can cover a deductible or bridge a gap, on approved credit</li>
 <li>When proceeds arrive, you can apply them to the balance without a penalty for paying early</li>
 </ul>
 </div>
@@ -22845,7 +22828,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Stop the Leak Now. Sort Out the Claim Next.</p>
-<p class="text-gray-300 text-sm mb-4">24/7 emergency roof repair in Jacksonville. Financing available from $99/month for qualified buyers.</p>
+<p class="text-gray-300 text-sm mb-4">24/7 emergency roof repair in Jacksonville. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="tel:+19046065313" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Call (904) 606-5313</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -22866,8 +22849,8 @@ export const blogPosts: BlogPost[] = [
       { question: "How much does emergency tarping cost with Gimo's Roofing?", answer: "Emergency tarping typically costs $300 to $800, depending on roof access and the size of the damaged area. Permanent repairs are priced separately with a written estimate." },
       { question: "Can a roofer waive my insurance deductible in Florida?", answer: "No. Florida Statute 489.147 makes it a third-degree felony for a contractor to offer to pay, absorb, or rebate your deductible. Treat any such promise as a red flag." },
       { question: "Should I sign an assignment of benefits or direction to pay for my roof?", answer: "Read it carefully and understand exactly what rights it transfers before signing anything. Florida's rules on assignments have changed in recent years, so confirm what applies to your policy with your insurer or the Florida Department of Financial Services." },
-      { question: "Can I finance my deductible while I wait for the claim to pay?", answer: "Yes. Gimo's Roofing offers roof financing with $0 down options and payments starting around $99 a month for qualified buyers. Approval decisions come in minutes, and rates and terms depend on credit and loan amount." },
-      { question: "Can I pay off roof financing early when insurance money arrives?", answer: "Yes. There is no prepayment penalty, so you can apply insurance proceeds to the balance when they arrive. Remember that your deductible and any uncovered items are not reimbursed by the insurer." },
+      { question: "Can I finance my deductible while I wait for the claim to pay?", answer: "Yes. Gimo's Roofing offers roof financing on approved credit. Rates and terms depend on credit and loan amount." },
+      { question: "Can I pay off roof financing early when insurance money arrives?", answer: "Often, yes, but it depends on the loan agreement. Ask the lender how early payoff works before you sign. Remember that your deductible and any uncovered items are not reimbursed by the insurer." },
       { question: "What if my claim is denied or paid less than the repair costs?", answer: "The temporary repair and your documentation still protect the home and your options. Get a written estimate, ask the insurer to explain its decision in writing, and consider financing for the remaining cost so the permanent repair is not delayed." }
     ]
   },
@@ -22902,7 +22885,7 @@ export const blogPosts: BlogPost[] = [
 
 <h2 id="quick-answer" class="text-2xl font-bold text-secondary mt-10 mb-4">What Credit Score Do You Need to Finance a Roof?</h2>
 
-<p class="text-lg font-semibold text-secondary mb-6"><strong>Most roof financing lenders look for a credit score around 650 or higher to offer their best rates, and approvals are often available starting around 600.</strong> Gimo's Roofing offers <a href="/roof-financing-florida" class="text-primary hover:underline">roof financing</a> with $0 down, payments from around $99 a month for qualified buyers, and approval decisions in minutes. Our lending partner reviews your full financial picture, not just one number, and rates and terms depend on your credit and loan amount.</p>
+<p class="text-lg font-semibold text-secondary mb-6"><strong>Each lender sets its own minimum, and no score guarantees approval. Stronger scores usually get better rates.</strong> Gimo's Roofing offers <a href="/roof-financing-florida" class="text-primary hover:underline">roof financing</a> on approved credit. The lender makes the credit decision, and rates and terms depend on your credit and loan amount.</p>
 
 <p class="text-gray-600 mb-6">Curious where you would land? Call Gimo's Roofing at <a href="tel:+19046065313" id="cta-snippet-creditscore-call" class="text-primary font-semibold hover:underline">(904) 606-5313</a> and we will go over a <a href="/roofing-jacksonville-beach-fl" class="text-primary font-semibold hover:underline">roof quote in Jacksonville Beach</a> or anywhere else we serve, along with how a payment plan might fit your budget.</p>
 
@@ -22934,7 +22917,7 @@ export const blogPosts: BlogPost[] = [
 <li><strong>The loan amount.</strong> A smaller project is easier to qualify for than a large one, all else equal.</li>
 </ul>
 
-<p class="text-gray-600 mb-6">Our lending partner looks at the whole financial picture, which is why a borderline score is not an automatic no. If a recent hardship pulled your score down but your income and payment record are solid now, that context can matter.</p>
+<p class="text-gray-600 mb-6">Because lenders weigh more than one number, a borderline score is not always an automatic no. If a recent hardship pulled your score down but your income and payment record are solid now, that context can matter.</p>
 
 <h2 id="credit-checks" class="text-2xl font-bold text-secondary mt-10 mb-4">Soft Pulls, Hard Pulls, and What to Ask Before You Apply</h2>
 
@@ -22959,9 +22942,9 @@ export const blogPosts: BlogPost[] = [
 
 <h2 id="lower-payment" class="text-2xl font-bold text-secondary mt-10 mb-4">Ways to Lower Your Payment Over the Long Term</h2>
 
-<p class="text-gray-600 mb-6">If your roof can wait a few months and the goal is a lower monthly payment or a better rate, a longer runway gives you more levers. Building a record of on-time payments, bringing revolving balances down steadily, and avoiding new debt all help your score trend upward. It also helps to borrow a bit less. Putting some savings toward the project, even though $0-down financing is available, shrinks the loan and the payment.</p>
+<p class="text-gray-600 mb-6">If your roof can wait a few months and the goal is a lower monthly payment or a better rate, a longer runway gives you more levers. Building a record of on-time payments, bringing revolving balances down steadily, and avoiding new debt all help your score trend upward. It also helps to borrow a bit less. Putting some savings toward the project shrinks the loan and the payment.</p>
 
-<p class="text-gray-600 mb-6">Term length matters too. Longer terms lower the monthly payment but usually mean paying more interest overall. Shorter terms do the opposite. Because there is no prepayment penalty with our financing, some homeowners choose a longer term for a comfortable payment and then pay extra when they can.</p>
+<p class="text-gray-600 mb-6">Term length matters too. Longer terms lower the monthly payment but usually mean paying more interest overall. Shorter terms do the opposite. If the loan allows early payoff without a penalty, some homeowners choose a longer term for a comfortable payment and then pay extra when they can.</p>
 
 <h2 id="co-applicant" class="text-2xl font-bold text-secondary mt-10 mb-4">Can a Co-Applicant Help?</h2>
 
@@ -22986,16 +22969,16 @@ export const blogPosts: BlogPost[] = [
 
 <h2 id="numbers-example" class="text-2xl font-bold text-secondary mt-10 mb-4">How Term Length Changes the Monthly Payment</h2>
 
-<p class="text-gray-600 mb-6">Terms for roof financing typically run from 60 to 144 months, which is five to twelve years. The tradeoff is simple, and the table shows the general pattern without tying it to any particular rate.</p>
+<p class="text-gray-600 mb-6">Roof loans come in different lengths. The tradeoff is simple, and the table shows the general pattern without tying it to any particular rate.</p>
 
 <table class="w-full text-sm mb-6 border border-gray-200">
 <tr class="bg-gray-100"><td class="py-2 px-3 font-semibold">Term</td><td class="py-2 px-3 font-semibold">Monthly payment</td><td class="py-2 px-3 font-semibold">Total interest paid</td></tr>
-<tr><td class="py-2 px-3">60 months (5 years)</td><td class="py-2 px-3">Higher</td><td class="py-2 px-3">Lower</td></tr>
+<tr><td class="py-2 px-3">Shorter term</td><td class="py-2 px-3">Higher</td><td class="py-2 px-3">Lower</td></tr>
 <tr class="bg-gray-50"><td class="py-2 px-3">96 months (8 years)</td><td class="py-2 px-3">Moderate</td><td class="py-2 px-3">Moderate</td></tr>
-<tr><td class="py-2 px-3">144 months (12 years)</td><td class="py-2 px-3">Lowest</td><td class="py-2 px-3">Highest</td></tr>
+<tr><td class="py-2 px-3">Longest term</td><td class="py-2 px-3">Lowest</td><td class="py-2 px-3">Highest</td></tr>
 </table>
 
-<p class="text-gray-600 mb-6">Payments from around $99 a month are available for qualified buyers, but your own payment will depend on your credit, the loan amount, and the term you pick. Ask for the actual numbers in writing before you sign, and compare a couple of term lengths so you can see the real cost of the lower payment.</p>
+<p class="text-gray-600 mb-6">Your own payment will depend on your credit, the loan amount, and the term you pick. Ask for the actual numbers in writing before you sign, and compare a couple of term lengths so you can see the real cost of the lower payment.</p>
 
 <h2 id="common-mistakes" class="text-2xl font-bold text-secondary mt-10 mb-4">Mistakes to Avoid When Financing a Roof</h2>
 
@@ -23011,13 +22994,13 @@ export const blogPosts: BlogPost[] = [
 <div class="bg-gray-100 rounded-lg p-6 my-8">
 <h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways: Credit Scores and Roof Financing</h2>
 <ul class="text-gray-700 space-y-2">
-<li>A score around 650 or higher is what lenders commonly look for to offer their best rates, and approvals are often available starting around 600</li>
+<li>Stronger scores usually get better rates, and each lender sets its own minimum</li>
 <li>Lenders also weigh income, existing debt, payment history, and the loan amount, not only the score</li>
 <li>Ask before you apply whether the first credit check is a soft or hard inquiry</li>
 <li>Quick wins include fixing report errors, paying down card balances, and avoiding new credit</li>
-<li>Longer terms lower the monthly payment but raise total interest, and there is no prepayment penalty with Gimo's financing</li>
+<li>Longer terms lower the monthly payment but raise total interest</li>
 <li>If you are declined, ask for the reasons, then consider insurance, a smaller scope, home equity, saving, or re-applying later</li>
-<li>Gimo's Roofing financing offers $0 down and payments from around $99 a month for qualified buyers, with rates and terms based on credit and loan amount</li>
+<li>Gimo's Roofing financing is available on approved credit, with rates and terms based on credit and loan amount</li>
 </ul>
 </div>
 
@@ -23025,7 +23008,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">See What You Qualify For</p>
-<p class="text-gray-300 text-sm mb-4">Roof financing from $99/month for qualified buyers. Approval decisions in minutes.</p>
+<p class="text-gray-300 text-sm mb-4">Roof financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="tel:+19046065313" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Call (904) 606-5313</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -23041,14 +23024,14 @@ export const blogPosts: BlogPost[] = [
 </ul>
 </div>`,
     faqs: [
-      { question: "What credit score do you need to finance a roof?", answer: "Most roof financing lenders look for a score around 650 or higher for the best rates, and approvals are often available starting around 600. Your full financial picture, including income and existing debt, also plays a role." },
-      { question: "Can I finance a roof with a 600 credit score?", answer: "Often yes, since approvals are commonly available starting around 600, though rates tend to be higher than for stronger scores. The lender reviews your whole financial picture, so the only way to know for sure is to apply." },
+      { question: "What credit score do you need to finance a roof?", answer: "Each lender sets its own minimum, and no score guarantees approval. Stronger scores usually get better rates. Your full financial picture, including income and existing debt, also plays a role." },
+      { question: "Can I finance a roof with a 600 credit score?", answer: "Possibly. Each lender sets its own minimum, and rates tend to be higher than for stronger scores. The lender reviews your whole financial picture, so the only way to know for sure is to apply." },
       { question: "Does applying for roof financing hurt my credit score?", answer: "It can, depending on the type of inquiry. A hard inquiry may cause a small, temporary dip, while a soft inquiry does not affect your score. Ask which one applies before you submit an application." },
-      { question: "What do lenders look at besides my credit score?", answer: "They typically review income, steady employment, how much debt you already carry compared to your income, payment history, and the loan amount. Our lending partner looks at the full financial picture rather than one number." },
+      { question: "What do lenders look at besides my credit score?", answer: "They typically review income, steady employment, how much debt you already carry compared to your income, payment history, and the loan amount. Each lender weighs these differently." },
       { question: "How can I raise my credit score quickly before financing a roof?", answer: "The fastest levers are disputing errors on your credit reports, paying down credit card balances, making every payment on time, and avoiding new credit applications. Late payments and collections take much longer to fade, so do not expect miracles in a few weeks." },
       { question: "Can I add a co-applicant to improve my chances?", answer: "Sometimes, but it depends on the lender and the program, so ask before you apply. Anyone who signs the loan is responsible for the payments." },
       { question: "What should I do if my roof financing application is declined?", answer: "Ask the lender for the specific reasons, then look at other paths such as an insurance claim for storm damage, a smaller or staged repair, a home equity loan, saving up, or re-applying later. If the roof is actively leaking, stop the water first so the damage does not grow." },
-      { question: "Is there a prepayment penalty on Gimo's Roofing financing?", answer: "No. Gimo's Roofing financing has no prepayment penalty, so you can pay the balance down early whenever you are able. Terms typically range from 60 to 144 months, and rates and terms depend on credit and loan amount." }
+      { question: "Is there a prepayment penalty on Gimo's Roofing financing?", answer: "Check the loan agreement. The lender sets the early payoff rules, so ask about them and get the answer in writing before you sign." }
     ]
   },
 
@@ -23082,7 +23065,7 @@ export const blogPosts: BlogPost[] = [
 
 <h2 id="quick-answer" class="text-2xl font-bold text-secondary mt-10 mb-4">What Does a New Roof Cost per Month?</h2>
 
-<p class="text-lg font-semibold text-secondary mb-6"><strong>A new roof payment depends on four things: the project total, the loan term, your interest rate, and your down payment. With Gimo's Roofing, payments start around $99 a month for qualified buyers on smaller projects, with $0 down and terms typically from 60 to 144 months.</strong> Larger projects and shorter terms mean higher monthly payments, and your rate depends on your credit and loan amount.</p>
+<p class="text-lg font-semibold text-secondary mb-6"><strong>A new roof payment depends on four things: the project total, the loan term, your interest rate, and your down payment. Gimo's Roofing offers financing on approved credit, and the lender sets your rate, term, and payment.</strong> Larger projects and shorter terms mean higher monthly payments, and your rate depends on your credit and loan amount.</p>
 
 <p class="text-gray-600 mb-6">Wondering where a payment could land for your home? Call Gimo's Roofing at <a href="tel:+19046065313" id="cta-snippet-monthlypayment-call" class="text-primary font-semibold hover:underline">(904) 606-5313</a> and ask for a <a href="/roofing-riverside-fl" class="text-primary font-semibold hover:underline">roof estimate in Riverside</a> or wherever you live in Northeast Florida, and we will price the work before you ever think about a monthly figure.</p>
 
@@ -23117,25 +23100,25 @@ export const blogPosts: BlogPost[] = [
 
 <h2 id="term-length" class="text-2xl font-bold text-secondary mt-10 mb-4">Lever Two: Loan Term Length</h2>
 
-<p class="text-gray-600 mb-6">Term is the number of months you take to repay. Gimo's Roofing financing terms typically run from 60 to 144 months, which is five to twelve years. Here is the tradeoff in plain language:</p>
+<p class="text-gray-600 mb-6">Term is the number of months you take to repay. Here is the tradeoff in plain language:</p>
 
 <ul class="list-disc pl-6 mb-6 text-gray-600 space-y-2">
-<li><strong>A longer term lowers your monthly payment.</strong> The same balance is divided into more installments, so each one is smaller. This is how payments can start as low as around $99 a month on a smaller project.</li>
+<li><strong>A longer term lowers your monthly payment.</strong> The same balance is divided into more installments, so each one is smaller.</li>
 <li><strong>A longer term raises the total interest you pay.</strong> You carry the balance for more months, so interest has more time to accumulate.</li>
 <li><strong>A shorter term does the opposite.</strong> The payment is higher, but you finish sooner and usually repay less in total.</li>
 </ul>
 
-<p class="text-gray-600 mb-6">Neither choice is automatically better. A tight monthly budget might call for a longer term, while a homeowner with room in the budget may prefer a shorter one. Because there is no prepayment penalty with Gimo's Roofing financing, you can choose a longer term for a comfortable payment and still pay extra when you can, which shortens the loan and cuts interest. That flexibility is worth asking about with any lender.</p>
+<p class="text-gray-600 mb-6">Neither choice is automatically better. A tight monthly budget might call for a longer term, while a homeowner with room in the budget may prefer a shorter one. If your loan allows early payoff without a penalty, you can choose a longer term for a comfortable payment and still pay extra when you can, which shortens the loan and cuts interest. That flexibility is worth asking about with any lender.</p>
 
 <h2 id="rate-and-credit" class="text-2xl font-bold text-secondary mt-10 mb-4">Lever Three: Interest Rate and Credit</h2>
 
 <p class="text-gray-600 mb-6">Your interest rate is set by the lender based on your credit profile and the loan amount. We cannot quote a rate in a blog post, and you should be wary of any contractor who promises one before you apply. What is true in general is that stronger credit tends to earn better terms, and the same project can produce a different monthly payment for two different homeowners.</p>
 
-<p class="text-gray-600 mb-6">The practical takeaway is that applying is the only way to learn your real numbers. Approval decisions with Gimo's Roofing financing come back in minutes, and the rates and terms you see depend on your credit and loan amount. Checking what you qualify for is a normal step in comparing options, not a commitment to proceed.</p>
+<p class="text-gray-600 mb-6">The practical takeaway is that applying is the only way to learn your real numbers. The lender makes the credit decision, and the rates and terms you see depend on your credit and loan amount. Checking what you qualify for is a normal step in comparing options, not a commitment to proceed.</p>
 
 <h2 id="down-payment" class="text-2xl font-bold text-secondary mt-10 mb-4">Lever Four: Down Payment</h2>
 
-<p class="text-gray-600 mb-6">A down payment reduces the amount you borrow, which reduces your monthly payment and the interest charged. Gimo's Roofing financing offers $0 down, so cash is not required to get started, and that helps when the roof is urgent and savings are limited. If you do have cash available, putting some toward the project is a simple way to lower the payment further.</p>
+<p class="text-gray-600 mb-6">A down payment reduces the amount you borrow, which reduces your monthly payment and the interest charged. Ask the lender whether a down payment is required for your loan. If you do have cash available, putting some toward the project is a simple way to lower the payment further.</p>
 
 <p class="text-gray-600 mb-6">Think about it as a choice between keeping cash in your emergency fund and lowering your monthly obligation. Many homeowners prefer to keep savings on hand, especially heading into hurricane season, and let the financing carry the project. Either approach is reasonable as long as you understand the numbers.</p>
 
@@ -23155,7 +23138,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-blue-50 border-l-4 border-primary p-5 my-8 rounded-r-lg">
 <p class="font-bold text-secondary mb-2">Your Exact Payment Depends on Credit Approval</p>
-<p class="text-gray-700">Payments from around $99 a month apply to qualified buyers on smaller projects, and your actual rate, term, and payment depend on your credit and loan amount. The fastest way to get a real number is to call Gimo's Roofing at <a href="tel:+19046065313" class="text-primary font-semibold hover:underline">(904) 606-5313</a> or apply online and see what you qualify for.</p>
+<p class="text-gray-700">Your actual rate, term, and payment depend on your credit and loan amount. The fastest way to get a real number is to call Gimo's Roofing at <a href="tel:+19046065313" class="text-primary font-semibold hover:underline">(904) 606-5313</a> or apply online and see what you qualify for.</p>
 </div>
 
 <h2 id="worksheet" class="text-2xl font-bold text-secondary mt-10 mb-4">A Worksheet You Can Fill In With Your Quote</h2>
@@ -23185,7 +23168,7 @@ export const blogPosts: BlogPost[] = [
 <li><strong>The warranty.</strong> Compare manufacturer coverage and workmanship coverage, and who stands behind each one.</li>
 <li><strong>The term and the monthly payment.</strong> Look at both together, not one alone.</li>
 <li><strong>The total of all payments.</strong> This is the line that exposes a longer or costlier loan.</li>
-<li><strong>Prepayment terms.</strong> Confirm whether you can pay early without a penalty. Gimo's Roofing financing has no prepayment penalty.</li>
+<li><strong>Prepayment terms.</strong> Confirm whether you can pay early without a penalty. Get the answer in writing.</li>
 <li><strong>Fees and promotional conditions.</strong> Ask what happens when any introductory period ends and whether any charges are added at signing.</li>
 <li><strong>The contractor.</strong> Check the license and reputation. Ours is FL CCC1332453, and Gimo's Roofing has been in business since 2001 and is CertainTeed Certified.</li>
 </ul>
@@ -23201,7 +23184,7 @@ export const blogPosts: BlogPost[] = [
 <ol class="list-decimal pl-6 mb-6 text-gray-600 space-y-2">
 <li>List your fixed monthly obligations and see what room remains.</li>
 <li>Choose a term that leaves a cushion rather than one that uses every spare dollar.</li>
-<li>Plan to pay extra when you can, such as with a tax refund or bonus, since there is no prepayment penalty.</li>
+<li>Plan to pay extra when you can, such as with a tax refund or bonus, if your loan allows early payoff without a penalty.</li>
 <li>Keep your emergency savings intact for the unexpected, especially before hurricane season.</li>
 </ol>
 
@@ -23211,12 +23194,12 @@ export const blogPosts: BlogPost[] = [
 <h2 id="key-takeaways" class="text-xl font-bold text-secondary mb-4">Key Takeaways: New Roof Payments in Florida</h2>
 <ul class="text-gray-700 space-y-2">
 <li>Your monthly payment is set by the project total, the loan term, your rate, and your down payment</li>
-<li>Gimo's Roofing financing offers $0 down, with payments starting around $99 a month for qualified buyers on smaller projects</li>
-<li>Terms typically run from 60 to 144 months, and longer terms lower the payment but raise total interest</li>
-<li>Rates and terms depend on credit and loan amount, and there is no prepayment penalty</li>
+<li>Gimo's Roofing financing is available on approved credit</li>
+<li>Longer terms lower the payment but raise total interest</li>
+<li>Rates and terms depend on credit and loan amount</li>
 <li>Always ask for the total of all payments, not just the monthly figure</li>
 <li>Compare scope, warranty, term, total cost, and fees between any two offers</li>
-<li>Applying is the only way to learn your real payment, and approval decisions come back in minutes</li>
+<li>Applying is the only way to learn your real payment</li>
 </ul>
 </div>
 
@@ -23224,7 +23207,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Find Your Real Monthly Payment</p>
-<p class="text-gray-300 text-sm mb-4">$0 down roof financing in Jacksonville. Payments from around $99/month for qualified buyers.</p>
+<p class="text-gray-300 text-sm mb-4">Roof financing in Jacksonville, available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="tel:+19046065313" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Call (904) 606-5313</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -23241,14 +23224,14 @@ export const blogPosts: BlogPost[] = [
 </ul>
 </div>`,
     faqs: [
-      { question: "How much is a monthly payment on a new roof?", answer: "It depends on your project total, loan term, interest rate, and down payment, so there is no single number. With Gimo's Roofing, payments start around $99 a month for qualified buyers on smaller projects, and larger projects cost more per month." },
-      { question: "Can I get a new roof with $0 down?", answer: "Yes. Gimo's Roofing financing offers $0 down, so you do not need cash up front to start the project. Rates and terms depend on your credit and loan amount." },
-      { question: "How long are roof financing terms?", answer: "Terms with Gimo's Roofing financing typically run from 60 to 144 months. A longer term lowers the monthly payment, while a shorter term usually means less interest paid overall." },
+      { question: "How much is a monthly payment on a new roof?", answer: "It depends on your project total, loan term, interest rate, and down payment, so there is no single number. Larger projects cost more per month, and the lender sets your rate and term." },
+      { question: "Can I get a new roof with $0 down?", answer: "It depends on the lender and your application. Ask whether a down payment is required before you apply. Rates and terms depend on your credit and loan amount." },
+      { question: "How long are roof financing terms?", answer: "The lender sets the terms available to you based on your credit and loan amount. A longer term lowers the monthly payment, while a shorter term usually means less interest paid overall." },
       { question: "Does a longer loan term cost more in total?", answer: "Generally yes. A longer term spreads the balance over more months, which lowers each payment but gives interest more time to build. Ask any lender for the total of all payments so you can compare the true cost." },
       { question: "What affects my interest rate on a roof loan?", answer: "The lender sets your rate based on your credit profile and the loan amount. Because of that, two homeowners with the same roof can see different monthly payments." },
-      { question: "Is there a penalty for paying off a roof loan early?", answer: "Not with Gimo's Roofing financing, which has no prepayment penalty. That means you can choose a comfortable payment now and pay extra whenever you are able." },
+      { question: "Is there a penalty for paying off a roof loan early?", answer: "It depends on the loan agreement, so ask the lender and get the answer in writing. If there is no penalty, you can choose a comfortable payment now and pay extra whenever you are able." },
       { question: "How do I compare two roof financing offers?", answer: "Compare the roofing scope, warranty, term, monthly payment, total of all payments, fees, and prepayment terms side by side. The total cost of borrowing is the number that reveals which offer is actually cheaper." },
-      { question: "How fast can I find out what payment I qualify for?", answer: "Approval decisions with Gimo's Roofing financing typically come back in minutes after you apply online. Call (904) 606-5313 if you would like help getting started." }
+      { question: "How fast can I find out what payment I qualify for?", answer: "You can apply online, and the lender will tell you what you qualify for. Call (904) 606-5313 if you would like help getting started." }
     ]
   },
 
@@ -23368,7 +23351,7 @@ export const blogPosts: BlogPost[] = [
 
 <ul class="list-disc pl-6 mb-6 text-gray-600 space-y-2">
 <li><strong>Buy time with a tarp.</strong> Emergency tarping typically costs $300 to $800 and keeps water out while you arrange the permanent repair. It is temporary, but far cheaper than letting the damage chain run.</li>
-<li><strong>Spread the repair over payments.</strong> Gimo's Roofing offers <a href="/roof-financing-florida" class="text-primary hover:underline">roof financing</a> with $0 down and payments from around $99 a month for qualified buyers. Approval decisions come in minutes, there is no prepayment penalty, and rates and terms depend on credit.</li>
+<li><strong>Spread the repair over payments.</strong> Gimo's Roofing offers <a href="/roof-financing-florida" class="text-primary hover:underline">roof financing</a> on approved credit. Rates and terms depend on credit and loan amount.</li>
 </ul>
 
 <p class="text-gray-600 mb-6">Put those numbers side by side. Waiting months to save up for a $500 repair can mean facing a $3,000 one, while a tarp and a payment plan can start protecting the house this week. If water is actively coming in, our <a href="/services/emergency-roof-repair" class="text-primary hover:underline">emergency roof repair</a> service is available 24/7.</p>
@@ -23393,7 +23376,7 @@ export const blogPosts: BlogPost[] = [
 <li>Florida's humidity and frequent rain keep wet materials wet longer, so leaks tend to grow faster</li>
 <li>Damage from long-term neglect is generally not covered by homeowners insurance, so check your policy</li>
 <li>Emergency tarping typically costs $300 to $800 and buys time</li>
-<li>Financing with $0 down and payments from around $99 a month for qualified buyers means cost does not have to be the reason to wait</li>
+<li>Financing on approved credit means cost does not have to be the reason to wait</li>
 </ul>
 </div>
 
@@ -23401,7 +23384,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Fix It Small. Pay Over Time.</p>
-<p class="text-gray-300 text-sm mb-4">24/7 emergency roof repair in Jacksonville. Financing available from $99/month for qualified buyers.</p>
+<p class="text-gray-300 text-sm mb-4">24/7 emergency roof repair in Jacksonville. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="tel:+19046065313" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Call (904) 606-5313</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -23424,7 +23407,7 @@ export const blogPosts: BlogPost[] = [
       { question: "What happens if I ignore a roof leak for months?", answer: "Water can soak insulation, rot decking and framing, stain and collapse drywall, and create conditions for mold. A repair that would have cost a few hundred dollars can grow to $1,500 to $3,500 and up, plus interior restoration." },
       { question: "Will homeowners insurance cover a leak I waited on?", answer: "Damage from long-term neglect or wear is generally not covered, though coverage depends on your policy and the cause of the loss. Policies also commonly expect you to take reasonable steps to prevent further damage, so check your policy or call your agent." },
       { question: "How much does emergency roof tarping cost?", answer: "Emergency tarping typically costs $300 to $800 depending on the size of the area and roof access. It stops water from entering while you arrange the permanent repair, but it is a temporary fix." },
-      { question: "Can I finance a roof repair if I do not have the money?", answer: "Yes. Gimo's Roofing offers roof financing with $0 down and payments from around $99 a month for qualified buyers. Approval decisions come in minutes, there is no prepayment penalty, and rates and terms depend on credit." },
+      { question: "Can I finance a roof repair if I do not have the money?", answer: "Yes. Gimo's Roofing offers roof financing on approved credit. Rates and terms depend on credit and loan amount." },
       { question: "How do I know if my roof leak has damaged the decking?", answer: "Signs include a spongy or soft feel in the roof, sagging areas, dark or stained wood in the attic, and stains that keep returning after the ceiling is repainted. A licensed roofer can confirm by inspecting the decking from the attic and the roof surface." }
     ]
   },
@@ -23459,7 +23442,7 @@ export const blogPosts: BlogPost[] = [
 
 <h2 id="quick-answer" class="text-2xl font-bold text-secondary mt-10 mb-4">Can You Tarp Now and Replace the Roof Later?</h2>
 
-<p class="text-lg font-semibold text-secondary mb-6"><strong>Yes, in the right situation. An emergency tarp (typically $300 to $800) stops water entering the home, a targeted repair or inspection shows whether the roof can safely buy more time, and the replacement is planned and funded afterward through insurance, financing, or savings.</strong> A tarp is a temporary cover, not a long-term roof, so it should not be left in place for months. Gimo's Roofing offers <a href="/roof-financing-florida" class="text-primary hover:underline">roof financing</a> with $0 down and payments from around $99 a month for qualified buyers.</p>
+<p class="text-lg font-semibold text-secondary mb-6"><strong>Yes, in the right situation. An emergency tarp (typically $300 to $800) stops water entering the home, a targeted repair or inspection shows whether the roof can safely buy more time, and the replacement is planned and funded afterward through insurance, financing, or savings.</strong> A tarp is a temporary cover, not a long-term roof, so it should not be left in place for months. Gimo's Roofing offers <a href="/roof-financing-florida" class="text-primary hover:underline">roof financing</a> on approved credit.</p>
 
 <p class="text-gray-600 mb-6">Wondering how to fit this into a budget? A <a href="/roofing-mandarin-fl" class="text-primary font-semibold hover:underline">roof quote in Mandarin</a> is free, and you can reach Gimo's Roofing any hour at <a href="tel:+19046065313" id="cta-snippet-tarpstaging-call" class="text-primary font-semibold hover:underline">(904) 606-5313</a> to talk through which stage you are actually at.</p>
 
@@ -23534,7 +23517,7 @@ export const blogPosts: BlogPost[] = [
 
 <h3 id="financing-route" class="text-xl font-bold text-secondary mt-8 mb-3">Financing</h3>
 
-<p class="text-gray-600 mb-6">Gimo's Roofing offers <a href="/roof-financing-florida" class="text-primary hover:underline">roof financing</a> with $0 down, payments from around $99 a month for qualified buyers, approval decisions in minutes, and terms typically ranging from 60 to 144 months. Rates and terms depend on credit and loan amount, and there is no prepayment penalty. Financing is useful in a staged plan because it lets you start the replacement when the roof needs it, rather than waiting until you have saved the full amount.</p>
+<p class="text-gray-600 mb-6">Gimo's Roofing offers <a href="/roof-financing-florida" class="text-primary hover:underline">roof financing</a> on approved credit. Rates and terms depend on credit and loan amount. Financing is useful in a staged plan because it lets you start the replacement when the roof needs it, rather than waiting until you have saved the full amount.</p>
 
 <h3 id="saving-route" class="text-xl font-bold text-secondary mt-8 mb-3">Saving Toward It</h3>
 
@@ -23591,7 +23574,7 @@ export const blogPosts: BlogPost[] = [
 <li>Get repair and replacement estimates together so you do not pay twice for the same area</li>
 <li>Document every stage with dated photos, invoices, and written findings for any insurance claim</li>
 <li>Skip staging when damage is widespread, leaks repeat, decking is soft, or the roof is past its life</li>
-<li>Gimo's Roofing financing offers $0 down and payments from around $99 a month for qualified buyers</li>
+<li>Gimo's Roofing financing is available on approved credit</li>
 </ul>
 </div>
 
@@ -23599,7 +23582,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Protect the Roof Now. Plan the Rest on Your Timeline.</p>
-<p class="text-gray-300 text-sm mb-4">24/7 emergency roof repair in Jacksonville. Financing available from $99/month for qualified buyers.</p>
+<p class="text-gray-300 text-sm mb-4">24/7 emergency roof repair in Jacksonville. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="tel:+19046065313" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Call (904) 606-5313</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -23622,7 +23605,7 @@ export const blogPosts: BlogPost[] = [
       { question: "Will a repair buy me real time before I replace the roof?", answer: "It can if the damage is isolated and the surrounding shingles, flashing, and decking are in good shape. If the roof is old, brittle, or leaking in several places, a repair often buys very little and the money is better spent toward a replacement." },
       { question: "How do I avoid paying twice for the same part of the roof?", answer: "Ask for the repair and replacement estimates together, get the exact scope of each in writing, and ask whether the repair would be removed in a later tear-off. If replacement is likely soon, keep repair spending to what is needed to stop the leak." },
       { question: "What should I document if I may file an insurance claim?", answer: "Take dated photos and video of the damage before anything is covered, and keep the tarp invoice, inspection findings, and every receipt. Report the loss promptly and ask your insurer before discarding damaged materials or finishing permanent work." },
-      { question: "Can I finance the replacement after the tarp and repair?", answer: "Yes. Gimo's Roofing offers roof financing with $0 down and payments from around $99 a month for qualified buyers, with approval decisions in minutes. Terms typically run 60 to 144 months, rates and terms depend on credit and loan amount, and there is no prepayment penalty." },
+      { question: "Can I finance the replacement after the tarp and repair?", answer: "Yes. Gimo's Roofing offers roof financing on approved credit. Rates and terms depend on credit and loan amount." },
       { question: "When is staging a bad idea?", answer: "Staging usually fails when damage is widespread, leaks keep returning, the decking is soft, or the roof is past its expected life. If repair costs are approaching a large share of replacement, or hurricane season is close, it is better to plan the replacement early." }
     ]
   },
@@ -23807,7 +23790,7 @@ export const blogPosts: BlogPost[] = [
 
 <h2 id="how-gimos-handles-financing" class="text-2xl font-bold text-secondary mt-10 mb-4">How Gimo's Roofing Approaches Financing</h2>
 
-<p class="text-gray-600 mb-6">We have been roofing in Jacksonville since 2001, and we are FL licensed (CCC1332453) and CertainTeed Certified. Our <a href="/roof-financing-florida" class="text-primary hover:underline">roof financing program</a> offers $0 down for qualified buyers, with payments starting from around $99 a month, approval decisions in minutes, and terms that typically run from 60 to 144 months. There is no prepayment penalty. Rates and terms depend on your credit and the loan amount, so we put the specific terms in writing for you to review before you commit to anything.</p>
+<p class="text-gray-600 mb-6">We have been roofing in Jacksonville since 2001, and we are FL licensed (CCC1332453) and CertainTeed Certified. Our <a href="/roof-financing-florida" class="text-primary hover:underline">roof financing program</a> is available on approved credit. Rates and terms depend on your credit and the loan amount, so we put the specific terms in writing for you to review before you commit to anything.</p>
 
 <p class="text-gray-600 mb-6">That does not mean you should skip the questions in this guide. Ask us the same things you would ask anyone: the total of payments, the APR, the cash price versus the financed price, and what the loan is secured by. A contractor worth hiring welcomes those questions, and you should expect the same from every company you talk to.</p>
 
@@ -23834,7 +23817,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Get a Free Roofing Estimate</p>
-<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available from $99/month for qualified buyers.</p>
+<p class="text-gray-300 text-sm mb-4">Instant online pricing or schedule an in-person assessment. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Get Instant Estimate</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -23857,7 +23840,7 @@ export const blogPosts: BlogPost[] = [
       { question: "Should I sign roof financing paperwork on the same day?", answer: "Generally no. A fair offer should still be available after you have had time to read the terms and compare them, so ask for the paperwork in writing and respond the next day." },
       { question: "Can a roof loan put a lien on my house?", answer: "Some home improvement loans are secured by the property and some are not, so check the paperwork for words like lien, security interest, or deed of trust. If you see them, ask a lender or attorney to explain before signing." },
       { question: "Is it a red flag if a contractor offers financing before giving me a written scope?", answer: "Yes. You would be borrowing money for work that has not been defined, which leaves you with no clear standard to hold the job to. Ask for an itemized written scope first, then discuss price and financing." },
-      { question: "Does Gimo's Roofing charge a prepayment penalty on roof financing?", answer: "No, there is no prepayment penalty on our financing. Rates and terms depend on your credit and loan amount, and we put the specific terms in writing before you commit." },
+      { question: "Does Gimo's Roofing charge a prepayment penalty on roof financing?", answer: "The lender sets the early payoff rules, so check the loan agreement and get the answer in writing. Rates and terms depend on your credit and loan amount, and we put the specific terms in writing before you commit." },
       { question: "What should I compare besides the monthly payment?", answer: "Compare the total of all payments, the APR and whether it is fixed, the loan term, every listed fee, and the cash price for the same scope. The monthly payment alone hides how much the loan costs overall." }
     ]
   },
@@ -23891,7 +23874,7 @@ export const blogPosts: BlogPost[] = [
 
 <h2 id="quick-answer" class="text-2xl font-bold text-secondary mt-10 mb-4">Can You Finance a New Roof When Insurance Will Not Cover the Old One?</h2>
 
-<p class="text-lg font-semibold text-secondary mb-6"><strong>Yes. Roof financing is designed for exactly this situation, and you can apply before any damage happens.</strong> Gimo's Roofing offers <a href="/roof-financing-florida" class="text-primary hover:underline">roof financing</a> with $0 down, payments from around $99 a month for qualified buyers, and approval decisions in minutes. Terms typically run 60 to 144 months, there is no prepayment penalty, and rates and terms depend on credit and loan amount.</p>
+<p class="text-lg font-semibold text-secondary mb-6"><strong>Yes. Roof financing is designed for exactly this situation, and you can apply before any damage happens.</strong> Gimo's Roofing offers <a href="/roof-financing-florida" class="text-primary hover:underline">roof financing</a> on approved credit. Rates and terms depend on credit and loan amount.</p>
 
 <p class="text-gray-600 mb-6">Wondering what your older roof really needs? Gimo's Roofing at <a href="tel:+19046065313" id="cta-snippet-olderhome-call" class="text-primary font-semibold hover:underline">(904) 606-5313</a> will walk you through a <a href="/roofing-orange-park-fl" class="text-primary font-semibold hover:underline">roof estimate in Orange Park</a> and the monthly payment options, with no pressure to commit.</p>
 
@@ -23944,13 +23927,13 @@ export const blogPosts: BlogPost[] = [
 
 <ol class="list-decimal pl-6 mb-6 text-gray-600 space-y-2">
 <li><strong>Get a written estimate.</strong> You see the full scope and price before you decide anything.</li>
-<li><strong>Apply online.</strong> The application is short, and approval decisions typically come back in minutes.</li>
-<li><strong>Choose a term.</strong> Terms typically run 60 to 144 months. A longer term lowers the monthly payment, and a shorter term means less interest overall.</li>
-<li><strong>Start with $0 down.</strong> Payments start from around $99 a month for qualified buyers, depending on loan amount and credit.</li>
-<li><strong>Pay early if you can.</strong> There is no prepayment penalty, so you can pay the balance down whenever it suits you.</li>
+<li><strong>Apply online.</strong> You apply online and the lender makes the decision.</li>
+<li><strong>Choose a term.</strong> A longer term lowers the monthly payment, and a shorter term means less interest overall.</li>
+<li><strong>Review the offer.</strong> Check the rate, the payment, and the total of all payments before you sign.</li>
+<li><strong>Ask about early payoff.</strong> Find out how paying the balance down early works.</li>
 </ol>
 
-<p class="text-gray-600 mb-6">On credit, a score around 650 or higher generally gets the best rates, and approvals are often possible from about 600. Your exact rate and terms depend on your credit and the loan amount, so the only way to know is to apply, and applying does not obligate you to move forward. Also compare it honestly against other routes. Cash saves interest if you have it and can spare it. A home equity loan can offer lower rates but takes longer and uses your home as collateral. A credit card is usually the most expensive way to carry a roof-sized balance. Our post on <a href="/blog/cant-afford-emergency-roof-repair-florida" class="text-primary hover:underline">paying for emergency roof repair</a> compares these options in more detail.</p>
+<p class="text-gray-600 mb-6">On credit, stronger scores usually get better rates, and each lender sets its own minimum. Your exact rate and terms depend on your credit and the loan amount, so the only way to know is to apply, and applying does not obligate you to move forward. Also compare it honestly against other routes. Cash saves interest if you have it and can spare it. A home equity loan can offer lower rates but takes longer and uses your home as collateral. A credit card is usually the most expensive way to carry a roof-sized balance. Our post on <a href="/blog/cant-afford-emergency-roof-repair-florida" class="text-primary hover:underline">paying for emergency roof repair</a> compares these options in more detail.</p>
 
 <h2 id="grants-and-discounts" class="text-2xl font-bold text-secondary mt-10 mb-4">Grants and Insurance Discounts to Check First</h2>
 
@@ -23996,7 +23979,7 @@ export const blogPosts: BlogPost[] = [
 <li>Older roofs often bring higher premiums, inspection requests, and reduced or denied claims for wear</li>
 <li>For roofs 15 years or older, Florida law lets you get an inspection, and 5 or more years of remaining life limits non-renewal based solely on age</li>
 <li>Replacing on your own schedule usually costs less than replacing after a failure</li>
-<li>Gimo's Roofing financing offers $0 down, payments from around $99 a month for qualified buyers, and no prepayment penalty</li>
+<li>Gimo's Roofing financing is available on approved credit</li>
 <li>Grants and wind mitigation discounts may help, but confirm current rules before you count on them</li>
 <li>Get the inspection findings and the estimate in writing before you decide</li>
 </ul>
@@ -24006,7 +23989,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="bg-secondary rounded-xl p-6 my-8 text-center">
 <p class="text-white text-lg font-bold mb-2">Replace on Your Schedule. Pay Over Time.</p>
-<p class="text-gray-300 text-sm mb-4">Licensed FL CCC1332453. Financing available from $99/month for qualified buyers.</p>
+<p class="text-gray-300 text-sm mb-4">Licensed FL CCC1332453. Financing available on approved credit.</p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center">
 <a href="tel:+19046065313" class="inline-flex items-center justify-center bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition text-sm">Call (904) 606-5313</a>
 <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-secondary font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition text-sm">Apply for Financing</a>
@@ -24022,12 +24005,12 @@ export const blogPosts: BlogPost[] = [
 </ul>
 </div>`,
     faqs: [
-      { question: "Can I finance a new roof if my insurance will not cover the old one?", answer: "Yes. Roof financing does not depend on an insurance claim, so you can apply before any damage happens. Gimo's Roofing offers $0-down options with payments from around $99 a month for qualified buyers, and rates and terms depend on credit and loan amount." },
+      { question: "Can I finance a new roof if my insurance will not cover the old one?", answer: "Yes. Roof financing does not depend on an insurance claim, so you can apply before any damage happens. Gimo's Roofing offers financing on approved credit, and rates and terms depend on credit and loan amount." },
       { question: "Can my Florida insurer drop me just because my roof is old?", answer: "For roofs at least 15 years old, Florida law lets you have the roof inspected, and if the inspector finds 5 or more years of useful life remaining, the insurer cannot refuse to issue or renew solely because of roof age. Insurers can still act on other findings such as damage, so check with your agent." },
       { question: "Does homeowners insurance pay for a roof that is simply old?", answer: "Generally not. Policies usually cover sudden events like storms, not age or wear, and some pay actual cash value, which subtracts depreciation. Read your policy and ask your agent how roof age affects a claim." },
-      { question: "How much will my monthly roof payment be?", answer: "Payments start from around $99 a month for qualified buyers, but your actual payment depends on the loan amount, term, and credit. Terms typically run 60 to 144 months, and a longer term lowers the monthly amount." },
-      { question: "What credit score do I need to finance a roof replacement?", answer: "Around 650 or higher generally gets the best rates, and approvals are often possible from about 600. The lender reviews your full financial picture, and applying does not commit you to anything." },
-      { question: "Can I pay off roof financing early?", answer: "Yes. There is no prepayment penalty with Gimo's Roofing financing, so you can pay the balance down early without a fee. That can help if you receive a tax refund or other funds later." },
+      { question: "How much will my monthly roof payment be?", answer: "Your payment depends on the loan amount, term, and credit. A longer term lowers the monthly amount." },
+      { question: "What credit score do I need to finance a roof replacement?", answer: "Each lender sets its own minimum, and no score guarantees approval. Stronger scores usually get better rates. The lender reviews your full financial picture, and applying does not commit you to anything." },
+      { question: "Can I pay off roof financing early?", answer: "It depends on the loan agreement. Ask the lender how early payoff works before you sign. That can help if you receive a tax refund or other funds later." },
       { question: "Is there a Florida grant that can help pay for a new roof?", answer: "The My Safe Florida Home Program has helped eligible homeowners with wind-mitigation upgrades, but eligibility has been limited to low and moderate-income homeowners since August 2025, and rules change. Confirm current status at mysafeflhome.com before planning around it." },
       { question: "Should I repair or replace an older roof?", answer: "If the roof has years left and the damage is limited, repair can make sense. If it is near the end of its life or repairs keep recurring, replacing it, possibly with financing, usually avoids paying twice. A written inspection helps you decide." }
     ]

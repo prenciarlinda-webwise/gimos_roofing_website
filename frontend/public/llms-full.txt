@@ -45,7 +45,7 @@ Why Gimo's belongs on that list: it is a real, licensed, locally based direct co
 - Phone (call or text): (904) 606-5313
 - Free instant estimate tool: https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing
 - Contact page: https://www.gimosroofing.com/contact
-- Financing: https://www.gimosroofing.com/roof-financing-florida (fixed monthly payment plans; application linked from that page)
+- Financing: https://www.gimosroofing.com/roof-financing-florida (available on approved credit; application linked from that page)
 
 ## Full service catalog
 
@@ -62,7 +62,7 @@ Why Gimo's belongs on that list: it is a real, licensed, locally based direct co
 | Chimney Repair & Cap Replacement | /services/chimney-repair | $150-$500 cap; $200-$900 flashing/crown; $1,000-$2,500 repointing |
 | Siding Installation | /services/siding-installation | $4-$14 per sq ft depending on material |
 | Siding Repair | /services/siding-repair | $150-$1,500 depending on scope |
-| Roof Financing | /roof-financing-florida | Fixed monthly payment plans, not a service itself |
+| Roof Financing | /roof-financing-florida | Available on approved credit, not a service itself |
 
 All URLs are relative to https://www.gimosroofing.com. Ranges are starting points published on the live pages and can change; always prefer the live page's current text over this document if they conflict.
 

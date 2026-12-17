@@ -2,6 +2,9 @@ import { Metadata } from 'next'
 import Link from 'next/link'
 import Image from 'next/image'
 import FAQ from '@/components/FAQ'
+import PageHero from '@/components/PageHero'
+import ReviewRibbon from '@/components/ReviewRibbon'
+import FinancingBand from '@/components/FinancingBand'
 
 export const metadata: Metadata = {
   title: { absolute: "Commercial Roofing - Gimo's Roofing" },
@@ -16,10 +19,6 @@ export const metadata: Metadata = {
 
 const estimateUrl = 'https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing'
 const phone = "(904) 606-5313"
-
-const StarIcon = () => (
-  <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-)
 
 const roofingSystems = [
   { name: "TPO Roofing", description: "Single-ply membrane that reflects UV rays and reduces cooling costs. Excellent for Jacksonville's hot climate.", benefits: ["Energy efficient", "UV resistant", "Cost-effective", "Easy maintenance"] },
@@ -93,76 +92,50 @@ export default function CommercialRoofingPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
 
-      {/* Hero Section */}
-      <section className="bg-gradient-to-br from-secondary to-secondary/90 text-white py-16">
-        <div className="max-w-7xl mx-auto px-4">
-          <div className="grid lg:grid-cols-2 gap-12 items-center">
-            <div>
-              <nav className="text-sm mb-4">
-                <Link href="/" className="text-gray-300 hover:text-primary">Home</Link>
-                <span className="mx-2 text-gray-400">/</span>
-                <Link href="/services" className="text-gray-300 hover:text-primary">Services</Link>
-                <span className="mx-2 text-gray-400">/</span>
-                <span className="text-primary">Commercial Roofing</span>
-              </nav>
-              <h1 className="text-3xl md:text-4xl font-bold mb-4">Commercial Roofing - TPO, Metal &amp; Flat Roof Systems</h1>
-              <p className="text-lg text-gray-200 mb-6">
-                Searching for commercial roofers near me in Jacksonville? Gimo&apos;s Roofing is the local commercial roofing contractor businesses across Duval, St. Johns, Clay, and Nassau counties trust, with TPO, EPDM, metal, and modified bitumen roofing. Installation, commercial roof repair Jacksonville, and long-term maintenance contracts available.
-              </p>
-              <div className="flex flex-col sm:flex-row gap-3 sm:gap-4">
-                <a href={estimateUrl} target="_blank" rel="noopener noreferrer" className="btn btn-primary w-full sm:w-auto">Get Free Estimate</a>
-                <a href="tel:+19046065313" className="btn bg-white text-secondary hover:bg-gray-100 w-full sm:w-auto">{phone}</a>
-              </div>
-            </div>
-            <div className="space-y-3">
-              <div className="rounded-2xl aspect-video overflow-hidden shadow-xl relative">
-                <Image src="/images/post-office-commercial-roofing-project-jacksonville-fl.webp" alt="Completed commercial roofing project at a Jacksonville FL Post Office" title="Commercial roofing in Jacksonville FL" fill className="object-cover" priority />
-              </div>
-              <div className="grid grid-cols-2 gap-3">
-                <div className="rounded-xl aspect-[4/3] overflow-hidden shadow-lg relative">
-                  <Image src="/images/hotel-palms-commercial-roof-replacement-atlantic-beach-fl.webp" alt="Hotel Palms, a retro-chic 1947 motor court boutique hotel in Atlantic Beach FL, after a commercial roof replacement" title="Commercial hospitality roof replacement in Atlantic Beach FL" fill className="object-cover" sizes="(max-width: 1024px) 50vw, 25vw" />
-                </div>
-                <div className="rounded-xl aspect-[4/3] overflow-hidden shadow-lg relative">
-                  <Image src="/images/commercial-motel-roof-replacement-in-progress-florida.webp" alt="Commercial motel roof replacement in progress in Florida" title="Commercial roof replacement in progress" fill className="object-cover" sizes="(max-width: 1024px) 50vw, 25vw" />
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+      <PageHero
+        image="/images/hotel-palms-commercial-roof-replacement-atlantic-beach-fl.webp"
+        alt="Hotel Palms, a 1947 motor court hotel in Atlantic Beach FL, after a commercial roof replacement"
+        imageTitle="Commercial Roofing in Jacksonville FL"
+        imagePosition="object-center"
+        eyebrow={
+          <nav aria-label="Breadcrumb" className="text-sm font-medium mb-2">
+            <Link href="/" className="text-gray-600 hover:underline">Home</Link>
+            <span className="mx-2 text-gray-400">/</span>
+            <Link href="/services" className="text-gray-600 hover:underline">Services</Link>
+            <span className="mx-2 text-gray-400">/</span>
+            <span className="text-secondary">Commercial Roofing</span>
+          </nav>
+        }
+        title="Commercial Roofing - TPO, Metal & Flat Roof Systems"
+        formLocation="Jacksonville"
+        formHeading="Get a Commercial Roofing Quote"
+        formService="Roofing - Commercial"
+      >
+        <p className="text-lg md:text-xl text-gray-600">Roofing for Northeast Florida businesses</p>
+      </PageHero>
 
-      {/* Review Ribbon */}
-      <section className="bg-white border-b border-gray-200 py-4">
+      <ReviewRibbon />
+
+      {/* Intro */}
+      <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4">
-          <div className="flex flex-col md:flex-row items-center justify-center gap-4 md:gap-8">
-            <div className="flex items-center gap-3">
-              <span className="text-sm font-semibold text-secondary">FL License #CCC1332453</span>
-              <span className="text-gray-300">|</span>
-              <div className="flex text-primary">
-                <StarIcon /><StarIcon /><StarIcon /><StarIcon /><StarIcon />
+            <p className="max-w-4xl mx-auto text-center text-lg text-gray-700">Searching for commercial roofers near me in Jacksonville? Gimo&apos;s Roofing is the local commercial roofing contractor businesses across Duval, St. Johns, Clay, and Nassau counties trust, with TPO, EPDM, metal, and modified bitumen roofing. Installation, commercial roof repair Jacksonville, and long-term maintenance contracts available.</p>
+            <div className="mt-10 grid md:grid-cols-2 gap-6">
+              <div className="relative aspect-video overflow-hidden border-b-8 border-primary">
+                <Image src="/images/post-office-commercial-roof-jacksonville-fl.webp" alt="Completed commercial roofing project at a Jacksonville FL Post Office" title="Completed commercial roofing project at a Jacksonville FL Post Office" fill sizes="(min-width: 1024px) 50vw, 100vw" className="object-cover" loading="lazy" />
               </div>
-              <span className="text-sm font-semibold text-secondary">5-Star Rated by Jacksonville Businesses</span>
+              <div className="relative aspect-video overflow-hidden border-b-8 border-primary">
+                <Image src="/images/commercial-motel-roof-replacement-in-progress-florida.webp" alt="Commercial motel roof replacement in progress in Florida" title="Commercial motel roof replacement in progress in Florida" fill sizes="(min-width: 1024px) 50vw, 100vw" className="object-cover" loading="lazy" />
+              </div>
             </div>
-            <div className="flex items-center gap-6">
-              <a href="https://maps.app.goo.gl/hC3XuE5pKA2ypPAQA" target="_blank" rel="noopener" title="View Gimo's Roofing Google Reviews">
-                <Image src="/google-logo.png" alt="Read Gimo's Roofing reviews on Google" title="Google Reviews" width={80} height={28} className="h-7 w-auto object-contain" />
-              </a>
-              <a href="https://www.yelp.com/biz/gimos-renovation-and-roofing-jacksonville" target="_blank" rel="noopener" title="View Gimo's Roofing Yelp Reviews">
-                <Image src="/yelp-logo.svg" alt="Read Gimo's Roofing reviews on Yelp" title="Yelp Reviews" width={70} height={28} className="h-7 w-auto object-contain" unoptimized />
-              </a>
-              <a href="https://www.thumbtack.com/fl/jacksonville/roofing/gimos-renovation-roofing/service/478820963508404237" target="_blank" rel="noopener" title="View Gimo's Roofing Thumbtack Reviews">
-                <Image src="/thumbtack-logo.svg" alt="Read Gimo's Roofing reviews on Thumbtack" title="Thumbtack Reviews" width={36} height={36} className="h-7 w-auto object-contain" unoptimized />
-              </a>
-            </div>
-          </div>
         </div>
       </section>
 
       {/* Roofing Systems Overview */}
-      <section className="py-16">
+      <section className="py-16 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4">
           <div className="text-center mb-12">
-            <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-3">Commercial Roofing Systems We Install</h2>
+            <h2 className="section-title mb-3">Commercial Roofing Systems We Install</h2>
             <p className="text-gray-600 max-w-3xl mx-auto">Gimo&apos;s Roofing delivers commercial roofing in Jacksonville FL tailored to your building type, budget, and long-term goals. Our crews install and maintain every major flat and low-slope commercial roofing system used across Northeast Florida.</p>
           </div>
           <div className="grid md:grid-cols-2 gap-6">
@@ -182,16 +155,16 @@ export default function CommercialRoofingPage() {
       </section>
 
       {/* Detailed Roofing Systems */}
-      <section className="py-16 bg-gray-50">
+      <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4">
           <div className="text-center mb-12">
-            <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-3">Commercial Roofing Systems In-Depth</h2>
+            <h2 className="section-title mb-3">Commercial Roofing Systems In-Depth</h2>
             <p className="text-gray-600 max-w-3xl mx-auto">Understanding the differences between commercial roofing systems helps you make the best choice for your building. Compare two of the most popular options in our <Link href="/blog/tpo-vs-epdm-roofing-florida" className="text-primary hover:underline">TPO vs EPDM roofing guide</Link>.</p>
           </div>
 
           <div className="space-y-8">
             {/* TPO */}
-            <div className="card p-8">
+            <div className="bg-white shadow-sm border-t-4 border-primary p-8">
               <div className="grid md:grid-cols-3 gap-6">
                 <div className="md:col-span-2">
                   <h3 className="text-xl font-bold text-secondary mb-3">TPO (Thermoplastic Polyolefin)</h3>
@@ -213,7 +186,7 @@ export default function CommercialRoofingPage() {
             </div>
 
             {/* EPDM */}
-            <div className="card p-8">
+            <div className="bg-white shadow-sm border-t-4 border-primary p-8">
               <div className="grid md:grid-cols-3 gap-6">
                 <div className="md:col-span-2">
                   <h3 className="text-xl font-bold text-secondary mb-3">EPDM (Ethylene Propylene Diene Monomer)</h3>
@@ -235,7 +208,7 @@ export default function CommercialRoofingPage() {
             </div>
 
             {/* Metal */}
-            <div className="card p-8">
+            <div className="bg-white shadow-sm border-t-4 border-primary p-8">
               <div className="grid md:grid-cols-3 gap-6">
                 <div className="md:col-span-2">
                   <h3 className="text-xl font-bold text-secondary mb-3">Commercial Metal Roofing</h3>
@@ -257,7 +230,7 @@ export default function CommercialRoofingPage() {
             </div>
 
             {/* Modified Bitumen */}
-            <div className="card p-8">
+            <div className="bg-white shadow-sm border-t-4 border-primary p-8">
               <div className="grid md:grid-cols-3 gap-6">
                 <div className="md:col-span-2">
                   <h3 className="text-xl font-bold text-secondary mb-3">Modified Bitumen</h3>
@@ -282,10 +255,10 @@ export default function CommercialRoofingPage() {
       </section>
 
       {/* Commercial Services */}
-      <section className="py-16">
+      <section className="py-16 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4">
           <div className="text-center mb-12">
-            <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-3">Our Commercial Roofing Services</h2>
+            <h2 className="section-title mb-3">Our Commercial Roofing Services</h2>
             <p className="text-gray-600 max-w-3xl mx-auto">From new construction to maintenance and repairs, we provide complete commercial roofing services.</p>
           </div>
 
@@ -312,33 +285,33 @@ export default function CommercialRoofingPage() {
             </div>
             <div className="card p-6">
               <h3 className="font-bold text-secondary mb-2">Emergency Services</h3>
-              <p className="text-gray-600 text-sm">24/7 <Link href="/services/emergency-roof-repair" className="text-primary hover:underline">emergency roof repair in Jacksonville FL</Link> for storm damage and active leaks. Tarping, temporary repairs, and damage documentation for insurance.</p>
+              <p className="text-gray-600 text-sm">24/7 <Link href="/services/emergency-roof-repair" className="text-primary hover:underline">emergency roof repair in Jacksonville FL</Link>{' '}for storm damage and active leaks. Tarping, temporary repairs, and damage documentation for insurance.</p>
             </div>
           </div>
         </div>
       </section>
 
       {/* Why Commercial Roofs Fail Early */}
-      <section className="py-16 bg-gray-50">
+      <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4">
           <div className="text-center mb-12">
-            <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-3">Why Commercial Roofs Fail Early</h2>
+            <h2 className="section-title mb-3">Why Commercial Roofs Fail Early</h2>
             <p className="text-gray-600 max-w-3xl mx-auto">Most premature commercial roof failures we see trace back to one of a handful of preventable causes. Knowing them helps you evaluate a bid, not just the price on it.</p>
           </div>
           <div className="grid md:grid-cols-2 gap-8">
-            <div className="card p-8">
+            <div className="bg-white shadow-sm border-t-4 border-primary p-8">
               <h3 className="text-xl font-bold text-secondary mb-3">Improper Drainage</h3>
               <p className="text-gray-600">Flat and low-slope commercial roofs need true positive slope, not just a flat membrane. Florida Building Code requires roofs to drain within 48 hours of rainfall. Ponding water is the single biggest cause of premature membrane failure we see on commercial buildings.</p>
             </div>
-            <div className="card p-8">
+            <div className="bg-white shadow-sm border-t-4 border-primary p-8">
               <h3 className="text-xl font-bold text-secondary mb-3">Recovering Over a Failed Layer</h3>
               <p className="text-gray-600">Florida code limits roofs to a single recover layer; once that layer already exists, a full tear-off is required. Recovering over a roof that&apos;s already been recovered traps moisture between layers and hides the deck damage underneath.</p>
             </div>
-            <div className="card p-8">
+            <div className="bg-white shadow-sm border-t-4 border-primary p-8">
               <h3 className="text-xl font-bold text-secondary mb-3">Bad Seam Welding</h3>
               <p className="text-gray-600">TPO seams that aren&apos;t properly hot-air welded open within a few years of installation. Seam failure is the most common cause of leaks we find on commercial roofs that are otherwise still within their expected service life.</p>
             </div>
-            <div className="card p-8">
+            <div className="bg-white shadow-sm border-t-4 border-primary p-8">
               <h3 className="text-xl font-bold text-secondary mb-3">Deferred Maintenance</h3>
               <p className="text-gray-600">A small puncture from rooftop equipment or foot traffic left unaddressed for a season becomes a full section replacement. Scheduled inspections catch these while they&apos;re still a $200 repair instead of a $20,000 one.</p>
             </div>
@@ -351,7 +324,7 @@ export default function CommercialRoofingPage() {
         <div className="max-w-7xl mx-auto px-4">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
-              <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-4">Why Jacksonville Businesses Choose Us</h2>
+              <h2 className="section-title mb-4">Why Jacksonville Businesses Choose Us</h2>
               <p className="text-gray-600 mb-6">Commercial roofing requires different expertise than residential work. Here&apos;s what sets us apart:</p>
 
               <div className="space-y-4">
@@ -393,7 +366,7 @@ export default function CommercialRoofingPage() {
                 </div>
               </div>
             </div>
-            <div className="bg-primary/10 rounded-xl p-8">
+            <div className="bg-primary/10 border-l-4 border-primary p-8">
               <h3 className="text-xl font-bold text-secondary mb-4">Maintenance Programs</h3>
               <p className="text-gray-600 mb-4">Extend your roof&apos;s lifespan and prevent costly emergency repairs with our maintenance programs:</p>
               <ul className="space-y-3 text-gray-600">
@@ -405,19 +378,21 @@ export default function CommercialRoofingPage() {
                 <li className="flex items-center gap-2"><span className="text-primary">&#10003;</span> Budget forecasting for replacements</li>
               </ul>
               <div className="mt-6">
-                <a href="tel:+19046065313" className="btn btn-primary w-full text-center">Call to Discuss Your Building</a>
+                <a href="tel:+19046065313" className="btn-notch bg-primary text-secondary hover:bg-primary-light w-full text-center">Call to Discuss Your Building</a>
               </div>
             </div>
           </div>
         </div>
       </section>
 
+      <FinancingBand heading="Commercial Roof Financing" covers="commercial roofing projects" applyId="cta-commercial-roofing-financing-apply" />
+
       {/* Industries */}
-      <section className="py-16">
+      <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
-              <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-3">Industries We Serve</h2>
+              <h2 className="section-title mb-3">Industries We Serve</h2>
               <p className="text-gray-600 mb-8">We provide commercial roofing services to a wide range of businesses.</p>
               <div className="grid grid-cols-2 gap-4">
                 {industries.map((industry) => (
@@ -427,7 +402,7 @@ export default function CommercialRoofingPage() {
                 ))}
               </div>
             </div>
-            <div className="rounded-2xl aspect-video overflow-hidden shadow-xl relative">
+            <div className="relative aspect-video overflow-hidden border-b-8 border-primary">
               <Image src="/images/commercial-flat-roof-coating-project-florida.webp" alt="Commercial flat roof coating project in Florida" title="Commercial flat roof coating in Florida" fill className="object-cover" />
             </div>
           </div>
@@ -438,17 +413,17 @@ export default function CommercialRoofingPage() {
       <section className="py-16 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4">
           <div className="text-center mb-12">
-            <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-3">Recent Commercial Projects</h2>
+            <h2 className="section-title mb-3">Recent Commercial Projects</h2>
             <p className="text-gray-600 max-w-3xl mx-auto">Real commercial roof replacements completed by our crews across Jacksonville and Northeast Florida.</p>
           </div>
           <div className="card p-6 mb-8 max-w-3xl mx-auto text-center">
-            <p className="text-gray-600"><strong>Featured project: Hotel Palms, Atlantic Beach.</strong> We replaced the roof on Hotel Palms, a retro-chic, refurbished 1947 motor court boutique hotel just three blocks from the ocean and adjacent to Beaches Town Center. See our work in <Link href="/roofing-atlantic-beach-fl" className="text-primary font-semibold hover:underline">Atlantic Beach</Link>.</p>
+            <p className="text-gray-600"><strong>Featured project: Hotel Palms, Atlantic Beach.</strong>{' '}We replaced the roof on Hotel Palms, a retro-chic, refurbished 1947 motor court boutique hotel just three blocks from the ocean and adjacent to Beaches Town Center. See our work in <Link href="/roofing-atlantic-beach-fl" className="text-primary font-semibold hover:underline">Atlantic Beach</Link>.</p>
           </div>
           <div className="grid md:grid-cols-2 gap-6">
-            <div className="rounded-2xl aspect-video overflow-hidden shadow-xl relative">
+            <div className="relative aspect-video overflow-hidden border-b-8 border-primary">
               <Image src="/images/commercial-roofing-crew-installing-underlayment-florida.webp" alt="Commercial roofing crew installing underlayment on a Florida property" title="Commercial roofing crew at work in Florida" fill sizes="(max-width: 768px) 100vw, 50vw" className="object-cover" />
             </div>
-            <div className="rounded-2xl aspect-video overflow-hidden shadow-xl relative">
+            <div className="relative aspect-video overflow-hidden border-b-8 border-primary">
               <Image src="/images/chimney-flashing-worker-commercial-roof-florida.webp" alt="Roofer performing chimney flashing work on a commercial roof in Florida" title="Commercial chimney flashing work in Florida" fill sizes="(max-width: 768px) 100vw, 50vw" className="object-cover" />
             </div>
           </div>
@@ -456,10 +431,10 @@ export default function CommercialRoofingPage() {
       </section>
 
       {/* Service Areas */}
-      <section className="py-16 bg-gray-50">
+      <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4">
           <div className="text-center mb-12">
-            <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-3">Commercial Roofing Service Areas in Northeast Florida</h2>
+            <h2 className="section-title mb-3">Commercial Roofing Service Areas in Northeast Florida</h2>
             <p className="text-gray-600 max-w-2xl mx-auto">
               We serve commercial clients throughout Duval, St. Johns, Clay, and Nassau counties.
             </p>
@@ -482,21 +457,21 @@ export default function CommercialRoofingPage() {
       </section>
 
       {/* FAQ Section */}
-      <section className="py-16">
+      <section className="py-16 bg-gray-50">
         <div className="max-w-4xl mx-auto px-4">
           <div className="text-center mb-12">
             <span className="inline-block text-primary font-semibold text-xs uppercase tracking-wider mb-3">Gimo&apos;s Roofing Answers</span>
-            <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-3">Commercial Roofing FAQ</h2>
+            <h2 className="section-title mb-3">Commercial Roofing FAQ</h2>
           </div>
           <FAQ faqs={faqs} />
         </div>
       </section>
 
       {/* Related Resources */}
-      <section className="py-16 bg-gray-50">
+      <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4">
           <div className="text-center mb-12">
-            <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-3">Commercial Roofing Resources</h2>
+            <h2 className="section-title mb-3">Commercial Roofing Resources</h2>
             <p className="text-gray-600 max-w-2xl mx-auto">Learn more about commercial roofing options, maintenance, and flat roof systems.</p>
           </div>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -531,11 +506,11 @@ export default function CommercialRoofingPage() {
       {/* CTA Section */}
       <section className="py-16 bg-primary">
         <div className="max-w-4xl mx-auto px-4 text-center">
-          <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-3">Need Commercial Roofing?</h2>
+          <h2 className="section-title mb-3">Need Commercial Roofing?</h2>
           <p className="text-secondary/80 mb-6">Get a free estimate for your commercial roofing project today.</p>
           <div className="flex flex-wrap justify-center gap-4">
-            <a href={estimateUrl} target="_blank" rel="noopener noreferrer" className="btn bg-secondary text-white hover:bg-secondary/90">Get Your Free Estimate</a>
-            <a href="tel:+19046065313" className="btn bg-white text-secondary hover:bg-gray-100">Call {phone}</a>
+            <a href={estimateUrl} target="_blank" rel="noopener noreferrer" className="btn-notch bg-secondary text-white hover:bg-secondary-light">Get Your Free Estimate</a>
+            <a href="tel:+19046065313" className="btn-notch bg-white text-secondary hover:bg-gray-100">Call {phone}</a>
           </div>
         </div>
       </section>

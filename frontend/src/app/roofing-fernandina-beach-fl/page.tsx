@@ -3,7 +3,10 @@ import Link from 'next/link'
 import Image from 'next/image'
 import FAQ from '@/components/FAQ'
 import AreaProjectPhotos from '@/components/AreaProjectPhotos'
-import HeroQuoteForm from '@/components/HeroQuoteForm'
+import PageHero from '@/components/PageHero'
+import ReviewRibbon from '@/components/ReviewRibbon'
+import ServiceCards from '@/components/ServiceCards'
+import FinancingBand from '@/components/FinancingBand'
 
 export const metadata: Metadata = {
   title: { absolute: "Roofing Fernandina Beach FL - Gimo's Roofing" },
@@ -31,7 +34,7 @@ const nearbyAreas = [
 ]
 
 const faqs = [
-  { question: "How much does a roof replacement cost in Fernandina Beach?", answer: "Most Fernandina Beach roof replacements run $11,000 to $42,000, with the spread driven by location on the island and material. A standard 1,800-2,400 sq ft architectural shingle roof in the newer subdivisions off Sadler Road or Bailey Road runs $13,000-$19,000. Homes in Amelia Island Plantation and Summer Beach with the salt-grade hardware upgrade and HOA-approved premium shingle run $18,000-$28,000. The Victorian homes in the historic downtown along South 7th Street, Atlantic Avenue, and the streets around Centre Street run $24,000-$48,000 because of the steep pitches, multiple gables, and turret elements typical of Victorian architecture. Aluminum standing seam metal on the oceanfront properties along Fletcher Avenue and South Fletcher pushes the range to $32,000-$70,000. We provide free written estimates and financing from $99/month throughout 32034 and 32035." },
+  { question: "How much does a roof replacement cost in Fernandina Beach?", answer: "Most Fernandina Beach roof replacements run $11,000 to $42,000, with the spread driven by location on the island and material. A standard 1,800-2,400 sq ft architectural shingle roof in the newer subdivisions off Sadler Road or Bailey Road runs $13,000-$19,000. Homes in Amelia Island Plantation and Summer Beach with the salt-grade hardware upgrade and HOA-approved premium shingle run $18,000-$28,000. The Victorian homes in the historic downtown along South 7th Street, Atlantic Avenue, and the streets around Centre Street run $24,000-$48,000 because of the steep pitches, multiple gables, and turret elements typical of Victorian architecture. Aluminum standing seam metal on the oceanfront properties along Fletcher Avenue and South Fletcher pushes the range to $32,000-$70,000. We provide free written estimates and financing on approved credit throughout 32034 and 32035." },
   { question: "What roofing materials actually hold up on Amelia Island?", answer: "On a barrier island like Amelia Island, you have three real choices and one to avoid. The best option for oceanfront and near-ocean homes (within roughly 1 mile of the Atlantic  --  Fletcher Avenue, the streets off Sadler Beach, the eastern half of Amelia Island Plantation) is aluminum standing seam metal. Aluminum doesn't rust like galvanized steel, holds up to direct salt spray for 40-60 years, and survives the wind. Second is impact-rated architectural shingle (Class 4) with stainless steel ring-shank fasteners  --  fine for the western half of the island and the downtown historic district. Third is concrete tile for the Mediterranean-style homes in the resort communities. The one to avoid: standard galvanized steel and any product fastened with electro-galvanized nails. Both will fail within 8 years anywhere on Amelia Island." },
   { question: "Do you work on historic Victorian homes in downtown Fernandina Beach?", answer: "Yes  --  and Fernandina's Victorian downtown is one of the more interesting historic districts in Florida because the housing stock is so cohesive. The streets around Centre Street, South 7th Street, Atlantic Avenue, and Beech Street are full of 1880s-1910s Victorian and Queen Anne homes with the steep pitches, multiple cross-gables, decorative bargeboards, octagonal turret elements, and original 5V crimp metal that defines the style. The Fernandina Beach Historic District requires a Certificate of Appropriateness from the Historic District Council for any visible roof change, and they're particular about material and color. We've handled COAs for properties all over the historic core and we know which products clear review (5V crimp galvalume in dark colors, certain heavy architectural shingles, standing seam metal in approved profiles) and which ones get rejected (light colors, smooth-look shingles, exposed-fastener metal in bright finishes)." },
   { question: "Why does Amelia Island weather wear roofs faster than the mainland?", answer: "Amelia Island is a true barrier island  --  it has the Atlantic on the east side, the Amelia River and Intracoastal on the west, and the Cumberland Sound to the north  --  so salt-laden air hits roofs from every direction with no inland buffering. We measure roof deterioration on Amelia Island as roughly 25-35% faster than equivalent properties on the Nassau County mainland. The damage shows up as accelerated granule loss on shingles, corroded fasteners and flashing, premature sealant failure on ridge caps, and aggressive algae growth in the constant humidity. The exposure is worst on the eastern (Atlantic) side and the northern tip near Fort Clinch, slightly better in the middle of the island, and least bad on the western side near the Amelia River. We adjust the hardware grade and material recommendation to where on the island your home actually sits." },
@@ -60,198 +63,157 @@ const breadcrumbSchema = {
   ]
 }
 
+const services = [
+  { title: "Island Roof Replacement", href: "/services/roof-replacement", text: "Complete tear-off with barrier island-grade materials rated for salt exposure and 130+ mph winds. Starting at $8,500.", image: "/images/residential-shingle-reroof-dumpster-jacksonville-fl.webp", alt: "New gray shingle roof with cleanup under way" },
+  { title: "Emergency Roof Repair in Fernandina Beach, FL", href: "/services/emergency-roof-repair", text: "24/7 emergency response for hurricane and nor'easter damage. Tarping, repairs, and insurance claim assistance across Amelia Island.", image: "/images/emergency-roof-repair-jacksonville-fl.webp", alt: "Crew working on a large shingle roof" },
+  { title: "Roof Repair in Fernandina Beach, FL", href: "/services/roof-repair", text: "Fix salt-corroded flashing, wind-lifted shingles, leaks, and UV damage with materials built for barrier island conditions.", image: "/images/roof-repair-in-progress-jacksonville.webp", alt: "Roof sections meeting at a valley" },
+  { title: "Victorian Home Roofing", text: "Period-appropriate materials and techniques for Fernandina's historic district. Steep-pitch expertise and preservation-compliant installation.", image: "/images/roofing-contractor-at-work.webp", alt: "Crew roofing an older home with a front porch and gable" },
+  { title: "Metal Roofing", href: "/services/metal-roofing", text: "Aluminum standing seam for maximum salt resistance. 40-60 year lifespan, ideal for oceanfront and historic properties.", image: "/images/metal-roof-installation-jacksonville-fl-3.webp", alt: "Brown metal roof panels and ridge cap" },
+  { title: "Roof Inspections", href: "/services/roof-inspection", text: "Annual barrier island property inspections. We check for salt corrosion, wind damage, and UV deterioration before they become costly problems.", image: "/images/aerial-roof-inspection-jacksonville-fl-4.webp", alt: "Aerial inspection view of a shingle roof" },
+  { title: "Gutters", href: "/services/roof-gutter", text: "Seamless aluminum gutter installation, repair, and replacement built to move the heavy island rainfall and resist Amelia Island salt air corrosion.", image: "/images/completed-roof-project-jacksonville.webp", alt: "Roof edges on a two-story home with new shingles" },
+  { title: "Roof Waterproofing", href: "/services/roof-waterproofing", text: "Protective roof coatings, flashing sealing, and membrane systems for the flat and low-slope sections common on coastal Fernandina Beach properties.", image: "/images/flat-roof-replacement-residential-jacksonville-fl-2.webp", alt: "White low-slope roof on a single-story home" },
+  { title: "Chimney Repair", href: "/services/chimney-repair", text: "Chimney cap replacement, flashing, and repointing for Fernandina Beach's historic downtown homes and coastal properties, where salt air and nor'easters accelerate mortar and metal corrosion.", image: "/images/chimney-cap-flashing-jacksonville-fl.webp", alt: "Chimney with a new metal cap" },
+]
+
 export default function FernandinaBeachPage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
 
-      {/* Hero — full-bleed photo background, single row, text over a gradient scrim on the left, quote form on the right */}
-      <section className="relative overflow-hidden bg-secondary">
-        <div className="absolute inset-0">
-          <Image src="/images/top-rated-roofer-jacksonville.webp" alt="Top-rated roofing company in Fernandina Beach FL" title="Top-rated roofing company in Fernandina Beach FL" fill className="object-cover" priority />
-          <div className="absolute inset-0 bg-secondary/70 lg:bg-gradient-to-r lg:from-secondary lg:via-secondary/85 lg:to-secondary/40" />
-        </div>
-        <div className="relative max-w-6xl mx-auto px-4 py-16 lg:py-24">
-          <div className="grid lg:grid-cols-2 gap-10 items-center">
-            <div className="text-white">
-              <p className="text-primary font-semibold mb-3">Serving {location} & Amelia Island | {county}</p>
-              <h1 className="text-4xl md:text-5xl font-bold mb-5">Roofing Fernandina Beach FL</h1>
-              <p className="text-lg text-gray-300 mb-8">
+      <PageHero
+        image="/images/roof-replacement-service-project.webp"
+        alt="New dark shingle roof on a two-story Florida home"
+        imageTitle="Roofing Fernandina Beach FL"
+        imagePosition="object-[50%_45%]"
+        eyebrow={<>Serving {location}{' '}& Amelia Island, {county}</>}
+        title="Roofing Fernandina Beach FL"
+        formLocation="Fernandina Beach"
+      >
+        <p className="text-lg md:text-xl text-gray-600">Trusted roofing for Amelia Island homes</p>
+      </PageHero>
+
+      <ReviewRibbon />
+
+      {/* Local intro + map */}
+      <section className="py-16 bg-white">
+        <div className="max-w-7xl mx-auto px-4">
+          <div className="grid lg:grid-cols-2 gap-10 lg:gap-14 items-center">
+            <div>
+              <h2 className="section-title mb-4">Top-Rated Roofing in Fernandina Beach, FL</h2>
+              <p className="text-gray-700 text-lg mb-4">
                 Amelia Island&apos;s trusted roofer for Victorian homes, coastal properties, and resort communities. Salt-resistant materials, historic preservation expertise, and 24/7 storm response serving ZIP codes 32034 and 32035.
               </p>
-              <div className="flex flex-wrap gap-4 mb-6">
-                <a href={estimateUrl} target="_blank" rel="noopener noreferrer" className="btn btn-primary px-6 py-3 font-semibold">Get Free Estimate</a>
-                <a href={`tel:+1${phone.replace(/\D/g, '')}`} className="btn bg-white text-secondary hover:bg-gray-100 px-6 py-3 font-semibold">{phone}</a>
-              </div>
-              <div className="flex flex-wrap gap-4 text-sm text-gray-300">
-                <span>✓ Licensed & Insured</span>
-                <span>✓ 5-Star Rated</span>
-                <span>✓ Coastal & Historic Specialists</span>
-              </div>
-            </div>
-            <HeroQuoteForm location="Fernandina Beach" />
-          </div>
-        </div>
-      </section>
-
-      {/* Stats */}
-      <section className="bg-primary py-5">
-        <div className="max-w-4xl mx-auto px-4">
-          <div className="flex flex-wrap justify-center gap-10 text-secondary">
-            <div className="text-center"><span className="text-3xl font-bold">500+</span><span className="text-sm ml-2">Roofs</span></div>
-            <div className="text-center"><span className="text-3xl font-bold">25</span><span className="text-sm ml-2">Years</span></div>
-            <div className="text-center"><span className="text-3xl font-bold">5.0</span><span className="text-sm ml-2">Star Rating</span></div>
-          </div>
-        </div>
-      </section>
-
-      {/* Local Elements: Map + Service Area (moved right after hero/stats, matching the Jacksonville reference pattern) */}
-      <section className="py-14">
-        <div className="max-w-6xl mx-auto px-4">
-          <div className="grid lg:grid-cols-2 gap-10 items-center">
-            <div>
-              <h3 className="text-2xl font-bold text-secondary mb-4">Top-Rated Roofing in Fernandina Beach, FL</h3>
               <p className="text-gray-600 mb-4">
-                Gimo&apos;s Roofing serves homeowners throughout Fernandina Beach and Amelia Island. From <Link href="/services/roof-repair" className="text-primary hover:underline">roof repair in Fernandina Beach</Link> and full <Link href="/services/roof-replacement" className="text-primary hover:underline">roof replacement</Link> to <Link href="/services/emergency-roof-repair" className="text-primary hover:underline">emergency roof repair</Link>, <Link href="/services/metal-roofing" className="text-primary hover:underline">metal roofing</Link>, and <Link href="/services/roof-gutter" className="text-primary hover:underline">gutter installation</Link>, our crews are the same local team on every job, not subcontractors.
+                Gimo&apos;s Roofing serves homeowners throughout Fernandina Beach and Amelia Island. From <Link href="/services/roof-repair" className="text-primary hover:underline">roof repair in Fernandina Beach</Link>{' '}and full <Link href="/services/roof-replacement" className="text-primary hover:underline">roof replacement</Link>{' '}to <Link href="/services/emergency-roof-repair" className="text-primary hover:underline">emergency roof repair</Link>, <Link href="/services/metal-roofing" className="text-primary hover:underline">metal roofing</Link>, and <Link href="/services/roof-gutter" className="text-primary hover:underline">gutter installation</Link>, our crews are the same local team on every job, not subcontractors.
               </p>
               <p className="text-gray-600 mb-6">
-                Proudly serving Fernandina Beach, Amelia Island, and all of {county}. Call Gimo&apos;s Roofing at <a href={`tel:+1${phone.replace(/\D/g, '')}`} className="text-primary font-semibold hover:underline">{phone}</a> for a free estimate!
+                Proudly serving Fernandina Beach, Amelia Island, and all of {county}. Call Gimo&apos;s Roofing at <a href={`tel:+1${phone.replace(/\D/g, '')}`} className="text-primary font-semibold hover:underline">{phone}</a>{' '}for a free estimate!
               </p>
-              <a href={estimateUrl} target="_blank" rel="noopener noreferrer" className="btn btn-primary px-6 py-3 font-semibold inline-block">Get Your Free Estimate</a>
+              <dl className="flex flex-wrap gap-x-10 gap-y-4 border-l-4 border-primary pl-6">
+                <div className="flex flex-col-reverse"><dt className="text-sm text-gray-600">Roofs</dt><dd className="text-3xl font-bold text-secondary">500+</dd></div>
+                <div className="flex flex-col-reverse"><dt className="text-sm text-gray-600">Years</dt><dd className="text-3xl font-bold text-secondary">25</dd></div>
+                <div className="flex flex-col-reverse"><dt className="text-sm text-gray-600">Star Rating</dt><dd className="text-3xl font-bold text-secondary">5.0</dd></div>
+              </dl>
             </div>
-            <div className="rounded-xl overflow-hidden shadow-lg">
+            <div className="overflow-hidden border-b-8 border-primary">
               <iframe src="https://maps.google.com/maps?q=Fernandina+Beach,+FL+32034&t=&z=12&ie=UTF8&iwloc=&output=embed" width="100%" height="400" style={{ border: 0 }} allowFullScreen loading="lazy" referrerPolicy="no-referrer-when-downgrade" title="Gimo's Roofing Service Area - Fernandina Beach FL"></iframe>
             </div>
           </div>
         </div>
       </section>
 
-      {/* Intro */}
-      <section className="py-14">
-        <div className="max-w-3xl mx-auto px-4">
-          <h2 className="text-2xl font-bold text-secondary mb-4">Your {location} &amp; Amelia Island Roofing Experts</h2>
-          <p className="text-gray-600 mb-4">
-            Fernandina Beach sits at the northern tip of Amelia Island, Florida&apos;s furthest-north barrier island and one of the state&apos;s most charming coastal communities. From the Victorian-era storefronts along Historic Downtown Centre Street to the resort communities of Amelia Island Plantation and Summer Beach, this bridge-access island blends historic character with coastal living in a way no other Northeast Florida town can match.
-          </p>
-          <p className="text-gray-600 mb-4">
-            That unique character creates unique roofing challenges. Barrier island exposure means salt spray from multiple directions, direct Atlantic hurricane paths, and relentless ocean winds that inland communities simply don&apos;t experience. Add in the preservation requirements of the historic district and the high standards of resort communities like American Beach and Old Town, and you need a roofer who understands every dimension of island roofing.
-          </p>
-          <p className="text-gray-600">
-            At Gimo&apos;s Roofing, we&apos;ve served {location} homeowners across every neighborhood on Amelia Island. Whether you need <Link href="/services/roof-replacement" className="text-primary hover:underline">a complete roof replacement</Link> on a Victorian gem, <Link href="/services/roof-repair" className="text-primary hover:underline">roof repair in Fernandina Beach</Link> on a beachfront property, or <Link href="/services/emergency-roof-repair" className="text-primary hover:underline">emergency storm repair in Fernandina Beach</Link> after a hurricane, our team delivers solutions built for barrier island conditions.
-          </p>
+      {/* Services */}
+      <section className="py-16 bg-gray-50">
+        <div className="max-w-7xl mx-auto px-4">
+          <h2 className="section-title text-center">Our Roofing Services in {location}</h2>
+          <ServiceCards services={services} />
         </div>
       </section>
 
-      {/* Why Coastal Expertise */}
-      <section className="py-14 bg-gray-50">
-        <div className="max-w-3xl mx-auto px-4">
-          <h2 className="text-2xl font-bold text-secondary mb-4">Why Amelia Island Roofs Need Coastal Expertise</h2>
-          <p className="text-gray-600 mb-4">
+      <section className="py-16 bg-white">
+        <div className="max-w-4xl mx-auto px-4">
+          <h2 className="section-title mb-5">Your {location}{' '}&amp; Amelia Island Roofing Experts</h2>
+          <div className="space-y-4 text-gray-600">
+            <p>
+              Fernandina Beach sits at the northern tip of Amelia Island, Florida&apos;s furthest-north barrier island and one of the state&apos;s most charming coastal communities. From the Victorian-era storefronts along Historic Downtown Centre Street to the resort communities of Amelia Island Plantation and Summer Beach, this bridge-access island blends historic character with coastal living in a way no other Northeast Florida town can match.
+            </p>
+            <p>
+              That unique character creates unique roofing challenges. Barrier island exposure means salt spray from multiple directions, direct Atlantic hurricane paths, and relentless ocean winds that inland communities simply don&apos;t experience. Add in the preservation requirements of the historic district and the high standards of resort communities like American Beach and Old Town, and you need a roofer who understands every dimension of island roofing.
+            </p>
+            <p>
+              At Gimo&apos;s Roofing, we&apos;ve served {location}{' '}homeowners across every neighborhood on Amelia Island. Whether you need <Link href="/services/roof-replacement" className="text-primary hover:underline">a complete roof replacement</Link>{' '}on a Victorian gem, <Link href="/services/roof-repair" className="text-primary hover:underline">roof repair in Fernandina Beach</Link>{' '}on a beachfront property, or <Link href="/services/emergency-roof-repair" className="text-primary hover:underline">emergency storm repair in Fernandina Beach</Link>{' '}after a hurricane, our team delivers solutions built for barrier island conditions.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section className="py-16 bg-secondary text-white">
+        <div className="max-w-7xl mx-auto px-4">
+          <h2 className="section-title !text-white mb-4">Why Amelia Island Roofs Need Coastal Expertise</h2>
+          <p className="text-gray-300 max-w-4xl mb-10">
             Amelia Island&apos;s barrier island geography creates roofing conditions that are measurably harsher than even nearby mainland communities. The combination of ocean exposure on both the Atlantic and Intracoastal sides, limited wind buffering, and constant humidity demands specialized knowledge and materials:
           </p>
-          <ul className="space-y-3 mb-6">
-            <li className="flex items-start gap-3">
-              <span className="text-primary font-bold mt-1">●</span>
-              <div><strong className="text-secondary">Island exposure to Atlantic storms:</strong> <span className="text-gray-600">As a barrier island accessed by bridge, Amelia Island sits directly in the path of Atlantic hurricanes and nor&apos;easters with no mainland buffer. Roofs here face stronger sustained winds and more intense storm surges than properties just across the Intracoastal Waterway. Florida Building Code requires 130+ mph wind ratings, but island homes benefit from exceeding those minimums.</span></div>
-            </li>
-            <li className="flex items-start gap-3">
-              <span className="text-primary font-bold mt-1">●</span>
-              <div><strong className="text-secondary">Victorian architecture preservation:</strong> <span className="text-gray-600">Fernandina Beach&apos;s historic downtown features dozens of Victorian-era structures with steep-pitch rooflines, decorative elements, and architectural details that must be preserved during any roofing project. We select materials that look authentic to the period while delivering modern wind and impact resistance.</span></div>
-            </li>
-            <li className="flex items-start gap-3">
-              <span className="text-primary font-bold mt-1">●</span>
-              <div><strong className="text-secondary">Salt air on a barrier island:</strong> <span className="text-gray-600">Unlike mainland coastal areas that face salt spray from one direction, barrier island properties get salt-laden air from both the ocean and the sound. This accelerates corrosion on metal fasteners, flashing, and hardware from every angle. We use stainless steel and aluminum components rated for severe coastal environments.</span></div>
-            </li>
-            <li className="flex items-start gap-3">
-              <span className="text-primary font-bold mt-1">●</span>
-              <div><strong className="text-secondary">Resort community standards:</strong> <span className="text-gray-600">Communities like Amelia Island Plantation, Summer Beach, and the Fort Clinch area maintain strict aesthetic and quality standards. We work within HOA and community guidelines, ensuring roofing materials, colors, and installation methods meet or exceed community requirements while maximizing coastal durability.</span></div>
-            </li>
-          </ul>
-          <p className="text-gray-600">
-            Learn more about <Link href="/blog/best-roofing-materials-florida" className="text-primary hover:underline">the best roofing materials for Florida</Link> and how to recognize <Link href="/blog/hurricane-roof-damage-signs-florida" className="text-primary hover:underline">hurricane damage on your roof</Link>.
+          <div className="grid md:grid-cols-2 gap-x-12 gap-y-8">
+            <div className="border-l-4 border-primary pl-6">
+              <h3 className="text-xl font-bold text-primary mb-2">Island exposure to Atlantic storms</h3>
+              <p className="text-gray-200">As a barrier island accessed by bridge, Amelia Island sits directly in the path of Atlantic hurricanes and nor&apos;easters with no mainland buffer. Roofs here face stronger sustained winds and more intense storm surges than properties just across the Intracoastal Waterway. Florida Building Code requires 130+ mph wind ratings, but island homes benefit from exceeding those minimums.</p>
+            </div>
+            <div className="border-l-4 border-primary pl-6">
+              <h3 className="text-xl font-bold text-primary mb-2">Victorian architecture preservation</h3>
+              <p className="text-gray-200">Fernandina Beach&apos;s historic downtown features dozens of Victorian-era structures with steep-pitch rooflines, decorative elements, and architectural details that must be preserved during any roofing project. We select materials that look authentic to the period while delivering modern wind and impact resistance.</p>
+            </div>
+            <div className="border-l-4 border-primary pl-6">
+              <h3 className="text-xl font-bold text-primary mb-2">Salt air on a barrier island</h3>
+              <p className="text-gray-200">Unlike mainland coastal areas that face salt spray from one direction, barrier island properties get salt-laden air from both the ocean and the sound. This accelerates corrosion on metal fasteners, flashing, and hardware from every angle. We use stainless steel and aluminum components rated for severe coastal environments.</p>
+            </div>
+            <div className="border-l-4 border-primary pl-6">
+              <h3 className="text-xl font-bold text-primary mb-2">Resort community standards</h3>
+              <p className="text-gray-200">Communities like Amelia Island Plantation, Summer Beach, and the Fort Clinch area maintain strict aesthetic and quality standards. We work within HOA and community guidelines, ensuring roofing materials, colors, and installation methods meet or exceed community requirements while maximizing coastal durability.</p>
+            </div>
+          </div>
+          <p className="text-gray-300 mt-10">
+            Learn more about <Link href="/blog/best-roofing-materials-florida" className="text-primary underline">the best roofing materials for Florida</Link>{' '}and how to recognize <Link href="/blog/hurricane-roof-damage-signs-florida" className="text-primary underline">hurricane damage on your roof</Link>.
           </p>
         </div>
       </section>
 
-      {/* Common Problems */}
-      <section className="py-14">
-        <div className="max-w-3xl mx-auto px-4">
-          <h2 className="text-2xl font-bold text-secondary mb-4">Common Roofing Problems on Amelia Island</h2>
-          <p className="text-gray-600 mb-6">
-            After years of serving {location} and Amelia Island homeowners, we see the same barrier island roofing issues repeatedly. Catching these early saves thousands in repairs:
+      <section className="py-16 bg-white">
+        <div className="max-w-7xl mx-auto px-4">
+          <h2 className="section-title mb-4">Common Roofing Problems on Amelia Island</h2>
+          <p className="text-gray-600 max-w-4xl mb-8">
+            After years of serving {location}{' '}and Amelia Island homeowners, we see the same barrier island roofing issues repeatedly. Catching these early saves thousands in repairs:
           </p>
-          <div className="grid sm:grid-cols-2 gap-4 mb-6">
-            <div className="bg-gray-50 p-5 rounded-lg">
-              <h3 className="font-bold text-secondary mb-2">Salt Corrosion on Island Properties</h3>
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            <div className="bg-gray-50 border-t-4 border-primary p-6">
+              <h3 className="text-lg font-bold text-secondary mb-2">Salt Corrosion on Island Properties</h3>
               <p className="text-gray-600 text-sm">Barrier island homes face salt exposure from both the Atlantic and Intracoastal sides. Metal flashing, fasteners, and roof vents corrode significantly faster than on the mainland. We replace all hardware with stainless steel or aluminum rated for severe coastal zones.</p>
             </div>
-            <div className="bg-gray-50 p-5 rounded-lg">
-              <h3 className="font-bold text-secondary mb-2">Victorian Steep-Pitch Challenges</h3>
+            <div className="bg-gray-50 border-t-4 border-primary p-6">
+              <h3 className="text-lg font-bold text-secondary mb-2">Victorian Steep-Pitch Challenges</h3>
               <p className="text-gray-600 text-sm">Historic Victorian roofs feature steep pitches, multiple dormers, turrets, and complex valleys that demand specialized installation techniques. Standard crews often struggle with these angles. Our team has extensive experience with the intricate geometry of Fernandina&apos;s Victorian rooflines.</p>
             </div>
-            <div className="bg-gray-50 p-5 rounded-lg">
-              <h3 className="font-bold text-secondary mb-2">Hurricane Vulnerability as Barrier Island</h3>
+            <div className="bg-gray-50 border-t-4 border-primary p-6">
+              <h3 className="text-lg font-bold text-secondary mb-2">Hurricane Vulnerability as Barrier Island</h3>
               <p className="text-gray-600 text-sm">Amelia Island&apos;s barrier island position means direct hurricane landfall exposure with no inland buffering. Wind-driven rain penetrates even small gaps, and uplift forces are amplified on the island&apos;s exposed lots. Proper underlayment and fastening patterns are critical for every installation.</p>
             </div>
-            <div className="bg-gray-50 p-5 rounded-lg">
-              <h3 className="font-bold text-secondary mb-2">Historic Metal Roof Restoration</h3>
+            <div className="bg-gray-50 border-t-4 border-primary p-6">
+              <h3 className="text-lg font-bold text-secondary mb-2">Historic Metal Roof Restoration</h3>
               <p className="text-gray-600 text-sm">Many of Fernandina Beach&apos;s historic homes feature original standing seam metal roofs that have weathered decades of coastal conditions. We restore and replace these systems with modern standing seam that honors the original aesthetic while providing superior wind and corrosion resistance.</p>
             </div>
           </div>
         </div>
       </section>
 
-      {/* Services */}
-      <section className="py-14 bg-gray-50">
-        <div className="max-w-4xl mx-auto px-4">
-          <h2 className="text-2xl font-bold text-secondary mb-8 text-center">Our Roofing Services in {location}</h2>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
-            <Link href="/services/roof-replacement" className="bg-white p-5 rounded-lg shadow-sm hover:shadow-md transition-shadow">
-              <h4 className="font-bold text-secondary mb-2">Island Roof Replacement</h4>
-              <p className="text-gray-600 text-sm">Complete tear-off with barrier island-grade materials rated for salt exposure and 130+ mph winds. Starting at $8,500.</p>
-            </Link>
-            <Link href="/services/emergency-roof-repair" className="bg-white p-5 rounded-lg shadow-sm hover:shadow-md transition-shadow">
-              <h4 className="font-bold text-secondary mb-2">Emergency Roof Repair in Fernandina Beach, FL</h4>
-              <p className="text-gray-600 text-sm">24/7 emergency response for hurricane and nor&apos;easter damage. Tarping, repairs, and insurance claim assistance across Amelia Island.</p>
-            </Link>
-            <Link href="/services/roof-repair" className="bg-white p-5 rounded-lg shadow-sm hover:shadow-md transition-shadow">
-              <h4 className="font-bold text-secondary mb-2">Roof Repair in Fernandina Beach, FL</h4>
-              <p className="text-gray-600 text-sm">Fix salt-corroded flashing, wind-lifted shingles, leaks, and UV damage with materials built for barrier island conditions.</p>
-            </Link>
-            <div className="bg-white p-5 rounded-lg shadow-sm">
-              <h4 className="font-bold text-secondary mb-2">Victorian Home Roofing</h4>
-              <p className="text-gray-600 text-sm">Period-appropriate materials and techniques for Fernandina&apos;s historic district. Steep-pitch expertise and preservation-compliant installation.</p>
-            </div>
-            <Link href="/services/metal-roofing" className="bg-white p-5 rounded-lg shadow-sm">
-              <h4 className="font-bold text-secondary mb-2">Metal Roofing</h4>
-              <p className="text-gray-600 text-sm">Aluminum standing seam for maximum salt resistance. 40-60 year lifespan, ideal for oceanfront and historic properties.</p>
-            </Link>
-            <div className="bg-white p-5 rounded-lg shadow-sm">
-              <h4 className="font-bold text-secondary mb-2">Roof Inspections</h4>
-              <p className="text-gray-600 text-sm">Annual barrier island property inspections. We check for salt corrosion, wind damage, and UV deterioration before they become costly problems.</p>
-            </div>
-            <Link href="/services/roof-gutter" className="bg-white p-5 rounded-lg shadow-sm">
-              <h4 className="font-bold text-secondary mb-2">Gutters</h4>
-              <p className="text-gray-600 text-sm">Seamless aluminum gutter installation, repair, and replacement built to move the heavy island rainfall and resist Amelia Island salt air corrosion.</p>
-            </Link>
-            <Link href="/services/roof-waterproofing" className="bg-white p-5 rounded-lg shadow-sm">
-              <h4 className="font-bold text-secondary mb-2">Roof Waterproofing</h4>
-              <p className="text-gray-600 text-sm">Protective roof coatings, flashing sealing, and membrane systems for the flat and low-slope sections common on coastal Fernandina Beach properties.</p>
-            </Link>
-            <Link href="/services/chimney-repair" className="bg-white p-5 rounded-lg shadow-sm">
-              <h4 className="font-bold text-secondary mb-2">Chimney Repair</h4>
-              <p className="text-gray-600 text-sm">Chimney cap replacement, flashing, and repointing for Fernandina Beach&apos;s historic downtown homes and coastal properties, where salt air and nor&apos;easters accelerate mortar and metal corrosion.</p>
-            </Link>
-          </div>
-        </div>
-      </section>
+      <FinancingBand heading="Roof Financing in Fernandina Beach" covers="roof replacement, roof repair, and siding projects" applyId="cta-fernandina-beach-financing-apply" />
+
+      <AreaProjectPhotos area="fernandina-beach" exclude={["/images/roof-replacement-service-project.webp"]} />
 
       {/* Customer Review */}
-      <section className="py-14">
+      <section className="py-16">
         <div className="max-w-3xl mx-auto px-4">
-          <h2 className="text-2xl font-bold text-secondary mb-6 text-center">What Our Customers Say</h2>
-          <div className="bg-gray-50 rounded-xl p-8">
+          <h2 className="section-title mb-6 text-center">What Our Customers Say</h2>
+          <div className="bg-gray-50 border-l-4 border-primary p-8">
             <div className="flex items-center gap-2 mb-4">
               {[...Array(5)].map((_, i) => (
                 <svg key={i} className="w-5 h-5 text-yellow-400 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
@@ -266,19 +228,17 @@ export default function FernandinaBeachPage() {
       </section>
 
       {/* FAQ Section */}
-      <section className="py-14">
+      <section className="py-16">
         <div className="max-w-3xl mx-auto px-4">
-          <h2 className="text-2xl font-bold text-secondary mb-8 text-center">Frequently Asked Questions</h2>
+          <h2 className="section-title mb-8 text-center">Frequently Asked Questions</h2>
           <FAQ faqs={faqs} />
         </div>
       </section>
 
-      <AreaProjectPhotos area="fernandina-beach" exclude={["/images/in-progress-reroof-jacksonville-fl-bg-poster.webp", "/images/in-progress-reroof-jacksonville-fl-bg.mp4", "/images/top-rated-roofer-jacksonville.webp"]} />
-
       {/* Nearby Areas & ZIP Coverage (merged — was two separate "where we serve" sections saying the same thing) */}
-      <section className="py-14 bg-gray-50">
+      <section className="py-16 bg-gray-50">
         <div className="max-w-4xl mx-auto px-4">
-          <h2 className="text-2xl font-bold text-secondary mb-6 text-center">Nearby Service Areas</h2>
+          <h2 className="section-title mb-6 text-center">Nearby Service Areas</h2>
           <div className="flex flex-wrap justify-center gap-3 mb-8">
             {nearbyAreas.map((area) => (
               <Link key={area.href} href={area.href} className="px-4 py-2 bg-white rounded-full shadow-sm text-gray-600 hover:text-primary hover:shadow-md transition-all">
@@ -305,16 +265,16 @@ export default function FernandinaBeachPage() {
             poster="/images/in-progress-reroof-jacksonville-fl-bg-poster.webp"
             className="absolute inset-0 w-full h-full object-cover hidden lg:block"
           >
-            <source src="/images/in-progress-reroof-jacksonville-fl-bg.mp4" type="video/mp4" />
+            <source src="/images/roofer-installing-shingles-jacksonville-fl-bg.mp4" type="video/mp4" />
           </video>
           <div className="absolute inset-0 bg-secondary/75" />
         </div>
         <div className="relative max-w-4xl mx-auto px-4 text-center text-white">
           <h2 className="text-2xl md:text-3xl font-bold mb-3">Ready for a Free Estimate?</h2>
-          <p className="text-gray-300 mb-6">Contact us today for expert coastal roofing services in {location} and Amelia Island.</p>
+          <p className="text-gray-300 mb-6">Contact us today for expert coastal roofing services in {location}{' '}and Amelia Island.</p>
           <div className="flex flex-wrap justify-center gap-4">
-            <a href={estimateUrl} target="_blank" rel="noopener noreferrer" className="btn btn-primary font-semibold">Get Your Free Estimate</a>
-            <a href={`tel:+1${phone.replace(/\D/g, '')}`} className="btn bg-white text-secondary hover:bg-gray-100">Call {phone}</a>
+            <a href={estimateUrl} target="_blank" rel="noopener noreferrer" className="btn-notch bg-primary text-secondary hover:bg-primary-light">Get Your Free Estimate</a>
+            <a href={`tel:+1${phone.replace(/\D/g, '')}`} className="btn-notch bg-white text-secondary hover:bg-gray-100">Call {phone}</a>
           </div>
         </div>
       </section>

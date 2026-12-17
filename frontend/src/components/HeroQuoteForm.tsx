@@ -16,15 +16,40 @@ interface HeroQuoteFormProps {
   location: string
   /** Optional heading override; defaults to `Get a Free Quote in {location}` */
   heading?: string
+  /** 'dark' drops the white card so the form can sit on a navy panel */
+  tone?: 'light' | 'dark'
+  /** Option value to preselect in the service field, e.g. "Roofing - Repair" */
+  service?: string
 }
 
-export default function HeroQuoteForm({ location, heading }: HeroQuoteFormProps) {
+export default function HeroQuoteForm({ location, heading, tone = 'light', service = '' }: HeroQuoteFormProps) {
+  const dark = tone === 'dark'
+  const compactField = 'w-full min-w-0 px-3 py-3 text-base md:text-sm text-gray-900 placeholder-gray-500 bg-white border border-gray-300 focus:ring-2 focus:ring-primary focus:outline-none'
+  const serviceOptions = (
+    <>
+      <option value="Roofing - Replacement">Roof Replacement</option>
+      <option value="Roofing - Repair">Roof Repair</option>
+      <option value="Roofing - Emergency">Emergency Roof Repair</option>
+      <option value="Roofing - New Construction">New Construction Roofing</option>
+      <option value="Roofing - Commercial">Commercial Roofing</option>
+      <option value="Roofing - Metal">Metal Roofing</option>
+      <option value="Roofing - Inspection">Roof Inspection</option>
+      <option value="Roofing - Waterproofing">Roof Waterproofing</option>
+      <option value="Gutters">Gutters</option>
+      <option value="Chimney">Chimney Repair</option>
+      <option value="Skylight">Skylights</option>
+      <option value="Siding - Installation">Siding Installation</option>
+      <option value="Siding - Repair">Siding Repair</option>
+      <option value="Other">Other</option>
+    </>
+  )
+  const labelClass = `block text-xs font-medium mb-1 ${dark ? 'text-gray-200' : 'text-gray-700'}`
   const [started, setStarted] = useState(false)
   const [formData, setFormData] = useState({
     name: '',
     phone: '',
     city: location,
-    service: '',
+    service,
     message: '',
   })
 
@@ -62,78 +87,85 @@ Please let me know about availability and pricing. Thank you!`
   }
 
   return (
-    <div className="bg-white rounded-2xl shadow-xl p-6 sm:p-7">
-      <h2 className="text-lg font-bold text-secondary mb-1">{heading || `Get a Free Quote in ${location}`}</h2>
-      <p className="text-gray-500 text-sm mb-5">We&apos;ll reach out on WhatsApp, usually within minutes.</p>
+    <div className={dark ? 'p-6 sm:p-8' : 'bg-white rounded-2xl shadow-xl p-6 sm:p-7'}>
+      <h2 className={`font-bold mb-1 ${dark ? 'text-2xl text-white' : 'text-lg text-secondary'}`}>{heading || `Get a Free Quote in ${location}`}</h2>
+      <p className={`text-sm mb-5 ${dark ? 'text-gray-300' : 'text-gray-500'}`}>We&apos;ll reach out on WhatsApp, usually within minutes.</p>
+      {dark ? (
+        <form onSubmit={handleSubmit} onFocus={trackStart} className="grid grid-cols-2 gap-3">
+          <input type="text" aria-label="Name" placeholder="Name *" autoComplete="name" value={formData.name} onChange={(e) => setFormData({ ...formData, name: e.target.value })} className={compactField} required />
+          <input type="tel" aria-label="Phone" placeholder="Phone *" autoComplete="tel" value={formData.phone} onChange={(e) => setFormData({ ...formData, phone: e.target.value })} className={compactField} required />
+          <input type="text" aria-label="City" placeholder="City *" value={formData.city} onChange={(e) => setFormData({ ...formData, city: e.target.value })} className={compactField} required />
+          <select aria-label="Service needed" value={formData.service} onChange={(e) => setFormData({ ...formData, service: e.target.value })} className={compactField} required>
+            <option value="">Service *</option>
+            {serviceOptions}
+          </select>
+          <textarea aria-label="How can we help? (optional)" placeholder="How can we help?" rows={2} value={formData.message} onChange={(e) => setFormData({ ...formData, message: e.target.value })} className={`${compactField} col-span-2 resize-none`} />
+          <button type="submit" className="btn-notch col-span-2 bg-primary text-secondary hover:bg-primary-light">Request My Free Quote</button>
+        </form>
+      ) : (
       <form onSubmit={handleSubmit} onFocus={trackStart} className="space-y-3">
         <div className="grid grid-cols-2 gap-3">
           <div>
-            <label className="block text-xs font-medium text-gray-700 mb-1">Name</label>
+            <label className={labelClass}>Name</label>
             <input
               type="text"
               value={formData.name}
               onChange={(e) => setFormData({ ...formData, name: e.target.value })}
               placeholder="Your name"
-              className="w-full px-3 py-2 text-sm border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent"
+              className="w-full px-3 py-2 text-sm text-gray-900 bg-white border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent"
               required
             />
           </div>
           <div>
-            <label className="block text-xs font-medium text-gray-700 mb-1">Phone</label>
+            <label className={labelClass}>Phone</label>
             <input
               type="tel"
               value={formData.phone}
               onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
               placeholder="(904) 555-0100"
-              className="w-full px-3 py-2 text-sm border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent"
+              className="w-full px-3 py-2 text-sm text-gray-900 bg-white border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent"
               required
             />
           </div>
         </div>
         <div>
-          <label className="block text-xs font-medium text-gray-700 mb-1">City</label>
+          <label className={labelClass}>City</label>
           <input
             type="text"
             value={formData.city}
             onChange={(e) => setFormData({ ...formData, city: e.target.value })}
-            className="w-full px-3 py-2 text-sm border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent"
+            className="w-full px-3 py-2 text-sm text-gray-900 bg-white border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent"
             required
           />
         </div>
         <div>
-          <label className="block text-xs font-medium text-gray-700 mb-1">What do you need?</label>
+          <label className={labelClass}>What do you need?</label>
           <select
             value={formData.service}
             onChange={(e) => setFormData({ ...formData, service: e.target.value })}
-            className="w-full px-3 py-2 text-sm border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent"
+            className="w-full px-3 py-2 text-sm text-gray-900 bg-white border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent"
             required
           >
             <option value="">Select one...</option>
-            <option value="Roofing - Replacement">Roof Replacement</option>
-            <option value="Roofing - Repair">Roof Repair</option>
-            <option value="Roofing - Emergency">Emergency Roof Repair</option>
-            <option value="Roofing - New Construction">New Construction Roofing</option>
-            <option value="Roofing - Commercial">Commercial Roofing</option>
-            <option value="Siding - Installation">Siding Installation</option>
-            <option value="Siding - Repair">Siding Repair</option>
-            <option value="Other">Other</option>
+            {serviceOptions}
           </select>
         </div>
         <div>
-          <label className="block text-xs font-medium text-gray-700 mb-1">How can we help? <span className="font-normal text-gray-400">(optional)</span></label>
+          <label className={labelClass}>How can we help? <span className="font-normal text-gray-400">(optional)</span></label>
           <textarea
             value={formData.message}
             onChange={(e) => setFormData({ ...formData, message: e.target.value })}
             placeholder="Tell us about your roof or project"
             rows={2}
-            className="w-full px-3 py-2 text-sm border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent resize-none"
+            className="w-full px-3 py-2 text-sm text-gray-900 bg-white border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent resize-none"
           />
         </div>
         <button type="submit" className="btn btn-primary w-full font-semibold">Request My Free Quote</button>
-        <p className="text-xs text-gray-500 text-center">
+        <p className={`text-xs text-center ${dark ? 'text-gray-300' : 'text-gray-500'}`}>
           Or call us directly: <a href={`tel:+1${DISPLAY_PHONE.replace(/\D/g, '')}`} className="text-primary font-semibold hover:underline">{DISPLAY_PHONE}</a>
         </p>
       </form>
+      )}
     </div>
   )
 }

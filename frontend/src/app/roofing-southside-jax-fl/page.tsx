@@ -3,7 +3,10 @@ import Link from 'next/link'
 import Image from 'next/image'
 import FAQ from '@/components/FAQ'
 import AreaProjectPhotos from '@/components/AreaProjectPhotos'
-import HeroQuoteForm from '@/components/HeroQuoteForm'
+import PageHero from '@/components/PageHero'
+import ReviewRibbon from '@/components/ReviewRibbon'
+import ServiceCards from '@/components/ServiceCards'
+import FinancingBand from '@/components/FinancingBand'
 
 export const metadata: Metadata = {
   title: { absolute: "Roofing Southside Jacksonville FL - Gimo's Roofing" },
@@ -62,212 +65,157 @@ const breadcrumbSchema = {
   ]
 }
 
+const services = [
+  { title: "Residential Roof Replacement", href: "/services/roof-replacement", text: "Complete tear-off and replacement for Southside homes. Architectural shingles, metal, and tile options. Starting at $7,500.", image: "/images/residential-shingle-reroof-dumpster-jacksonville-fl.webp", alt: "New gray shingle roof with cleanup under way" },
+  { title: "Commercial Roofing", href: "/services/commercial-roofing", text: "TPO, EPDM, modified bitumen, and metal systems for offices, retail, and restaurants. Minimal business disruption.", image: "/images/church-roof-replacement-jacksonville-fl-aerial.webp", alt: "Aerial view of a new shingle roof on a church" },
+  { title: "Roof Repair in Southside Jacksonville, FL", href: "/services/roof-repair", text: "Fast residential and commercial repairs for leaks, storm damage, and aging materials. Same-week scheduling available.", image: "/images/roof-repair-in-progress-jacksonville.webp", alt: "Roof sections meeting at a valley" },
+  { title: "Emergency Roof Repair in Southside Jacksonville, FL", href: "/services/emergency-roof-repair", text: "24/7 emergency response for hurricane and storm damage. Tarping, leak containment, and insurance claim assistance.", image: "/images/emergency-roof-repair-jacksonville-fl.webp", alt: "Crew working on a large shingle roof" },
+  { title: "Metal Roofing", href: "/services/metal-roofing", text: "Standing seam and corrugated metal for residential and commercial. 40-60 year lifespan with superior wind resistance.", image: "/images/metal-roof-installation-jacksonville-fl-3.webp", alt: "Brown metal roof panels and ridge cap" },
+  { title: "Roof Inspections", href: "/services/roof-inspection", text: "Free inspections for homes and commercial properties. Detailed reports with photos and repair recommendations.", image: "/images/aerial-roof-inspection-jacksonville-fl-4.webp", alt: "Aerial inspection view of a shingle roof" },
+  { title: "Gutters", href: "/services/roof-gutter", text: "Seamless gutter installation, repair, and replacement for Southside homes and high-traffic commercial properties where clogged drainage backs water onto flat and low-slope roofs.", image: "/images/completed-roof-project-jacksonville.webp", alt: "Roof edges on a two-story home with new shingles" },
+  { title: "Roof Waterproofing", href: "/services/roof-waterproofing", text: "Reflective roof coatings and flashing sealing for the flat and low-slope TPO and modified bitumen roofs common on Gate Parkway and Town Center commercial buildings.", image: "/images/flat-roof-replacement-residential-jacksonville-fl-2.webp", alt: "White low-slope roof on a single-story home" },
+  { title: "Chimney Repair", href: "/services/chimney-repair", text: "Chimney and rooftop flue flashing repair for Southside properties, fixing the aging penetration seals that are a common source of interior leaks near Gate Parkway and Town Center.", image: "/images/chimney-cap-flashing-jacksonville-fl.webp", alt: "Chimney with a new metal cap" },
+]
+
 export default function SouthsideJaxPage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
 
-      {/* Hero — full-bleed photo background, text over a gradient scrim on the left, quote form on the right */}
-      <section className="relative overflow-hidden bg-secondary">
-        <div className="absolute inset-0">
-          <Image src="/images/jacksonville-roofing-company.webp" alt="Roofing company serving Southside Jacksonville FL" title="Roofing company serving Southside Jacksonville FL" fill className="object-cover" priority />
-          <div className="absolute inset-0 bg-secondary/70 lg:bg-gradient-to-r lg:from-secondary lg:via-secondary/85 lg:to-secondary/40" />
-        </div>
-        <div className="relative max-w-6xl mx-auto px-4 py-16 lg:py-24">
-          <div className="grid lg:grid-cols-2 gap-10 items-center">
-            <div className="text-white">
-              <p className="text-primary font-semibold mb-3">Serving Southside Jacksonville & {county}</p>
-              <h1 className="text-4xl md:text-5xl font-bold mb-5">Roofing Southside Jacksonville FL</h1>
-              <p className="text-lg text-gray-300 mb-8">
+      <PageHero
+        image="/images/roof-repair-replacement-project.webp"
+        alt="Brown shingle roof with dormers on a home among trees"
+        imageTitle="Roofing Southside Jacksonville FL"
+        imagePosition="object-[50%_45%]"
+        eyebrow={<>Serving Southside Jacksonville & {county}</>}
+        title="Roofing Southside Jacksonville FL"
+        formLocation="Southside Jacksonville"
+      >
+        <p className="text-lg md:text-xl text-gray-600">Residential and commercial roofing on the Southside</p>
+      </PageHero>
+
+      <ReviewRibbon />
+
+      {/* Local intro + map */}
+      <section className="py-16 bg-white">
+        <div className="max-w-7xl mx-auto px-4">
+          <div className="grid lg:grid-cols-2 gap-10 lg:gap-14 items-center">
+            <div>
+              <h2 className="section-title mb-4">Top-Rated Roofing in Southside Jacksonville, FL</h2>
+              <p className="text-gray-700 text-lg mb-4">
                 Residential and commercial roofing for Jacksonville&apos;s Southside. Baymeadows, Deerwood, St. Johns Town Center, and The Avenues. Serving ZIP codes 32216, 32246, and 32256.
               </p>
-              <div className="flex flex-wrap gap-4 mb-6">
-                <a href={estimateUrl} target="_blank" rel="noopener noreferrer" className="btn btn-primary px-6 py-3 font-semibold">Get Free Estimate</a>
-                <a href={`tel:+1${phone.replace(/\D/g, '')}`} className="btn bg-white text-secondary hover:bg-gray-100 px-6 py-3 font-semibold">{phone}</a>
-              </div>
-              <div className="flex flex-wrap gap-4 text-sm text-gray-300">
-                <span>✓ Licensed & Insured</span>
-                <span>✓ 5-Star Rated</span>
-                <span>✓ Residential & Commercial</span>
-              </div>
-            </div>
-            <HeroQuoteForm location={location} />
-          </div>
-        </div>
-      </section>
-
-      {/* Stats */}
-      <section className="bg-primary py-5">
-        <div className="max-w-4xl mx-auto px-4">
-          <div className="flex flex-wrap justify-center gap-10 text-secondary">
-            <div className="text-center"><span className="text-3xl font-bold">500+</span><span className="text-sm ml-2">Roofs</span></div>
-            <div className="text-center"><span className="text-3xl font-bold">25</span><span className="text-sm ml-2">Years</span></div>
-            <div className="text-center"><span className="text-3xl font-bold">5.0</span><span className="text-sm ml-2">Star Rating</span></div>
-          </div>
-        </div>
-      </section>
-
-      {/* Local Elements: Map + Service Area (moved right after hero/stats, matching the Jacksonville reference pattern) */}
-      <section className="py-14">
-        <div className="max-w-6xl mx-auto px-4">
-          <div className="grid lg:grid-cols-2 gap-10 items-center">
-            <div>
-              <h3 className="text-2xl font-bold text-secondary mb-4">Top-Rated Roofing in Southside Jacksonville, FL</h3>
               <p className="text-gray-600 mb-4">
-                Gimo&apos;s Roofing serves homeowners and businesses across Southside Jacksonville, from Baymeadows and Deerwood to the St. Johns Town Center and Gate Parkway corridor. From <Link href="/services/roof-replacement" className="text-primary hover:underline">roof replacement</Link> and <Link href="/services/commercial-roofing" className="text-primary hover:underline">commercial roofing</Link> to <Link href="/services/roof-repair" className="text-primary hover:underline">roof repair in Southside Jacksonville, FL</Link>, <Link href="/services/emergency-roof-repair" className="text-primary hover:underline">emergency roof repair</Link>, and <Link href="/services/metal-roofing" className="text-primary hover:underline">metal roofing</Link>, our crews are the same local team on every job, not subcontractors.
+                Gimo&apos;s Roofing serves homeowners and businesses across Southside Jacksonville, from Baymeadows and Deerwood to the St. Johns Town Center and Gate Parkway corridor. From <Link href="/services/roof-replacement" className="text-primary hover:underline">roof replacement</Link>{' '}and <Link href="/services/commercial-roofing" className="text-primary hover:underline">commercial roofing</Link>{' '}to <Link href="/services/roof-repair" className="text-primary hover:underline">roof repair in Southside Jacksonville, FL</Link>, <Link href="/services/emergency-roof-repair" className="text-primary hover:underline">emergency roof repair</Link>, and <Link href="/services/metal-roofing" className="text-primary hover:underline">metal roofing</Link>, our crews are the same local team on every job, not subcontractors.
               </p>
               <p className="text-gray-600 mb-6">
-                Proudly serving Southside Jacksonville and all of Northeast Florida&apos;s residential and commercial communities. Call Gimo&apos;s Roofing at <a href={`tel:+1${phone.replace(/\D/g, '')}`} className="text-primary font-semibold hover:underline">{phone}</a> for a free estimate!
+                Proudly serving Southside Jacksonville and all of Northeast Florida&apos;s residential and commercial communities. Call Gimo&apos;s Roofing at <a href={`tel:+1${phone.replace(/\D/g, '')}`} className="text-primary font-semibold hover:underline">{phone}</a>{' '}for a free estimate!
               </p>
-              <a href={estimateUrl} target="_blank" rel="noopener noreferrer" className="btn btn-primary px-6 py-3 font-semibold inline-block">Get Your Free Estimate</a>
+              <dl className="flex flex-wrap gap-x-10 gap-y-4 border-l-4 border-primary pl-6">
+                <div className="flex flex-col-reverse"><dt className="text-sm text-gray-600">Roofs</dt><dd className="text-3xl font-bold text-secondary">500+</dd></div>
+                <div className="flex flex-col-reverse"><dt className="text-sm text-gray-600">Years</dt><dd className="text-3xl font-bold text-secondary">25</dd></div>
+                <div className="flex flex-col-reverse"><dt className="text-sm text-gray-600">Star Rating</dt><dd className="text-3xl font-bold text-secondary">5.0</dd></div>
+              </dl>
             </div>
-            <div className="rounded-xl overflow-hidden shadow-lg">
+            <div className="overflow-hidden border-b-8 border-primary">
               <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3442.71590544476!2d-81.65529292427262!3d30.359022903597385!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88e44b1e311da61b%3A0xe141a9eec11ad009!2sGimo&#39;s%20Roofing!5e0!3m2!1sen!2s!4v1771230427854!5m2!1sen!2s" width="100%" height="400" style={{ border: 0 }} allowFullScreen loading="lazy" referrerPolicy="no-referrer-when-downgrade" title="Gimo's Roofing Location"></iframe>
             </div>
           </div>
         </div>
       </section>
 
-      {/* Project Showcase */}
-      <section className="py-10 bg-white">
-        <div className="max-w-5xl mx-auto px-4">
-          <div className="grid md:grid-cols-2 gap-6">
-            <div className="rounded-xl overflow-hidden shadow-md relative aspect-[4/3]">
-              <Image src="/images/roofing-company-jacksonville.webp" alt="Roofing company serving Southside Jacksonville FL" title="Roofing Company - Southside Jacksonville FL" fill className="object-cover" />
-            </div>
-            <div className="rounded-xl overflow-hidden shadow-md relative aspect-[4/3]">
-              <Image src="/images/jacksonville-commercial-roofing.webp" alt="Commercial roofing services in Southside Jacksonville FL" title="Commercial Roofing - Southside Jacksonville FL" fill className="object-cover" />
-            </div>
+      {/* Services */}
+      <section className="py-16 bg-gray-50">
+        <div className="max-w-7xl mx-auto px-4">
+          <h2 className="section-title text-center">Our Roofing Services in {location}</h2>
+          <ServiceCards services={services} />
+        </div>
+      </section>
+
+      <section className="py-16 bg-white">
+        <div className="max-w-4xl mx-auto px-4">
+          <h2 className="section-title mb-5">Your {location}{' '}Roofing Experts</h2>
+          <div className="space-y-4 text-gray-600">
+            <p>
+              Southside Jacksonville is the commercial heart of Northeast Florida, home to the St. Johns Town Center, The Avenues Mall, and hundreds of office buildings, retail centers, and restaurants along Gate Parkway, Baymeadows Road, and Southside Boulevard. But the Southside is far more than a business district. Established residential neighborhoods in Baymeadows, Deerwood, Tinseltown, and the University Boulevard area house tens of thousands of families across ZIP codes 32216, 32246, and 32256, all zoned into Duval County Public Schools.
+            </p>
+            <p>
+              This mix of residential and commercial properties creates the highest concentration of diverse roofing needs in the Jacksonville metro area. From flat TPO roofs on shopping centers to aging shingle roofs on 1980s and 1990s subdivision homes, the Southside demands a roofing contractor who can handle it all.
+            </p>
+            <p>
+              As a roofing company Southside Jacksonville FL homeowners and businesses rely on, Gimo&apos;s Roofing serves both residential homeowners and commercial property managers throughout the Southside. Whether you need <Link href="/services/roof-replacement" className="text-primary hover:underline">a complete roof replacement</Link>{' '}for your Deerwood home, <Link href="/services/commercial-roofing" className="text-primary hover:underline">commercial roofing</Link>{' '}for your office building, or <Link href="/services/emergency-roof-repair" className="text-primary hover:underline">emergency roof repair in Southside Jacksonville, FL</Link>{' '}after a storm, our team delivers quality work with minimal disruption.
+            </p>
           </div>
         </div>
       </section>
 
-      {/* Intro */}
-      <section className="py-14">
-        <div className="max-w-3xl mx-auto px-4">
-          <h2 className="text-2xl font-bold text-secondary mb-4">Your {location} Roofing Experts</h2>
-          <p className="text-gray-600 mb-4">
-            Southside Jacksonville is the commercial heart of Northeast Florida, home to the St. Johns Town Center, The Avenues Mall, and hundreds of office buildings, retail centers, and restaurants along Gate Parkway, Baymeadows Road, and Southside Boulevard. But the Southside is far more than a business district. Established residential neighborhoods in Baymeadows, Deerwood, Tinseltown, and the University Boulevard area house tens of thousands of families across ZIP codes 32216, 32246, and 32256, all zoned into Duval County Public Schools.
-          </p>
-          <p className="text-gray-600 mb-4">
-            This mix of residential and commercial properties creates the highest concentration of diverse roofing needs in the Jacksonville metro area. From flat TPO roofs on shopping centers to aging shingle roofs on 1980s and 1990s subdivision homes, the Southside demands a roofing contractor who can handle it all.
-          </p>
-          <p className="text-gray-600">
-            As a roofing company Southside Jacksonville FL homeowners and businesses rely on, Gimo&apos;s Roofing serves both residential homeowners and commercial property managers throughout the Southside. Whether you need <Link href="/services/roof-replacement" className="text-primary hover:underline">a complete roof replacement</Link> for your Deerwood home, <Link href="/services/commercial-roofing" className="text-primary hover:underline">commercial roofing</Link> for your office building, or <Link href="/services/emergency-roof-repair" className="text-primary hover:underline">emergency roof repair in Southside Jacksonville, FL</Link> after a storm, our team delivers quality work with minimal disruption.
-          </p>
-        </div>
-      </section>
-
-      {/* Why Versatile Roofers */}
-      <section className="py-14 bg-gray-50">
-        <div className="max-w-3xl mx-auto px-4">
-          <h2 className="text-2xl font-bold text-secondary mb-4">Why Southside Jacksonville Needs Versatile Roofers</h2>
-          <p className="text-gray-600 mb-4">
+      <section className="py-16 bg-secondary text-white">
+        <div className="max-w-7xl mx-auto px-4">
+          <h2 className="section-title !text-white mb-4">Why Southside Jacksonville Needs Versatile Roofers</h2>
+          <p className="text-gray-300 max-w-4xl mb-10">
             Unlike purely residential areas, the Southside&apos;s blend of commercial corridors and residential neighborhoods requires a roofing company with broad expertise. Here&apos;s what sets Southside roofing apart:
           </p>
-          <ul className="space-y-3 mb-6">
-            <li className="flex items-start gap-3">
-              <span className="text-primary font-bold mt-1">●</span>
-              <div><strong className="text-secondary">Commercial flat roof expertise:</strong> <span className="text-gray-600">Office buildings, shopping centers, and restaurants along Gate Parkway and Baymeadows require specialized flat roofing systems like TPO, EPDM, and modified bitumen. These systems demand different skills and materials than residential steep-slope roofing.</span></div>
-            </li>
-            <li className="flex items-start gap-3">
-              <span className="text-primary font-bold mt-1">●</span>
-              <div><strong className="text-secondary">Diverse housing stock:</strong> <span className="text-gray-600">The Southside includes newer subdivisions built in the 2000s-2010s alongside established neighborhoods from the 1980s and 1990s. Older homes in Baymeadows may be on their second or third roof, while newer Deerwood properties may need their first replacement. Each requires a different approach.</span></div>
-            </li>
-            <li className="flex items-start gap-3">
-              <span className="text-primary font-bold mt-1">●</span>
-              <div><strong className="text-secondary">High-traffic area requiring fast work:</strong> <span className="text-gray-600">Commercial properties near St. Johns Town Center and The Avenues can&apos;t afford extended closures or disrupted parking lots. We coordinate with property managers to complete work efficiently while keeping businesses operational.</span></div>
-            </li>
-            <li className="flex items-start gap-3">
-              <span className="text-primary font-bold mt-1">●</span>
-              <div><strong className="text-secondary">Mixed-use buildings:</strong> <span className="text-gray-600">The Southside has a growing number of mixed-use developments with retail on the ground floor and residential above. These buildings require roofing solutions that account for both commercial durability and residential comfort.</span></div>
-            </li>
-          </ul>
-          <p className="text-gray-600">
-            Learn more about <Link href="/blog/best-roofing-materials-florida" className="text-primary hover:underline">the best roofing materials for Florida</Link> and how to <Link href="/blog/how-to-choose-roofing-contractor-jacksonville" className="text-primary hover:underline">choose the right roofing contractor in Jacksonville</Link>.
+          <div className="grid md:grid-cols-2 gap-x-12 gap-y-8">
+            <div className="border-l-4 border-primary pl-6">
+              <h3 className="text-xl font-bold text-primary mb-2">Commercial flat roof expertise</h3>
+              <p className="text-gray-200">Office buildings, shopping centers, and restaurants along Gate Parkway and Baymeadows require specialized flat roofing systems like TPO, EPDM, and modified bitumen. These systems demand different skills and materials than residential steep-slope roofing.</p>
+            </div>
+            <div className="border-l-4 border-primary pl-6">
+              <h3 className="text-xl font-bold text-primary mb-2">Diverse housing stock</h3>
+              <p className="text-gray-200">The Southside includes newer subdivisions built in the 2000s-2010s alongside established neighborhoods from the 1980s and 1990s. Older homes in Baymeadows may be on their second or third roof, while newer Deerwood properties may need their first replacement. Each requires a different approach.</p>
+            </div>
+            <div className="border-l-4 border-primary pl-6">
+              <h3 className="text-xl font-bold text-primary mb-2">High-traffic area requiring fast work</h3>
+              <p className="text-gray-200">Commercial properties near St. Johns Town Center and The Avenues can&apos;t afford extended closures or disrupted parking lots. We coordinate with property managers to complete work efficiently while keeping businesses operational.</p>
+            </div>
+            <div className="border-l-4 border-primary pl-6">
+              <h3 className="text-xl font-bold text-primary mb-2">Mixed-use buildings</h3>
+              <p className="text-gray-200">The Southside has a growing number of mixed-use developments with retail on the ground floor and residential above. These buildings require roofing solutions that account for both commercial durability and residential comfort.</p>
+            </div>
+          </div>
+          <p className="text-gray-300 mt-10">
+            Learn more about <Link href="/blog/best-roofing-materials-florida" className="text-primary underline">the best roofing materials for Florida</Link>{' '}and how to <Link href="/blog/how-to-choose-roofing-contractor-jacksonville" className="text-primary underline">choose the right roofing contractor in Jacksonville</Link>.
           </p>
         </div>
       </section>
 
-      {/* Common Roofing Challenges */}
-      <section className="py-14">
-        <div className="max-w-3xl mx-auto px-4">
-          <h2 className="text-2xl font-bold text-secondary mb-4">Common Roofing Challenges on the Southside</h2>
-          <p className="text-gray-600 mb-6">
+      <section className="py-16 bg-white">
+        <div className="max-w-7xl mx-auto px-4">
+          <h2 className="section-title mb-4">Common Roofing Challenges on the Southside</h2>
+          <p className="text-gray-600 max-w-4xl mb-8">
             After years of serving Southside property owners, we see these issues repeatedly across both residential and commercial roofs. Early detection prevents costly damage:
           </p>
-          <div className="grid sm:grid-cols-2 gap-4 mb-6">
-            <div className="bg-gray-50 p-5 rounded-lg">
-              <h3 className="font-bold text-secondary mb-2">Flat Roof Ponding & Leaks</h3>
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            <div className="bg-gray-50 border-t-4 border-primary p-6">
+              <h3 className="text-lg font-bold text-secondary mb-2">Flat Roof Ponding & Leaks</h3>
               <p className="text-gray-600 text-sm">Commercial flat roofs along Southside Blvd and Gate Parkway are prone to ponding water after heavy Florida rains. Standing water deteriorates roofing membranes and causes leaks into office spaces and retail areas. Proper drainage design is critical.</p>
             </div>
-            <div className="bg-gray-50 p-5 rounded-lg">
-              <h3 className="font-bold text-secondary mb-2">Aging Subdivision Shingles</h3>
+            <div className="bg-gray-50 border-t-4 border-primary p-6">
+              <h3 className="text-lg font-bold text-secondary mb-2">Aging Subdivision Shingles</h3>
               <p className="text-gray-600 text-sm">Many Baymeadows and Tinseltown homes built in the 1980s and 1990s are on original or second-generation shingle roofs that are past their useful life. Curling edges, missing granules, and persistent leaks signal it&apos;s time for replacement.</p>
             </div>
-            <div className="bg-gray-50 p-5 rounded-lg">
-              <h3 className="font-bold text-secondary mb-2">Storm Damage on Large Buildings</h3>
+            <div className="bg-gray-50 border-t-4 border-primary p-6">
+              <h3 className="text-lg font-bold text-secondary mb-2">Storm Damage on Large Buildings</h3>
               <p className="text-gray-600 text-sm">Large commercial buildings have massive roof surface areas that are highly vulnerable to hurricane and tropical storm damage. A single storm can cause tens of thousands of dollars in damage to a shopping center or office complex roof.</p>
             </div>
-            <div className="bg-gray-50 p-5 rounded-lg">
-              <h3 className="font-bold text-secondary mb-2">HVAC Penetration Issues</h3>
+            <div className="bg-gray-50 border-t-4 border-primary p-6">
+              <h3 className="text-lg font-bold text-secondary mb-2">HVAC Penetration Issues</h3>
               <p className="text-gray-600 text-sm">Commercial roofs on the Southside are covered with HVAC units, vents, and ductwork penetrations. Each penetration is a potential leak point. Deteriorated flashing and sealants around these units are the leading cause of commercial roof leaks.</p>
             </div>
           </div>
         </div>
       </section>
 
-      {/* Services */}
-      <section className="py-14 bg-gray-50">
-        <div className="max-w-4xl mx-auto px-4">
-          <h2 className="text-2xl font-bold text-secondary mb-8 text-center">Our Roofing Services in {location}</h2>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
-            <Link href="/services/roof-replacement" className="bg-white p-5 rounded-lg shadow-sm hover:shadow-md transition-shadow">
-              <h4 className="font-bold text-secondary mb-2">Residential Roof Replacement</h4>
-              <p className="text-gray-600 text-sm">Complete tear-off and replacement for Southside homes. Architectural shingles, metal, and tile options. Starting at $7,500.</p>
-            </Link>
-            <Link href="/services/commercial-roofing" className="bg-white p-5 rounded-lg shadow-sm hover:shadow-md transition-shadow">
-              <h4 className="font-bold text-secondary mb-2">Commercial Roofing</h4>
-              <p className="text-gray-600 text-sm">TPO, EPDM, modified bitumen, and metal systems for offices, retail, and restaurants. Minimal business disruption.</p>
-            </Link>
-            <Link href="/services/roof-repair" className="bg-white p-5 rounded-lg shadow-sm hover:shadow-md transition-shadow">
-              <h4 className="font-bold text-secondary mb-2">Roof Repair in Southside Jacksonville, FL</h4>
-              <p className="text-gray-600 text-sm">Fast residential and commercial repairs for leaks, storm damage, and aging materials. Same-week scheduling available.</p>
-            </Link>
-            <Link href="/services/emergency-roof-repair" className="bg-white p-5 rounded-lg shadow-sm hover:shadow-md transition-shadow">
-              <h4 className="font-bold text-secondary mb-2">Emergency Roof Repair in Southside Jacksonville, FL</h4>
-              <p className="text-gray-600 text-sm">24/7 emergency response for hurricane and storm damage. Tarping, leak containment, and insurance claim assistance.</p>
-            </Link>
-            <Link href="/services/metal-roofing" className="bg-white p-5 rounded-lg shadow-sm hover:shadow-md transition-shadow">
-              <h4 className="font-bold text-secondary mb-2">Metal Roofing</h4>
-              <p className="text-gray-600 text-sm">Standing seam and corrugated metal for residential and commercial. 40-60 year lifespan with superior wind resistance.</p>
-            </Link>
-            <div className="bg-white p-5 rounded-lg shadow-sm">
-              <h4 className="font-bold text-secondary mb-2">Roof Inspections</h4>
-              <p className="text-gray-600 text-sm">Free inspections for homes and commercial properties. Detailed reports with photos and repair recommendations.</p>
-            </div>
-            <Link href="/services/roof-gutter" className="bg-white p-5 rounded-lg shadow-sm hover:shadow-md transition-shadow">
-              <h4 className="font-bold text-secondary mb-2">Gutters</h4>
-              <p className="text-gray-600 text-sm">Seamless gutter installation, repair, and replacement for Southside homes and high-traffic commercial properties where clogged drainage backs water onto flat and low-slope roofs.</p>
-            </Link>
-            <Link href="/services/roof-waterproofing" className="bg-white p-5 rounded-lg shadow-sm hover:shadow-md transition-shadow">
-              <h4 className="font-bold text-secondary mb-2">Roof Waterproofing</h4>
-              <p className="text-gray-600 text-sm">Reflective roof coatings and flashing sealing for the flat and low-slope TPO and modified bitumen roofs common on Gate Parkway and Town Center commercial buildings.</p>
-            </Link>
-            <Link href="/services/chimney-repair" className="bg-white p-5 rounded-lg shadow-sm hover:shadow-md transition-shadow">
-              <h4 className="font-bold text-secondary mb-2">Chimney Repair</h4>
-              <p className="text-gray-600 text-sm">Chimney and rooftop flue flashing repair for Southside properties, fixing the aging penetration seals that are a common source of interior leaks near Gate Parkway and Town Center.</p>
-            </Link>
-          </div>
-        </div>
-      </section>
+      <FinancingBand heading="Roof Financing in Southside Jacksonville" covers="roof replacement, roof repair, and siding projects" applyId="cta-southside-jax-financing-apply" />
+
+      <AreaProjectPhotos area="southside-jax" exclude={["/images/roof-repair-replacement-project.webp"]} />
 
       {/* Customer Review */}
-      <section className="py-14">
+      <section className="py-16">
         <div className="max-w-3xl mx-auto px-4">
-          <h2 className="text-2xl font-bold text-secondary mb-6 text-center">What Our Customers Say</h2>
-          <div className="bg-gray-50 rounded-xl p-8">
+          <h2 className="section-title mb-6 text-center">What Our Customers Say</h2>
+          <div className="bg-gray-50 border-l-4 border-primary p-8">
             <div className="flex items-center gap-2 mb-4">
               {[...Array(5)].map((_, i) => (
                 <svg key={i} className="w-5 h-5 text-yellow-400 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
@@ -282,19 +230,17 @@ export default function SouthsideJaxPage() {
       </section>
 
       {/* FAQ Section */}
-      <section className="py-14">
+      <section className="py-16">
         <div className="max-w-3xl mx-auto px-4">
-          <h2 className="text-2xl font-bold text-secondary mb-8 text-center">Frequently Asked Questions</h2>
+          <h2 className="section-title mb-8 text-center">Frequently Asked Questions</h2>
           <FAQ faqs={faqs} />
         </div>
       </section>
 
-      <AreaProjectPhotos area="southside-jax" exclude={["/images/in-progress-reroof-jacksonville-fl-bg-poster.webp", "/images/in-progress-reroof-jacksonville-fl-bg.mp4", "/images/jacksonville-commercial-roofing.webp", "/images/jacksonville-roofing-company.webp", "/images/roofing-company-jacksonville.webp"]} />
-
       {/* Nearby Areas & ZIP Coverage (merged — was two separate "where we serve" sections saying the same thing) */}
-      <section className="py-14 bg-gray-50">
+      <section className="py-16 bg-gray-50">
         <div className="max-w-4xl mx-auto px-4">
-          <h2 className="text-2xl font-bold text-secondary mb-6 text-center">Nearby Service Areas</h2>
+          <h2 className="section-title mb-6 text-center">Nearby Service Areas</h2>
           <div className="flex flex-wrap justify-center gap-3 mb-8">
             {nearbyAreas.map((area) => (
               <Link key={area.href} href={area.href} className="px-4 py-2 bg-white rounded-full shadow-sm text-gray-600 hover:text-primary hover:shadow-md transition-all">
@@ -321,7 +267,7 @@ export default function SouthsideJaxPage() {
             poster="/images/in-progress-reroof-jacksonville-fl-bg-poster.webp"
             className="absolute inset-0 w-full h-full object-cover hidden lg:block"
           >
-            <source src="/images/in-progress-reroof-jacksonville-fl-bg.mp4" type="video/mp4" />
+            <source src="/images/roofer-installing-shingles-jacksonville-fl-bg.mp4" type="video/mp4" />
           </video>
           <div className="absolute inset-0 bg-secondary/75" />
         </div>
@@ -329,8 +275,8 @@ export default function SouthsideJaxPage() {
           <h2 className="text-2xl md:text-3xl font-bold mb-3">Ready for a Free Estimate?</h2>
           <p className="text-gray-300 mb-6">Contact us today for expert residential and commercial roofing services in {location}.</p>
           <div className="flex flex-wrap justify-center gap-4">
-            <a href={estimateUrl} target="_blank" rel="noopener noreferrer" className="btn btn-primary font-semibold">Get Your Free Estimate</a>
-            <a href={`tel:+1${phone.replace(/\D/g, '')}`} className="btn bg-white text-secondary hover:bg-gray-100">Call {phone}</a>
+            <a href={estimateUrl} target="_blank" rel="noopener noreferrer" className="btn-notch bg-primary text-secondary hover:bg-primary-light">Get Your Free Estimate</a>
+            <a href={`tel:+1${phone.replace(/\D/g, '')}`} className="btn-notch bg-white text-secondary hover:bg-gray-100">Call {phone}</a>
           </div>
         </div>
       </section>

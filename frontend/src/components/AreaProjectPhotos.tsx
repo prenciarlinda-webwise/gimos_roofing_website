@@ -45,15 +45,20 @@ export default function AreaProjectPhotos({ area, exclude = [] }: { area: keyof 
     })),
   }
 
+  const gridClass = photos.length === 1 ? 'max-w-2xl mx-auto'
+    : photos.length === 2 ? 'sm:grid-cols-2 max-w-4xl mx-auto'
+    : photos.length === 4 ? 'grid-cols-2 lg:grid-cols-4'
+    : 'grid-cols-2 md:grid-cols-3'
+
   return (
-    <section className="py-14 bg-white">
+    <section className="py-16 bg-white">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
-      <div className="max-w-6xl mx-auto px-4">
-        <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-2 text-center">Recent Roofing Projects in {cfg.name}</h2>
+      <div className="max-w-7xl mx-auto px-4">
+        <h2 className="section-title mb-2 text-center">Recent Roofing Projects in {cfg.name}</h2>
         <p className="text-gray-600 text-center mb-8 max-w-2xl mx-auto">Real Gimo&apos;s Roofing jobs completed in and around {cfg.name}.</p>
-        <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
+        <div className={`grid gap-4 ${gridClass}`}>
           {photos.map((p) => (
-            <figure key={p.id} className="rounded-xl overflow-hidden shadow-md bg-gray-50">
+            <figure key={p.id} className="overflow-hidden shadow-md bg-gray-50">
               <div className="relative aspect-[4/3]">
                 <Image src={p.image} alt={p.alt} title={p.imgTitle} fill sizes="(min-width: 768px) 33vw, 50vw" className="object-cover" loading="lazy" />
               </div>

@@ -177,7 +177,7 @@ export default function Footer() {
                     <svg className="w-5 h-5 mt-0.5 text-primary flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
                     </svg>
-                    <span>management@gimosroofing.com</span>
+                    <span className="min-w-0">management@<wbr />gimosroofing.com</span>
                   </a>
                 </li>
                 <li className="flex items-start gap-3 text-gray-300">
@@ -204,7 +204,7 @@ export default function Footer() {
               {serviceAreas.map((area) => (
                 <Link
                   key={area}
-                  href={`/roofing-${area.toLowerCase().replace(/\s+/g, '-')}-fl`}
+                  href={`/roofing-${area.toLowerCase().replace(/\./g, '').replace(/\s+/g, '-')}-fl`}
                   title={`Roofing Services in ${area}, FL`}
                   className="px-3 py-1 bg-white/5 rounded-full text-sm text-gray-300 hover:bg-primary hover:text-secondary transition-all"
                 >

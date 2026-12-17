@@ -37,7 +37,7 @@ export default function NotFound() {
         </p>
         <p className="text-gray-600 text-lg mb-8 max-w-xl mx-auto">
           Or call us at{' '}
-          <a href="tel:+19046065313" className="text-primary font-semibold hover:underline">(904) 606-5313</a> and we&apos;ll point you the right way.
+          <a href="tel:+19046065313" className="text-primary font-semibold hover:underline">(904) 606-5313</a>{' '}and we&apos;ll point you the right way.
         </p>
 
         <div className="grid md:grid-cols-2 gap-6 text-left">

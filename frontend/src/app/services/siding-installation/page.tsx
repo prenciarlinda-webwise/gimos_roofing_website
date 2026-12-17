@@ -2,6 +2,10 @@ import { Metadata } from 'next'
 import Link from 'next/link'
 import Image from 'next/image'
 import FAQ from '@/components/FAQ'
+import PageHero from '@/components/PageHero'
+import ReviewRibbon from '@/components/ReviewRibbon'
+import FinancingBand from '@/components/FinancingBand'
+import ProcessSteps from '@/components/ProcessSteps'
 
 export const metadata: Metadata = {
   title: { absolute: "Siding Installation - Gimo's Roofing" },
@@ -15,12 +19,7 @@ export const metadata: Metadata = {
 }
 
 const estimateUrl = 'https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing'
-const financingUrl = 'https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt='
 const phone = "(904) 606-5313"
-
-const StarIcon = () => (
-  <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-)
 
 const serviceAreas = [
   { name: "Jacksonville", slug: "roofing-jacksonville-fl", county: "Duval" },
@@ -72,7 +71,7 @@ const faqs = [
   { question: "How long does fiber cement siding last?", answer: "Fiber cement siding (Hardie board) lasts 30-50 years, making it one of the longest-lasting siding options. It requires repainting every 15-20 years but maintains structural integrity for decades." },
   { question: "Can siding be installed over existing siding?", answer: "Sometimes, but we don't recommend it. Installing over old siding can hide moisture damage, add unnecessary weight, and create an uneven surface. We remove old siding to inspect sheathing and ensure proper installation." },
   { question: "What happens if it rains during installation?", answer: "We don't install siding in rain. If rain is expected, we ensure your home is protected with house wrap and temporary coverings. We monitor weather closely and schedule work around significant rain events." },
-  { question: "Do you offer financing for siding projects?", answer: "Yes, we offer financing through EnerBank with competitive rates and terms up to 144 months. Many homeowners qualify for low monthly payments that make siding replacement affordable." }
+  { question: "Do you offer financing for siding projects?", answer: "Yes, we offer financing for siding projects on approved credit. The lender sets your rate, term, and payment." }
 ]
 
 const faqSchema = {
@@ -101,65 +100,42 @@ export default function SidingInstallationPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
 
-      {/* Hero Section — full-bleed photo background, single row, text over a gradient scrim on the left, photo visible on the right */}
-      <section className="relative overflow-hidden bg-secondary">
-        <div className="absolute inset-0">
-          <Image src="/images/vinyl-siding-installation-jacksonville-fl-2.webp" alt="Vinyl siding installation on a Jacksonville FL home" title="Siding installation Jacksonville FL" fill sizes="100vw" className="object-cover" priority />
-          <div className="absolute inset-0 bg-secondary/70 lg:bg-gradient-to-r lg:from-secondary lg:via-secondary/85 lg:to-secondary/20" />
-        </div>
-        <div className="relative max-w-7xl mx-auto px-4 py-16 lg:py-24">
-          <div className="max-w-xl text-white">
-            <nav className="text-sm mb-4">
-              <Link href="/" className="text-gray-300 hover:text-primary">Home</Link>
-              <span className="mx-2 text-gray-400">/</span>
-              <Link href="/services" className="text-gray-300 hover:text-primary">Services</Link>
-              <span className="mx-2 text-gray-400">/</span>
-              <span className="text-primary">Siding Installation</span>
-            </nav>
-            <h1 className="text-3xl md:text-4xl font-bold mb-4">Siding Installation - Vinyl, Hardie &amp; Fiber Cement</h1>
-            <p className="text-lg text-gray-200 mb-6">
-              Looking for siding Jacksonville FL homeowners recommend? Gimo&apos;s Roofing is a licensed team of siding contractors Jacksonville FL homeowners trust for vinyl siding, Hardie board, fiber cement, and engineered wood installations across Duval, St. Johns, Clay, and Nassau counties.
-            </p>
-            <div className="flex flex-col sm:flex-row gap-3 sm:gap-4">
-              <a href={estimateUrl} target="_blank" rel="noopener noreferrer" className="btn btn-primary w-full sm:w-auto">Get Free Estimate</a>
-              <a href="tel:+19046065313" className="btn bg-white text-secondary hover:bg-gray-100 w-full sm:w-auto">(904) 606-5313</a>
-            </div>
-          </div>
-        </div>
-      </section>
+      <PageHero
+        image="/images/vinyl-siding-installation-jacksonville-fl-2.webp"
+        alt="Vinyl siding installation on a Jacksonville FL home"
+        imageTitle="Siding Installation in Jacksonville FL"
+        imagePosition="object-center"
+        eyebrow={
+          <nav aria-label="Breadcrumb" className="text-sm font-medium mb-2">
+            <Link href="/" className="text-gray-600 hover:underline">Home</Link>
+            <span className="mx-2 text-gray-400">/</span>
+            <Link href="/services" className="text-gray-600 hover:underline">Services</Link>
+            <span className="mx-2 text-gray-400">/</span>
+            <span className="text-secondary">Siding Installation</span>
+          </nav>
+        }
+        title="Siding Installation - Vinyl, Hardie & Fiber Cement"
+        formLocation="Jacksonville"
+        formHeading="Get a Free Siding Quote"
+        formService="Siding - Installation"
+      >
+        <p className="text-lg md:text-xl text-gray-600">New siding for Northeast Florida homes</p>
+      </PageHero>
 
-      {/* Review Ribbon */}
-      <section className="bg-white border-b border-gray-200 py-4">
+      <ReviewRibbon />
+
+      {/* Intro */}
+      <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4">
-          <div className="flex flex-col md:flex-row items-center justify-center gap-4 md:gap-8">
-            <div className="flex items-center gap-3">
-              <span className="text-sm font-semibold text-secondary">FL License #CCC1332453</span>
-              <span className="text-gray-300">|</span>
-              <div className="flex text-primary">
-                <StarIcon /><StarIcon /><StarIcon /><StarIcon /><StarIcon />
-              </div>
-              <span className="text-sm font-semibold text-secondary">5-Star Rated by Jacksonville Homeowners</span>
-            </div>
-            <div className="flex items-center gap-6">
-              <a href="https://maps.app.goo.gl/hC3XuE5pKA2ypPAQA" target="_blank" rel="noopener" title="View Gimo's Roofing Google Reviews">
-                <Image src="/google-logo.png" alt="Read Gimo's Roofing reviews on Google" title="Google Reviews" width={80} height={28} className="h-7 w-auto object-contain" />
-              </a>
-              <a href="https://www.yelp.com/biz/gimos-renovation-and-roofing-jacksonville" target="_blank" rel="noopener" title="View Gimo's Roofing Yelp Reviews">
-                <Image src="/yelp-logo.svg" alt="Read Gimo's Roofing reviews on Yelp" title="Yelp Reviews" width={70} height={28} className="h-7 w-auto object-contain" unoptimized />
-              </a>
-              <a href="https://www.thumbtack.com/fl/jacksonville/roofing/gimos-renovation-roofing/service/478820963508404237" target="_blank" rel="noopener" title="View Gimo's Roofing Thumbtack Reviews">
-                <Image src="/thumbtack-logo.svg" alt="Read Gimo's Roofing reviews on Thumbtack" title="Thumbtack Reviews" width={36} height={36} className="h-7 w-auto object-contain" unoptimized />
-              </a>
-            </div>
-          </div>
+            <p className="max-w-4xl mx-auto text-center text-lg text-gray-700">Looking for siding Jacksonville FL homeowners recommend? Gimo&apos;s Roofing is a licensed team of siding contractors Jacksonville FL homeowners trust for vinyl siding, Hardie board, fiber cement, and engineered wood installations across Duval, St. Johns, Clay, and Nassau counties.</p>
         </div>
       </section>
 
       {/* Siding Types Overview */}
-      <section className="py-16">
+      <section className="py-16 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4">
           <div className="text-center mb-12">
-            <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-3">Siding Options We Install</h2>
+            <h2 className="section-title mb-3">Siding Options We Install</h2>
             <p className="text-gray-600 max-w-2xl mx-auto">Choose from a variety of quality siding materials, each with unique benefits for your home.</p>
           </div>
           <div className="grid md:grid-cols-2 gap-8">
@@ -184,10 +160,10 @@ export default function SidingInstallationPage() {
       </section>
 
       {/* Detailed Siding Types */}
-      <section className="py-16 bg-gray-50">
+      <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4">
           <div className="text-center mb-12">
-            <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-3">Siding Materials In-Depth</h2>
+            <h2 className="section-title mb-3">Siding Materials In-Depth</h2>
             <p className="text-gray-600 max-w-3xl mx-auto">Understanding the differences between siding materials helps you make the best choice for your home and budget.</p>
           </div>
 
@@ -198,7 +174,7 @@ export default function SidingInstallationPage() {
                 <div className="md:col-span-2">
                   <h3 className="text-xl font-bold text-secondary mb-3">Vinyl Siding</h3>
                   <p className="text-gray-600 mb-4">Vinyl siding remains America&apos;s most popular siding choice for good reason. It&apos;s affordable, requires virtually no maintenance, and comes in hundreds of colors and styles. Modern vinyl is far superior to products from decades ago, with better UV resistance and realistic wood-grain textures.</p>
-                  <p className="text-gray-600 mb-4">For Jacksonville homes, we recommend premium vinyl with enhanced UV inhibitors to prevent fading in our intense sun. Thicker panels (0.044&quot; or more) resist impact damage and last longer than builder-grade vinyl. If your existing vinyl is cracked or storm-damaged, our <Link href="/services/siding-repair" className="text-primary hover:underline">siding repair services</Link> can restore individual sections without a full replacement.</p>
+                  <p className="text-gray-600 mb-4">For Jacksonville homes, we recommend premium vinyl with enhanced UV inhibitors to prevent fading in our intense sun. Thicker panels (0.044&quot; or more) resist impact damage and last longer than builder-grade vinyl. If your existing vinyl is cracked or storm-damaged, our <Link href="/services/siding-repair" className="text-primary hover:underline">siding repair services</Link>{' '}can restore individual sections without a full replacement.</p>
                   <p className="text-gray-600"><strong>Typical cost:</strong> $4-8 per square foot installed. Premium insulated vinyl runs $6-10 per square foot.</p>
                 </div>
                 <div className="bg-gray-50 rounded-lg p-6">
@@ -326,10 +302,10 @@ export default function SidingInstallationPage() {
       </section>
 
       {/* Pricing Section */}
-      <section className="py-16">
+      <section className="py-16 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4">
           <div className="text-center mb-12">
-            <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-3">Siding Installation Costs in Jacksonville</h2>
+            <h2 className="section-title mb-3">Siding Installation Costs in Jacksonville</h2>
             <p className="text-gray-600 max-w-3xl mx-auto">Transparent pricing with no hidden fees. Prices include removal of old siding, installation, and cleanup.</p>
           </div>
 
@@ -394,44 +370,32 @@ export default function SidingInstallationPage() {
         </div>
       </section>
 
+      <FinancingBand heading="Siding Financing" covers="siding projects" applyId="cta-siding-installation-financing-apply" />
+
       {/* Installation Process */}
-      <section className="py-16 bg-gray-50">
+      <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4">
-          <div className="text-center mb-12">
-            <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-3">Our Siding Installation Process</h2>
+          <div className="text-center">
+            <h2 className="section-title mb-3">Our Siding Installation Process</h2>
             <p className="text-gray-600 max-w-3xl mx-auto">A complete siding installation involves more than just putting up new siding. Here&apos;s what to expect when you work with us.</p>
           </div>
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
-            <div className="text-center">
-              <div className="w-16 h-16 bg-primary text-secondary rounded-full flex items-center justify-center mx-auto mb-4 font-bold text-2xl">1</div>
-              <h3 className="font-bold text-secondary mb-2">Consultation & Estimate</h3>
-              <p className="text-gray-600 text-sm">We inspect your current siding, measure your home, discuss material options, and provide a detailed written estimate with no hidden fees.</p>
-            </div>
-            <div className="text-center">
-              <div className="w-16 h-16 bg-primary text-secondary rounded-full flex items-center justify-center mx-auto mb-4 font-bold text-2xl">2</div>
-              <h3 className="font-bold text-secondary mb-2">Removal & Preparation</h3>
-              <p className="text-gray-600 text-sm">We carefully remove old siding, inspect sheathing for damage, make repairs as needed, and install house wrap for weather protection.</p>
-            </div>
-            <div className="text-center">
-              <div className="w-16 h-16 bg-primary text-secondary rounded-full flex items-center justify-center mx-auto mb-4 font-bold text-2xl">3</div>
-              <h3 className="font-bold text-secondary mb-2">Installation</h3>
-              <p className="text-gray-600 text-sm">New siding is installed according to manufacturer specifications with proper fastening, flashing at windows and doors, and attention to detail.</p>
-            </div>
-            <div className="text-center">
-              <div className="w-16 h-16 bg-primary text-secondary rounded-full flex items-center justify-center mx-auto mb-4 font-bold text-2xl">4</div>
-              <h3 className="font-bold text-secondary mb-2">Cleanup & Walkthrough</h3>
-              <p className="text-gray-600 text-sm">We clean up all debris, conduct a final walkthrough with you, and ensure you&apos;re completely satisfied before considering the job complete.</p>
-            </div>
-          </div>
+          <ProcessSteps
+            steps={[
+              { title: "Consultation & Estimate", text: <>We inspect your current siding, measure your home, discuss material options, and provide a detailed written estimate with no hidden fees.</> },
+              { title: "Removal & Preparation", text: <>We carefully remove old siding, inspect sheathing for damage, make repairs as needed, and install house wrap for weather protection.</> },
+              { title: "Installation", text: <>New siding is installed according to manufacturer specifications with proper fastening, flashing at windows and doors, and attention to detail.</> },
+              { title: "Cleanup & Walkthrough", text: <>We clean up all debris, conduct a final walkthrough with you, and ensure you&apos;re completely satisfied before considering the job complete.</> },
+            ]}
+          />
         </div>
       </section>
 
       {/* Why Siding Fails */}
-      <section className="py-16">
+      <section className="py-16 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
-              <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-4">Why Siding Installations Fail</h2>
+              <h2 className="section-title mb-4">Why Siding Installations Fail</h2>
               <p className="text-gray-600 mb-4">Not all siding installations are equal. We regularly repair problems caused by improper installation. Understanding common issues helps you choose the right contractor.</p>
 
               <div className="space-y-4">
@@ -453,7 +417,7 @@ export default function SidingInstallationPage() {
                 </div>
               </div>
             </div>
-            <div className="rounded-2xl aspect-square overflow-hidden shadow-xl relative">
+            <div className="relative aspect-square overflow-hidden border-b-8 border-primary">
               <Image src="/images/siding-project-closeup.webp" alt="Quality siding installation detail" title="Quality siding installation detail" fill className="object-cover" />
             </div>
           </div>
@@ -461,10 +425,10 @@ export default function SidingInstallationPage() {
       </section>
 
       {/* Benefits */}
-      <section className="py-16 bg-gray-50">
+      <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4">
           <div className="text-center mb-12">
-            <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-3">Benefits of New Siding</h2>
+            <h2 className="section-title mb-3">Benefits of New Siding</h2>
           </div>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             {benefits.map((benefit) => (
@@ -488,7 +452,7 @@ export default function SidingInstallationPage() {
       <section className="py-16 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4">
           <div className="text-center mb-12">
-            <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-3">Siding for Jacksonville&apos;s Climate</h2>
+            <h2 className="section-title mb-3">Siding for Jacksonville&apos;s Climate</h2>
             <p className="text-gray-600 max-w-3xl mx-auto">Jacksonville&apos;s subtropical climate presents unique challenges for siding. Here&apos;s what we consider when recommending materials.</p>
           </div>
 
@@ -496,35 +460,35 @@ export default function SidingInstallationPage() {
             <div className="bg-white rounded-xl shadow-md p-6">
               <h3 className="text-xl font-bold text-secondary mb-3">Humidity & Moisture</h3>
               <p className="text-gray-600 mb-3">Jacksonville averages 74% humidity year-round. This constant moisture can cause problems with certain siding materials. Wood siding is particularly susceptible to moisture-related issues like rot, warping, and mold growth.</p>
-              <p className="text-gray-600"><strong>Our recommendation:</strong> Vinyl or fiber cement siding performs best in Jacksonville&apos;s humidity. Both are completely impervious to moisture damage.</p>
+              <p className="text-gray-600"><strong>Our recommendation:</strong>{' '}Vinyl or fiber cement siding performs best in Jacksonville&apos;s humidity. Both are completely impervious to moisture damage.</p>
             </div>
 
             <div className="bg-white rounded-xl shadow-md p-6">
               <h3 className="text-xl font-bold text-secondary mb-3">Intense UV Exposure</h3>
               <p className="text-gray-600 mb-3">Northeast Florida receives intense UV radiation that can fade and degrade siding. Cheaper vinyl products fade noticeably within 5-10 years. Dark colors fade faster than light colors.</p>
-              <p className="text-gray-600"><strong>Our recommendation:</strong> We use premium vinyl with enhanced UV stabilizers, or fiber cement which holds color better and can be repainted.</p>
+              <p className="text-gray-600"><strong>Our recommendation:</strong>{' '}We use premium vinyl with enhanced UV stabilizers, or fiber cement which holds color better and can be repainted.</p>
             </div>
 
             <div className="bg-white rounded-xl shadow-md p-6">
               <h3 className="text-xl font-bold text-secondary mb-3">Hurricane & Wind</h3>
               <p className="text-gray-600 mb-3">Jacksonville sits in hurricane territory. Siding must withstand high winds and flying debris. Proper installation is as important as material selection - improperly nailed siding becomes projectiles in high winds.</p>
-              <p className="text-gray-600"><strong>Our recommendation:</strong> We install to hurricane standards with proper fastening patterns. Fiber cement offers the best impact resistance.</p>
+              <p className="text-gray-600"><strong>Our recommendation:</strong>{' '}We install to hurricane standards with proper fastening patterns. Fiber cement offers the best impact resistance.</p>
             </div>
 
             <div className="bg-white rounded-xl shadow-md p-6">
               <h3 className="text-xl font-bold text-secondary mb-3">Termites & Pests</h3>
               <p className="text-gray-600 mb-3">Florida&apos;s termite pressure is among the highest in the nation. Wood and some engineered wood products can attract termites if not properly protected. Even minor moisture damage creates entry points.</p>
-              <p className="text-gray-600"><strong>Our recommendation:</strong> Vinyl and fiber cement are completely termite-proof. If you choose wood, we recommend cedar with proper treatment and maintenance.</p>
+              <p className="text-gray-600"><strong>Our recommendation:</strong>{' '}Vinyl and fiber cement are completely termite-proof. If you choose wood, we recommend cedar with proper treatment and maintenance.</p>
             </div>
           </div>
         </div>
       </section>
 
       {/* Service Areas */}
-      <section className="py-16">
+      <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4">
           <div className="text-center mb-12">
-            <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-3">Siding Installation Service Areas in Northeast Florida</h2>
+            <h2 className="section-title mb-3">Siding Installation Service Areas in Northeast Florida</h2>
             <p className="text-gray-600 max-w-2xl mx-auto">
               As trusted siding contractors Jacksonville FL homeowners rely on, we provide siding installation across Duval, St. Johns, Clay, and Nassau counties.
             </p>
@@ -547,11 +511,11 @@ export default function SidingInstallationPage() {
       </section>
 
       {/* FAQ Section */}
-      <section className="py-16">
+      <section className="py-16 bg-gray-50">
         <div className="max-w-4xl mx-auto px-4">
           <div className="text-center mb-12">
             <span className="inline-block text-primary font-semibold text-xs uppercase tracking-wider mb-3">Gimo&apos;s Roofing Answers</span>
-            <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-3">Siding Installation FAQ</h2>
+            <h2 className="section-title mb-3">Siding Installation FAQ</h2>
             <p className="text-gray-600">Common questions about siding installation in Jacksonville FL.</p>
           </div>
           <FAQ faqs={faqs} />
@@ -559,49 +523,37 @@ export default function SidingInstallationPage() {
       </section>
 
       {/* Related Resources */}
-      <section className="py-16 bg-gray-50">
+      <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4">
           <div className="text-center mb-12">
-            <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-3">Siding Resources</h2>
+            <h2 className="section-title mb-3">Siding Resources</h2>
             <p className="text-gray-600 max-w-2xl mx-auto">Learn more about siding options, maintenance, and related exterior services.</p>
           </div>
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-            <Link href="/services/siding-repair" className="bg-white rounded-xl shadow-md p-6 hover:shadow-lg transition-shadow group">
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <Link href="/services/siding-repair" className="card p-6 group">
               <h3 className="font-bold text-secondary mb-2 group-hover:text-primary transition-colors">Siding Repair Services</h3>
               <p className="text-gray-600 text-sm">Need repairs instead of replacement? We fix damaged, loose, and faded siding.</p>
             </Link>
-            <Link href="/services/roof-replacement" className="bg-white rounded-xl shadow-md p-6 hover:shadow-lg transition-shadow group">
+            <Link href="/services/roof-replacement" className="card p-6 group">
               <h3 className="font-bold text-secondary mb-2 group-hover:text-primary transition-colors">Roof Replacement</h3>
               <p className="text-gray-600 text-sm">Combining roof and siding projects saves money on setup and improves coordination.</p>
             </Link>
-            <Link href="/services/siding-repair" className="bg-white rounded-xl shadow-md p-6 hover:shadow-lg transition-shadow group">
+            <Link href="/services/siding-repair" className="card p-6 group">
               <h3 className="font-bold text-secondary mb-2 group-hover:text-primary transition-colors">Siding Repair &amp; Maintenance</h3>
               <p className="text-gray-600 text-sm">How to care for your new siding to maximize its lifespan and appearance.</p>
             </Link>
-            <Link href="/gallery" className="bg-white rounded-xl shadow-md p-6 hover:shadow-lg transition-shadow group">
+            <Link href="/gallery" className="card p-6 group">
               <h3 className="font-bold text-secondary mb-2 group-hover:text-primary transition-colors">Project Gallery</h3>
               <p className="text-gray-600 text-sm">See examples of our siding installations throughout Jacksonville.</p>
             </Link>
-            <Link href="/roof-financing-florida" className="bg-white rounded-xl shadow-md p-6 hover:shadow-lg transition-shadow group">
+            <Link href="/roof-financing-florida" className="card p-6 group">
               <h3 className="font-bold text-secondary mb-2 group-hover:text-primary transition-colors">Financing Options</h3>
               <p className="text-gray-600 text-sm">Make your siding project affordable with our financing programs.</p>
             </Link>
-            <Link href="/service-areas" className="bg-white rounded-xl shadow-md p-6 hover:shadow-lg transition-shadow group">
+            <Link href="/service-areas" className="card p-6 group">
               <h3 className="font-bold text-secondary mb-2 group-hover:text-primary transition-colors">Service Areas</h3>
               <p className="text-gray-600 text-sm">We serve Jacksonville and the surrounding Northeast Florida communities.</p>
             </Link>
-          </div>
-        </div>
-      </section>
-
-      {/* Related Resources */}
-      <section className="py-16 bg-gray-50">
-        <div className="max-w-7xl mx-auto px-4">
-          <div className="text-center mb-12">
-            <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-3">Siding Resources</h2>
-            <p className="text-gray-600 max-w-2xl mx-auto">Learn more about choosing the right siding material and how our warranty works.</p>
-          </div>
-          <div className="grid md:grid-cols-2 gap-6 max-w-3xl mx-auto">
             <Link href="/blog/how-to-choose-siding-for-florida-home" className="card p-6 group">
               <h3 className="font-bold text-secondary mb-2 group-hover:text-primary transition-colors">How to Choose Siding for Florida</h3>
               <p className="text-gray-600 text-sm">A complete guide to comparing vinyl, fiber cement, and other siding materials.</p>
@@ -617,11 +569,11 @@ export default function SidingInstallationPage() {
       {/* CTA Section */}
       <section className="py-16 bg-primary">
         <div className="max-w-4xl mx-auto px-4 text-center">
-          <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-3">Ready for New Siding?</h2>
+          <h2 className="section-title mb-3">Ready for New Siding?</h2>
           <p className="text-secondary/80 mb-6">Get a free estimate for your siding installation project today. We&apos;ll help you choose the best material for your home and budget.</p>
           <div className="flex flex-wrap justify-center gap-4">
-            <a href={estimateUrl} target="_blank" rel="noopener noreferrer" className="btn bg-secondary text-white hover:bg-secondary/90">Get Your Free Estimate</a>
-            <a href="tel:+19046065313" className="btn bg-white text-secondary hover:bg-gray-100">Call (904) 606-5313</a>
+            <a href={estimateUrl} target="_blank" rel="noopener noreferrer" className="btn-notch bg-secondary text-white hover:bg-secondary-light">Get Your Free Estimate</a>
+            <a href="tel:+19046065313" className="btn-notch bg-white text-secondary hover:bg-gray-100">Call (904) 606-5313</a>
           </div>
         </div>
       </section>

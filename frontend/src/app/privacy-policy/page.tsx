@@ -55,7 +55,7 @@ export default function PrivacyPolicyPage() {
               <li>Request a free estimate through our website or third-party tools (such as Roofr)</li>
               <li>Contact us via phone, email, or WhatsApp</li>
               <li>Fill out forms on our website</li>
-              <li>Apply for financing through our partners (such as EnerBank)</li>
+              <li>Apply for financing through our partners (such as Regions Bank)</li>
             </ul>
             <p>This information may include:</p>
             <ul>
@@ -93,7 +93,7 @@ export default function PrivacyPolicyPage() {
               <li><strong>Google Analytics:</strong> To analyze website traffic and usage patterns</li>
               <li><strong>Google Ads:</strong> To measure advertising effectiveness</li>
               <li><strong>Roofr:</strong> To provide instant roofing estimates</li>
-              <li><strong>EnerBank:</strong> To process financing applications</li>
+              <li><strong>Regions Bank:</strong> To process financing applications</li>
               <li><strong>WhatsApp:</strong> For customer communication</li>
               <li><strong>Cloudflare:</strong> For website security and performance</li>
             </ul>

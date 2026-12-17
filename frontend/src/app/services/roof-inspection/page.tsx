@@ -2,6 +2,10 @@ import { Metadata } from 'next'
 import Link from 'next/link'
 import Image from 'next/image'
 import FAQ from '@/components/FAQ'
+import PageHero from '@/components/PageHero'
+import ReviewRibbon from '@/components/ReviewRibbon'
+import FinancingBand from '@/components/FinancingBand'
+import ProcessSteps from '@/components/ProcessSteps'
 
 export const metadata: Metadata = {
   title: { absolute: "Roof Inspection Jacksonville FL - Free Estimates - Gimo's Roofing" },
@@ -18,10 +22,6 @@ export const metadata: Metadata = {
 const estimateUrl = 'https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing'
 const financingUrl = 'https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt='
 const phone = "(904) 606-5313"
-
-const StarIcon = () => (
-  <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-)
 
 const serviceAreas = [
   { name: "Jacksonville", slug: "roofing-jacksonville-fl", county: "Duval" },
@@ -82,102 +82,67 @@ export default function RoofInspectionPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
 
-      {/* Hero Section */}
-      <section className="bg-gradient-to-br from-secondary to-secondary/90 text-white py-16">
+      <PageHero
+        image="/images/aerial-roof-inspection-jacksonville-fl-4.webp"
+        alt="Aerial view of a large shingle roof during an inspection in Jacksonville FL"
+        imageTitle="Roof Inspection in Jacksonville FL"
+        imagePosition="object-center"
+        eyebrow={
+          <nav aria-label="Breadcrumb" className="text-sm font-medium mb-2">
+            <Link href="/" className="text-gray-600 hover:underline">Home</Link>
+            <span className="mx-2 text-gray-400">/</span>
+            <Link href="/services" className="text-gray-600 hover:underline">Services</Link>
+            <span className="mx-2 text-gray-400">/</span>
+            <span className="text-secondary">Roof Inspection</span>
+          </nav>
+        }
+        title="Roof Inspection - Jacksonville, FL"
+        formLocation="Jacksonville"
+        formHeading="Book a Free Roof Inspection"
+        formService="Roofing - Inspection"
+      >
+        <p className="text-lg md:text-xl text-gray-600">Straight answers, documented with photos</p>
+      </PageHero>
+
+      <ReviewRibbon />
+
+      {/* Intro */}
+      <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4">
-          <div className="grid lg:grid-cols-2 gap-12 items-center">
-            <div>
-              <nav className="text-sm mb-4">
-                <Link href="/" className="text-gray-300 hover:text-primary">Home</Link>
-                <span className="mx-2 text-gray-400">/</span>
-                <Link href="/services" className="text-gray-300 hover:text-primary">Services</Link>
-                <span className="mx-2 text-gray-400">/</span>
-                <span className="text-primary">Roof Inspection</span>
-              </nav>
-              <h1 className="text-3xl md:text-4xl font-bold mb-4">Roof Inspection - Jacksonville, FL</h1>
-              <p className="text-lg text-gray-200 mb-6">
-                Looking for a roof inspection near me in Jacksonville? Gimo&apos;s Roofing provides free roof inspections across Duval, St. Johns, Clay, and Nassau counties, plus 4-point, wind mitigation, and pre-purchase inspections. We document everything with photos and give you a straight answer, not a sales pitch.
-              </p>
-              <ul className="text-gray-200 mb-6 space-y-2">
-                <li className="flex items-center gap-2"><span className="text-primary">&#10003;</span> Free general roof inspections</li>
-                <li className="flex items-center gap-2"><span className="text-primary">&#10003;</span> 4-point and wind mitigation reports</li>
-                <li className="flex items-center gap-2"><span className="text-primary">&#10003;</span> Photo documentation for insurance claims</li>
-                <li className="flex items-center gap-2"><span className="text-primary">&#10003;</span> Licensed FL CCC1332453, CertainTeed Certified</li>
-              </ul>
-              <div className="flex flex-col sm:flex-row gap-3 sm:gap-4">
-                <a href={estimateUrl} target="_blank" rel="noopener noreferrer" className="btn btn-primary w-full sm:w-auto">Get Free Inspection</a>
-                <a href="tel:+19046065313" className="btn bg-white text-secondary hover:bg-gray-100 w-full sm:w-auto">(904) 606-5313</a>
+            <div className="grid lg:grid-cols-3 gap-10">
+              <p className="lg:col-span-2 text-lg text-gray-700">Looking for a roof inspection near me in Jacksonville? Gimo&apos;s Roofing provides free roof inspections across Duval, St. Johns, Clay, and Nassau counties, plus 4-point, wind mitigation, and pre-purchase inspections. We document everything with photos and give you a straight answer, not a sales pitch.</p>
+              <div className="self-start bg-gray-50 border-l-4 border-primary p-6 text-secondary">
+                <ul className="space-y-3 font-medium">
+                  <li className="flex items-start gap-3"><span className="text-primary font-bold" aria-hidden="true">&#10003;</span> Free general roof inspections</li>
+                  <li className="flex items-start gap-3"><span className="text-primary font-bold" aria-hidden="true">&#10003;</span> 4-point and wind mitigation reports</li>
+                  <li className="flex items-start gap-3"><span className="text-primary font-bold" aria-hidden="true">&#10003;</span> Photo documentation for insurance claims</li>
+                  <li className="flex items-start gap-3"><span className="text-primary font-bold" aria-hidden="true">&#10003;</span> Licensed FL CCC1332453, CertainTeed Certified</li>
+                </ul>
+                <p className="mt-5 pt-4 border-t border-gray-200 text-sm text-gray-600">Free roof inspections and financing available. Ivan, Owner. FL License CCC1332453.</p>
               </div>
             </div>
-            <div className="rounded-2xl aspect-video overflow-hidden shadow-xl relative">
-              <Image src="/images/roof-inspection-project-jacksonville-fl.webp" alt="Roof inspection in progress on a Jacksonville FL home" title="Roof inspection in Jacksonville FL" fill sizes="100vw" className="object-cover" priority />
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Trust Banner */}
-      <section className="bg-primary py-4">
-        <div className="max-w-7xl mx-auto px-4">
-          <div className="flex flex-col md:flex-row items-center justify-center gap-4 text-secondary text-center">
-            <div className="flex items-center gap-2">
-              <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M5 13l4 4L19 7" />
-              </svg>
-              <span className="font-bold">Free roof inspections and financing available. Ivan, Owner. FL License CCC1332453.</span>
-            </div>
-            <span className="hidden md:block">|</span>
-            <a href="tel:+19046065313" className="font-bold hover:underline">Call Now: {phone}</a>
-          </div>
-        </div>
-      </section>
-
-      {/* Review Ribbon */}
-      <section className="bg-white border-b border-gray-200 py-4">
-        <div className="max-w-7xl mx-auto px-4">
-          <div className="flex flex-col md:flex-row items-center justify-center gap-4 md:gap-8">
-            <div className="flex items-center gap-3">
-              <span className="text-sm font-semibold text-secondary">FL License #CCC1332453</span>
-              <span className="text-gray-300">|</span>
-              <div className="flex text-primary">
-                <StarIcon /><StarIcon /><StarIcon /><StarIcon /><StarIcon />
-              </div>
-              <span className="text-sm font-semibold text-secondary">5-Star Rated by Jacksonville Homeowners</span>
-            </div>
-            <div className="flex items-center gap-6">
-              <a href="https://maps.app.goo.gl/hC3XuE5pKA2ypPAQA" target="_blank" rel="noopener" title="View Gimo's Roofing Google Reviews">
-                <Image src="/google-logo.png" alt="Read Gimo's Roofing reviews on Google" title="Google Reviews" width={80} height={28} className="h-7 w-auto object-contain" />
-              </a>
-              <a href="https://www.yelp.com/biz/gimos-renovation-and-roofing-jacksonville" target="_blank" rel="noopener" title="View Gimo's Roofing Yelp Reviews">
-                <Image src="/yelp-logo.svg" alt="Read Gimo's Roofing reviews on Yelp" title="Yelp Reviews" width={70} height={28} className="h-7 w-auto object-contain" unoptimized />
-              </a>
-              <a href="https://www.thumbtack.com/fl/jacksonville/roofing/gimos-renovation-roofing/service/478820963508404237" target="_blank" rel="noopener" title="View Gimo's Roofing Thumbtack Reviews">
-                <Image src="/thumbtack-logo.svg" alt="Read Gimo's Roofing reviews on Thumbtack" title="Thumbtack Reviews" width={36} height={36} className="h-7 w-auto object-contain" unoptimized />
-              </a>
-            </div>
-          </div>
         </div>
       </section>
 
       {/* Why Get an Inspection */}
-      <section className="py-16">
+      <section className="py-16 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
-              <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-4">Why Jacksonville Homeowners Get a Roof Inspection</h2>
-              <p className="text-gray-600 mb-4">A roof inspection is the fastest way to find out what is actually going on above your ceiling before it becomes a leak, a denied insurance claim, or a surprise during a home sale. Jacksonville&apos;s combination of heat, humidity, heavy rain, and hurricane season wind puts more stress on a roof than most climates, which is why we recommend an inspection at least once a year. Every inspection comes from a licensed team of <Link href="/" className="text-primary hover:underline">Jacksonville FL roofers</Link> who also handle the repair.</p>
+              <h2 className="section-title mb-4">Why Jacksonville Homeowners Get a Roof Inspection</h2>
+              <p className="text-gray-600 mb-4">A roof inspection is the fastest way to find out what is actually going on above your ceiling before it becomes a leak, a denied insurance claim, or a surprise during a home sale. Jacksonville&apos;s combination of heat, humidity, heavy rain, and hurricane season wind puts more stress on a roof than most climates, which is why we recommend an inspection at least once a year. Every inspection comes from a licensed team of <Link href="/" className="text-primary hover:underline">Jacksonville FL roofers</Link>{' '}who also handle the repair.</p>
               <p className="text-gray-600 mb-4">Most inspections we perform fall into one of four situations: buying or selling a home, an insurance requirement (4-point or wind mitigation), after a storm to document damage, or routine maintenance on a roof over 10 years old.</p>
               <p className="text-gray-600 mb-4">Every inspection includes photo documentation, so whether you need it for your own records, an insurance adjuster, or a real estate closing, you walk away with something concrete, not just a verbal opinion.</p>
-              <p className="text-gray-600">Searching for a roof cleaning service because of black streaks or algae growth? Start with an inspection instead of booking a cleaning blind. See our guide on <Link href="/blog/roof-cleaning-pros-cons-florida" className="text-primary hover:underline">roof cleaning pros and cons in Florida</Link> to understand when cleaning actually helps versus when it is masking a bigger problem.</p>
+              <p className="text-gray-600">Searching for a roof cleaning service because of black streaks or algae growth? Start with an inspection instead of booking a cleaning blind. See our guide on <Link href="/blog/roof-cleaning-pros-cons-florida" className="text-primary hover:underline">roof cleaning pros and cons in Florida</Link>{' '}to understand when cleaning actually helps versus when it is masking a bigger problem.</p>
             </div>
             <div className="bg-gray-50 rounded-xl p-8">
               <h3 className="text-xl font-bold text-secondary mb-4">What We Check</h3>
               <ul className="space-y-3 text-gray-600">
-                <li className="flex items-start gap-3"><span className="text-primary mt-1">&#8226;</span><span><strong>Roofing surface:</strong> Cracking, curling, granule loss, missing or lifted shingles</span></li>
-                <li className="flex items-start gap-3"><span className="text-primary mt-1">&#8226;</span><span><strong>Flashing:</strong> Chimneys, vents, skylights, and wall transitions</span></li>
-                <li className="flex items-start gap-3"><span className="text-primary mt-1">&#8226;</span><span><strong>Decking:</strong> Soft spots, sagging, or visible damage where accessible</span></li>
-                <li className="flex items-start gap-3"><span className="text-primary mt-1">&#8226;</span><span><strong>Gutters and drainage:</strong> Proper flow and attachment</span></li>
-                <li className="flex items-start gap-3"><span className="text-primary mt-1">&#8226;</span><span><strong>Attic:</strong> Signs of active or past leaks, ventilation, insulation condition</span></li>
+                <li className="flex items-start gap-3"><span className="text-primary mt-1">&#8226;</span><span><strong>Roofing surface:</strong>{' '}Cracking, curling, granule loss, missing or lifted shingles</span></li>
+                <li className="flex items-start gap-3"><span className="text-primary mt-1">&#8226;</span><span><strong>Flashing:</strong>{' '}Chimneys, vents, skylights, and wall transitions</span></li>
+                <li className="flex items-start gap-3"><span className="text-primary mt-1">&#8226;</span><span><strong>Decking:</strong>{' '}Soft spots, sagging, or visible damage where accessible</span></li>
+                <li className="flex items-start gap-3"><span className="text-primary mt-1">&#8226;</span><span><strong>Gutters and drainage:</strong>{' '}Proper flow and attachment</span></li>
+                <li className="flex items-start gap-3"><span className="text-primary mt-1">&#8226;</span><span><strong>Attic:</strong>{' '}Signs of active or past leaks, ventilation, insulation condition</span></li>
               </ul>
             </div>
           </div>
@@ -185,10 +150,10 @@ export default function RoofInspectionPage() {
       </section>
 
       {/* Types of Inspections */}
-      <section className="py-16 bg-gray-50">
+      <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4">
           <div className="text-center mb-12">
-            <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-3">Types of Roof Inspections We Provide</h2>
+            <h2 className="section-title mb-3">Types of Roof Inspections We Provide</h2>
             <p className="text-gray-600 max-w-3xl mx-auto">Different situations call for different inspections. Here is what each one covers.</p>
           </div>
           <div className="grid md:grid-cols-2 gap-6">
@@ -221,31 +186,31 @@ export default function RoofInspectionPage() {
       </section>
 
       {/* Recent Inspections */}
-      <section className="py-16">
+      <section className="py-16 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4">
           <div className="text-center mb-12">
-            <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-3">Recent Roof Inspections in Jacksonville</h2>
+            <h2 className="section-title mb-3">Recent Roof Inspections in Jacksonville</h2>
             <p className="text-gray-600 max-w-3xl mx-auto">A look at real roof inspections completed across the Jacksonville area.</p>
           </div>
           <div className="grid md:grid-cols-3 gap-6">
-            <div className="rounded-2xl aspect-video overflow-hidden shadow-xl relative">
+            <div className="relative aspect-video overflow-hidden border-b-8 border-primary">
               <Image src="/images/roof-inspection-and-repair-near-me-jacksonville-fl.webp" alt="Roof inspection and repair assessment in Jacksonville FL" title="Roof inspection and repair in Jacksonville FL" fill sizes="(max-width: 768px) 100vw, 33vw" className="object-cover" />
             </div>
-            <div className="rounded-2xl aspect-video overflow-hidden shadow-xl relative">
+            <div className="relative aspect-video overflow-hidden border-b-8 border-primary">
               <Image src="/images/roof-inspection-near-me-jacksonville-fl.webp" alt="Roof inspection near me completed in Jacksonville FL" title="Roof inspection near me in Jacksonville FL" fill sizes="(max-width: 768px) 100vw, 33vw" className="object-cover" />
             </div>
-            <div className="rounded-2xl aspect-video overflow-hidden shadow-xl relative">
-              <Image src="/images/aerial-roof-inspection-jacksonville-fl-4.webp" alt="Aerial drone roof inspection in Jacksonville FL" title="Aerial roof inspection in Jacksonville FL" fill sizes="(max-width: 768px) 100vw, 33vw" className="object-cover" />
+            <div className="relative aspect-video overflow-hidden border-b-8 border-primary">
+              <Image src="/images/roof-inspection-project-jacksonville-fl.webp" alt="Close-up of architectural shingles, ridge caps and a roof vent in Jacksonville FL" title="Aerial roof inspection in Jacksonville FL" fill sizes="(max-width: 768px) 100vw, 33vw" className="object-cover" />
             </div>
           </div>
         </div>
       </section>
 
       {/* Pricing + CTA */}
-      <section className="py-16 bg-gray-50">
+      <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4">
           <div className="text-center mb-12">
-            <p className="text-gray-600 max-w-3xl mx-auto mb-4"><strong>General roof inspections are free with Gimo&apos;s Roofing.</strong> 4-point and wind mitigation reports run $75 to $150. Every inspection includes photo documentation. <a href={estimateUrl} id="cta-snippet-inspection-estimate" target="_blank" rel="noopener" className="text-primary font-semibold hover:underline">Schedule a free inspection</a> or call <a href="tel:+19046065313" id="cta-snippet-inspection-call" className="text-primary font-semibold hover:underline">(904) 606-5313</a>.</p>
+            <p className="text-gray-600 max-w-3xl mx-auto mb-4"><strong>General roof inspections are free with Gimo&apos;s Roofing.</strong> 4-point and wind mitigation reports run $75 to $150. Every inspection includes photo documentation. <a href={estimateUrl} id="cta-snippet-inspection-estimate" target="_blank" rel="noopener" className="text-primary font-semibold hover:underline">Schedule a free inspection</a>{' '}or call <a href="tel:+19046065313" id="cta-snippet-inspection-call" className="text-primary font-semibold hover:underline">(904) 606-5313</a>.</p>
           </div>
 
           <div className="grid md:grid-cols-3 gap-6 mb-8">
@@ -287,35 +252,23 @@ export default function RoofInspectionPage() {
         </div>
       </section>
 
+      <FinancingBand heading="Financing for Roof Repairs" covers="roof repairs and replacement" applyId="cta-roof-inspection-financing-apply" />
+
       {/* Process */}
-      <section className="py-16">
+      <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4">
-          <div className="text-center mb-12">
-            <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-3">Our Roof Inspection Process</h2>
+          <div className="text-center">
+            <h2 className="section-title mb-3">Our Roof Inspection Process</h2>
             <p className="text-gray-600 max-w-3xl mx-auto">From scheduling to your written report, here is what to expect.</p>
           </div>
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
-            <div className="text-center">
-              <div className="w-16 h-16 bg-primary text-secondary rounded-full flex items-center justify-center mx-auto mb-4 font-bold text-2xl">1</div>
-              <p className="font-bold text-secondary mb-2">Schedule</p>
-              <p className="text-gray-600 text-sm">Call (904) 606-5313 or request online. We typically schedule within a few days, faster for active leaks.</p>
-            </div>
-            <div className="text-center">
-              <div className="w-16 h-16 bg-primary text-secondary rounded-full flex items-center justify-center mx-auto mb-4 font-bold text-2xl">2</div>
-              <p className="font-bold text-secondary mb-2">On-site inspection</p>
-              <p className="text-gray-600 text-sm">We check the roof surface, flashing, gutters, and attic, and photograph everything we find.</p>
-            </div>
-            <div className="text-center">
-              <div className="w-16 h-16 bg-primary text-secondary rounded-full flex items-center justify-center mx-auto mb-4 font-bold text-2xl">3</div>
-              <p className="font-bold text-secondary mb-2">Written report</p>
-              <p className="text-gray-600 text-sm">You get a clear summary of what we found, with photos, whether that's good news or a repair list.</p>
-            </div>
-            <div className="text-center">
-              <div className="w-16 h-16 bg-primary text-secondary rounded-full flex items-center justify-center mx-auto mb-4 font-bold text-2xl">4</div>
-              <p className="font-bold text-secondary mb-2">Next steps</p>
-              <p className="text-gray-600 text-sm">If repairs are needed, we provide a firm written estimate. If not, you have documentation for your records or insurer.</p>
-            </div>
-          </div>
+          <ProcessSteps
+            steps={[
+              { title: "Schedule", text: <>Call (904) 606-5313 or request online. We typically schedule within a few days, faster for active leaks.</> },
+              { title: "On-site inspection", text: <>We check the roof surface, flashing, gutters, and attic, and photograph everything we find.</> },
+              { title: "Written report", text: <>You get a clear summary of what we found, with photos, whether that's good news or a repair list.</> },
+              { title: "Next steps", text: <>If repairs are needed, we provide a firm written estimate. If not, you have documentation for your records or insurer.</> },
+            ]}
+          />
         </div>
       </section>
 
@@ -323,9 +276,9 @@ export default function RoofInspectionPage() {
       <section className="py-16 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4">
           <div className="text-center mb-12">
-            <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-3">Roof Inspection Service Areas in Northeast Florida</h2>
+            <h2 className="section-title mb-3">Roof Inspection Service Areas in Northeast Florida</h2>
             <p className="text-gray-600 max-w-2xl mx-auto">
-              We provide roof inspections across Duval, St. Johns, Clay, and Nassau counties, including <Link href="/roofing-southside-jax-fl" className="text-primary hover:underline">Arlington</Link> and every neighborhood listed below.
+              We provide roof inspections across Duval, St. Johns, Clay, and Nassau counties, including <Link href="/roofing-southside-jax-fl" className="text-primary hover:underline">Arlington</Link>{' '}and every neighborhood listed below.
             </p>
           </div>
           <div className="space-y-8">
@@ -346,11 +299,11 @@ export default function RoofInspectionPage() {
       </section>
 
       {/* FAQ Section */}
-      <section className="py-16">
+      <section className="py-16 bg-white">
         <div className="max-w-4xl mx-auto px-4">
           <div className="text-center mb-12">
             <span className="inline-block text-primary font-semibold text-xs uppercase tracking-wider mb-3">Gimo&apos;s Roofing Answers</span>
-            <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-3">Roof Inspection FAQ</h2>
+            <h2 className="section-title mb-3">Roof Inspection FAQ</h2>
           </div>
           <FAQ faqs={faqs} />
         </div>
@@ -360,7 +313,7 @@ export default function RoofInspectionPage() {
       <section className="py-16 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4">
           <div className="text-center mb-12">
-            <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-3">Related Roofing Services</h2>
+            <h2 className="section-title mb-3">Related Roofing Services</h2>
             <p className="text-gray-600 max-w-2xl mx-auto">An inspection is often the first step. Here is what typically comes next.</p>
           </div>
           <div className="grid md:grid-cols-3 gap-6">
@@ -381,10 +334,10 @@ export default function RoofInspectionPage() {
       </section>
 
       {/* Related Resources */}
-      <section className="py-16 bg-gray-50">
+      <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4">
           <div className="text-center mb-12">
-            <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-3">Roof Inspection Resources</h2>
+            <h2 className="section-title mb-3">Roof Inspection Resources</h2>
             <p className="text-gray-600 max-w-2xl mx-auto">Learn more about Florida insurance inspections and what they mean for your roof.</p>
           </div>
           <div className="grid md:grid-cols-3 gap-6">
@@ -407,12 +360,12 @@ export default function RoofInspectionPage() {
       {/* CTA Section */}
       <section className="py-16 bg-primary">
         <div className="max-w-4xl mx-auto px-4 text-center">
-          <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-3">Schedule Your Free Roof Inspection</h2>
+          <h2 className="section-title mb-3">Schedule Your Free Roof Inspection</h2>
           <p className="text-secondary/80 mb-6">A licensed, CertainTeed Certified Jacksonville roofing contractor. FL License CCC1332453.</p>
           <div className="flex flex-wrap justify-center gap-4">
-            <a href={estimateUrl} target="_blank" rel="noopener noreferrer" className="btn bg-secondary text-white hover:bg-secondary/90">Get Free Inspection</a>
-            <a href={financingUrl} target="_blank" rel="noopener noreferrer" className="btn bg-white text-secondary hover:bg-gray-100">Apply for Financing</a>
-            <a href="tel:+19046065313" className="btn bg-white text-secondary hover:bg-gray-100">Call (904) 606-5313</a>
+            <a href={estimateUrl} target="_blank" rel="noopener noreferrer" className="btn-notch bg-secondary text-white hover:bg-secondary-light">Get Free Inspection</a>
+            <a href={financingUrl} target="_blank" rel="noopener noreferrer" className="btn-notch bg-white text-secondary hover:bg-gray-100">Apply for Financing</a>
+            <a href="tel:+19046065313" className="btn-notch bg-white text-secondary hover:bg-gray-100">Call (904) 606-5313</a>
           </div>
         </div>
       </section>

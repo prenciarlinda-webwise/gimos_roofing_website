@@ -111,7 +111,7 @@ export default function ContactPage() {
             <div className="bg-gray-50 rounded-2xl p-8">
               <h2 className="text-2xl font-bold text-secondary mb-4">Financing Available</h2>
               <p className="text-gray-600 mb-6">
-                Don&apos;t let budget concerns stop your roofing project. We offer flexible financing options through EnerBank to help make your new roof affordable.
+                Don&apos;t let budget concerns stop your roofing project. Financing is available on approved credit.
               </p>
 
               <div className="space-y-4 mb-6">

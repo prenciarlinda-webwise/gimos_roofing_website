@@ -2,13 +2,17 @@ import { Metadata } from 'next'
 import Link from 'next/link'
 import Image from 'next/image'
 import FAQ from '@/components/FAQ'
+import PageHero from '@/components/PageHero'
+import ReviewRibbon from '@/components/ReviewRibbon'
+import FinancingBand from '@/components/FinancingBand'
+import ProcessSteps from '@/components/ProcessSteps'
 
 export const metadata: Metadata = {
   title: { absolute: "24/7 Emergency Roof Repair Jacksonville FL - Gimo's Roofing" },
-  description: "24 hour roofer near me in Jacksonville, FL? Emergency roof repair 24/7 with $0-down roof financing for leaks and storm damage. Call (904) 606-5313.",
+  description: "24 hour roofer near me in Jacksonville, FL? Emergency roof repair 24/7 with roof financing available for leaks and storm damage. Call (904) 606-5313.",
   openGraph: {
     title: "Emergency Roof Repair Jacksonville FL - Gimo's Roofing",
-    description: "24/7 emergency roof repair in Jacksonville FL. Same-day tarping, $0-down roof financing, free estimates. Licensed FL CCC1332453. Call (904) 606-5313.",
+    description: "24/7 emergency roof repair in Jacksonville FL. Same-day tarping, roof financing available, free estimates. Licensed FL CCC1332453. Call (904) 606-5313.",
     url: "https://www.gimosroofing.com/services/emergency-roof-repair",
   },
   alternates: { canonical: "https://www.gimosroofing.com/services/emergency-roof-repair" },
@@ -16,10 +20,6 @@ export const metadata: Metadata = {
 
 const estimateUrl = 'https://app.roofr.com/instant-estimator/4db598a1-7ca9-4594-a916-031741fecbfc/GimosRoofing'
 const phone = "(904) 606-5313"
-
-const StarIcon = () => (
-  <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-)
 
 const emergencyTypes = [
   { title: "Storm Damage Roof Repair", description: "Jacksonville's severe weather can cause significant roof damage. High winds, heavy rain, and hail can tear off shingles, damage flashing, and create vulnerabilities that lead to leaks. Our emergency team responds quickly to assess and repair storm damage before it causes further problems inside your home." },
@@ -66,7 +66,7 @@ const faqs = [
   { question: "Can you help with insurance claims for storm damage?", answer: "Absolutely. We document all damage with detailed photos and reports, provide itemized estimates for adjusters, and can meet with your insurance company's adjuster on-site. We've helped hundreds of homeowners navigate claims successfully." },
   { question: "Do you provide emergency commercial roof repair in Jacksonville?", answer: "Yes. We dispatch for emergency commercial roof repair on flat and low-slope roofs, including TPO and EPDM membrane leaks, HVAC curb failures, and storm damage to office, retail, and warehouse properties. We coordinate with property managers to work around business hours and provide documentation for facility and insurance records. Call (904) 606-5313." },
   { question: "What if the storm damaged my roof at night?", answer: "Call us immediately at (904) 606-5313. We respond to after-hours emergencies for active leaks and severe damage. For damage that isn't actively leaking, we can assess first thing in the morning." },
-  { question: "Can I finance an emergency roof repair in Florida?", answer: "Yes. Gimo's Roofing offers roof financing in Florida for emergency repairs and replacements, with $0-down options, monthly payments starting around $99 for qualified buyers, and approval decisions in minutes. Rates and terms depend on credit and loan amount, and there is no prepayment penalty. We can stop the leak first and you pay over time instead of letting water damage grow." },
+  { question: "Can I finance an emergency roof repair in Florida?", answer: "Yes. Gimo's Roofing offers roof financing in Florida for emergency repairs and replacements, on approved credit. Rates and terms depend on credit and loan amount. We can stop the leak first and you pay over time instead of letting water damage grow." },
   { question: "What if I can't pay for an emergency roof repair right now?", answer: "Call (904) 606-5313 and we will start with emergency tarping to protect your home. Sudden storm damage may be covered by homeowners insurance, and for out-of-pocket work we offer roof financing so you do not have to delay the permanent repair. Waiting on a small leak usually costs more than fixing it." },
   { question: "How long do emergency repairs last?", answer: "Temporary repairs like tarping last 30-90 days. Permanent repairs are designed to last the remaining life of your roof (10-20+ years). We'll advise if damage is severe enough that full replacement is the better option." }
 ]
@@ -97,59 +97,39 @@ export default function EmergencyRoofRepairPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
 
-      {/* Hero Section */}
-      <section className="bg-gradient-to-br from-secondary to-secondary/90 text-white pt-24 pb-10 md:py-16">
-        <div className="max-w-7xl mx-auto px-4">
-          <div className="grid lg:grid-cols-2 gap-12 items-center">
-            <div>
-              <nav className="hidden md:block text-sm mb-4">
-                <Link href="/" className="text-gray-300 hover:text-primary">Home</Link>
-                <span className="mx-2 text-gray-400">/</span>
-                <Link href="/services" className="text-gray-300 hover:text-primary">Services</Link>
-                <span className="mx-2 text-gray-400">/</span>
-                <span className="text-primary">Emergency Roof Repair</span>
-              </nav>
-              <h1 className="text-3xl md:text-4xl font-bold mb-2">Emergency Roof Repair Jacksonville FL</h1>
-              <h2 className="text-xl md:text-2xl font-semibold text-primary mb-4">24-Hour Emergency Roofer Response</h2>
-              <p className="text-lg text-gray-200 mb-6">
-                Active leak or storm damage? Gimo&apos;s Roofing is your 24/7 emergency roofer near you in Jacksonville. Call now and we&apos;ll protect your home fast.
-              </p>
-              <p className="text-base font-semibold text-primary mb-6">
-                $0-down roof financing available. <Link href="/roof-financing-florida" className="underline">See options</Link>
-              </p>
-              <div className="flex flex-col sm:flex-row gap-3 sm:gap-4">
-                <a href={`tel:+19046065313`} className="btn btn-primary w-full sm:w-auto text-center font-bold">
-                  Call Now: {phone}
-                </a>
-                <Link href="/roof-financing-florida" className="btn bg-white text-secondary hover:bg-gray-100 w-full sm:w-auto text-center">
-                  Apply for Financing
-                </Link>
-              </div>
-            </div>
-            <div className="hidden lg:block space-y-3">
-              <div className="rounded-2xl aspect-video overflow-hidden shadow-xl relative">
-                <Image src="/images/roof-repair-in-progress-jacksonville.webp" alt="Emergency roof repair in progress in Jacksonville FL" title="Emergency roof repair in progress in Jacksonville FL" fill className="object-cover" priority />
-              </div>
-              <div className="grid grid-cols-2 gap-3">
-                <div className="rounded-xl aspect-[4/3] overflow-hidden shadow-lg relative">
-                  <Image src="/images/storm-damage-roof-repair.webp" alt="Storm damage roof repair Jacksonville FL" title="Storm damage roof repair in Jacksonville FL" fill className="object-cover" sizes="(max-width: 1024px) 50vw, 25vw" />
-                </div>
-                <div className="rounded-xl aspect-[4/3] overflow-hidden shadow-lg relative">
-                  <Image src="/images/roof-leak-emergency-repair.webp" alt="Active roof leak emergency repair Jacksonville" title="Active roof leak emergency repair in Jacksonville" fill className="object-cover" sizes="(max-width: 1024px) 50vw, 25vw" />
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+      <PageHero
+        image="/images/emergency-roof-repair-jacksonville-fl.webp"
+        alt="Shingles and materials spread across a large roof during a Gimo's Roofing job in Jacksonville FL"
+        imageTitle="Emergency Roof Repair in Jacksonville FL"
+        imagePosition="object-center"
+        eyebrow={
+          <nav aria-label="Breadcrumb" className="text-sm font-medium mb-2">
+            <Link href="/" className="text-gray-600 hover:underline">Home</Link>
+            <span className="mx-2 text-gray-400">/</span>
+            <Link href="/services" className="text-gray-600 hover:underline">Services</Link>
+            <span className="mx-2 text-gray-400">/</span>
+            <span className="text-secondary">Emergency Roof Repair</span>
+          </nav>
+        }
+        title="Emergency Roof Repair Jacksonville FL"
+        formLocation="Jacksonville"
+        formHeading="Request Emergency Help"
+        formService="Roofing - Emergency"
+        callFirst
+      >
+        <h2 className="text-lg md:text-xl font-normal text-gray-600">24-Hour Emergency Roofer Response</h2>
+      </PageHero>
+
+      <ReviewRibbon />
 
       {/* 24/7 Emergency Response */}
       <section className="py-16 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4">
           <div className="text-center mb-12">
-            <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-3">24/7 Emergency Roofing Response</h2>
+            <h2 className="section-title mb-3">24/7 Emergency Roofing Response</h2>
+            <p className="text-lg text-gray-700 max-w-2xl mx-auto mb-4">Active leak or storm damage? Gimo&apos;s Roofing is your 24/7 emergency roofer near you in Jacksonville. Call now and we&apos;ll protect your home fast.</p>
             <p className="text-gray-600 max-w-2xl mx-auto">
-              <strong>Gimo&apos;s Roofing provides emergency roof repair Jacksonville FL homeowners can call day or night, 24 hours a day, including weekends and holidays.</strong> If you searched for 24 hour roofers near me, 24 hour roofing near me, emergency roofers near me, or urgent roof repair, this is the local, licensed and insured crew that actually answers. As a 24-hour roofing contractor, our 24 hour emergency roof services cover active leaks, storm damage, and any urgent roofing situation, and our emergency roof repair services in Jacksonville extend across North Florida: Duval, St. Johns, Clay, and Nassau counties, with rapid tarping and same day roof repair whenever the storm hits. Need a 24 hour roofer tonight? We answer the phone. <a href={estimateUrl} id="cta-snippet-emergency-estimate" target="_blank" rel="noopener" className="text-primary font-semibold hover:underline">Get a free estimate</a> or call <a href="tel:+19046065313" id="cta-snippet-emergency-call" className="text-primary font-semibold hover:underline">(904) 606-5313</a> now.
+              <strong>Gimo&apos;s Roofing provides emergency roof repair Jacksonville FL homeowners can call day or night, 24 hours a day, including weekends and holidays.</strong>{' '}If you searched for 24 hour roofers near me, 24 hour roofing near me, emergency roofers near me, or urgent roof repair, this is the local, licensed and insured crew that actually answers. As a 24-hour roofing contractor, our 24 hour emergency roof services cover active leaks, storm damage, and any urgent roofing situation, and our emergency roof repair services in Jacksonville extend across North Florida: Duval, St. Johns, Clay, and Nassau counties, with rapid tarping and same day roof repair whenever the storm hits. Need a 24 hour roofer tonight? We answer the phone. <a href={estimateUrl} id="cta-snippet-emergency-estimate" target="_blank" rel="noopener" className="text-primary font-semibold hover:underline">Get a free estimate</a>{' '}or call <a href="tel:+19046065313" id="cta-snippet-emergency-call" className="text-primary font-semibold hover:underline">(904) 606-5313</a>{' '}now.
             </p>
           </div>
           <div className="grid md:grid-cols-2 lg:grid-cols-5 gap-6">
@@ -158,7 +138,7 @@ export default function EmergencyRoofRepairPage() {
               { title: "Temporary Tarping", description: "Immediate protection to prevent further water damage to your home" },
               { title: "Prevent Water Damage", description: "Fast action to stop leaks before they damage ceilings, walls, and belongings" },
               { title: "Weekend & Holiday Service", description: "Available day and night for 24 hour roof repair, including weekends and holidays" },
-              { title: "Financing Available", description: "Roof financing in Florida with $0-down options so cost never delays an emergency repair" }
+              { title: "Financing Available", description: "Roof financing in Florida, available on approved credit" }
             ].map((item, index) => (
               <div key={index} className="card p-6 text-center">
                 <p className="font-bold text-secondary mb-2">{item.title}</p>
@@ -169,52 +149,25 @@ export default function EmergencyRoofRepairPage() {
         </div>
       </section>
 
-      {/* Review Ribbon */}
-      <section className="bg-white border-b border-gray-200 py-4">
-        <div className="max-w-7xl mx-auto px-4">
-          <div className="flex flex-col md:flex-row items-center justify-center gap-4 md:gap-8">
-            <div className="flex items-center gap-3">
-              <span className="text-sm font-semibold text-secondary">FL License #CCC1332453</span>
-              <span className="text-gray-300">|</span>
-              <div className="flex text-primary">
-                <StarIcon /><StarIcon /><StarIcon /><StarIcon /><StarIcon />
+      {/* Job photos */}
+      <section className="pb-16 bg-gray-50">
+        <div className="max-w-7xl mx-auto px-4 grid md:grid-cols-2 gap-6">
+              <div className="relative aspect-video overflow-hidden border-b-8 border-primary">
+                <Image src="/images/storm-damage-roof-repair.webp" alt="Storm damage roof repair Jacksonville FL" title="Storm damage roof repair Jacksonville FL" fill sizes="(min-width: 1024px) 50vw, 100vw" className="object-cover" loading="lazy" />
               </div>
-              <span className="text-sm font-semibold text-secondary">5-Star Rated by Jacksonville Homeowners</span>
-            </div>
-            <div className="flex items-center gap-6">
-              <a href="https://maps.app.goo.gl/hC3XuE5pKA2ypPAQA" target="_blank" rel="noopener" title="View Gimo's Roofing Google Reviews">
-                <Image src="/google-logo.png" alt="Read Gimo's Roofing reviews on Google" title="Google Reviews" width={80} height={28} className="h-7 w-auto object-contain" />
-              </a>
-              <a href="https://www.yelp.com/biz/gimos-renovation-and-roofing-jacksonville" target="_blank" rel="noopener" title="View Gimo's Roofing Yelp Reviews">
-                <Image src="/yelp-logo.svg" alt="Read Gimo's Roofing reviews on Yelp" title="Yelp Reviews" width={70} height={28} className="h-7 w-auto object-contain" unoptimized />
-              </a>
-              <a href="https://www.thumbtack.com/fl/jacksonville/roofing/gimos-renovation-roofing/service/478820963508404237" target="_blank" rel="noopener" title="View Gimo's Roofing Thumbtack Reviews">
-                <Image src="/thumbtack-logo.svg" alt="Read Gimo's Roofing reviews on Thumbtack" title="Thumbtack Reviews" width={36} height={36} className="h-7 w-auto object-contain" unoptimized />
-              </a>
-            </div>
-          </div>
+              <div className="relative aspect-video overflow-hidden border-b-8 border-primary">
+                <Image src="/images/roof-leak-emergency-repair.webp" alt="Active roof leak emergency repair Jacksonville" title="Active roof leak emergency repair Jacksonville" fill sizes="(min-width: 1024px) 50vw, 100vw" className="object-cover" loading="lazy" />
+              </div>
         </div>
       </section>
 
-      {/* Financing Banner */}
-      <section className="bg-primary text-secondary py-6">
-        <div className="max-w-7xl mx-auto px-4 flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-left">
-          <div>
-            <p className="text-xl font-bold">Emergency Roof Repair With Financing in Jacksonville</p>
-            <p className="text-sm md:text-base">$0-down options, approval in minutes, no prepayment penalty. Stop the leak today and pay over time.</p>
-          </div>
-          <div className="flex flex-col sm:flex-row gap-3 shrink-0">
-            <a href="tel:+19046065313" className="btn bg-secondary text-white hover:bg-secondary/90">Call {phone}</a>
-            <Link href="/roof-financing-florida" className="btn bg-white text-secondary hover:bg-gray-100">Roof Financing Florida</Link>
-          </div>
-        </div>
-      </section>
+      <FinancingBand heading="Emergency Roof Repair With Financing in Jacksonville" covers="emergency roof repairs" applyId="cta-emergency-roof-repair-financing-apply" />
 
       {/* Emergency Repairs We Handle */}
       <section className="py-16">
         <div className="max-w-7xl mx-auto px-4">
           <div className="text-center mb-12">
-            <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-3">Emergency Roof Repairs We Handle</h2>
+            <h2 className="section-title mb-3">Emergency Roof Repairs We Handle</h2>
             <p className="text-gray-600 max-w-2xl mx-auto">
               From storm damage to active leaks, our experienced team handles all types of roofing emergencies in Jacksonville.
             </p>
@@ -233,29 +186,21 @@ export default function EmergencyRoofRepairPage() {
       {/* Our Emergency Repair Process */}
       <section className="py-16 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4">
-          <div className="text-center mb-12">
-            <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-3">Our Emergency Repair Process</h2>
+          <div className="text-center">
+            <h2 className="section-title mb-3">Our Emergency Repair Process</h2>
             <p className="text-gray-600 max-w-2xl mx-auto">
               We&apos;ve streamlined our emergency response to get your roof protected as quickly as possible.
             </p>
           </div>
-          <div className="grid md:grid-cols-5 gap-4">
-            {[
-              { step: "1", title: "Emergency Call", description: "Call us and describe your situation" },
-              { step: "2", title: "Rapid Assessment", description: "We arrive quickly to assess the damage" },
-              { step: "3", title: "Temporary Protection", description: "Tarping and protection if needed" },
-              { step: "4", title: "Documentation", description: "Thorough damage documentation for insurance" },
-              { step: "5", title: "Repair Plan and Financing", description: "Permanent repair plan, estimate, and $0-down financing options" }
-            ].map((item, index) => (
-              <div key={index} className="text-center">
-                <div className="w-12 h-12 bg-primary text-secondary font-bold rounded-full flex items-center justify-center mx-auto mb-3 text-xl">
-                  {item.step}
-                </div>
-                <p className="font-bold text-secondary mb-1">{item.title}</p>
-                <p className="text-gray-600 text-sm">{item.description}</p>
-              </div>
-            ))}
-          </div>
+          <ProcessSteps
+            steps={[
+              { title: "Emergency Call", text: <>Call us and describe your situation</> },
+              { title: "Rapid Assessment", text: <>We arrive quickly to assess the damage</> },
+              { title: "Temporary Protection", text: <>Tarping and protection if needed</> },
+              { title: "Documentation", text: <>Thorough damage documentation for insurance</> },
+              { title: "Repair Plan and Financing", text: <>Permanent repair plan, estimate, and financing options</> },
+            ]}
+          />
         </div>
       </section>
 
@@ -264,7 +209,7 @@ export default function EmergencyRoofRepairPage() {
         <div className="max-w-7xl mx-auto px-4">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
-              <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-4">Why Jacksonville Homeowners Call Us First</h2>
+              <h2 className="section-title mb-4">Why Jacksonville Homeowners Call Us First</h2>
               <p className="text-gray-600 mb-6">When water is coming through your ceiling, you need a crew that actually shows up, not a call center that books you for next week. Here&apos;s what sets our emergency response apart.</p>
 
               <div className="space-y-4">
@@ -283,8 +228,8 @@ export default function EmergencyRoofRepairPage() {
               </div>
             </div>
 
-            <div className="rounded-2xl aspect-video overflow-hidden shadow-xl relative">
-              <Image src="/images/emergency-roof-repair-jacksonville-fl.webp" alt="Emergency roof repair completed by Gimo's Roofing in Jacksonville FL" title="Emergency roof repair in Jacksonville FL" fill sizes="(max-width: 1024px) 100vw, 50vw" className="object-cover" />
+            <div className="relative aspect-video overflow-hidden border-b-8 border-primary">
+              <Image src="/images/roof-repair-in-progress-jacksonville.webp" alt="Emergency roof repair completed by Gimo's Roofing in Jacksonville FL" title="Emergency roof repair in Jacksonville FL" fill sizes="(max-width: 1024px) 100vw, 50vw" className="object-cover" />
             </div>
           </div>
 
@@ -299,7 +244,7 @@ export default function EmergencyRoofRepairPage() {
       <section className="py-16 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4">
           <div className="text-center mb-12">
-            <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-3">Emergency Tarping, Included in Every Response</h2>
+            <h2 className="section-title mb-3">Emergency Tarping, Included in Every Response</h2>
             <p className="text-gray-600 max-w-3xl mx-auto">Heavy-duty tarps, properly secured with wood battens and fasteners rather than just weights, buy time for a permanent repair to be planned right instead of rushed.</p>
           </div>
 
@@ -323,16 +268,16 @@ export default function EmergencyRoofRepairPage() {
           </div>
 
           <div className="grid md:grid-cols-2 gap-6">
-            <div className="rounded-2xl aspect-video overflow-hidden shadow-xl relative">
+            <div className="relative aspect-video overflow-hidden border-b-8 border-primary">
               <Image src="/images/roof-work-in-progress.webp" alt="Roofing crew mid-repair on a Jacksonville FL roof" title="Emergency roof repair crew at work" fill sizes="(max-width: 768px) 100vw, 50vw" className="object-cover" />
             </div>
-            <div className="rounded-2xl aspect-video overflow-hidden shadow-xl relative">
+            <div className="relative aspect-video overflow-hidden border-b-8 border-primary">
               <Image src="/images/residential-shingle-reroof-in-progress-jacksonville-fl.webp" alt="Residential roof repair in progress in Jacksonville FL" title="Roof repair in progress" fill sizes="(max-width: 768px) 100vw, 50vw" className="object-cover" />
             </div>
           </div>
 
           <div className="mt-8 card p-6 bg-yellow-50 max-w-3xl mx-auto text-center border border-yellow-200">
-            <p className="text-sm text-yellow-800"><strong>Tarping is temporary protection, not a permanent fix.</strong> We schedule the permanent repair within 30-60 days of tarping so the temporary fix never becomes the long-term one.</p>
+            <p className="text-sm text-yellow-800"><strong>Tarping is temporary protection, not a permanent fix.</strong>{' '}We schedule the permanent repair within 30-60 days of tarping so the temporary fix never becomes the long-term one.</p>
           </div>
         </div>
       </section>
@@ -341,9 +286,9 @@ export default function EmergencyRoofRepairPage() {
       <section className="py-16">
         <div className="max-w-7xl mx-auto px-4">
           <div className="max-w-3xl mx-auto text-center mb-10">
-            <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-3">Temporary Roof Repair Options While You Wait</h2>
+            <h2 className="section-title mb-3">Temporary Roof Repair Options While You Wait</h2>
             <p className="text-gray-600">
-              <strong>Temporary roof repair means covering an active leak or storm opening well enough to stop water intrusion until a crew arrives, not fixing the roof for good.</strong> A tarp, a sheet of plywood, or roofing cement over a small puncture can buy hours, not weeks. Anything more than a short-term patch should wait for a licensed crew so the fix doesn&apos;t void a manufacturer warranty or complicate an insurance claim.
+              <strong>Temporary roof repair means covering an active leak or storm opening well enough to stop water intrusion until a crew arrives, not fixing the roof for good.</strong>{' '}A tarp, a sheet of plywood, or roofing cement over a small puncture can buy hours, not weeks. Anything more than a short-term patch should wait for a licensed crew so the fix doesn&apos;t void a manufacturer warranty or complicate an insurance claim.
             </p>
           </div>
           <div className="grid md:grid-cols-2 gap-8 items-start">
@@ -359,7 +304,7 @@ export default function EmergencyRoofRepairPage() {
             </div>
             <div className="card p-6 bg-red-50 border border-red-200">
               <h3 className="font-bold text-red-700 mb-2">Skip the Ladder</h3>
-              <p className="text-gray-700 text-sm">Do not climb onto a wet or storm-damaged roof to attempt a temporary roof repair yourself. Roofing material gets slick when wet, and structural damage from a storm may not be visible from the surface. Call <a href="tel:+19046065313" className="text-primary font-semibold hover:underline">{phone}</a> and we&apos;ll handle the roof so you can focus on protecting what&apos;s inside.</p>
+              <p className="text-gray-700 text-sm">Do not climb onto a wet or storm-damaged roof to attempt a temporary roof repair yourself. Roofing material gets slick when wet, and structural damage from a storm may not be visible from the surface. Call <a href="tel:+19046065313" className="text-primary font-semibold hover:underline">{phone}</a>{' '}and we&apos;ll handle the roof so you can focus on protecting what&apos;s inside.</p>
             </div>
           </div>
         </div>
@@ -370,10 +315,10 @@ export default function EmergencyRoofRepairPage() {
         <div className="max-w-7xl mx-auto px-4">
           <div className="grid lg:grid-cols-2 gap-12 items-center mb-12">
             <div>
-              <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-3">Jacksonville Storm Damage Specialists</h2>
-              <p className="text-gray-600 mb-3"><strong>Gimo&apos;s Roofing is a Jacksonville storm damage roofing company handling hurricane, wind, and hail damage repair</strong>. Whether you need wind damage roof repair in Jacksonville or a hail damage roofing company to document and fix dented shingles, we handle everything from minor <Link href="/services/roof-repair" className="text-primary hover:underline">roof repair in Jacksonville FL</Link> to full <Link href="/services/roof-replacement" className="text-primary hover:underline">roof replacement</Link> when damage is severe. <a href={estimateUrl} id="cta-snippet-stormdamage-estimate" target="_blank" rel="noopener" className="text-primary font-semibold hover:underline">Get a free estimate</a> or call <a href="tel:+19046065313" id="cta-snippet-stormdamage-call" className="text-primary font-semibold hover:underline">(904) 606-5313</a>.</p>
+              <h2 className="section-title mb-3">Jacksonville Storm Damage Specialists</h2>
+              <p className="text-gray-600 mb-3"><strong>Gimo&apos;s Roofing is a Jacksonville storm damage roofing company handling hurricane, wind, and hail damage repair</strong>. Whether you need wind damage roof repair in Jacksonville or a hail damage roofing company to document and fix dented shingles, we handle everything from minor <Link href="/services/roof-repair" className="text-primary hover:underline">roof repair in Jacksonville FL</Link>{' '}to full <Link href="/services/roof-replacement" className="text-primary hover:underline">roof replacement</Link>{' '}when damage is severe. <a href={estimateUrl} id="cta-snippet-stormdamage-estimate" target="_blank" rel="noopener" className="text-primary font-semibold hover:underline">Get a free estimate</a>{' '}or call <a href="tel:+19046065313" id="cta-snippet-stormdamage-call" className="text-primary font-semibold hover:underline">(904) 606-5313</a>.</p>
             </div>
-            <div className="rounded-2xl aspect-video overflow-hidden shadow-xl relative">
+            <div className="relative aspect-video overflow-hidden border-b-8 border-primary">
               <Image src="/images/roof-leak-repair-jacksonville-fl-2.webp" alt="Storm damage roof leak repair completed in Jacksonville FL" title="Storm damage roof leak repair in Jacksonville FL" fill className="object-cover" />
             </div>
           </div>
@@ -382,19 +327,19 @@ export default function EmergencyRoofRepairPage() {
             <div className="card p-6">
               <h3 className="font-bold text-secondary mb-3">Hurricane Damage</h3>
               <p className="text-gray-600 text-sm mb-3">Hurricane-force winds can tear off shingles, damage flashing, and even lift roof sections. Flying debris causes punctures and impacts. We respond quickly after storms pass to secure and repair hurricane damage.</p>
-              <p className="text-gray-600 text-sm"><strong>Common issues:</strong> Missing shingles, lifted flashing, debris punctures, water intrusion, structural damage</p>
+              <p className="text-gray-600 text-sm"><strong>Common issues:</strong>{' '}Missing shingles, lifted flashing, debris punctures, water intrusion, structural damage</p>
             </div>
 
             <div className="card p-6">
               <h3 className="font-bold text-secondary mb-3">Wind Damage</h3>
               <p className="text-gray-600 text-sm mb-3">Even non-hurricane winds can damage roofs, and wind damage roof repair in Jacksonville is one of our most common storm calls. Gusts over 50 mph can lift shingles, break seals, and create entry points for water. Wind damage is often subtle and may not be visible from the ground.</p>
-              <p className="text-gray-600 text-sm"><strong>Common issues:</strong> Lifted shingles, broken tab seals, exposed underlayment, ridge cap damage</p>
+              <p className="text-gray-600 text-sm"><strong>Common issues:</strong>{' '}Lifted shingles, broken tab seals, exposed underlayment, ridge cap damage</p>
             </div>
 
             <div className="card p-6">
               <h3 className="font-bold text-secondary mb-3">Hail Damage</h3>
               <p className="text-gray-600 text-sm mb-3">Jacksonville occasionally experiences hail, and hail damage roof repair in Jacksonville starts with an honest inspection and photo documentation for your claim. Hail creates dents in shingles that compromise their waterproofing ability. Damage may not leak immediately but shortens roof life.</p>
-              <p className="text-gray-600 text-sm"><strong>Common issues:</strong> Dented shingles, granule loss, cracked tiles, damaged vents and flashing</p>
+              <p className="text-gray-600 text-sm"><strong>Common issues:</strong>{' '}Dented shingles, granule loss, cracked tiles, damaged vents and flashing</p>
             </div>
           </div>
         </div>
@@ -405,7 +350,7 @@ export default function EmergencyRoofRepairPage() {
         <div className="max-w-7xl mx-auto px-4">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
-              <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-3">Emergency Commercial Roof Repair in Jacksonville</h2>
+              <h2 className="section-title mb-3">Emergency Commercial Roof Repair in Jacksonville</h2>
               <p className="text-gray-600 mb-4">
                 A flat or low-slope commercial roof fails differently than a residential shingle roof. Ponding water, a punctured membrane, or a failed seam around an HVAC curb can flood a warehouse floor or retail space fast, and downtime costs more than the repair itself. Gimo&apos;s Roofing dispatches for emergency commercial roof repair across Jacksonville, coordinating with property managers and facility staff so the building stays operational while we work.
               </p>
@@ -413,7 +358,7 @@ export default function EmergencyRoofRepairPage() {
                 <li>• Flat and low-slope leak response, including <Link href="/services/roof-waterproofing" className="text-primary hover:underline">TPO and EPDM roof waterproofing</Link></li>
                 <li>• Emergency patching around HVAC curbs, drains, and roof penetrations</li>
                 <li>• After-hours response scheduled around business operating hours</li>
-                <li>• Full <Link href="/services/commercial-roofing" className="text-primary hover:underline">commercial roofing Jacksonville</Link> assessment and repair plan once the leak is stopped</li>
+                <li>• Full <Link href="/services/commercial-roofing" className="text-primary hover:underline">commercial roofing Jacksonville</Link>{' '}assessment and repair plan once the leak is stopped</li>
               </ul>
               <a href="tel:+19046065313" id="cta-snippet-commercial-call" className="text-primary font-semibold hover:underline">Call (904) 606-5313 for emergency commercial roof repair</a>
             </div>
@@ -434,9 +379,9 @@ export default function EmergencyRoofRepairPage() {
       <section className="py-16">
         <div className="max-w-7xl mx-auto px-4">
           <div className="text-center mb-12">
-            <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-3">Jacksonville Emergency Roof Repair Service Areas</h2>
+            <h2 className="section-title mb-3">Jacksonville Emergency Roof Repair Service Areas</h2>
             <p className="text-gray-600 max-w-2xl mx-auto">
-              We provide emergency roofing services across Duval, St. Johns, Clay, and Nassau counties, including <Link href="/roofing-southside-jax-fl" className="text-primary hover:underline">Arlington</Link> and every neighborhood listed below.
+              We provide emergency roofing services across Duval, St. Johns, Clay, and Nassau counties, including <Link href="/roofing-southside-jax-fl" className="text-primary hover:underline">Arlington</Link>{' '}and every neighborhood listed below.
             </p>
           </div>
           <div className="space-y-8">
@@ -461,7 +406,7 @@ export default function EmergencyRoofRepairPage() {
         <div className="max-w-7xl mx-auto px-4">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
-              <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-4">Insurance Claims Assistance</h2>
+              <h2 className="section-title mb-4">Insurance Claims Assistance</h2>
               <p className="text-gray-600 mb-4">
                 Storm damage often qualifies for insurance coverage. We understand the claims process and help make it easier for Jacksonville homeowners.
               </p>
@@ -489,7 +434,7 @@ export default function EmergencyRoofRepairPage() {
                 Learn more about the insurance process in our guide: <Link href="/blog/storm-damage-roofing-insurance" className="text-primary hover:underline">Storm Damage Roofing Insurance Claims</Link>
               </p>
             </div>
-            <div className="card p-8">
+            <div className="bg-white shadow-sm border-t-4 border-primary p-8">
               <h3 className="text-xl font-bold text-secondary mb-4">Common Covered Damages</h3>
               <ul className="space-y-2 text-gray-600">
                 <li>• Wind and hurricane damage</li>
@@ -508,21 +453,21 @@ export default function EmergencyRoofRepairPage() {
         <div className="max-w-7xl mx-auto px-4">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
-              <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-4">Roof Financing in Florida for Emergency Repairs</h2>
+              <h2 className="section-title mb-4">Roof Financing in Florida for Emergency Repairs</h2>
               <p className="text-gray-600 mb-4">
-                <strong>An emergency roof repair does not have to wait on your savings.</strong> Gimo&apos;s Roofing offers roof financing in Florida with $0-down options, payments from around $99 a month for qualified buyers, and approval decisions in minutes, so we can stop the leak now and you can pay over time.
+                <strong>An emergency roof repair does not have to wait on your savings.</strong>{' '}Gimo&apos;s Roofing offers roof financing in Florida on approved credit, so we can stop the leak now and you can pay over time.
               </p>
               <p className="text-gray-600 mb-4">
-                Financing is useful when the damage is not covered by insurance, when you are waiting on a claim or a deductible, or when a repair turns into a full replacement. Rates, terms, and promotions depend on credit and loan amount, and there is no prepayment penalty.
+                Financing is useful when the damage is not covered by insurance, when you are waiting on a claim or a deductible, or when a repair turns into a full replacement. Rates and terms depend on credit and loan amount.
               </p>
               <p className="text-gray-600 mb-6">
-                See plans, terms, and how to apply on our <Link href="/roof-financing-florida" className="text-primary hover:underline">roof financing Florida</Link> page, or call <a href="tel:+19046065313" className="text-primary font-semibold hover:underline">{phone}</a> and we will walk you through it while we schedule the emergency visit.
+                See plans, terms, and how to apply on our <Link href="/roof-financing-florida" className="text-primary hover:underline">roof financing Florida</Link>{' '}page, or call <a href="tel:+19046065313" className="text-primary font-semibold hover:underline">{phone}</a>{' '}and we will walk you through it while we schedule the emergency visit.
               </p>
-              <Link href="/roof-financing-florida" className="btn btn-primary">
+              <Link href="/roof-financing-florida" className="btn-notch bg-primary text-secondary hover:bg-primary-light">
                 Explore Roof Financing
               </Link>
             </div>
-            <div className="card p-8">
+            <div className="bg-white shadow-sm border-t-4 border-primary p-8">
               <h3 className="text-xl font-bold text-secondary mb-4">When Homeowners Use Financing</h3>
               <ul className="space-y-2 text-gray-600">
                 <li>• Leak or storm damage that insurance will not cover</li>
@@ -539,7 +484,7 @@ export default function EmergencyRoofRepairPage() {
       <section className="py-16">
         <div className="max-w-7xl mx-auto px-4">
           <div className="text-center mb-12">
-            <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-3">Why Choose Gimo&apos;s Roofing for Emergency Service</h2>
+            <h2 className="section-title mb-3">Why Choose Gimo&apos;s Roofing for Emergency Service</h2>
           </div>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             {[
@@ -564,7 +509,7 @@ export default function EmergencyRoofRepairPage() {
         <div className="max-w-4xl mx-auto px-4">
           <div className="text-center mb-12">
             <span className="inline-block text-primary font-semibold text-xs uppercase tracking-wider mb-3">Gimo&apos;s Roofing Answers</span>
-            <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-3">Emergency Roof Repair FAQ</h2>
+            <h2 className="section-title mb-3">Emergency Roof Repair FAQ</h2>
           </div>
           <FAQ faqs={faqs} />
         </div>
@@ -574,7 +519,7 @@ export default function EmergencyRoofRepairPage() {
       <section className="py-16 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4">
           <div className="text-center mb-12">
-            <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-3">Storm and Emergency Resources</h2>
+            <h2 className="section-title mb-3">Storm and Emergency Resources</h2>
             <p className="text-gray-600 max-w-2xl mx-auto">What to do before, during, and after storm damage hits your roof.</p>
           </div>
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -601,18 +546,18 @@ export default function EmergencyRoofRepairPage() {
       {/* CTA Section */}
       <section className="py-16 bg-secondary text-white">
         <div className="max-w-4xl mx-auto px-4 text-center">
-          <h2 className="text-2xl md:text-3xl font-bold mb-4">Need Emergency Roof Repair in Jacksonville?</h2>
+          <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold mb-4">Need Emergency Roof Repair in Jacksonville?</h2>
           <p className="text-gray-300 mb-8 text-lg">
             Call {phone} now. We respond quickly to protect your home from further damage, and roof financing is available so cost never has to delay the repair.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <a href="tel:+19046065313" className="btn btn-primary text-lg px-8 py-4">
+            <a href="tel:+19046065313" className="btn-notch bg-primary text-secondary hover:bg-primary-light text-lg px-8 py-4">
               Call Now: {phone}
             </a>
-            <a href={estimateUrl} target="_blank" rel="noopener noreferrer" className="btn bg-white text-secondary hover:bg-gray-100 text-lg px-8 py-4">
+            <a href={estimateUrl} target="_blank" rel="noopener noreferrer" className="btn-notch bg-white text-secondary hover:bg-gray-100 text-lg px-8 py-4">
               Get Free Estimate
             </a>
-            <Link href="/roof-financing-florida" className="btn bg-primary text-secondary hover:bg-primary/90 text-lg px-8 py-4">
+            <Link href="/roof-financing-florida" className="btn-notch bg-primary text-secondary hover:bg-primary/90 text-lg px-8 py-4">
               Roof Financing
             </Link>
           </div>

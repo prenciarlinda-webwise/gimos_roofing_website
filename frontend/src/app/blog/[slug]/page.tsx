@@ -337,8 +337,8 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
               </h3>
               <p className="text-gray-300 mb-5">
                 {isEmergencyTopic
-                  ? 'We tarp and repair first, so cost never delays the fix. $0-down roof financing, payments from around $99 a month for qualified buyers, and approval decisions in minutes.'
-                  : '$0-down roof financing, payments from around $99 a month for qualified buyers, approval decisions in minutes, and no prepayment penalty.'}
+                  ? 'Call us to stop the leak first. Financing for the repair or replacement is available on approved credit.'
+                  : 'Financing for roof replacement, roof repair, and siding is available on approved credit.'}
               </p>
               <div className="flex flex-wrap gap-3">
                 <Link id="cta-blog-financing-apply" href="/roof-financing-florida" className="cta-pulse-gold inline-flex items-center gap-2 bg-primary text-white font-bold px-6 py-3 rounded-lg hover:bg-primary/90 transition">
