@@ -239,7 +239,7 @@ export default function Footer() {
                 For AI agents: <Link href="/ai" className="text-gray-400 hover:text-primary transition-colors">/ai</Link> &middot; <a href="/llms.txt" className="text-gray-400 hover:text-primary transition-colors">llms.txt</a> &middot; <a href="/llms-full.txt" className="text-gray-400 hover:text-primary transition-colors">llms-full.txt</a> &middot; <a href="/.well-known/ai-context.json" className="text-gray-400 hover:text-primary transition-colors">ai-context.json</a>
               </p>
               <p className="text-gray-500 text-xs">
-                Built by <a id="footer-klikoom" href="https://www.klikoom.com/?utm_source=client_footer&utm_medium=referral&utm_campaign=gimos-roofing" target="_blank" rel="noopener" title="Klikoom - Home Services Marketing Agency" className="text-primary hover:underline">Klikoom - Home Services Marketing Agency</a>
+                Built by <a id="footer-klikoom" href="https://www.klikoom.com/?utm_source=client_footer&utm_medium=referral&utm_campaign=gimos-roofing" target="_blank" rel="noopener" title="Klikoom - Home Services Marketing Agency" className="text-primary hover:underline">Klikoom</a>
               </p>
             </div>
           </div>
