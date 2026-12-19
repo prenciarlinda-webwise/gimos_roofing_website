@@ -16657,7 +16657,7 @@ export const blogPosts: BlogPost[] = [
     ],
     content: `<h2 id="quick-answer" class="text-2xl font-bold text-secondary mt-8 mb-4">Quick Answer - Shingles per Bundle</h2>
 
-<p class="text-gray-600 mb-6"><strong>A standard bundle of 3-tab asphalt shingles contains 26 shingles and covers approximately 33.3 square feet. A bundle of architectural shingles contains 15-25 shingles (varies by manufacturer) and also covers approximately 33.3 square feet.</strong> It takes 3 bundles to cover one roofing "square" (100 square feet). A typical 2,000 square foot Jacksonville home needs 60-75 bundles including waste.</p>
+<p class="text-gray-600 mb-6"><strong>A standard bundle of 3-tab asphalt shingles contains 26 shingles and covers approximately 33.3 square feet. A bundle of architectural shingles contains 15-25 shingles (varies by manufacturer) and also covers approximately 33.3 square feet.</strong> It takes 3 bundles to cover one roofing "square" (100 square feet). A typical 2,000 square foot Jacksonville home needs 60-75 bundles including waste. Planning a new roof? You can <a href="https://application.enerbank.com/#/link?spnum=8007747598&cid=118584&promo=DEL2625&loamt=" id="cta-snippet-shingles-financing" target="_blank" rel="noopener noreferrer" class="text-primary font-semibold hover:underline">apply for roof financing</a>, available on approved credit, or call Gimo's Roofing at <a href="tel:+19046065313" id="cta-snippet-shingles-call" class="text-primary font-semibold hover:underline">(904) 606-5313</a> for a free estimate.</p>
 
 <div class="bg-primary/10 border-l-4 border-primary p-6 my-8">
 <p class="text-secondary font-semibold">Quick Reference</p>

@@ -216,7 +216,7 @@ export default function RoofRepairPage() {
               { title: 'Contact Us', text: <>Call (904) 606-5313 or request an estimate online. Describe your issue and we&apos;ll schedule an inspection.</> },
               { title: 'Inspection', text: <>We inspect your roof thoroughly, identify all damage, take photos, and explain findings. You&apos;ll receive a detailed written estimate with repair options.</> },
               { title: 'Repair', text: <>Once approved, we schedule your repair. Many repairs take a single visit. We use quality materials and proven techniques for lasting results.</> },
-              { title: 'Follow-Up', text: <>We clean up completely, provide before/after photos, and explain our warranty. We follow up to ensure your satisfaction with the repair.</> },
+              { title: 'Follow-Up', text: <>We clean up completely and haul away the old materials. On larger repairs, we bring in a <a href="https://www.904dumpster.com/" target="_blank" rel="noopener" className="text-primary hover:underline">dumpster rental Jacksonville</a> roofers use for tear-off debris, so nothing is left in your yard. We provide before/after photos, and explain our warranty. We follow up to ensure your satisfaction with the repair.</> },
             ]}
           />
         </div>
